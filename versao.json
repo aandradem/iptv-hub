@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-20T20:07:58.321887+00:00",
+  "updated_at": "2026-12-20T22:36:29.009244+00:00",
   "modo_ultimo": "aovivo",
-  "aovivo_count": 3924,
-  "aovivo_sha256": "a73c1ea207160e10",
+  "aovivo_count": 2712,
+  "aovivo_sha256": "f319896290a5dab2",
   "vod_updated_at": "2026-12-20T03:46:04.443002+00:00",
   "vod_origem": "remoto:M3U_FONTE_URL",
   "filmes_count": 30162,
   "series_count": 286192,
-  "completa_sha256": "636e808c69379432"
+  "completa_sha256": "636e808c69379432",
+  "pages_manifest": {
+    "versao": "20261220223624",
+    "streams_grupos": 37,
+    "filmes_grupos": 23,
+    "series_grupos": 21
+  }
 }
