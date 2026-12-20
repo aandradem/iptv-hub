@@ -12,7 +12,6 @@
     header a { color: #93c5fd; text-decoration: none; font-size: 0.9rem; margin-left: 4px; }
     select, input, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #f8fafc; }
     button { background: #1e293b; cursor: pointer; font-size: 0.85rem; }
-    button.primary { background: #2563eb; border-color: #2563eb; }
     button.ativo { background: #0284c7; border-color: #38bdf8; }
     main { display: grid; grid-template-columns: 340px 1fr; flex: 1; min-height: 0; }
     aside { border-right: 1px solid #1f2937; overflow-y: auto; padding: 10px; background: #0f172a; }
@@ -51,6 +50,9 @@
       <option value="">Todos os grupos</option>
     </select>
     <input id="busca" type="search" placeholder="Buscar canal ou grupo..." style="flex:1; min-width:150px;" />
+    <button id="btn-export-favs" type="button">Exportar JSON</button>
+    <button id="btn-import-favs" type="button">Importar JSON</button>
+    <input id="file-import" type="file" accept="application/json" hidden />
     <a href="index.html">Vitrine</a>
     <a href="painel.html">Painel</a>
   </header>
@@ -93,6 +95,9 @@
     const tabFavs = document.getElementById("tab-favs");
     const cntFavs = document.getElementById("cnt-favs");
     const btnFavAtual = document.getElementById("btn-fav-atual");
+    const btnExport = document.getElementById("btn-export-favs");
+    const btnImport = document.getElementById("btn-import-favs");
+    const fileImport = document.getElementById("file-import");
 
     let itens = [];
     let atual = null;
@@ -173,14 +178,11 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "chip";
-
         const strong = document.createElement("strong");
         strong.textContent = h.nome;
-
         const small = document.createElement("small");
         const mins = h.tempo > 30 ? ` · ${Math.floor(h.tempo / 60)}m${h.tempo % 60}s` : "";
         small.textContent = (h.grupo || "Geral") + mins;
-
         btn.append(strong, small);
         btn.onclick = () => tocar(h, h.tempo || 0);
         historicoEl.appendChild(btn);
@@ -317,6 +319,41 @@
       clearTimeout(saveTimer);
       saveTimer = setTimeout(() => registrarHistorico(atual, video.currentTime), 1500);
     });
+
+    btnExport.onclick = () => {
+      const payload = JSON.stringify({ favoritos, historico }, null, 2);
+      const blob = new Blob([payload], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "hub-iptv-backup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+
+    btnImport.onclick = () => fileImport.click();
+    fileImport.onchange = async () => {
+      const arq = fileImport.files?.[0];
+      if (!arq) return;
+      try {
+        const data = JSON.parse(await arq.text());
+        if (Array.isArray(data.favoritos)) {
+          favoritos = data.favoritos.slice(0, 200);
+          salvarStorage(KEY_FAVS, favoritos);
+        }
+        if (Array.isArray(data.historico)) {
+          historico = data.historico.slice(0, 15);
+          salvarStorage(KEY_HIST, historico);
+        }
+        atualizarContadorFavs();
+        renderHistorico();
+        renderLista();
+        statusEl.textContent = "Backup importado com sucesso.";
+      } catch {
+        statusEl.textContent = "JSON de backup inválido.";
+      }
+      fileImport.value = "";
+    };
 
     async function carregarFonte() {
       const arquivo = fonteEl.value;
