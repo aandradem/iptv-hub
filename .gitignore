@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Ambiente e segredos
+.env
+*.local
+*.secret
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Caches voláteis (gerenciados pelo GitHub Actions Cache)
+data/xtream_cache.json
+data/xtream_cache_*.json
+data/capas_cache.json
+data/ultimo_envio_painel.json
+data/saude_links.json
+data/saude_vod.json
+
+# Binários pesados (usar GitHub Releases)
+*.apk
+
+# Backup local se precisar
+_backup_local/
