@@ -41,13 +41,18 @@ jobs:
             pip install requests
           fi
 
+      - name: Preparar diretório de cache
+        run: mkdir -p data .cache/xtream
+
       - name: Restaurar cache de fontes
         uses: actions/cache@v4
         with:
-          path: data/xtream_cache*.json
-          key: aovivo-cache-${{ github.run_id }}
+          path: |
+            data/
+            .cache/xtream/
+          key: aovivo-cache-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
-            aovivo-cache-
+            aovivo-cache-${{ runner.os }}-
 
       - name: Executar atualização de canais ao vivo
         env:
