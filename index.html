@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hub IPTV — Vitrine</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #0f172a; color: #e2e8f0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+    .card { background: #1e293b; border-radius: 10px; padding: 14px; }
+    .num { font-size: 1.6rem; font-weight: 700; color: #38bdf8; }
+    a { color: #93c5fd; text-decoration: none; }
+    input { width: 100%; max-width: 420px; padding: 10px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #fff; }
+    ul { list-style: none; padding: 0; margin: 12px 0 0; }
+    li { padding: 6px 0; border-bottom: 1px solid #1e293b; font-size: 0.95rem; }
+    small { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <h1>Hub IPTV</h1>
+  <p><small id="status">Carregando versão...</small> · <a href="painel.html">Abrir painel</a></p>
+
+  <div class="grid">
+    <div class="card"><small>Ao vivo</small><div class="num" id="cnt-aovivo">-</div></div>
+    <div class="card"><small>Filmes</small><div class="num" id="cnt-filmes">-</div></div>
+    <div class="card"><small>Séries</small><div class="num" id="cnt-series">-</div></div>
+  </div>
+
+  <input id="busca" type="search" placeholder="Filtrar canais carregados..." />
+  <ul id="lista"></ul>
+
+  <script>
+    let canaisCache = [];
+
+    async function carregar() {
+      try {
+        const [vRes, cRes, vodRes] = await Promise.allSettled([
+          fetch("versao.json?t=" + Date.now(), { cache: "no-store" }),
+          fetch("data/canais.json?t=" + Date.now(), { cache: "no-store" }),
+          fetch("vod/indice.txt?t=" + Date.now(), { cache: "no-store" }),
+        ]);
+
+        if (vRes.status === "fulfilled" && vRes.value.ok) {
+          const v = await vRes.value.json();
+          document.getElementById("status").textContent = "Atualizado: " + (v.updated_at || "sem data");
+          document.getElementById("cnt-aovivo").textContent = v.aovivo_count ?? "-";
+          document.getElementById("cnt-filmes").textContent = v.filmes_count ?? "-";
+          document.getElementById("cnt-series").textContent = v.series_count ?? "-";
+        }
+        if (vodRes.status === "fulfilled" && vodRes.value.ok) {
+          const idx = await vodRes.value.json();
+          if (idx.filmes != null) document.getElementById("cnt-filmes").textContent = idx.filmes;
+          if (idx.series != null) document.getElementById("cnt-series").textContent = idx.series;
+        }
+        if (cRes.status === "fulfilled" && cRes.value.ok) {
+          canaisCache = await cRes.value.json();
+          renderLista("");
+        }
+      } catch (e) {
+        document.getElementById("status").textContent = "Falha ao ler índices (mantendo tela).";
+      }
+    }
+
+    function renderLista(filtro) {
+      const q = filtro.trim().toLowerCase();
+      const itens = canaisCache
+        .filter(c => !q || (c.nome || "").toLowerCase().includes(q) || (c.grupo || "").toLowerCase().includes(q))
+        .slice(0, 80);
+      document.getElementById("lista").innerHTML = itens
+        .map(c => `<li><strong>${c.nome || "Canal"}</strong> <small>— ${c.grupo || "Geral"}</small></li>`)
+        .join("");
+    }
+
+    document.getElementById("busca").addEventListener("input", e => renderLista(e.target.value));
+    carregar();
+  </script>
+</body>
+</html>
