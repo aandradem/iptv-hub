@@ -24,6 +24,7 @@ data/capas_cache.json
 data/ultimo_envio_painel.json
 data/saude_links.json
 data/saude_vod.json
+.cache/
 
 # Binários pesados (usar GitHub Releases)
 *.apk
