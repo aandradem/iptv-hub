@@ -2,5 +2,10 @@
   "updated_at": "2026-12-20T03:43:58.964906+00:00",
   "modo_ultimo": "aovivo",
   "aovivo_count": 1930,
-  "aovivo_sha256": "0e1e90a120a80dfd"
+  "aovivo_sha256": "0e1e90a120a80dfd",
+  "vod_updated_at": "2026-12-20T03:46:04.443002+00:00",
+  "vod_origem": "remoto:M3U_FONTE_URL",
+  "filmes_count": 30162,
+  "series_count": 286192,
+  "completa_sha256": "636e808c69379432"
 }
