@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel Operacional</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #111827; color: #f3f4f6; }
+    .box { background: #1f2937; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    button { padding: 10px 14px; border-radius: 8px; border: 0; background: #2563eb; color: #fff; cursor: pointer; margin-right: 8px; }
+    pre { background: #030712; padding: 12px; border-radius: 8px; overflow: auto; font-size: 0.85rem; }
+    a { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <h1>Painel de Controle</h1>
+  <p><a href="index.html">← Voltar para vitrine</a></p>
+
+  <div class="box">
+    <h3>Links diretos de saída</h3>
+    <p>
+      <a href="aovivo.m3u">aovivo.m3u</a> ·
+      <a href="canais.m3u">canais.m3u</a> ·
+      <a href="filmes.m3u">filmes.m3u</a> ·
+      <a href="completa.m3u">completa.m3u</a> ·
+      <a href="guia.txt">guia.txt</a>
+    </p>
+    <button onclick="copiarLink('aovivo.m3u')">Copiar URL Ao Vivo</button>
+    <button onclick="copiarLink('completa.m3u')">Copiar URL Completa</button>
+    <span id="msg"></span>
+  </div>
+
+  <div class="box">
+    <h3>Estado atual (versao.json)</h3>
+    <pre id="versao">Carregando...</pre>
+  </div>
+
+  <script>
+    function copiarLink(arquivo) {
+      const url = new URL(arquivo, window.location.href).href;
+      navigator.clipboard?.writeText(url);
+      document.getElementById("msg").textContent = "Copiado: " + url;
+    }
+
+    fetch("versao.json?t=" + Date.now(), { cache: "no-store" })
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(d => { document.getElementById("versao").textContent = JSON.stringify(d, null, 2); })
+      .catch(err => { document.getElementById("versao").textContent = "Sem versao.json ainda (" + err + ")"; });
+  </script>
+</body>
+</html>
