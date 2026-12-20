@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="60 Minutes [L] S59E01" tvg-logo="https://image.tmdb.org/t/p/w300/nFJvK4Z0q3dyFJUc3vJ1ht6YsfV.jpg" group-title="SERIES | LEGENDADO",60 Minutes [L] S59E01
+http://zzzip.lat:80/series/65689527/29278256/2366812.mp4
+#EXTINF:-1 tvg-name="60 Minutes [L] S59E02" tvg-logo="https://image.tmdb.org/t/p/w300/qFCde1ZfjikDazKxohv9Fl6zrp0.jpg" group-title="SERIES | LEGENDADO",60 Minutes [L] S59E02
+http://zzzip.lat:80/series/65689527/29278256/2367311.mp4

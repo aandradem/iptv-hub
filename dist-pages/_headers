@@ -1,0 +1,9 @@
+/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/ssiptv/*.json
+  Content-Type: application/json; charset=utf-8
+
+/ssiptv/*.m3u
+  Content-Type: audio/x-mpegurl; charset=utf-8

@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="TELECINE",TELECINE ACTION SD
+http://zzzip.lat:80/65689527/29278256/438049
+#EXTINF:-1 tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="TELECINE",TELECINE ACTION HD
+http://zzzip.lat:80/65689527/29278256/438047
+#EXTINF:-1 tvg-id="br#telecine-action-hd" tvg-name="TELECINE ACTION FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="TELECINE",TELECINE ACTION FHD
+http://zzzip.lat:80/65689527/29278256/438045
+#EXTINF:-1 tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" group-title="TELECINE",TELECINE CULT SD
+http://zzzip.lat:80/65689527/29278256/438055
+#EXTINF:-1 tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" group-title="TELECINE",TELECINE CULT HD
+http://zzzip.lat:80/65689527/29278256/438053
+#EXTINF:-1 tvg-id="br#telecine-cult-hd" tvg-name="TELECINE CULT FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Cult_HD.png" group-title="TELECINE",TELECINE CULT FHD
+http://zzzip.lat:80/65689527/29278256/438051
+#EXTINF:-1 tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" group-title="TELECINE",TELECINE FUN SD
+http://zzzip.lat:80/65689527/29278256/438061
+#EXTINF:-1 tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" group-title="TELECINE",TELECINE FUN HD
+http://zzzip.lat:80/65689527/29278256/438059
+#EXTINF:-1 tvg-id="br#telecine-fun-hd" tvg-name="TELECINE FUN FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_FUN_HD.png" group-title="TELECINE",TELECINE FUN FHD
+http://zzzip.lat:80/65689527/29278256/438057
+#EXTINF:-1 tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" group-title="TELECINE",TELECINE PIPOCA SD
+http://zzzip.lat:80/65689527/29278256/438067
+#EXTINF:-1 tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" group-title="TELECINE",TELECINE PIPOCA HD
+http://zzzip.lat:80/65689527/29278256/438065
+#EXTINF:-1 tvg-id="br#telecine-pipoca-hd" tvg-name="TELECINE PIPOCA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Pipoca_HD.png" group-title="TELECINE",TELECINE PIPOCA FHD
+http://zzzip.lat:80/65689527/29278256/438063
+#EXTINF:-1 tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" group-title="TELECINE",TELECINE PREMIUM SD
+http://zzzip.lat:80/65689527/29278256/438073
+#EXTINF:-1 tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" group-title="TELECINE",TELECINE PREMIUM HD
+http://zzzip.lat:80/65689527/29278256/438071
+#EXTINF:-1 tvg-id="br#telecine-premium-hd" tvg-name="TELECINE PREMIUM FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Premium_HD.png" group-title="TELECINE",TELECINE PREMIUM FHD
+http://zzzip.lat:80/65689527/29278256/438069
+#EXTINF:-1 tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH SD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" group-title="TELECINE",TELECINE TOUCH SD
+http://zzzip.lat:80/65689527/29278256/438079
+#EXTINF:-1 tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH HD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" group-title="TELECINE",TELECINE TOUCH HD
+http://zzzip.lat:80/65689527/29278256/438077
+#EXTINF:-1 tvg-id="br#telecine-touch-hd" tvg-name="TELECINE TOUCH FHD" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Touch_HD.png" group-title="TELECINE",TELECINE TOUCH FHD
+http://zzzip.lat:80/65689527/29278256/438075

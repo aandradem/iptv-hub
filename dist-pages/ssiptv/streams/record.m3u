@@ -1,0 +1,167 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RECORD SP - SÃO PAULO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - SÃO PAULO HD
+http://zzzip.lat:80/65689527/29278256/235932
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RECORD SP - SÃO PAULO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - SÃO PAULO FHD
+http://zzzip.lat:80/65689527/29278256/235933
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RJ - RIO DE JANEIRO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ - RIO DE JANEIRO HD
+http://zzzip.lat:80/65689527/29278256/235899
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RJ - RIO DE JANEIRO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ - RIO DE JANEIRO FHD
+http://zzzip.lat:80/65689527/29278256/235900
+#EXTINF:-1 tvg-id="br#record-rio" tvg-name="REDE RECORD RJ INTERIOR FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",REDE RECORD RJ INTERIOR FHD
+http://zzzip.lat:80/65689527/29278256/1773715
+#EXTINF:-1 tvg-id="br#record-rio" tvg-name="REDE RECORD RJ INTERIOR HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",REDE RECORD RJ INTERIOR HD
+http://zzzip.lat:80/65689527/29278256/1773716
+#EXTINF:-1 tvg-id="br#record-minas" tvg-name="RECORD MG - MINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MG - MINAS HD
+http://zzzip.lat:80/65689527/29278256/235888
+#EXTINF:-1 tvg-id="br#record-minas" tvg-name="RECORD MG - MINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MG - MINAS FHD
+http://zzzip.lat:80/65689527/29278256/235889
+#EXTINF:-1 tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - BAURU HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - BAURU HD
+http://zzzip.lat:80/65689527/29278256/234668
+#EXTINF:-1 tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - BAURU FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - BAURU FHD
+http://zzzip.lat:80/65689527/29278256/673350
+#EXTINF:-1 tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - PAULISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - PAULISTA HD
+http://zzzip.lat:80/65689527/29278256/235926
+#EXTINF:-1 tvg-id="RecordTVPaulista.br" tvg-name="RECORD SP - PAULISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - PAULISTA FHD
+http://zzzip.lat:80/65689527/29278256/235927
+#EXTINF:-1 tvg-id="br#eptv-sul-de-minas-hd" tvg-name="RECORD SP - RIBEIRÃO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - RIBEIRÃO PRETO HD
+http://zzzip.lat:80/65689527/29278256/235901
+#EXTINF:-1 tvg-id="br#eptv-sul-de-minas-hd" tvg-name="RECORD SP - RIBEIRÃO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - RIBEIRÃO PRETO FHD
+http://zzzip.lat:80/65689527/29278256/235902
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SP - RIO PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - RIO PRETO HD
+http://zzzip.lat:80/65689527/29278256/235929
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SP - RIO PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - RIO PRETO FHD
+http://zzzip.lat:80/65689527/29278256/235930
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD BLUMENAU FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BLUMENAU FHD
+http://zzzip.lat:80/65689527/29278256/1773713
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD BLUMENAU HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BLUMENAU HD
+http://zzzip.lat:80/65689527/29278256/1773714
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SP - TH+ CAMPINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - TH+ CAMPINAS HD
+http://zzzip.lat:80/65689527/29278256/235920
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SP - TH+ CAMPINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SP - TH+ CAMPINAS FHD
+http://zzzip.lat:80/65689527/29278256/235921
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RJ- CAMPOS DOS GOYTACAZES HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ- CAMPOS DOS GOYTACAZES HD
+http://zzzip.lat:80/65689527/29278256/235904
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RJ- CAMPOS DOS GOYTACAZES FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RJ- CAMPOS DOS GOYTACAZES FHD
+http://zzzip.lat:80/65689527/29278256/235905
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD AL - PAJUÇARA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD AL - PAJUÇARA HD
+http://zzzip.lat:80/65689527/29278256/676604
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD AL - PAJUÇARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD AL - PAJUÇARA FHD
+http://zzzip.lat:80/65689527/29278256/234667
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD AM - MANAUS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD AM - MANAUS HD
+http://zzzip.lat:80/65689527/29278256/235870
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD AM - MANAUS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD AM - MANAUS FHD
+http://zzzip.lat:80/65689527/29278256/235871
+#EXTINF:-1 tvg-id="br#record" tvg-name="RECORD BA - CABRÁLIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - CABRÁLIA HD
+http://zzzip.lat:80/65689527/29278256/235873
+#EXTINF:-1 tvg-id="br#record" tvg-name="RECORD BA - CABRÁLIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - CABRÁLIA FHD
+http://zzzip.lat:80/65689527/29278256/235874
+#EXTINF:-1 tvg-id="RecordTVItapoan.br" tvg-name="RECORD BA - ITAPOAN HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - ITAPOAN HD
+http://zzzip.lat:80/65689527/29278256/235876
+#EXTINF:-1 tvg-id="RecordTVItapoan.br" tvg-name="RECORD BA - ITAPOAN FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - ITAPOAN FHD
+http://zzzip.lat:80/65689527/29278256/235877
+#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="RECORD BAHIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BAHIA HD
+http://zzzip.lat:80/65689527/29278256/1773727
+#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="RECORD BAHIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BAHIA FHD
+http://zzzip.lat:80/65689527/29278256/1773728
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD BA - TV Vitoria FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - TV Vitoria FHD
+http://zzzip.lat:80/65689527/29278256/1773729
+#EXTINF:-1 tvg-id="br#record-bahia" tvg-name="RECORD BA - TV Vitoria HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD BA - TV Vitoria HD
+http://zzzip.lat:80/65689527/29278256/1773730
+#EXTINF:-1 tvg-id="br#record-brasilia" tvg-name="RECORD DF - BRASÍLIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD DF - BRASÍLIA HD
+http://zzzip.lat:80/65689527/29278256/235879
+#EXTINF:-1 tvg-id="br#record-brasilia" tvg-name="RECORD DF - BRASÍLIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD DF - BRASÍLIA FHD
+http://zzzip.lat:80/65689527/29278256/235880
+#EXTINF:-1 tvg-id="br#record-goias" tvg-name="RECORD GO - GOÍAS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD GO - GOÍAS HD
+http://zzzip.lat:80/65689527/29278256/235885
+#EXTINF:-1 tvg-id="br#record-goias" tvg-name="RECORD GO - GOÍAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD GO - GOÍAS FHD
+http://zzzip.lat:80/65689527/29278256/235886
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MA - REMANSO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MA - REMANSO HD
+http://zzzip.lat:80/65689527/29278256/234673
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MA - REMANSO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MA - REMANSO FHD
+http://zzzip.lat:80/65689527/29278256/676609
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MT - CONQUISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MT - CONQUISTA HD
+http://zzzip.lat:80/65689527/29278256/234698
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MT - CONQUISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MT - CONQUISTA FHD
+http://zzzip.lat:80/65689527/29278256/676629
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MT - VILA REAL HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MT - VILA REAL HD
+http://zzzip.lat:80/65689527/29278256/234703
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD MT - VILA REAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD MT - VILA REAL FHD
+http://zzzip.lat:80/65689527/29278256/676544
+#EXTINF:-1 tvg-id="br#recordtv-belem-hd" tvg-name="RECORD PA - BELÉM HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PA - BELÉM HD
+http://zzzip.lat:80/65689527/29278256/235891
+#EXTINF:-1 tvg-id="br#recordtv-belem-hd" tvg-name="RECORD PA - BELÉM FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PA - BELÉM FHD
+http://zzzip.lat:80/65689527/29278256/235892
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PB - CORREIO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PB - CORREIO HD
+http://zzzip.lat:80/65689527/29278256/234657
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PB - CORREIO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PB - CORREIO FHD
+http://zzzip.lat:80/65689527/29278256/676540
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PR - RIC TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PR - RIC TV HD
+http://zzzip.lat:80/65689527/29278256/235896
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PR - RIC TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PR - RIC TV FHD
+http://zzzip.lat:80/65689527/29278256/235897
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PE - GUARARAPES FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PE - GUARARAPES FHD
+http://zzzip.lat:80/65689527/29278256/235894
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD PE - TV GUARARAPES HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PE - TV GUARARAPES HD
+http://zzzip.lat:80/65689527/29278256/676562
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RN - TROPICAL HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RN - TROPICAL HD
+http://zzzip.lat:80/65689527/29278256/235906
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RN - TROPICAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RN - TROPICAL FHD
+http://zzzip.lat:80/65689527/29278256/235907
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RS - GUAIBA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RS - GUAIBA HD
+http://zzzip.lat:80/65689527/29278256/235909
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RS - GUAIBA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RS - GUAIBA FHD
+http://zzzip.lat:80/65689527/29278256/235910
+#EXTINF:-1 tvg-id="br#record-porto-alegre" tvg-name="RECORD RS - PORTO ALEGRE HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RS - PORTO ALEGRE HD
+http://zzzip.lat:80/65689527/29278256/235912
+#EXTINF:-1 tvg-id="br#record-porto-alegre" tvg-name="RECORD RS - PORTO ALEGRE FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RS - PORTO ALEGRE FHD
+http://zzzip.lat:80/65689527/29278256/235913
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RO - SIC TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RO - SIC TV HD
+http://zzzip.lat:80/65689527/29278256/676532
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD RO - SIC TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RO - SIC TV FHD
+http://zzzip.lat:80/65689527/29278256/676531
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SE - ATALAIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SE - ATALAIA HD
+http://zzzip.lat:80/65689527/29278256/235917
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SE - ATALAIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SE - ATALAIA FHD
+http://zzzip.lat:80/65689527/29278256/235918
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD LITORAL VALE DO PARNAIBA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD LITORAL VALE DO PARNAIBA HD
+http://zzzip.lat:80/65689527/29278256/1773719
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD LITORAL VALE DO PARNAIBA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD LITORAL VALE DO PARNAIBA FHD
+http://zzzip.lat:80/65689527/29278256/1773720
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SC - NDTV FLORIANOPOLIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SC - NDTV FLORIANOPOLIS FHD
+http://zzzip.lat:80/65689527/29278256/1773721
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SC - NDTV FLORIANOPOLIS HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SC - NDTV FLORIANOPOLIS HD
+http://zzzip.lat:80/65689527/29278256/1773722
+#EXTINF:-1 tvg-id="br#record-florianopolis" tvg-name="RECORD SC - NDTV HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SC - NDTV HD
+http://zzzip.lat:80/65689527/29278256/2052532
+#EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="RECORD PARANAIBA UBERLANDIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PARANAIBA UBERLANDIA HD
+http://zzzip.lat:80/65689527/29278256/1773723
+#EXTINF:-1 tvg-id="br#record-minas" tvg-name="RECORD PARANAIBA UBERLANDIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PARANAIBA UBERLANDIA FHD
+http://zzzip.lat:80/65689527/29278256/1773724
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD RECIFE FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RECIFE FHD
+http://zzzip.lat:80/65689527/29278256/1773725
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD RECIFE HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD RECIFE HD
+http://zzzip.lat:80/65689527/29278256/1773726
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD PIAUI FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PIAUI FHD
+http://zzzip.lat:80/65689527/29278256/1773731
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD PIAUI HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD PIAUI HD
+http://zzzip.lat:80/65689527/29278256/1773732
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD CE - TV FORTALEZA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD CE - TV FORTALEZA HD
+http://zzzip.lat:80/65689527/29278256/1774172
+#EXTINF:-1 tvg-id="br#record-hd" tvg-name="RECORD CE - TV FORTALEZA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD CE - TV FORTALEZA FHD
+http://zzzip.lat:80/65689527/29278256/1774173
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TV CIDADE CEARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD TV CIDADE CEARA FHD
+http://zzzip.lat:80/65689527/29278256/2335164
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD ES - TV VITORIA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD ES - TV VITORIA FHD
+http://zzzip.lat:80/65689527/29278256/2335165
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TV GOIANIA HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD TV GOIANIA HD
+http://zzzip.lat:80/65689527/29278256/2335166
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TV JUARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD TV JUARA FHD
+http://zzzip.lat:80/65689527/29278256/2335167
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TV JUINA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD TV JUINA FHD
+http://zzzip.lat:80/65689527/29278256/2335168
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SJR.PRETO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SJR.PRETO FHD
+http://zzzip.lat:80/65689527/29278256/2335169
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD SJR.PRETO HD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD SJR.PRETO HD
+http://zzzip.lat:80/65689527/29278256/2335170
+#EXTINF:-1 tvg-id="Record.br" tvg-name="RECORD TO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Record_HD.png" group-title="RECORD",RECORD TO FHD
+http://zzzip.lat:80/65689527/29278256/2335171
