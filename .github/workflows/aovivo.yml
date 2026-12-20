@@ -38,7 +38,7 @@ jobs:
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
           else
-            pip install requests
+            pip install requests urllib3
           fi
 
       - name: Preparar diretório de cache
@@ -59,6 +59,10 @@ jobs:
           M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
           M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
           NOVAS_LISTAS: ${{ inputs.novas_listas }}
+          HTTP_TIMEOUT: "10"
+          MAX_RETRIES: "1"
+          M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
+          M3U_REFERER: ${{ secrets.M3U_REFERER }}
         run: |
           python scripts/atualizar_lista.py --modo aovivo
 
@@ -66,7 +70,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add aovivo.m3u epg-leve.json eventos-extra.json versao.json data/canais.json 2>/dev/null || true
+          git add aovivo.m3u canais.m3u epg-leve.json eventos-extra.json versao.json data/canais.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Nenhuma alteração nos canais ao vivo."
             exit 0
