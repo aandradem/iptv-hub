@@ -68,7 +68,7 @@ def letra_inicial(titulo: str) -> str:
 
 
 def baixar_m3u_com_fallback() -> tuple[str | None, str]:
-    timeout = max(3, int(os.getenv("HTTP_TIMEOUT", "10")))
+    timeout = max(3, int(os.getenv("HTTP_TIMEOUT", os.getenv("REQUEST_TIMEOUT", "10"))))
     max_retries = max(0, int(os.getenv("MAX_RETRIES", "1")))
     headers = construir_headers()
     session = criar_sessao(max_retries)
@@ -91,7 +91,6 @@ def baixar_m3u_com_fallback() -> tuple[str | None, str]:
         except Exception as exc:
             print(f"[ERRO] {nome}: {exc}")
 
-    # Fallback local em ordem de prioridade
     candidatos_locais = [
         DATA_DIR / "entrada_vod.m3u",
         CACHE_DIR / "ultimo_vod.m3u",
