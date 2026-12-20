@@ -8,20 +8,33 @@
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, sans-serif; background: #0b1220; color: #e2e8f0; display: flex; flex-direction: column; height: 100vh; }
-    header { padding: 12px 16px; background: #111827; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid #1f2937; }
-    header a { color: #93c5fd; text-decoration: none; font-size: 0.9rem; }
+    header { padding: 12px 16px; background: #111827; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid #1f2937; }
+    header a { color: #93c5fd; text-decoration: none; font-size: 0.9rem; margin-left: 4px; }
     select, input, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #f8fafc; }
-    button { background: #2563eb; border-color: #2563eb; cursor: pointer; }
-    main { display: grid; grid-template-columns: 320px 1fr; flex: 1; min-height: 0; }
+    button { background: #1e293b; cursor: pointer; font-size: 0.85rem; }
+    button.primary { background: #2563eb; border-color: #2563eb; }
+    button.ativo { background: #0284c7; border-color: #38bdf8; }
+    main { display: grid; grid-template-columns: 340px 1fr; flex: 1; min-height: 0; }
     aside { border-right: 1px solid #1f2937; overflow-y: auto; padding: 10px; background: #0f172a; }
-    .item { padding: 8px 10px; border-radius: 6px; cursor: pointer; margin-bottom: 4px; font-size: 0.9rem; }
+    .tabs { display: flex; gap: 6px; margin-bottom: 8px; }
+    .tabs button { flex: 1; padding: 6px; }
+    .item { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 6px; cursor: pointer; margin-bottom: 4px; font-size: 0.9rem; }
     .item:hover, .item.ativo { background: #1e293b; color: #38bdf8; }
-    .item small { display: block; color: #94a3b8; font-size: 0.78rem; }
-    section { display: flex; flex-direction: column; padding: 16px; gap: 10px; }
-    video { width: 100%; max-height: 70vh; background: #000; border-radius: 8px; }
+    .item-info { flex: 1; min-width: 0; }
+    .item-nome { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .item-grupo { display: block; color: #94a3b8; font-size: 0.76rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .fav-btn { background: transparent; border: none; color: #64748b; padding: 4px; font-size: 1rem; }
+    .fav-btn.salvo { color: #facc15; }
+    section { display: flex; flex-direction: column; padding: 16px; gap: 10px; overflow-y: auto; }
+    video { width: 100%; max-height: 62vh; background: #000; border-radius: 8px; }
+    .player-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .shelf { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .chip { flex: 0 0 auto; max-width: 240px; padding: 8px 12px; border-radius: 8px; background: #1e293b; border: 1px solid #334155; cursor: pointer; text-align: left; }
+    .chip strong { display: block; font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chip small { color: #94a3b8; font-size: 0.75rem; }
     #status { color: #94a3b8; font-size: 0.88rem; }
     @media (max-width: 768px) {
-      main { grid-template-columns: 1fr; grid-template-rows: 1fr 45vh; }
+      main { grid-template-columns: 1fr; grid-template-rows: 1fr 48vh; }
       section { order: -1; }
     }
   </style>
@@ -34,28 +47,145 @@
       <option value="filmes.m3u">Filmes (filmes.m3u)</option>
       <option value="completa.m3u">Completa (completa.m3u)</option>
     </select>
-    <input id="busca" type="search" placeholder="Buscar canal ou grupo..." style="flex:1; min-width:160px;" />
+    <select id="grupo">
+      <option value="">Todos os grupos</option>
+    </select>
+    <input id="busca" type="search" placeholder="Buscar canal ou grupo..." style="flex:1; min-width:150px;" />
     <a href="index.html">Vitrine</a>
     <a href="painel.html">Painel</a>
   </header>
 
   <main>
-    <aside id="lista"></aside>
+    <aside>
+      <div class="tabs">
+        <button id="tab-todos" class="ativo" type="button">Lista</button>
+        <button id="tab-favs" type="button">Favoritos (<span id="cnt-favs">0</span>)</button>
+      </div>
+      <div id="lista"></div>
+    </aside>
+
     <section>
       <video id="video" controls playsinline></video>
-      <div id="status">Selecione um canal para reproduzir.</div>
+      <div class="player-bar">
+        <div id="status">Selecione um canal para reproduzir.</div>
+        <button id="btn-fav-atual" type="button" disabled>☆ Favoritar</button>
+      </div>
+
+      <div>
+        <small style="color:#94a3b8;">Continuar assistindo</small>
+        <div id="historico" class="shelf"></div>
+      </div>
     </section>
   </main>
 
   <script>
+    const KEY_FAVS = "hub_iptv_favoritos_v1";
+    const KEY_HIST = "hub_iptv_historico_v1";
+
     const video = document.getElementById("video");
     const listaEl = document.getElementById("lista");
+    const historicoEl = document.getElementById("historico");
     const statusEl = document.getElementById("status");
     const fonteEl = document.getElementById("fonte");
+    const grupoEl = document.getElementById("grupo");
     const buscaEl = document.getElementById("busca");
+    const tabTodos = document.getElementById("tab-todos");
+    const tabFavs = document.getElementById("tab-favs");
+    const cntFavs = document.getElementById("cnt-favs");
+    const btnFavAtual = document.getElementById("btn-fav-atual");
 
     let itens = [];
+    let atual = null;
+    let aba = "todos";
     let hls = null;
+    let saveTimer = null;
+
+    function lerStorage(chave, fallback) {
+      try {
+        const raw = localStorage.getItem(chave);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function salvarStorage(chave, valor) {
+      try { localStorage.setItem(chave, JSON.stringify(valor)); } catch {}
+    }
+
+    let favoritos = lerStorage(KEY_FAVS, []);
+    let historico = lerStorage(KEY_HIST, []);
+
+    function isFavorito(url) {
+      return favoritos.some(f => f.url === url);
+    }
+
+    function atualizarContadorFavs() {
+      cntFavs.textContent = String(favoritos.length);
+      if (!atual) {
+        btnFavAtual.disabled = true;
+        btnFavAtual.textContent = "☆ Favoritar";
+        return;
+      }
+      btnFavAtual.disabled = false;
+      btnFavAtual.textContent = isFavorito(atual.url) ? "★ Favoritado" : "☆ Favoritar";
+    }
+
+    function toggleFavorito(item) {
+      if (!item) return;
+      if (isFavorito(item.url)) {
+        favoritos = favoritos.filter(f => f.url !== item.url);
+      } else {
+        favoritos.unshift({ nome: item.nome, grupo: item.grupo, url: item.url });
+        favoritos = favoritos.slice(0, 200);
+      }
+      salvarStorage(KEY_FAVS, favoritos);
+      atualizarContadorFavs();
+      renderLista();
+    }
+
+    function registrarHistorico(item, tempo = 0) {
+      if (!item) return;
+      const semItem = historico.filter(h => h.url !== item.url);
+      semItem.unshift({
+        nome: item.nome,
+        grupo: item.grupo,
+        url: item.url,
+        tempo: Math.floor(tempo || 0),
+        atualizadoEm: Date.now(),
+      });
+      historico = semItem.slice(0, 15);
+      salvarStorage(KEY_HIST, historico);
+      renderHistorico();
+    }
+
+    function renderHistorico() {
+      historicoEl.innerHTML = "";
+      if (!historico.length) {
+        const vazio = document.createElement("small");
+        vazio.style.color = "#64748b";
+        vazio.textContent = "Nenhum item assistido ainda.";
+        historicoEl.appendChild(vazio);
+        return;
+      }
+
+      for (const h of historico) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip";
+
+        const strong = document.createElement("strong");
+        strong.textContent = h.nome;
+
+        const small = document.createElement("small");
+        const mins = h.tempo > 30 ? ` · ${Math.floor(h.tempo / 60)}m${h.tempo % 60}s` : "";
+        small.textContent = (h.grupo || "Geral") + mins;
+
+        btn.append(strong, small);
+        btn.onclick = () => tocar(h, h.tempo || 0);
+        historicoEl.appendChild(btn);
+      }
+    }
 
     function parseM3U(texto) {
       const linhas = texto.split(/\r?\n/);
@@ -76,34 +206,87 @@
       return res;
     }
 
-    function render() {
+    function preencherGrupos() {
+      const grupos = [...new Set(itens.map(i => i.grupo || "Geral"))].sort((a, b) => a.localeCompare(b));
+      grupoEl.innerHTML = '<option value="">Todos os grupos</option>';
+      for (const g of grupos) {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        grupoEl.appendChild(opt);
+      }
+    }
+
+    function renderLista() {
       const q = buscaEl.value.trim().toLowerCase();
-      const filtrados = itens
-        .filter(i => !q || i.nome.toLowerCase().includes(q) || i.grupo.toLowerCase().includes(q))
+      const grupoSel = grupoEl.value;
+      const base = aba === "favs" ? favoritos : itens;
+
+      const filtrados = base
+        .filter(i => {
+          if (grupoSel && i.grupo !== grupoSel) return false;
+          if (!q) return true;
+          return (i.nome || "").toLowerCase().includes(q) || (i.grupo || "").toLowerCase().includes(q);
+        })
         .slice(0, 150);
 
       listaEl.innerHTML = "";
       if (!filtrados.length) {
-        listaEl.innerHTML = '<div class="item"><small>Nenhum item encontrado.</small></div>';
+        const div = document.createElement("div");
+        div.className = "item";
+        const sm = document.createElement("small");
+        sm.textContent = aba === "favs" ? "Nenhum favorito salvo." : "Nenhum item encontrado.";
+        div.appendChild(sm);
+        listaEl.appendChild(div);
         return;
       }
 
       for (const it of filtrados) {
         const div = document.createElement("div");
-        div.className = "item";
-        div.innerHTML = `${it.nome}<small>${it.grupo}</small>`;
-        div.onclick = () => {
-          document.querySelectorAll(".item.ativo").forEach(el => el.classList.remove("ativo"));
-          div.classList.add("ativo");
-          tocar(it);
+        div.className = "item" + (atual && atual.url === it.url ? " ativo" : "");
+
+        const info = document.createElement("div");
+        info.className = "item-info";
+        const nome = document.createElement("span");
+        nome.className = "item-nome";
+        nome.textContent = it.nome;
+        const grupo = document.createElement("span");
+        grupo.className = "item-grupo";
+        grupo.textContent = it.grupo || "Geral";
+        info.append(nome, grupo);
+
+        const favBtn = document.createElement("button");
+        favBtn.type = "button";
+        const salvo = isFavorito(it.url);
+        favBtn.className = "fav-btn" + (salvo ? " salvo" : "");
+        favBtn.textContent = salvo ? "★" : "☆";
+        favBtn.title = salvo ? "Remover dos favoritos" : "Adicionar aos favoritos";
+        favBtn.onclick = (ev) => {
+          ev.stopPropagation();
+          toggleFavorito(it);
         };
+
+        div.append(info, favBtn);
+        div.onclick = () => tocar(it, 0);
         listaEl.appendChild(div);
       }
     }
 
-    function tocar(item) {
+    function tocar(item, retomarSegundos = 0) {
+      atual = item;
+      atualizarContadorFavs();
+      renderLista();
+      registrarHistorico(item, retomarSegundos);
+
       statusEl.textContent = "Carregando: " + item.nome + "...";
       if (hls) { hls.destroy(); hls = null; }
+
+      const aplicarRetomada = () => {
+        if (retomarSegundos > 10 && Number.isFinite(video.duration) && video.duration > retomarSegundos + 5) {
+          video.currentTime = retomarSegundos;
+        }
+        video.play().catch(() => {});
+      };
 
       const isHls = item.url.includes(".m3u8");
       if (isHls && Hls.isSupported()) {
@@ -111,7 +294,7 @@
         hls.loadSource(item.url);
         hls.attachMedia(video);
         hls.on(Hls.Events.MANIFEST_PARSED, () => {
-          video.play().catch(() => {});
+          aplicarRetomada();
           statusEl.textContent = "Reproduzindo: " + item.nome;
         });
         hls.on(Hls.Events.ERROR, (_, data) => {
@@ -119,13 +302,21 @@
         });
       } else {
         video.src = item.url;
-        video.play().then(() => {
+        video.onloadedmetadata = () => {
+          aplicarRetomada();
           statusEl.textContent = "Reproduzindo: " + item.nome;
-        }).catch(() => {
+        };
+        video.onerror = () => {
           statusEl.textContent = "Falha ao reproduzir no navegador (tente via HTTPS/proxy ou player externo).";
-        });
+        };
       }
     }
+
+    video.addEventListener("timeupdate", () => {
+      if (!atual || video.paused || !Number.isFinite(video.currentTime)) return;
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(() => registrarHistorico(atual, video.currentTime), 1500);
+    });
 
     async function carregarFonte() {
       const arquivo = fonteEl.value;
@@ -134,17 +325,36 @@
         const resp = await fetch(arquivo + "?t=" + Date.now(), { cache: "no-store" });
         if (!resp.ok) throw new Error("HTTP " + resp.status);
         itens = parseM3U(await resp.text());
+        preencherGrupos();
         statusEl.textContent = `${itens.length} itens carregados de ${arquivo}.`;
-        render();
+        renderLista();
       } catch (e) {
         itens = [];
-        render();
+        preencherGrupos();
+        renderLista();
         statusEl.textContent = `Não foi possível ler ${arquivo} (${e.message}).`;
       }
     }
 
+    tabTodos.onclick = () => {
+      aba = "todos";
+      tabTodos.classList.add("ativo");
+      tabFavs.classList.remove("ativo");
+      renderLista();
+    };
+    tabFavs.onclick = () => {
+      aba = "favs";
+      tabFavs.classList.add("ativo");
+      tabTodos.classList.remove("ativo");
+      renderLista();
+    };
+    btnFavAtual.onclick = () => toggleFavorito(atual);
     fonteEl.addEventListener("change", carregarFonte);
-    buscaEl.addEventListener("input", render);
+    grupoEl.addEventListener("change", renderLista);
+    buscaEl.addEventListener("input", renderLista);
+
+    atualizarContadorFavs();
+    renderHistorico();
     carregarFonte();
   </script>
 </body>
