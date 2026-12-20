@@ -2,26 +2,24 @@ name: Atualizar Ao Vivo
 
 on:
   schedule:
-    - cron: "0 8 * * *" # 05:00 BRT
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       novas_listas:
-        description: "URLs extras (separadas por vírgula ou linha) para adicionar"
+        description: "URLs extras separadas por espaço ou vírgula (opcional)"
         required: false
-        type: string
+        default: ""
 
 permissions:
   contents: write
 
 concurrency:
-  group: aovivo-update
-  cancel-in-progress: true
+  group: iptv-hub-aovivo
+  cancel-in-progress: false
 
 jobs:
   atualizar-aovivo:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -35,46 +33,34 @@ jobs:
       - name: Instalar dependências
         run: |
           python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          else
-            pip install requests urllib3
-          fi
+          pip install -r requirements.txt
 
-      - name: Preparar diretório de cache
-        run: mkdir -p data .cache/xtream
-
-      - name: Restaurar cache de fontes
-        uses: actions/cache@v4
-        with:
-          path: |
-            data/
-            .cache/xtream/
-          key: aovivo-cache-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            aovivo-cache-${{ runner.os }}-
-
-      - name: Executar atualização de canais ao vivo
+      - name: Executar atualização e particionamento SS IPTV
         env:
           M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
           M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
-          NOVAS_LISTAS: ${{ inputs.novas_listas }}
-          HTTP_TIMEOUT: "10"
-          MAX_RETRIES: "1"
+          NOVAS_LISTAS: ${{ github.event.inputs.novas_listas || secrets.NOVAS_LISTAS }}
           M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
           M3U_REFERER: ${{ secrets.M3U_REFERER }}
-        run: |
-          python scripts/atualizar_lista.py --modo aovivo
+          HTTP_TIMEOUT: "10"
+          MAX_RETRIES: "1"
+        run: python scripts/atualizar_lista.py --modo aovivo
 
-      - name: Salvar alterações se houver mudança
+      - name: Publicar alterações e partições dist-pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add aovivo.m3u canais.m3u epg-leve.json eventos-extra.json versao.json data/canais.json 2>/dev/null || true
+
+          git add -A
+          git add -f dist-pages/ || true
+
           if git diff --cached --quiet; then
-            echo "Nenhuma alteração nos canais ao vivo."
+            echo "Sem alterações para commit."
             exit 0
           fi
-          git commit -m "chore(aovivo): atualizacao automatica $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+
+          STAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
+          git commit -m "chore(aovivo): atualizacao automatica ${STAMP}"
+
+          git pull --rebase -X ours origin HEAD || true
           git push
