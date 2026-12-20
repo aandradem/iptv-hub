@@ -18,7 +18,7 @@
 </head>
 <body>
   <h1>Hub IPTV</h1>
-  <p><small id="status">Carregando versão...</small> · <a href="painel.html">Abrir painel</a></p>
+  <p><small id="status">Carregando versão...</small> · <a href="player.html">Abrir player</a> · <a href="painel.html">Abrir painel</a></p>
 
   <div class="grid">
     <div class="card"><small>Ao vivo</small><div class="num" id="cnt-aovivo">-</div></div>
@@ -56,7 +56,7 @@
           canaisCache = await cRes.value.json();
           renderLista("");
         }
-      } catch (e) {
+      } catch {
         document.getElementById("status").textContent = "Falha ao ler índices (mantendo tela).";
       }
     }
@@ -66,9 +66,17 @@
       const itens = canaisCache
         .filter(c => !q || (c.nome || "").toLowerCase().includes(q) || (c.grupo || "").toLowerCase().includes(q))
         .slice(0, 80);
-      document.getElementById("lista").innerHTML = itens
-        .map(c => `<li><strong>${c.nome || "Canal"}</strong> <small>— ${c.grupo || "Geral"}</small></li>`)
-        .join("");
+      const ul = document.getElementById("lista");
+      ul.innerHTML = "";
+      for (const c of itens) {
+        const li = document.createElement("li");
+        const strong = document.createElement("strong");
+        strong.textContent = c.nome || "Canal";
+        const small = document.createElement("small");
+        small.textContent = " — " + (c.grupo || "Geral");
+        li.append(strong, small);
+        ul.appendChild(li);
+      }
     }
 
     document.getElementById("busca").addEventListener("input", e => renderLista(e.target.value));
