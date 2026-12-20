@@ -36,21 +36,27 @@ jobs:
             pip install requests
           fi
 
-      - name: Restaurar cache de capas e Xtream
+      - name: Preparar diretório de cache
+        run: mkdir -p data .cache/xtream
+
+      - name: Restaurar cache de fontes e capas
         uses: actions/cache@v4
         with:
           path: |
-            data/capas_cache.json
-            data/xtream_cache*.json
-          key: vod-cache-${{ github.run_id }}
+            data/
+            .cache/xtream/
+          key: vod-cache-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
-            vod-cache-
+            vod-cache-${{ runner.os }}-
 
       - name: Gerar listas VOD e guia
         env:
           M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
           M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          HTTP_TIMEOUT: "10"
+          REQUEST_TIMEOUT: "10"
+          MAX_RETRIES: "1"
         run: |
           python scripts/gerar_vod.py
           python scripts/generate_guia_txt.py
