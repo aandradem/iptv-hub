@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hub IPTV — Player</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0b1220; color: #e2e8f0; display: flex; flex-direction: column; height: 100vh; }
+    header { padding: 12px 16px; background: #111827; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-bottom: 1px solid #1f2937; }
+    header a { color: #93c5fd; text-decoration: none; font-size: 0.9rem; }
+    select, input, button { padding: 8px 10px; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #f8fafc; }
+    button { background: #2563eb; border-color: #2563eb; cursor: pointer; }
+    main { display: grid; grid-template-columns: 320px 1fr; flex: 1; min-height: 0; }
+    aside { border-right: 1px solid #1f2937; overflow-y: auto; padding: 10px; background: #0f172a; }
+    .item { padding: 8px 10px; border-radius: 6px; cursor: pointer; margin-bottom: 4px; font-size: 0.9rem; }
+    .item:hover, .item.ativo { background: #1e293b; color: #38bdf8; }
+    .item small { display: block; color: #94a3b8; font-size: 0.78rem; }
+    section { display: flex; flex-direction: column; padding: 16px; gap: 10px; }
+    video { width: 100%; max-height: 70vh; background: #000; border-radius: 8px; }
+    #status { color: #94a3b8; font-size: 0.88rem; }
+    @media (max-width: 768px) {
+      main { grid-template-columns: 1fr; grid-template-rows: 1fr 45vh; }
+      section { order: -1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Player Hub IPTV</strong>
+    <select id="fonte">
+      <option value="aovivo.m3u">Ao Vivo (aovivo.m3u)</option>
+      <option value="filmes.m3u">Filmes (filmes.m3u)</option>
+      <option value="completa.m3u">Completa (completa.m3u)</option>
+    </select>
+    <input id="busca" type="search" placeholder="Buscar canal ou grupo..." style="flex:1; min-width:160px;" />
+    <a href="index.html">Vitrine</a>
+    <a href="painel.html">Painel</a>
+  </header>
+
+  <main>
+    <aside id="lista"></aside>
+    <section>
+      <video id="video" controls playsinline></video>
+      <div id="status">Selecione um canal para reproduzir.</div>
+    </section>
+  </main>
+
+  <script>
+    const video = document.getElementById("video");
+    const listaEl = document.getElementById("lista");
+    const statusEl = document.getElementById("status");
+    const fonteEl = document.getElementById("fonte");
+    const buscaEl = document.getElementById("busca");
+
+    let itens = [];
+    let hls = null;
+
+    function parseM3U(texto) {
+      const linhas = texto.split(/\r?\n/);
+      const res = [];
+      let info = null;
+      for (const l of linhas) {
+        const s = l.trim();
+        if (!s) continue;
+        if (s.startsWith("#EXTINF")) {
+          info = s;
+        } else if (!s.startsWith("#") && info) {
+          const nome = info.split(",").pop().trim() || "Sem nome";
+          const g = info.match(/group-title="([^"]*)"/);
+          res.push({ nome, grupo: g ? g[1] : "Geral", url: s });
+          info = null;
+        }
+      }
+      return res;
+    }
+
+    function render() {
+      const q = buscaEl.value.trim().toLowerCase();
+      const filtrados = itens
+        .filter(i => !q || i.nome.toLowerCase().includes(q) || i.grupo.toLowerCase().includes(q))
+        .slice(0, 150);
+
+      listaEl.innerHTML = "";
+      if (!filtrados.length) {
+        listaEl.innerHTML = '<div class="item"><small>Nenhum item encontrado.</small></div>';
+        return;
+      }
+
+      for (const it of filtrados) {
+        const div = document.createElement("div");
+        div.className = "item";
+        div.innerHTML = `${it.nome}<small>${it.grupo}</small>`;
+        div.onclick = () => {
+          document.querySelectorAll(".item.ativo").forEach(el => el.classList.remove("ativo"));
+          div.classList.add("ativo");
+          tocar(it);
+        };
+        listaEl.appendChild(div);
+      }
+    }
+
+    function tocar(item) {
+      statusEl.textContent = "Carregando: " + item.nome + "...";
+      if (hls) { hls.destroy(); hls = null; }
+
+      const isHls = item.url.includes(".m3u8");
+      if (isHls && Hls.isSupported()) {
+        hls = new Hls({ enableWorker: true, lowLatencyMode: true });
+        hls.loadSource(item.url);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => {
+          video.play().catch(() => {});
+          statusEl.textContent = "Reproduzindo: " + item.nome;
+        });
+        hls.on(Hls.Events.ERROR, (_, data) => {
+          if (data.fatal) statusEl.textContent = "Erro ao tocar (CORS, mixed content ou stream offline): " + item.nome;
+        });
+      } else {
+        video.src = item.url;
+        video.play().then(() => {
+          statusEl.textContent = "Reproduzindo: " + item.nome;
+        }).catch(() => {
+          statusEl.textContent = "Falha ao reproduzir no navegador (tente via HTTPS/proxy ou player externo).";
+        });
+      }
+    }
+
+    async function carregarFonte() {
+      const arquivo = fonteEl.value;
+      statusEl.textContent = "Carregando " + arquivo + "...";
+      try {
+        const resp = await fetch(arquivo + "?t=" + Date.now(), { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        itens = parseM3U(await resp.text());
+        statusEl.textContent = `${itens.length} itens carregados de ${arquivo}.`;
+        render();
+      } catch (e) {
+        itens = [];
+        render();
+        statusEl.textContent = `Não foi possível ler ${arquivo} (${e.message}).`;
+      }
+    }
+
+    fonteEl.addEventListener("change", carregarFonte);
+    buscaEl.addEventListener("input", render);
+    carregarFonte();
+  </script>
+</body>
+</html>
