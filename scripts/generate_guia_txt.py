@@ -12,9 +12,25 @@ def main() -> None:
         print("[AVISO] data/canais.json não encontrado. Pulando guia.txt.")
         return
 
-    canais = json.loads(CANAIS_PATH.read_text(encoding="utf-8"))
+    raw = CANAIS_PATH.read_text(encoding="utf-8", errors="ignore").strip()
+    if not raw:
+        print("[AVISO] data/canais.json está vazio. Pulando guia.txt.")
+        return
+
+    try:
+        canais = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        print(f"[AVISO] data/canais.json inválido ({exc}). Pulando guia.txt.")
+        return
+
+    if not isinstance(canais, list) or not canais:
+        print("[AVISO] data/canais.json sem canais. Pulando guia.txt.")
+        return
+
     grupos = defaultdict(list)
     for c in canais:
+        if not isinstance(c, dict):
+            continue
         grupos[c.get("grupo", "Geral")].append(c.get("nome", "Sem nome"))
 
     linhas = ["# GUIA DE CANAIS"]
