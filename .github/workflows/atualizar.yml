@@ -33,7 +33,7 @@ jobs:
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
           else
-            pip install requests
+            pip install requests urllib3
           fi
 
       - name: Preparar diretório de cache
@@ -57,6 +57,8 @@ jobs:
           HTTP_TIMEOUT: "10"
           REQUEST_TIMEOUT: "10"
           MAX_RETRIES: "1"
+          M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
+          M3U_REFERER: ${{ secrets.M3U_REFERER }}
         run: |
           python scripts/gerar_vod.py
           python scripts/generate_guia_txt.py
