@@ -1,53 +1,99 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH x AL-HILAL 1" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH x AL-HILAL 1
+http://zzzip.lat:80/65689527/29278256/2427870
+#EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH x AL-HILAL 2" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH x AL-HILAL 2
+http://zzzip.lat:80/65689527/29278256/2427871
+#EXTINF:-1 tvg-id="EsportesPPV" tvg-name="11:45 AL-RIYADH x AL-HILAL 3" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH x AL-HILAL 3
+http://zzzip.lat:80/65689527/29278256/2427872
+#EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH x AL-HILAL 4" tvg-logo="https://img.onetv.plus/icones_channels/Canal_GOAT.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH x AL-HILAL 4
+http://zzzip.lat:80/65689527/29278256/2427873
+#EXTINF:-1 tvg-id="" tvg-name="14:00 TRABZONSPOR x KOCAELISPOR 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",14:00 TRABZONSPOR x KOCAELISPOR 1
+http://zzzip.lat:80/65689527/29278256/2427874
+#EXTINF:-1 tvg-id="" tvg-name="14:00 TRABZONSPOR x KOCAELISPOR 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",14:00 TRABZONSPOR x KOCAELISPOR 2
+http://zzzip.lat:80/65689527/29278256/2427875
+#EXTINF:-1 tvg-id="" tvg-name="14:00 AL-ITTIHAD x AL-SHABAB 1" tvg-logo="https://yt3.googleusercontent.com/U34cAOCHKFqGHO8zjARsYSszas9DC63rU0IWoNukwZifLiBv3F6dD3-Rh6x58VSEBLvb8r2iFw=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD x AL-SHABAB 1
+http://zzzip.lat:80/65689527/29278256/2427876
+#EXTINF:-1 tvg-id="" tvg-name="14:00 AL-ITTIHAD x AL-SHABAB 2" tvg-logo="https://yt3.googleusercontent.com/U34cAOCHKFqGHO8zjARsYSszas9DC63rU0IWoNukwZifLiBv3F6dD3-Rh6x58VSEBLvb8r2iFw=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD x AL-SHABAB 2
+http://zzzip.lat:80/65689527/29278256/2427877
+#EXTINF:-1 tvg-id="" tvg-name="15:45 RIO AVE x BENFICA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE x BENFICA 1
+http://zzzip.lat:80/65689527/29278256/2427878
+#EXTINF:-1 tvg-id="" tvg-name="15:45 RIO AVE x BENFICA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE x BENFICA 2
+http://zzzip.lat:80/65689527/29278256/2427879
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:45 RIO AVE x BENFICA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE x BENFICA 3
+http://zzzip.lat:80/65689527/29278256/2427880
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:45 RIO AVE x BENFICA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE x BENFICA 4
+http://zzzip.lat:80/65689527/29278256/2427881
+#EXTINF:-1 tvg-id="" tvg-name="17:00 ATHLETIC BILBAO x BETIS 1" tvg-logo="https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO x BETIS 1
+http://zzzip.lat:80/65689527/29278256/2427882
+#EXTINF:-1 tvg-id="" tvg-name="17:00 ATHLETIC BILBAO x BETIS 2" tvg-logo="https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO x BETIS 2
+http://zzzip.lat:80/65689527/29278256/2427883
+#EXTINF:-1 tvg-id="EsportesPPV" tvg-name="17:00 ATHLETIC BILBAO x BETIS 3" tvg-logo="https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO x BETIS 3
+http://zzzip.lat:80/65689527/29278256/2427884
+#EXTINF:-1 tvg-id="" tvg-name="17:00 ATHLETIC BILBAO x BETIS 4" tvg-logo="https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO x BETIS 4
+http://zzzip.lat:80/65689527/29278256/2427885
+#EXTINF:-1 tvg-id="" tvg-name="17:00 CHELSEA x ASTON VILLA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA x ASTON VILLA 1
+http://zzzip.lat:80/65689527/29278256/2427886
+#EXTINF:-1 tvg-id="" tvg-name="17:00 CHELSEA x ASTON VILLA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA x ASTON VILLA 2
+http://zzzip.lat:80/65689527/29278256/2427887
+#EXTINF:-1 tvg-id="ESPN.us" tvg-name="17:00 CHELSEA x ASTON VILLA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA x ASTON VILLA 3
+http://zzzip.lat:80/65689527/29278256/2427888
+#EXTINF:-1 tvg-id="" tvg-name="17:45 FAMALICÃO x PORTO 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO x PORTO 1
+http://zzzip.lat:80/65689527/29278256/2427889
+#EXTINF:-1 tvg-id="" tvg-name="17:45 FAMALICÃO x PORTO 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO x PORTO 2
+http://zzzip.lat:80/65689527/29278256/2427890
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="17:45 FAMALICÃO x PORTO 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO x PORTO 3
+http://zzzip.lat:80/65689527/29278256/2427891
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="17:45 FAMALICÃO x PORTO 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO x PORTO 4
+http://zzzip.lat:80/65689527/29278256/2427892
 #EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH X AL-HILAL 1" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH X AL-HILAL 1
-http://zzzip.lat:80/65689527/29278256/2426046
+http://zzzip.lat:80/65689527/29278256/2426046.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH X AL-HILAL 2" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH X AL-HILAL 2
-http://zzzip.lat:80/65689527/29278256/2426047
+http://zzzip.lat:80/65689527/29278256/2426047.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="11:45 AL-RIYADH X AL-HILAL 3" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH X AL-HILAL 3
-http://zzzip.lat:80/65689527/29278256/2426048
+http://zzzip.lat:80/65689527/29278256/2426048.m3u8
 #EXTINF:-1 tvg-id="EsportesPPV" tvg-name="11:45 AL-RIYADH X AL-HILAL 4" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="EVENTOS DO DIA",11:45 AL-RIYADH X AL-HILAL 4
-http://zzzip.lat:80/65689527/29278256/2426049
+http://zzzip.lat:80/65689527/29278256/2426049.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 AL-ITTIHAD X AL-SHABAB 1" tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD X AL-SHABAB 1
-http://zzzip.lat:80/65689527/29278256/2426050
+http://zzzip.lat:80/65689527/29278256/2426050.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 AL-ITTIHAD X AL-SHABAB 2" tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD X AL-SHABAB 2
-http://zzzip.lat:80/65689527/29278256/2426051
+http://zzzip.lat:80/65689527/29278256/2426051.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 AL-ITTIHAD X AL-SHABAB 3" tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD X AL-SHABAB 3
-http://zzzip.lat:80/65689527/29278256/2426052
+http://zzzip.lat:80/65689527/29278256/2426052.m3u8
 #EXTINF:-1 tvg-id="EsportesPPV" tvg-name="14:00 AL-ITTIHAD X AL-SHABAB 4" tvg-logo="https://img.onetv.plus/icones_channels/SporTV2_HD.png" group-title="EVENTOS DO DIA",14:00 AL-ITTIHAD X AL-SHABAB 4
-http://zzzip.lat:80/65689527/29278256/2426053
+http://zzzip.lat:80/65689527/29278256/2426053.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 TRABZONSPOR X KOCAELISPOR 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",14:00 TRABZONSPOR X KOCAELISPOR 1
-http://zzzip.lat:80/65689527/29278256/2426064
+http://zzzip.lat:80/65689527/29278256/2426064.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="14:00 TRABZONSPOR X KOCAELISPOR 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",14:00 TRABZONSPOR X KOCAELISPOR 2
-http://zzzip.lat:80/65689527/29278256/2426065
+http://zzzip.lat:80/65689527/29278256/2426065.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="14:00 TRABZONSPOR X KOCAELISPOR 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",14:00 TRABZONSPOR X KOCAELISPOR 3
-http://zzzip.lat:80/65689527/29278256/2426066
+http://zzzip.lat:80/65689527/29278256/2426066.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="15:45 RIO AVE X BENFICA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE X BENFICA 1
-http://zzzip.lat:80/65689527/29278256/2426067
+http://zzzip.lat:80/65689527/29278256/2426067.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="15:45 RIO AVE X BENFICA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE X BENFICA 2
-http://zzzip.lat:80/65689527/29278256/2426068
+http://zzzip.lat:80/65689527/29278256/2426068.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:45 RIO AVE X BENFICA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE X BENFICA 3
-http://zzzip.lat:80/65689527/29278256/2426069
+http://zzzip.lat:80/65689527/29278256/2426069.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:45 RIO AVE X BENFICA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",15:45 RIO AVE X BENFICA 4
-http://zzzip.lat:80/65689527/29278256/2426070
+http://zzzip.lat:80/65689527/29278256/2426070.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:00 ATHLETIC BILBAO X BETIS 1" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO X BETIS 1
-http://zzzip.lat:80/65689527/29278256/2426086
+http://zzzip.lat:80/65689527/29278256/2426086.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:00 ATHLETIC BILBAO X BETIS 2" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO X BETIS 2
-http://zzzip.lat:80/65689527/29278256/2426087
+http://zzzip.lat:80/65689527/29278256/2426087.m3u8
 #EXTINF:-1 tvg-id="EsportesPPV" tvg-name="17:00 ATHLETIC BILBAO X BETIS 3" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",17:00 ATHLETIC BILBAO X BETIS 3
-http://zzzip.lat:80/65689527/29278256/2426088
+http://zzzip.lat:80/65689527/29278256/2426088.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:00 CHELSEA X ASTON VILLA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA X ASTON VILLA 1
-http://zzzip.lat:80/65689527/29278256/2426089
+http://zzzip.lat:80/65689527/29278256/2426089.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:00 CHELSEA X ASTON VILLA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA X ASTON VILLA 2
-http://zzzip.lat:80/65689527/29278256/2426090
+http://zzzip.lat:80/65689527/29278256/2426090.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="17:00 CHELSEA X ASTON VILLA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA X ASTON VILLA 3
-http://zzzip.lat:80/65689527/29278256/2426091
+http://zzzip.lat:80/65689527/29278256/2426091.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:00 CHELSEA X ASTON VILLA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:00 CHELSEA X ASTON VILLA 4
-http://zzzip.lat:80/65689527/29278256/2426085
+http://zzzip.lat:80/65689527/29278256/2426085.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:45 FAMALICÃO X PORTO 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO X PORTO 1
-http://zzzip.lat:80/65689527/29278256/2426092
+http://zzzip.lat:80/65689527/29278256/2426092.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:45 FAMALICÃO X PORTO 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO X PORTO 2
-http://zzzip.lat:80/65689527/29278256/2426093
+http://zzzip.lat:80/65689527/29278256/2426093.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="17:45 FAMALICÃO X PORTO 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO X PORTO 3
-http://zzzip.lat:80/65689527/29278256/2426094
+http://zzzip.lat:80/65689527/29278256/2426094.m3u8
 #EXTINF:-1 tvg-id="EsportesPPV" tvg-name="17:45 FAMALICÃO X PORTO 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",17:45 FAMALICÃO X PORTO 4
-http://zzzip.lat:80/65689527/29278256/2426095
+http://zzzip.lat:80/65689527/29278256/2426095.m3u8
