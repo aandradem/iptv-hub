@@ -1,5 +1,3 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="br#cinemax-1" tvg-name="CINEMAX SD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="FILMES E SÉRIES",CINEMAX SD
 http://zzzip.lat:80/65689527/29278256/438169
-#EXTINF:-1 tvg-id="br#cinemax-1" tvg-name="CINEMAX SD" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="FILMES E SÉRIES",CINEMAX SD
-http://zzzip.lat:80/65689527/29278256/438169.m3u8

@@ -1,5 +1,3 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TCM.br" tvg-name="TCM FHD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" group-title="FILMES E SÉRIES",TCM FHD
 http://zzzip.lat:80/65689527/29278256/438206
-#EXTINF:-1 tvg-id="TCM.br" tvg-name="TCM FHD" tvg-logo="https://img.onetv.plus/icones_channels/TCM.png" group-title="FILMES E SÉRIES",TCM FHD
-http://zzzip.lat:80/65689527/29278256/438206.m3u8
