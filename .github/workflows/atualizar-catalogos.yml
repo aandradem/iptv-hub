@@ -1,0 +1,45 @@
+name: Atualizar Catalogos IPTV e VOD
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+    inputs:
+      vod_particao_modo:
+        description: "Modo de particionamento VOD (categoria_letra ou letra)"
+        required: false
+        default: "categoria_letra"
+
+permissions:
+  contents: write
+
+jobs:
+  build-catalogos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar canais.json, M3U e VOD particionado
+        env:
+          M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
+          M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
+          LISTAS_EXTRAS_URLS: ${{ secrets.LISTAS_EXTRAS_URLS }}
+          M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
+          M3U_REFERER: ${{ secrets.M3U_REFERER }}
+          VOD_PARTICAO_MODO: ${{ inputs.vod_particao_modo || 'categoria_letra' }}
+          OUT_DIR: dist-pages
+        run: python scripts/gerar_catalogos.py
+
+      - name: Publicar dist-pages no GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist-pages
+          keep_files: false
