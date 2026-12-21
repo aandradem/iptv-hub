@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Quem Conta um Conto, Morre (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dpvDgQgiqMdIVcxYFUr4Dqllmqs.jpg" group-title="TERROR",Quem Conta um Conto, Morre (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2427676.mp4
+#EXTINF:-1 tvg-name="Palhaço Assassino (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lFPmEa3b3TH1j5ObdiU4F1xqgcg.jpg" group-title="TERROR",Palhaço Assassino (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2427675.mp4
 #EXTINF:-1 tvg-name="Assimilate - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="TERROR",Assimilate - 0
 http://zzzip.lat:80/movie/65689527/29278256/2426617.mp4
 #EXTINF:-1 tvg-name="The Blackening 2 - 0" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="TERROR",The Blackening 2 - 0
@@ -123,14 +127,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387923.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387904.mp4
 #EXTINF:-1 tvg-name="Vermin (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yqVUxvJr2GpDW8vLn5hbgYpKnL0.jpg" group-title="TERROR",Vermin (2023) (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2387881.mp4
-#EXTINF:-1 tvg-name="Kristy (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//eTjdBxWEgyMqDw8x6QK5JBsxbVN.jpg" group-title="TERROR",Kristy (2014)
-http://zzzip.lat:80/movie/65689527/29278256/2387861.mp4
-#EXTINF:-1 tvg-name="Vampiros - Os Mortos (2002) (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//bxcw88tJpbWGHTiRkOuHV4xzXRS.jpg" group-title="TERROR",Vampiros - Os Mortos (2002) (2002)
-http://zzzip.lat:80/movie/65689527/29278256/2387838.mp4
 #EXTINF:-1 tvg-name="Atividade Supernatural (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//9TWJeTVglgb0aESZtEmbUPTHoei.jpg" group-title="TERROR",Atividade Supernatural (2012) (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2387811.mp4
-#EXTINF:-1 tvg-name="Possuídos (2007) (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//7HPO0CmtVt1vNKUEXXxwRSH9wYg.jpg" group-title="TERROR",Possuídos (2007) (2007)
-http://zzzip.lat:80/movie/65689527/29278256/2387800.mp4
 #EXTINF:-1 tvg-name="Vizinhos vs. Monstros (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//b1zW7NCtgrOacAyPpUvUX4extM0.jpg" group-title="TERROR",Vizinhos vs. Monstros (2025) (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2387708.mp4
 #EXTINF:-1 tvg-name="Os Monstros de Babaloo (1970) (1970)" tvg-logo="https://image.tmdb.org/t/p/w500//c40kSghkfRr2buNWP4PyPcscUgs.jpg" group-title="TERROR",Os Monstros de Babaloo (1970) (1970)
@@ -139,6 +137,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387699.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387674.mp4
 #EXTINF:-1 tvg-name="Canibais: A Selva Maldita (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//e9g0y8v9ebALXZsH1Yfqc5JvQoh.jpg" group-title="TERROR",Canibais: A Selva Maldita (2024) (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2387667.mp4
+#EXTINF:-1 tvg-name="Anjos da Morte (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//ibnEmQBkRamIj4NcnFdU0sYNzMk.jpg" group-title="TERROR",Anjos da Morte (2006) (2006)
+http://zzzip.lat:80/movie/65689527/29278256/2387665.mp4
 #EXTINF:-1 tvg-name="O Vigia (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//9B5BuDUMeivvBWydZN1YZ87UgV4.jpg" group-title="TERROR",O Vigia (2017)
 http://zzzip.lat:80/movie/65689527/29278256/2387644.mp4
 #EXTINF:-1 tvg-name="Segredos Não Podem Ser Enterrados (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//k5IpWbxBv6sSEGC4FLfA93aZcsA.jpg" group-title="TERROR",Segredos Não Podem Ser Enterrados (2021)
@@ -151,8 +151,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387617.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387610.mp4
 #EXTINF:-1 tvg-name="Lobo (1967) (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//gvJIPESk2yHzUAOujnFKD5ghA3H.jpg" group-title="TERROR",Lobo (1967) (1994)
 http://zzzip.lat:80/movie/65689527/29278256/2387564.mp4
-#EXTINF:-1 tvg-name="Mar Negro (2013) (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//1g6Rqqw4681JqPPqm70JJMhgcvt.jpg" group-title="TERROR",Mar Negro (2013) (2013)
-http://zzzip.lat:80/movie/65689527/29278256/2387551.mp4
 #EXTINF:-1 tvg-name="A Maldição dos Brinquedos (1998) (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//t4Ur6t9nvJ8TMqvMZWVu8X4WMcX.jpg" group-title="TERROR",A Maldição dos Brinquedos (1998) (1998)
 http://zzzip.lat:80/movie/65689527/29278256/2387536.mp4
 #EXTINF:-1 tvg-name="Natureza Sombria (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//rlqIknW2rDepEbJyCVKQGZaKOT4.jpg" group-title="TERROR",Natureza Sombria (2023) (2023)
@@ -211,8 +209,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2386834.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386812.mp4
 #EXTINF:-1 tvg-name="Noe Helt Annet (1985) (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//yxHlrdMxN3Ufp4sS7ILr4i8usHA.jpg" group-title="TERROR",Noe Helt Annet (1985) (1985)
 http://zzzip.lat:80/movie/65689527/29278256/2386799.mp4
-#EXTINF:-1 tvg-name="PEREICLES (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jWBqTrLeabqRlrb2Psdt2kcRshH.jpg" group-title="TERROR",PEREICLES (2022)
-http://zzzip.lat:80/movie/65689527/29278256/2386751.mp4
+#EXTINF:-1 tvg-name="Puro Sangue (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//q0LB8qEcntweDmxlH07O9TwNXjP.jpg" group-title="TERROR",Puro Sangue (1982)
+http://zzzip.lat:80/movie/65689527/29278256/2386781.mp4
 #EXTINF:-1 tvg-name="A Vingança de Sweeney Todd (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//pdrI3N4egUgM7nUiA8Fa2p8kRjh.jpg" group-title="TERROR",A Vingança de Sweeney Todd (2025) (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2386657.mp4
 #EXTINF:-1 tvg-name="Em Cima Do Muro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wocOEJb7o4M4NZkrJzNH03BYgIk.jpg" group-title="TERROR",Em Cima Do Muro (2019)
@@ -223,8 +221,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386584.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385904.mp4
 #EXTINF:-1 tvg-name="Thất Sơn Tam Linh (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//uwd5FSLquo4SsQEKhkMznDZ6lcL.jpg" group-title="TERROR",Thất Sơn Tam Linh (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2385209.mp4
-#EXTINF:-1 tvg-name="Stickman – O Pesadelo à Espreita (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//vb7kc1Lnhy9gJ0N44OobfrEt54v.jpg" group-title="TERROR",Stickman – O Pesadelo à Espreita (2017)
-http://zzzip.lat:80/movie/65689527/29278256/2385205.mp4
 #EXTINF:-1 tvg-name="Blind – Eu Estou Aqui (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qq87HToqPgBfO7Lry3C5TiOkUkU.jpg" group-title="TERROR",Blind – Eu Estou Aqui (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2385204.mp4
 #EXTINF:-1 tvg-name="404 สุขีนิรันดร์..Run Run (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hZsUoNikGq3mYJQKRw46BTWZFiF.jpg" group-title="TERROR",404 สุขีนิรันดร์..Run Run (2024)
@@ -319,6 +315,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2068103.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2068102.mp4
 #EXTINF:-1 tvg-name="Os Esquecidos: Cicatrizes (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//2yEX9CAcUWQK1yRYZMDpSiDY6cO.jpg" group-title="TERROR",Os Esquecidos: Cicatrizes (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2068101.mp4
+#EXTINF:-1 tvg-name="PUSH: No Limite do Medo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aIOTrlX82mYw6o6LEuMn9yUrhd2.jpg" group-title="TERROR",PUSH: No Limite do Medo (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2056760.mp4
 #EXTINF:-1 tvg-name="Ele Te Vê Enquanto Você Dorme (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ciqCPFDKYtvQjCjjEwGFoj5ywn2.jpg" group-title="TERROR",Ele Te Vê Enquanto Você Dorme (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2056757.mp4
 #EXTINF:-1 tvg-name="Anatema (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4akd1zxzCUdow2gXX1ovbRE3ZoO.jpg" group-title="TERROR",Anatema (2024)
@@ -341,16 +339,16 @@ http://zzzip.lat:80/movie/65689527/29278256/2053329.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2052484.mp4
 #EXTINF:-1 tvg-name="Tudo Acontece à Noite (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kbTxHamitLRNHZm2w8BWsseTxCb.jpg" group-title="TERROR",Tudo Acontece à Noite (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2052483.mp4
+#EXTINF:-1 tvg-name="Natal Sangrento 4K (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/f2zUWeu5VKp79O3w9LeS7McWeVW.jpg" group-title="TERROR",Natal Sangrento 4K (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1891544.mp4
 #EXTINF:-1 tvg-name="D Tox (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//aUnDfGWIeHfW3eCwc8UM0SaufrJ.jpg" group-title="TERROR",D Tox (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1880362.mp4
 #EXTINF:-1 tvg-name="A Dark Foe (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nUM1VZR0PvIFZKhu8rgBrDBC1AX.jpg" group-title="TERROR",A Dark Foe (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1880155.mp4
 #EXTINF:-1 tvg-name="Horror (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//v9pTHwhpSWmPHU8i1pEt9VIG9Kg.jpg" group-title="TERROR",Horror (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1880090.mp4
-#EXTINF:-1 tvg-name="Jogos Mortais V (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//wi9pLhftcB3SMx0R2BrfVpt80Iu.jpg" group-title="TERROR",Jogos Mortais V (2008)
-http://zzzip.lat:80/movie/65689527/29278256/1879523.mp4
-#EXTINF:-1 tvg-name="Sem Rastros (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//iPhFQbVoCpJorKooYVAUHzKr3Os.jpg" group-title="TERROR",Sem Rastros (2020) (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1878797.mp4
+#EXTINF:-1 tvg-name="Veja por Mim (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ijxnaxOqWLQPHlwEqUSR9XEXDwG.jpg" group-title="TERROR",Veja por Mim (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1878864.mp4
 #EXTINF:-1 tvg-name="Spree (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hJUA4wfvw0A6l3niOfxourqpERA.jpg" group-title="TERROR",Spree (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1878738.mp4
 #EXTINF:-1 tvg-name="Coming Home in the Dark (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uuZr3QWULCxsNQOO3FxUZUKtyID.jpg" group-title="TERROR",Coming Home in the Dark (2021)
@@ -363,32 +361,28 @@ http://zzzip.lat:80/movie/65689527/29278256/1877860.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877545.mp4
 #EXTINF:-1 tvg-name="Pânico em Casa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//k8k3zAVuwHMA9TbwYaAPolyHfgX.jpg" group-title="TERROR",Pânico em Casa (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1877476.mp4
-#EXTINF:-1 tvg-name="O Mistério da Rodovia River (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tqbGrJw1ucJJobS9N0KytIvChna.jpg" group-title="TERROR",O Mistério da Rodovia River (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1877346.mp4
 #EXTINF:-1 tvg-name="Ruídos (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//v2tmlVGfCZMOWWwSakXP2cKMFiB.jpg" group-title="TERROR",Ruídos (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1874822.mp4
 #EXTINF:-1 tvg-name="Morando com Inimigo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//s4Y16jBrrhYzffc2c8CwZt3rgtf.jpg" group-title="TERROR",Morando com Inimigo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1874815.mp4
-#EXTINF:-1 tvg-name="Historia do Oculto (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gOSAvjrgcvR4u7gKuogoGzOAjvr.jpg" group-title="TERROR",Historia do Oculto (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1874811.mp4
 #EXTINF:-1 tvg-name="A Desert (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vd194U3uHmxs5rZBV2QU7HNDdEf.jpg" group-title="TERROR",A Desert (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1874794.mp4
-#EXTINF:-1 tvg-name="Foreclosure 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4oURJWpf1kJlqNmPHVfOi1vQDIJ.jpg" group-title="TERROR",Foreclosure 2 (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1874781.mp4
+#EXTINF:-1 tvg-name="The Night They Knocked (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//AjlVJ8y62Sx34eXsugV4htv8wpQ.jpg" group-title="TERROR",The Night They Knocked (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1874784.mp4
 #EXTINF:-1 tvg-name="A Lista de Assassinatos (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//oRPvU9OjOXgq3lteYjCPdR8TcXR.jpg" group-title="TERROR",A Lista de Assassinatos (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1874759.mp4
 #EXTINF:-1 tvg-name="Ang Mga Kaibigan ni Mama Susan (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gtgltT1u4kVUJBocfRb1Xf2v1gu.jpg" group-title="TERROR",Ang Mga Kaibigan ni Mama Susan (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1874756.mp4
 #EXTINF:-1 tvg-name="Shaitaan (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//oRvFzcagAcC6Q317xtV7QXzwBnj.jpg" group-title="TERROR",Shaitaan (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1874750.mp4
+#EXTINF:-1 tvg-name="Perseguicao 3: Correndo Para a Morte (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//9aVTMcGx1VK6OwfCHbR1pDyobCJ.jpg" group-title="TERROR",Perseguicao 3: Correndo Para a Morte (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1874701.mp4
 #EXTINF:-1 tvg-name="Swallow (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//7cJHracIBv698wf97wgk3ksWXJ2.jpg" group-title="TERROR",Swallow (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1874681.mp4
 #EXTINF:-1 tvg-name="Nao Fale o Mal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//cTcqksGeVKtHelStB7eKrSckczN.jpg" group-title="TERROR",Nao Fale o Mal (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1874677.mp4
 #EXTINF:-1 tvg-name="Doll Face (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//pQjVcx6dF8GRKJziZayWWqYyroF.jpg" group-title="TERROR",Doll Face (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1874674.mp4
-#EXTINF:-1 tvg-name="Sangue da Familia (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//uQ8SC6wCARc0pOTrHMCr8cFoHms.jpg" group-title="TERROR",Sangue da Familia (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1874666.mp4
 #EXTINF:-1 tvg-name="Megan Is Missing (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//vqFIC6miVQWBUrkQYk3Fe0jqXrD.jpg" group-title="TERROR",Megan Is Missing (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1874652.mp4
 #EXTINF:-1 tvg-name="A Marca da Pantera (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//dO8By53FDbxOUALrGlenbRs0hcQ.jpg" group-title="TERROR",A Marca da Pantera (1982)
@@ -397,12 +391,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1874617.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874598.mp4
 #EXTINF:-1 tvg-name="Demencia (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//7dlZ4YoxJS9UHS7Di3SN3jMCXKg.jpg" group-title="TERROR",Demencia (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1874588.mp4
-#EXTINF:-1 tvg-name="A Casa ao Lado (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//7Xm7x3VKPsld8N3OCVu3krbPAFu.jpg" group-title="TERROR",A Casa ao Lado (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1874585.mp4
-#EXTINF:-1 tvg-name="VHS 5 99 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//1bOMmFtnykBmvhFcx8zdXO6bCAa.jpg" group-title="TERROR",VHS 5 99 (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1874581.mp4
 #EXTINF:-1 tvg-name="Titane (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//y93w5MGC9fbXjy1qfN6rUpSbBti.jpg" group-title="TERROR",Titane (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1874569.mp4
+#EXTINF:-1 tvg-name="I Live Alone (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dL9sPAcXmNfL6xCn28gbXPx4fpR.jpg" group-title="TERROR",I Live Alone (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1874549.mp4
 #EXTINF:-1 tvg-name="O Lobo de Snow Hollow (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6yVwK6fOq6KwfJKGwU2I5b128Nv.jpg" group-title="TERROR",O Lobo de Snow Hollow (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1874534.mp4
 #EXTINF:-1 tvg-name="Estrada Maldita (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//bBswA6tDoCapCXj8PFlFk8IFZQh.jpg" group-title="TERROR",Estrada Maldita (2007)
@@ -415,22 +407,28 @@ http://zzzip.lat:80/movie/65689527/29278256/1874472.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874466.mp4
 #EXTINF:-1 tvg-name="Viralize ou Morra (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qJ2nJq6F9hQ6uqLiZyBqxcs49tC.jpg" group-title="TERROR",Viralize ou Morra (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1874459.mp4
+#EXTINF:-1 tvg-name="Bambi The Reckoning (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//3sUnzFIQwWnfIELKHO6baz52ByZ.jpg" group-title="TERROR",Bambi The Reckoning (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1874454.mp4
 #EXTINF:-1 tvg-name="A Forca (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//m1XAXcLK592ucNPJfuJeK0mFsiV.jpg" group-title="TERROR",A Forca (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1874447.mp4
 #EXTINF:-1 tvg-name="Dead Whisper (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//eh4B3ABVhsx5w9p5eNbtwYx2YUO.jpg" group-title="TERROR",Dead Whisper (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1874441.mp4
 #EXTINF:-1 tvg-name="Panico em Alto Mar (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//t5VhpASpUwnX3meWPYLSBMORl4e.jpg" group-title="TERROR",Panico em Alto Mar (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1874424.mp4
-#EXTINF:-1 tvg-name="Populacao 436 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//jmmKiSSJkR3PEgQmoTnoujDHyHJ.jpg" group-title="TERROR",Populacao 436 (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1874421.mp4
+#EXTINF:-1 tvg-name="Mantra (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ypSpUXamJ7lDCw8MiH1C9RGWKFw.jpg" group-title="TERROR",Mantra (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1874404.mp4
 #EXTINF:-1 tvg-name="Os Orfaos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//nRXzwckAK3GqMfgbl2h0uWN6Id0.jpg" group-title="TERROR",Os Orfaos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1874389.mp4
 #EXTINF:-1 tvg-name="Garota do Terceiro Andar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//gm5JXIMPxRMFNeEtzso3VUDXQSs.jpg" group-title="TERROR",Garota do Terceiro Andar (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1874377.mp4
+#EXTINF:-1 tvg-name="Mar Aberto (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//vNnDq7CdDzVLu9hjdqjcvgJHaAJ.jpg" group-title="TERROR",Mar Aberto (2004)
+http://zzzip.lat:80/movie/65689527/29278256/1874329.mp4
+#EXTINF:-1 tvg-name="Nas Garras do Tigre (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//tush29QzSFiuL3YtdvxB8b0MSZa.jpg" group-title="TERROR",Nas Garras do Tigre (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1874323.mp4
 #EXTINF:-1 tvg-name="Creep (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//7naidArFmZM7WcOTvkdsf0NJNDr.jpg" group-title="TERROR",Creep (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1874315.mp4
-#EXTINF:-1 tvg-name="VHS 4 94 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9fSogEkqDfJQTuGHsTFloQz3Tw8.jpg" group-title="TERROR",VHS 4 94 (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1874304.mp4
+#EXTINF:-1 tvg-name="Dear David (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kT5tsoIWnXlLBaeOfkoso11dUgB.jpg" group-title="TERROR",Dear David (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1874311.mp4
 #EXTINF:-1 tvg-name="O Terceiro Olho (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//20GKTIfX0pynsmbyV9KAgnD6YzM.jpg" group-title="TERROR",O Terceiro Olho (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1874298.mp4
 #EXTINF:-1 tvg-name="A Final (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ff7UI8q51sOArKafaaAOQnnfpne.jpg" group-title="TERROR",A Final (2010)
@@ -447,14 +445,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1874017.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873988.mp4
 #EXTINF:-1 tvg-name="A Mulher de Preto 2: Anjo da Morte (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//kGIZGAwgpMcYXrAZfX8QCfcFMiv.jpg" group-title="TERROR",A Mulher de Preto 2: Anjo da Morte (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1873986.mp4
-#EXTINF:-1 tvg-name="A Maldicao da Casa Winchester (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//oMS8uz4DrQoP2OU0MHr7KGFdpww.jpg" group-title="TERROR",A Maldicao da Casa Winchester (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1873967.mp4
 #EXTINF:-1 tvg-name="A Forca 2 - Segundo Ato (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//r9Se1buPgxxMF5iZ4tIK8AzT5td.jpg" group-title="TERROR",A Forca 2 - Segundo Ato (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1873952.mp4
-#EXTINF:-1 tvg-name="Mente Obsessiva (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//uPCUwKDrEdQ5dRor05cG61KBbwu.jpg" group-title="TERROR",Mente Obsessiva (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1873823.mp4
-#EXTINF:-1 tvg-name="Experimentos Macabros (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lWEDkpnzjHRwIl8JP14W5LlO2KG.jpg" group-title="TERROR",Experimentos Macabros (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1873819.mp4
 #EXTINF:-1 tvg-name="Os Estranhos (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//ekskn5Zjclv4F2YBwJNmrYt4Z2q.jpg" group-title="TERROR",Os Estranhos (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1873816.mp4
 #EXTINF:-1 tvg-name="Cucuy O Bicho-Papao (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//9Xiqmm4cUZQwmZfGfhzZ34Z2OAs.jpg" group-title="TERROR",Cucuy O Bicho-Papao (2018)
@@ -471,12 +463,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1873488.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873481.mp4
 #EXTINF:-1 tvg-name="Grito de Horror 2 (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//a84uwwyLJE3VyTsRzKxwPt8Hpxa.jpg" group-title="TERROR",Grito de Horror 2 (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1873467.mp4
-#EXTINF:-1 tvg-name="O Pacto (2018) (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fGYUJHra2k4qdbIBaMsdybhspip.jpg" group-title="TERROR",O Pacto (2018) (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1873431.mp4
 #EXTINF:-1 tvg-name="Meus Vizinhos Sao um Terror (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//8zcC3YIyajlm2A4sYp4WHNiI1An.jpg" group-title="TERROR",Meus Vizinhos Sao um Terror (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1873416.mp4
 #EXTINF:-1 tvg-name="O Homem nas Trevas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//tBtjyqf8oIdeFkis41bdaJzewBh.jpg" group-title="TERROR",O Homem nas Trevas (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1873406.mp4
+#EXTINF:-1 tvg-name="Colega de Quarto (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//9rUeTD5NP0WTBaPDK3RMyi36Cef.jpg" group-title="TERROR",Colega de Quarto (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1873401.mp4
 #EXTINF:-1 tvg-name="Sadako: Ressurreição (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//oJOgaocqPVOzodTWiHsgSCaEIcJ.jpg" group-title="TERROR",Sadako: Ressurreição (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873399.mp4
 #EXTINF:-1 tvg-name="Convite Maldito (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//2JdYO1vmuDcqVgZD3nPEpdX7GvI.jpg" group-title="TERROR",Convite Maldito (2022)
@@ -487,24 +479,26 @@ http://zzzip.lat:80/movie/65689527/29278256/1873392.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873388.mp4
 #EXTINF:-1 tvg-name="A Última Coisa que Mary Viu (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//gVFwfzPXfUcRI3mpb6rSX1LYtMj.jpg" group-title="TERROR",A Última Coisa que Mary Viu (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873385.mp4
+#EXTINF:-1 tvg-name="Negra Como a Noite (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//94Y0dB5k0og2p556cs4AqVp1fwE.jpg" group-title="TERROR",Negra Como a Noite (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1873377.mp4
 #EXTINF:-1 tvg-name="Voce Deveria Ter Partido (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//48g3GxLLekaan7agQAOd7i386qK.jpg" group-title="TERROR",Voce Deveria Ter Partido (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873373.mp4
+#EXTINF:-1 tvg-name="A Maldição de Savannah (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dLoIGT1rCQ9IM1Oa38gwx1GFD00.jpg" group-title="TERROR",A Maldição de Savannah (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1873360.mp4
 #EXTINF:-1 tvg-name="Enjaulado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//4bnCfbckr574xi5TiWkIZ8luWF4.jpg" group-title="TERROR",Enjaulado (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873319.mp4
 #EXTINF:-1 tvg-name="Terror no Dia das Bruxas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//vxo4qqrhz61SnAUtlHIbYPzZoBU.jpg" group-title="TERROR",Terror no Dia das Bruxas (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1873300.mp4
 #EXTINF:-1 tvg-name="(In) Seguros (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//geqLzzDs1w08qojyFOD8eqlXFwz.jpg" group-title="TERROR",(In) Seguros (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1873272.mp4
-#EXTINF:-1 tvg-name="A Luz do Demônio (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mYa1vhjTYakyNCB65lR8Y7jujBn.jpg" group-title="TERROR",A Luz do Demônio (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1873270.mp4
 #EXTINF:-1 tvg-name="Cidade das Trevas (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//jQoUqpBZxF1rloQadqJfSMzPu95.jpg" group-title="TERROR",Cidade das Trevas (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873267.mp4
+#EXTINF:-1 tvg-name="A Piscina (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//plRo3kB1nCTuVIHWD4rfVCztIse.jpg" group-title="TERROR",A Piscina (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1873253.mp4
 #EXTINF:-1 tvg-name="ReMember (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//b1ocR7F1aIx4UhdXbmG1akSZ9Bj.jpg" group-title="TERROR",ReMember (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1873250.mp4
 #EXTINF:-1 tvg-name="Mulher Solteira Procura (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//7rHw3ZAV9PnGr8cGoidkIFrEAAF.jpg" group-title="TERROR",Mulher Solteira Procura (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1873238.mp4
-#EXTINF:-1 tvg-name="Fatos Estranhos (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//sodcnBx6K6bzXVcrfwLxbpX7xvA.jpg" group-title="TERROR",Fatos Estranhos (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1873189.mp4
 #EXTINF:-1 tvg-name="Em Nome do Pai (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//dJfB8epuL4fRUghv1Cal1kO8M6O.jpg" group-title="TERROR",Em Nome do Pai (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873171.mp4
 #EXTINF:-1 tvg-name="Boliche do Terror (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//nxU3XKWPHzry9GKECqJQWbL6EeF.jpg" group-title="TERROR",Boliche do Terror (2024)
@@ -517,8 +511,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1873106.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873077.mp4
 #EXTINF:-1 tvg-name="Onde Está Rose? (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//zJc9IPykvZPKeRzdYolrWjSaXDQ.jpg" group-title="TERROR",Onde Está Rose? (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1873066.mp4
-#EXTINF:-1 tvg-name="Terrifier 3 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3HeKb5H89HjzWTkVkAqomu9mek.jpg" group-title="TERROR",Terrifier 3 (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1873056.mp4
 #EXTINF:-1 tvg-name="O Elixir (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//45OuEJ4leKmQl9oQCEcQQTBDFwl.jpg" group-title="TERROR",O Elixir (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1873021.mp4
 #EXTINF:-1 tvg-name="Estrada Florestal 825 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nvS6BB4s2v9bALGLWGXOIgdY7Na.jpg" group-title="TERROR",Estrada Florestal 825 (2025)
@@ -529,42 +521,46 @@ http://zzzip.lat:80/movie/65689527/29278256/1873004.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873002.mp4
 #EXTINF:-1 tvg-name="15 Câmeras (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//muQrASlFPg4Hx0BEDwXjUsBMSHM.jpg" group-title="TERROR",15 Câmeras (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872980.mp4
+#EXTINF:-1 tvg-name="Planos Diabólicos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//p52n7VdIhB7TlPDBL9FEBZ6cjc3.jpg" group-title="TERROR",Planos Diabólicos (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1872947.mp4
 #EXTINF:-1 tvg-name="Campo da Morte (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//h8FGERBChcUNEUxegGFn16BNIvs.jpg" group-title="TERROR",Campo da Morte (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1872944.mp4
 #EXTINF:-1 tvg-name="Beezel: A Devoradora de Almas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4qUNDF3Ho1dzLWZTqjFCL7UnDse.jpg" group-title="TERROR",Beezel: A Devoradora de Almas (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1872936.mp4
+#EXTINF:-1 tvg-name="Aranhas! Um Experimento Que Deu Errado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uwWKxXedTIqWQ1bPXE4kkbjIjv8.jpg" group-title="TERROR",Aranhas! Um Experimento Que Deu Errado (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1872895.mp4
 #EXTINF:-1 tvg-name="Mouse Trap: A Diversão Agora é Outra (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//nJqQ9gRtjnU1pstn660YCEmbAwL.jpg" group-title="TERROR",Mouse Trap: A Diversão Agora é Outra (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1872891.mp4
 #EXTINF:-1 tvg-name="Five Nights at Freddy's - O Pesadelo Sem Fim (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1yUbmAiw2cUSpyXNIaiST7JzCtG.jpg" group-title="TERROR",Five Nights at Freddy's - O Pesadelo Sem Fim (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872885.mp4
-#EXTINF:-1 tvg-name="A Maldicao do Poco (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//oOBYC7p4SDGpoF8ENsM8VYX2NOu.jpg" group-title="TERROR",A Maldicao do Poco (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1872826.mp4
 #EXTINF:-1 tvg-name="The Tank (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//pIGR7iR1q6aJYx9GnS13Sx0Bexd.jpg" group-title="TERROR",The Tank (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872820.mp4
 #EXTINF:-1 tvg-name="Sozinha Com Voce (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//xKH922Nz3hLKc3nrztSVqBN3SR0.jpg" group-title="TERROR",Sozinha Com Voce (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1872809.mp4
 #EXTINF:-1 tvg-name="Instinto Fatal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fc65EWzk6JwDyIUc4kAKL8p238n.jpg" group-title="TERROR",Instinto Fatal (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1872768.mp4
+#EXTINF:-1 tvg-name="Zona mortal (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//3BHYW2Wlcu9ES41Y4OTeSgkhYkD.jpg" group-title="TERROR",Zona mortal (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1872751.mp4
 #EXTINF:-1 tvg-name="O Demônio que Habita em Mim (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//qUoznhGA1izG3G9xUE218JltOoz.jpg" group-title="TERROR",O Demônio que Habita em Mim (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1872736.mp4
 #EXTINF:-1 tvg-name="Natal Sangrento (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/f2zUWeu5VKp79O3w9LeS7McWeVW.jpg" group-title="TERROR",Natal Sangrento (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1872729.mp4
+#EXTINF:-1 tvg-name="Xeque Mate (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fKq2SYvcuiDHzsccmgBZMD3bAUd.jpg" group-title="TERROR",Xeque Mate (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1872726.mp4
 #EXTINF:-1 tvg-name="Halloween (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//pysi9HH0Ye85eBRWSOgC6gVNadu.jpg" group-title="TERROR",Halloween (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1872721.mp4
 #EXTINF:-1 tvg-name="Vozes do Alem (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//ncB9SvOclmXYALlcAsF1jRIuISl.jpg" group-title="TERROR",Vozes do Alem (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1872717.mp4
-#EXTINF:-1 tvg-name="O Berço do Mal (2013)" tvg-logo="https://image.tmdb.org/t/p/w500/xE036K7S9QlOCyYDkKyhnewJRky.jpg" group-title="TERROR",O Berço do Mal (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1872702.mp4
+#EXTINF:-1 tvg-name="The Sadness (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//d8Ip6MmPxeMAtNJtusbPaGCEsvh.jpg" group-title="TERROR",The Sadness (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1872706.mp4
+#EXTINF:-1 tvg-name="Salvação (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//k0ux5SqOmCR7b4MUHJL5vY2jNjf.jpg" group-title="TERROR",Salvação (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1872678.mp4
 #EXTINF:-1 tvg-name="Shock - Diversão Diabólica (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//uqczY5sJv5fOF1Zdgi5u0J7VagA.jpg" group-title="TERROR",Shock - Diversão Diabólica (1984)
 http://zzzip.lat:80/movie/65689527/29278256/1872657.mp4
 #EXTINF:-1 tvg-name="Coyote Cage (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ex0msUINlKgvRQu2nTMzhMqLPoc.jpg" group-title="TERROR",Coyote Cage (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872636.mp4
 #EXTINF:-1 tvg-name="Inferno Carnal (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//2N5AiNu4u3WzdLq3jSjOwkxRrw7.jpg" group-title="TERROR",Inferno Carnal (1977)
 http://zzzip.lat:80/movie/65689527/29278256/1872622.mp4
-#EXTINF:-1 tvg-name="Quadrilha de Sádicos 2 (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//cGLzgE2BTcHHyCXxS1lMxyY0iuc.jpg" group-title="TERROR",Quadrilha de Sádicos 2 (1985)
-http://zzzip.lat:80/movie/65689527/29278256/1872615.mp4
-#EXTINF:-1 tvg-name="The Reading (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vqeTY6g1ZTT7mkrvlSCiVgft8Wr.jpg" group-title="TERROR",The Reading (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1872605.mp4
 #EXTINF:-1 tvg-name="Armadilha (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//tkHuDKu0ZWy9aTvJ9k458iGzttv.jpg" group-title="TERROR",Armadilha (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1872601.mp4
 #EXTINF:-1 tvg-name="Pizza 3 The Mummy (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//AozhsNFfa5Qn2ETztnhpALmlWIy.jpg" group-title="TERROR",Pizza 3 The Mummy (2023)
@@ -577,48 +573,54 @@ http://zzzip.lat:80/movie/65689527/29278256/1872570.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872564.mp4
 #EXTINF:-1 tvg-name="Dominacao (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//je7OnpSFzT1RB3VbQHvgitXyIB7.jpg" group-title="TERROR",Dominacao (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1872562.mp4
-#EXTINF:-1 tvg-name="The Last Possession (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yZfrCSYghN9N5wXw2AH3S8Bai1F.jpg" group-title="TERROR",The Last Possession (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1872552.mp4
 #EXTINF:-1 tvg-name="Os Habitantes (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//fg4D5bNkWiATOT96l2ymB2VHFcC.jpg" group-title="TERROR",Os Habitantes (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872549.mp4
 #EXTINF:-1 tvg-name="Os Passaros (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//rrOrZS0V0KyS9czZoqmBF8vEiCb.jpg" group-title="TERROR",Os Passaros (1963)
 http://zzzip.lat:80/movie/65689527/29278256/1872548.mp4
 #EXTINF:-1 tvg-name="Candyman 2 - A Vingança (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//z4oYt3fXlp2mMr7CDv4z7bOeY9G.jpg" group-title="TERROR",Candyman 2 - A Vingança (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1872490.mp4
+#EXTINF:-1 tvg-name="Blood in the Water (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//224sGcVqu5UPNLsNDnZo5hNhCrs.jpg" group-title="TERROR",Blood in the Water (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1872486.mp4
 #EXTINF:-1 tvg-name="A Convidada (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//eVb7aEM4W0jTHZjSV5iRlRToRCx.jpg" group-title="TERROR",A Convidada (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872473.mp4
+#EXTINF:-1 tvg-name="A Semeadura (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//sMHvmhKlyyyCWLc3sCxY9wQ0Gai.jpg" group-title="TERROR",A Semeadura (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1872469.mp4
 #EXTINF:-1 tvg-name="Intruso (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//8EB8yNTydkLo981xr1spMrdvh3m.jpg" group-title="TERROR",Intruso (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1872461.mp4
+#EXTINF:-1 tvg-name="O Lado Sombrio de Abi (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//76KSyQAIjSYebHfhHr244sudJYK.jpg" group-title="TERROR",O Lado Sombrio de Abi (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1872444.mp4
+#EXTINF:-1 tvg-name="Além-mundo (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//by3EEDIVTdhNJolYK2Msn1RHRFH.jpg" group-title="TERROR",Além-mundo (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1872416.mp4
 #EXTINF:-1 tvg-name="Filho das Sombras (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//eO9m1nxTPTS0ai0bg8yJkQoPgvc.jpg" group-title="TERROR",Filho das Sombras (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1872399.mp4
 #EXTINF:-1 tvg-name="Influencers (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//xhIeXsIybA0rgQ6xLfy2yqFFWZf.jpg" group-title="TERROR",Influencers (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1872388.mp4
 #EXTINF:-1 tvg-name="Assassinos Sádicos 3: Carnificina (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fNaRRA9P7EoYNuSfhOT7yyEZU8J.jpg" group-title="TERROR",Assassinos Sádicos 3: Carnificina (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1872381.mp4
+#EXTINF:-1 tvg-name="Animais Perigosos (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//mmDObWTMz276UityIljEAZi7De2.jpg" group-title="TERROR",Animais Perigosos (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1872378.mp4
+#EXTINF:-1 tvg-name="De Volta à Casa da Colina (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//l572nc1w54hYUxkV2oaqb6Duhbq.jpg" group-title="TERROR",De Volta à Casa da Colina (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1872308.mp4
 #EXTINF:-1 tvg-name="A Moça da Limpeza (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//vMYkgqMznYihU5OuyfOQCm39h0M.jpg" group-title="TERROR",A Moça da Limpeza (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1872298.mp4
 #EXTINF:-1 tvg-name="Isolado Na Pandemia (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//aI8ETMVoOf0GuBHWSiOjPaqhufI.jpg" group-title="TERROR",Isolado Na Pandemia (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1872295.mp4
 #EXTINF:-1 tvg-name="Pedágio Mortal (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//7m4E393r9kK3TYN34ETmyoZFbJ0.jpg" group-title="TERROR",Pedágio Mortal (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1872267.mp4
+#EXTINF:-1 tvg-name="Infidelidade (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//7yT4niX7K8PA582N0SwqbkooXsP.jpg" group-title="TERROR",Infidelidade (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1872265.mp4
 #EXTINF:-1 tvg-name="Um Estranho no Bosque (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//oa4a1sHsmVbNr8BFiT3nPHlftPz.jpg" group-title="TERROR",Um Estranho no Bosque (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1872262.mp4
 #EXTINF:-1 tvg-name="Sem Conexão: Parte 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dpbtkyjHvlWuRoSzfYObsJFDJt4.jpg" group-title="TERROR",Sem Conexão: Parte 2 (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1872240.mp4
-#EXTINF:-1 tvg-name="Medo no Pacífico (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//knEPrIc7ZwUGiyb3oRvLOkj1qm6.jpg" group-title="TERROR",Medo no Pacífico (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1872230.mp4
 #EXTINF:-1 tvg-name="Enclausurados (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ouBQfMvTf3pv6hwdYqB2OSuH7d.jpg" group-title="TERROR",Enclausurados (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872223.mp4
 #EXTINF:-1 tvg-name="V/H/S/85 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//aM3wnZTKEuPLDwxuMWcHDibOkiw.jpg" group-title="TERROR",V/H/S/85 (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872220.mp4
-#EXTINF:-1 tvg-name="Possessão Demoníaca (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yR4jOsVYdXoEUvYkgCx2ymbpEwa.jpg" group-title="TERROR",Possessão Demoníaca (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1872090.mp4
 #EXTINF:-1 tvg-name="Baby Ruby (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//xsQyj1RWeKYafKaDRDfA3x5IVcZ.jpg" group-title="TERROR",Baby Ruby (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1872069.mp4
 #EXTINF:-1 tvg-name="Refugiado Americano (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//8gw4RbfOf7CxouXM0A4P9FxXiOe.jpg" group-title="TERROR",Refugiado Americano (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1872062.mp4
-#EXTINF:-1 tvg-name="Não Desligue (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//zj6dotjlBg7Rw9DdYx8RzqDIaTR.jpg" group-title="TERROR",Não Desligue (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1872038.mp4
 #EXTINF:-1 tvg-name="Willy's Wonderland: Parque Maldito (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ep6aUTpYamQUW2Mr8HmwrPcPTxB.jpg" group-title="TERROR",Willy's Wonderland: Parque Maldito (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1872013.mp4
 #EXTINF:-1 tvg-name="A Maldição dos Minimoys (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//4wCq8o9ucebeYhPpspGUoRkJov5.jpg" group-title="TERROR",A Maldição dos Minimoys (2022)
@@ -645,26 +647,30 @@ http://zzzip.lat:80/movie/65689527/29278256/1871824.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871808.mp4
 #EXTINF:-1 tvg-name="Quando a Morte Sussurra (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//z9GjAzLasH7ODs8p0XVvrkeorSW.jpg" group-title="TERROR",Quando a Morte Sussurra (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871804.mp4
-#EXTINF:-1 tvg-name="Melhor Morrer (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kdv5lyGOwkyEVuxMDizu6sHdX2F.jpg" group-title="TERROR",Melhor Morrer (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1871758.mp4
 #EXTINF:-1 tvg-name="O Chamado 2 (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//tRAMi4baz87h6k4o9EgAmi3dOw9.jpg" group-title="TERROR",O Chamado 2 (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1871737.mp4
 #EXTINF:-1 tvg-name="Benção Mortal (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//afVFFmEd1zFJ553hmK1djKHVnkk.jpg" group-title="TERROR",Benção Mortal (1981)
 http://zzzip.lat:80/movie/65689527/29278256/1871551.mp4
+#EXTINF:-1 tvg-name="A Caça (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//5xmFRLRy8wkmFaWcGKwLL9ArI3R.jpg" group-title="TERROR",A Caça (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1871548.mp4
+#EXTINF:-1 tvg-name="A Escuridao (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//7KZTACSm5nih0B2xfQEJ84UrNcp.jpg" group-title="TERROR",A Escuridao (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1871525.mp4
 #EXTINF:-1 tvg-name="O Beijo da Morte (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ynv7LWeHs6YmQrnoZzURmKxpzeG.jpg" group-title="TERROR",O Beijo da Morte (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1871492.mp4
 #EXTINF:-1 tvg-name="Banidos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//6TKhFSJW09z2k6WPxB10ey2GMuC.jpg" group-title="TERROR",Banidos (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1871466.mp4
+#EXTINF:-1 tvg-name="Bem-Vindo ao Crime (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//qvjYnvt5bd6j8FeqwEbftLTosvA.jpg" group-title="TERROR",Bem-Vindo ao Crime (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1871448.mp4
+#EXTINF:-1 tvg-name="Motorrad (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//oopyjlsJdlahALAG3Bd530R0KIB.jpg" group-title="TERROR",Motorrad (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1871431.mp4
 #EXTINF:-1 tvg-name="Apartamento 7A (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//oyZCDnH17nPtZxAomgLqPjMGqS2.jpg" group-title="TERROR",Apartamento 7A (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871428.mp4
 #EXTINF:-1 tvg-name="Não Fale o Mal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fiu5OeaiCtQESlblbhPwMlfbFnz.jpg" group-title="TERROR",Não Fale o Mal (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871387.mp4
-#EXTINF:-1 tvg-name="Caixa de Passaros (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fiqsYTrNpo9MNuWHu7Bb9Tjrv2V.jpg" group-title="TERROR",Caixa de Passaros (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1871363.mp4
+#EXTINF:-1 tvg-name="Pearl: Uma História de Origem 'X' (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//cTgLkhIMmzwH1NAaq7NDbFN20zi.jpg" group-title="TERROR",Pearl: Uma História de Origem 'X' (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1871349.mp4
 #EXTINF:-1 tvg-name="Campo do Medo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//iANNk5aJZecfESjS7CJGgZ49YtI.jpg" group-title="TERROR",Campo do Medo (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1871346.mp4
-#EXTINF:-1 tvg-name="Não Se Mexa (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//yViacqKI37G5pL02tQ2cuEOUqdQ.jpg" group-title="TERROR",Não Se Mexa (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1871331.mp4
 #EXTINF:-1 tvg-name="O Poder do Pecado (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kQB6VcKQir5QTfuqwAQ83JVTz7S.jpg" group-title="TERROR",O Poder do Pecado (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871280.mp4
 #EXTINF:-1 tvg-name="Torturados (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//k7hpe4RNw6B188QGlj3ujoL6yOc.jpg" group-title="TERROR",Torturados (2006)
@@ -695,6 +701,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1871241.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871238.mp4
 #EXTINF:-1 tvg-name="Lavadeira (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//xImDuHsBQc2UKrwMnfSPXQXoIMA.jpg" group-title="TERROR",Lavadeira (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871235.mp4
+#EXTINF:-1 tvg-name="O Perigo Bate a Porta (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2xYrHgNCCIZuDmL6tB8bcYMvibq.jpg" group-title="TERROR",O Perigo Bate a Porta (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1871231.mp4
 #EXTINF:-1 tvg-name="A Casa Assombrada (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//l44fEd2NBJGhTTxZXv6ssVtQHqz.jpg" group-title="TERROR",A Casa Assombrada (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1871228.mp4
 #EXTINF:-1 tvg-name="Ouija Exorcismo (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//rpiD2QCKSNdJf2AxvpVK8dLuFKB.jpg" group-title="TERROR",Ouija Exorcismo (2015)
@@ -713,8 +721,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1871209.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871206.mp4
 #EXTINF:-1 tvg-name="O Reino dos Pesadelos (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4L3KEAR1XcpdrXMtAmHaVGhCDXb.jpg" group-title="TERROR",O Reino dos Pesadelos (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871202.mp4
-#EXTINF:-1 tvg-name="Possuida (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//zKdQS0Am9IK2Ou0FsnNocJNlKSQ.jpg" group-title="TERROR",Possuida (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1871200.mp4
 #EXTINF:-1 tvg-name="Amityville 3: O Demonio (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//n6791GzBHoIN3vm2GY0nf1Pzmxu.jpg" group-title="TERROR",Amityville 3: O Demonio (1983)
 http://zzzip.lat:80/movie/65689527/29278256/1871198.mp4
 #EXTINF:-1 tvg-name="Horror em Amityville (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//nLjpuiEFUUVPGHRg5OPsfNDcHOK.jpg" group-title="TERROR",Horror em Amityville (2005)
@@ -765,6 +771,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1871113.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871109.mp4
 #EXTINF:-1 tvg-name="Frankenstein  Legacy (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//cnqyaHpZ7CpgKBlmBgbgqyKicJX.jpg" group-title="TERROR",Frankenstein  Legacy (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1871108.mp4
+#EXTINF:-1 tvg-name="Raizes da Escuridao (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rG3HizKgPrzl50m58kC2pb3psv2.jpg" group-title="TERROR",Raizes da Escuridao (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1871105.mp4
 #EXTINF:-1 tvg-name="Amityville: O Terror (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//xJCkU5RnX28I2h1em2HVdfp406v.jpg" group-title="TERROR",Amityville: O Terror (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1871101.mp4
 #EXTINF:-1 tvg-name="A Criatura Sombria (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//m9Zyv8WO36xcSbLqAkBfKK4qlYU.jpg" group-title="TERROR",A Criatura Sombria (2017)
@@ -777,8 +785,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1871091.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871088.mp4
 #EXTINF:-1 tvg-name="Silent Zone (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//7YZ0JRRD7mt8Ov9eIEGWMbDybx2.jpg" group-title="TERROR",Silent Zone (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1871084.mp4
-#EXTINF:-1 tvg-name="Viagem Maldita (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//m7rGCY9MafDX3N3Z9jSzHSWGqtg.jpg" group-title="TERROR",Viagem Maldita (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1871081.mp4
 #EXTINF:-1 tvg-name="O Vizinho (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//gdPNFxaXk9yHwJ7YrWA41Uk6Psq.jpg" group-title="TERROR",O Vizinho (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1871079.mp4
 #EXTINF:-1 tvg-name="Khanzab (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jsD9Xno9bCaDtGm6Av9yr4T5SUq.jpg" group-title="TERROR",Khanzab (2023)
@@ -823,8 +829,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1871016.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871010.mp4
 #EXTINF:-1 tvg-name="Stereoscope (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pytMkP55xLBE1JxQ4gQ849zYhX9.jpg" group-title="TERROR",Stereoscope (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871006.mp4
-#EXTINF:-1 tvg-name="Sissy (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pvEwSWdCGuNjFoiJGOFX0v1pZ2R.jpg" group-title="TERROR",Sissy (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1871005.mp4
+#EXTINF:-1 tvg-name="1BR O Apartamento (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//aiYLasUoJXqOgJ9pnahDMELC9wf.jpg" group-title="TERROR",1BR O Apartamento (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1871002.mp4
 #EXTINF:-1 tvg-name="Bannister Dollhouse (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//1DmRUwQ5Tq1zWN7rtnqIrXaUrwK.jpg" group-title="TERROR",Bannister Dollhouse (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1870991.mp4
 #EXTINF:-1 tvg-name="Protegida por um Anjo (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//dP0MedlsqvSwbTqiEwWkk7h0hHc.jpg" group-title="TERROR",Protegida por um Anjo (2006)
@@ -913,6 +919,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870855.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870851.mp4
 #EXTINF:-1 tvg-name="Acampamento Selvagem (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//tApmMiqiJ86LED9topZDpVnnkB7.jpg" group-title="TERROR",Acampamento Selvagem (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1870848.mp4
+#EXTINF:-1 tvg-name="O Outro (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//urrCNl6jz5h1xIm0JZk0Dn5SEUJ.jpg" group-title="TERROR",O Outro (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1870846.mp4
 #EXTINF:-1 tvg-name="Blackout (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//reCV2Z3sf1FyD6szmmVKZGbycdw.jpg" group-title="TERROR",Blackout (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1870843.mp4
 #EXTINF:-1 tvg-name="O Anel Amaldicoado (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7HKgVo8jBISdqxtn4h9CnEgFrKh.jpg" group-title="TERROR",O Anel Amaldicoado (2023)
@@ -945,8 +953,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1870799.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870795.mp4
 #EXTINF:-1 tvg-name="House of Sayur (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//6GDikJ9SWEn7wE1WqruTdzoLS1G.jpg" group-title="TERROR",House of Sayur (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1870792.mp4
-#EXTINF:-1 tvg-name="Curse of the Seven Seas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//Aocg0wAqM3XEwRPpL4L4rjkOYJJ.jpg" group-title="TERROR",Curse of the Seven Seas (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1870788.mp4
 #EXTINF:-1 tvg-name="Dia dos Namorados Macabro (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//vlSAtYWYhmaP7P8U3a2AXAz1nge.jpg" group-title="TERROR",Dia dos Namorados Macabro (1981)
 http://zzzip.lat:80/movie/65689527/29278256/1870782.mp4
 #EXTINF:-1 tvg-name="Deadstream (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dC38JMmb17geWFIjIBgNoKRMFnL.jpg" group-title="TERROR",Deadstream (2022)
@@ -985,8 +991,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870722.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870719.mp4
 #EXTINF:-1 tvg-name="Bad CGI Gator (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//mqeK3MjZ2nPgHwMdKRkMbREsz0y.jpg" group-title="TERROR",Bad CGI Gator (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1870715.mp4
-#EXTINF:-1 tvg-name="Sihir Pelakor (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//n4YGTt7Oju3MM91QxaArXMFOOu8.jpg" group-title="TERROR",Sihir Pelakor (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1870712.mp4
+#EXTINF:-1 tvg-name="Dia de Trabalho Mortal (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2txZz1LixqsFiI0REP4ONuUnhF9.jpg" group-title="TERROR",Dia de Trabalho Mortal (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1870708.mp4
 #EXTINF:-1 tvg-name="465 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//2B4GoIF8NUvebiw4YWv8ZgROLtu.jpg" group-title="TERROR",465 (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1870705.mp4
 #EXTINF:-1 tvg-name="Panico na Cabana (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//8WnaqDNwFsC0SxeqlN7q3Y36AvO.jpg" group-title="TERROR",Panico na Cabana (2018)
@@ -999,12 +1005,18 @@ http://zzzip.lat:80/movie/65689527/29278256/1870694.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870688.mp4
 #EXTINF:-1 tvg-name="Nao Estamos Sos (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//id4ZgR4m3wE8eQUFJexuJ6tvDvI.jpg" group-title="TERROR",Nao Estamos Sos (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1870686.mp4
-#EXTINF:-1 tvg-name="Ganymede (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//lEjhWFMtdjmTXHkes8kE902R4L1.jpg" group-title="TERROR",Ganymede (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1870676.mp4
+#EXTINF:-1 tvg-name="Aviso de Tempestade (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//h4iLasVj18QtITu07RykSkQ9jKR.jpg" group-title="TERROR",Aviso de Tempestade (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1870683.mp4
+#EXTINF:-1 tvg-name="MadS (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3xgcQHcYxGOrJNbwgXRGPPHCXVu.jpg" group-title="TERROR",MadS (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1870670.mp4
 #EXTINF:-1 tvg-name="Wolf Creek - Viagem ao Inferno (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//krpWIfrPcDqkvwgfwP7HGBBsalR.jpg" group-title="TERROR",Wolf Creek - Viagem ao Inferno (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1870668.mp4
+#EXTINF:-1 tvg-name="Woman in the Maze (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//lXp4JIHNHf1vO5qcV0ISfwd0pG0.jpg" group-title="TERROR",Woman in the Maze (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1870665.mp4
 #EXTINF:-1 tvg-name="Halloween - A Lenda De Jack (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fgfGkXaz5WhccjX6SsqR5f5kXHf.jpg" group-title="TERROR",Halloween - A Lenda De Jack (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1870661.mp4
+#EXTINF:-1 tvg-name="Eye Without a Face (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//24Xxf6C0ciCi1iGtBkjP5CJ7J7h.jpg" group-title="TERROR",Eye Without a Face (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1870654.mp4
 #EXTINF:-1 tvg-name="Recife Assombrado (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//sXNyWej7FzhVumHI40wqUS7Mvdu.jpg" group-title="TERROR",Recife Assombrado (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1870652.mp4
 #EXTINF:-1 tvg-name="O Fascínio (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//plQ0vnvI28VzEdeIlrSAw4Dtxic.jpg" group-title="TERROR",O Fascínio (2020)
@@ -1023,8 +1035,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870633.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870630.mp4
 #EXTINF:-1 tvg-name="Bethany (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//aODCcgSGljAEQkSUPTZqkEJvwEM.jpg" group-title="TERROR",Bethany (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1870626.mp4
-#EXTINF:-1 tvg-name="Panico na Floresta 4 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//6yTKpQpSzxWweaVEvhZMfGO0m1Z.jpg" group-title="TERROR",Panico na Floresta 4 (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1870623.mp4
+#EXTINF:-1 tvg-name="Panico na Floresta 5 (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//vsH0zwELHvVSKCyQlEZfDxjMSaP.jpg" group-title="TERROR",Panico na Floresta 5 (2012)
+http://zzzip.lat:80/movie/65689527/29278256/1870622.mp4
 #EXTINF:-1 tvg-name="Bruxa de Blair (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//vfdK9NtUqbSgFqvzPJi8kEnq2ee.jpg" group-title="TERROR",Bruxa de Blair (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1870618.mp4
 #EXTINF:-1 tvg-name="Trauma (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//fkE0RZEgHVZakPiGv4ynLaXst5b.jpg" group-title="TERROR",Trauma (2021)
@@ -1035,8 +1047,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1870608.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870605.mp4
 #EXTINF:-1 tvg-name="A Morte do Demônio (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7b2oD1oxUxdDft486Q7oPNPzMlf.jpg" group-title="TERROR",A Morte do Demônio (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1870604.mp4
-#EXTINF:-1 tvg-name="Knuckleball (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//uWFmqu579OOxmNuqfACTyYh5ECZ.jpg" group-title="TERROR",Knuckleball (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1870600.mp4
 #EXTINF:-1 tvg-name="O Olho que Tudo Vê (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//t2QHU43CHsk7iDjLJ1AhTQGkag9.jpg" group-title="TERROR",O Olho que Tudo Vê (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1870597.mp4
 #EXTINF:-1 tvg-name="Mulher Objeto (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//y9uTmbOLzUwAlxc1clZBouNH5jO.jpg" group-title="TERROR",Mulher Objeto (1981)
@@ -1047,6 +1057,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870590.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870587.mp4
 #EXTINF:-1 tvg-name="Vingança (2017) (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//tUMY2i0e0KUfslvjBBnRYGBxhL4.jpg" group-title="TERROR",Vingança (2017) (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1870583.mp4
+#EXTINF:-1 tvg-name="Macabro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rYIjWs1ZlZwfOSRev4SVqC6DXMz.jpg" group-title="TERROR",Macabro (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1870580.mp4
 #EXTINF:-1 tvg-name="Quatro Histórias de Fantasmas (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//iXtqWsjs4kiClTD6zLJlijFdDBY.jpg" group-title="TERROR",Quatro Histórias de Fantasmas (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1870576.mp4
 #EXTINF:-1 tvg-name="Horas de Agonia (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//3LYCChnqe07ir4ET3URnQn6iU4Y.jpg" group-title="TERROR",Horas de Agonia (2018)
@@ -1107,8 +1119,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1870457.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870453.mp4
 #EXTINF:-1 tvg-name="Círculo Vicioso (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9vM6tlF3p8DeWPniRfkUJQl5bZf.jpg" group-title="TERROR",Círculo Vicioso (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1870450.mp4
-#EXTINF:-1 tvg-name="Chernobyl: Sinta a Radiação (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//9kOflOXZFGjcbs6AZOZ6PxQnF7W.jpg" group-title="TERROR",Chernobyl: Sinta a Radiação (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1870446.mp4
 #EXTINF:-1 tvg-name="Grito Silencioso (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//cSaHpeEfAgxoqAo09aoYWc63dYF.jpg" group-title="TERROR",Grito Silencioso (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1870443.mp4
 #EXTINF:-1 tvg-name="Vampiro 40º (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//cao2yGGxofk6l11lrjkCrdljHMz.jpg" group-title="TERROR",Vampiro 40º (2016)
@@ -1147,14 +1157,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1870385.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870378.mp4
 #EXTINF:-1 tvg-name="Sweetheart (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//xyPPBPkGbZxfS6UM4PjR5bnVfwR.jpg" group-title="TERROR",Sweetheart (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1870375.mp4
+#EXTINF:-1 tvg-name="O Outro Lado do Lago (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//68ily0Maw2i9jtWW2ssY1kQ4lvW.jpg" group-title="TERROR",O Outro Lado do Lago (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1870371.mp4
 #EXTINF:-1 tvg-name="A Noite das Vampiras (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//rfL90K38rs84C7CB89wM92hPv68.jpg" group-title="TERROR",A Noite das Vampiras (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1870369.mp4
 #EXTINF:-1 tvg-name="O Segredo de Alcatraz (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//jGjUonjH7VsDYPeLQKOMAudDAsI.jpg" group-title="TERROR",O Segredo de Alcatraz (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1870367.mp4
 #EXTINF:-1 tvg-name="Pedido de Amizade (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//oj8V1BpQuvuw5TbzAQS85KKy20E.jpg" group-title="TERROR",Pedido de Amizade (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1870363.mp4
-#EXTINF:-1 tvg-name="Os 13 Pecados (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//afBMXuBdEfowk06jMUWHd5isX7J.jpg" group-title="TERROR",Os 13 Pecados (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1870360.mp4
 #EXTINF:-1 tvg-name="Joshua - O Filho do Mal (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//ptQ0xNhcsHQOloM2CUVEIpYsmId.jpg" group-title="TERROR",Joshua - O Filho do Mal (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1870356.mp4
 #EXTINF:-1 tvg-name="Anjos da Morte (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//xISclDLisL6wOvarGYq7Apf6rcF.jpg" group-title="TERROR",Anjos da Morte (2006)
@@ -1237,6 +1247,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870171.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870164.mp4
 #EXTINF:-1 tvg-name="A Pirâmide (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//fnFRT23YfcYMYBO7oAQPszak0b5.jpg" group-title="TERROR",A Pirâmide (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1870161.mp4
+#EXTINF:-1 tvg-name="Halloween 6 (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//dIPn1ohodFg87zsZYCbdcx02RBQ.jpg" group-title="TERROR",Halloween 6 (1995)
+http://zzzip.lat:80/movie/65689527/29278256/1870157.mp4
 #EXTINF:-1 tvg-name="Brinquedos Do Terror (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yXJqgPX98cR4FtzLNTcaEEkhlSS.jpg" group-title="TERROR",Brinquedos Do Terror (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1870154.mp4
 #EXTINF:-1 tvg-name="A Mulher do Pântano (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//aKq0nyZDOPoXaFhoYYnUOHlZKHy.jpg" group-title="TERROR",A Mulher do Pântano (2011)
@@ -1245,12 +1257,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1870150.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870144.mp4
 #EXTINF:-1 tvg-name="Os Assassinatos de Amityville (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//xFWRmD0RCMFVMgOVDnSHCpF2jRd.jpg" group-title="TERROR",Os Assassinatos de Amityville (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1870140.mp4
+#EXTINF:-1 tvg-name="Na Escuridao (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//lHZRR5IqlU47HwEdujoxYifjIdm.jpg" group-title="TERROR",Na Escuridao (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1870137.mp4
 #EXTINF:-1 tvg-name="A Hora do Espanto 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//l6fmoCsSMT9sVVtBOoujm7l3Hgs.jpg" group-title="TERROR",A Hora do Espanto 2 (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1870133.mp4
 #EXTINF:-1 tvg-name="O Que Terá Acontecido a Baby Jane? (1962)" tvg-logo="https://image.tmdb.org/t/p/w500//cUmqJtXESwRNTUU9s1Xtu6PJSUH.jpg" group-title="TERROR",O Que Terá Acontecido a Baby Jane? (1962)
 http://zzzip.lat:80/movie/65689527/29278256/1870130.mp4
-#EXTINF:-1 tvg-name="Perigo Próximo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//sfRJ6xtfaT1uUWA4YsxU3hGFJbQ.jpg" group-title="TERROR",Perigo Próximo (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1870127.mp4
+#EXTINF:-1 tvg-name="Alma Negra (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//8gTgwEZn9qIGsLgEzgOch9L7KCh.jpg" group-title="TERROR",Alma Negra (2006)
+http://zzzip.lat:80/movie/65689527/29278256/1870123.mp4
 #EXTINF:-1 tvg-name="O Filho De Chucky (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//a7vVEDLt4rFYTxZRPeRGEv7QbNQ.jpg" group-title="TERROR",O Filho De Chucky (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1870120.mp4
 #EXTINF:-1 tvg-name="Vampiras (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//5egyjcnb0lCUBGvVAy6FARFXy4.jpg" group-title="TERROR",Vampiras (2012)
@@ -1265,6 +1279,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1870103.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870099.mp4
 #EXTINF:-1 tvg-name="Santet O Feitico do Mal (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//wywfxifdFROr05BQyfTZfoHkedV.jpg" group-title="TERROR",Santet O Feitico do Mal (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1870096.mp4
+#EXTINF:-1 tvg-name="A Hora do Pesadelo 4 (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//HNZR6ndiLkaQlAdovVDVTl1LgL.jpg" group-title="TERROR",A Hora do Pesadelo 4 (1988)
+http://zzzip.lat:80/movie/65689527/29278256/1870093.mp4
 #EXTINF:-1 tvg-name="Medo Da Chuva (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//gw5WSquF8joM6lcP2KNoMDXJ2Z3.jpg" group-title="TERROR",Medo Da Chuva (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1870089.mp4
 #EXTINF:-1 tvg-name="Oração Diabólica (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9LcOsiSqeR94knLnpJ0ktnOx7OQ.jpg" group-title="TERROR",Oração Diabólica (2020)
@@ -1285,8 +1301,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1870062.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1870052.mp4
 #EXTINF:-1 tvg-name="Inatividade Paranormal 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//vDTJNykXCsFR0fI2RlUFqKivrkp.jpg" group-title="TERROR",Inatividade Paranormal 2 (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1870046.mp4
-#EXTINF:-1 tvg-name="A Hora do Pesadelo 5 (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//8dixCFe1reuGK7Y0FvHfaKUE0IE.jpg" group-title="TERROR",A Hora do Pesadelo 5 (1989)
-http://zzzip.lat:80/movie/65689527/29278256/1870042.mp4
 #EXTINF:-1 tvg-name="A Casa da Colina (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//dYxZL1q8lZDXfrW84KCrMlVwWTj.jpg" group-title="TERROR",A Casa da Colina (1999)
 http://zzzip.lat:80/movie/65689527/29278256/1870036.mp4
 #EXTINF:-1 tvg-name="A Invocacao 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//yJj31N0AbI1fAkVvqynCawfLTUF.jpg" group-title="TERROR",A Invocacao 2 (2013)
@@ -1381,8 +1395,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1869855.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869852.mp4
 #EXTINF:-1 tvg-name="Sem Seu Sangue (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hwRj6djKmyyFJdTOJnu9KuUCE09.jpg" group-title="TERROR",Sem Seu Sangue (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1869849.mp4
-#EXTINF:-1 tvg-name="A Corrente do Mal (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//AqseTuFQAFtjTJUNJPqz35tatOR.jpg" group-title="TERROR",A Corrente do Mal (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1869845.mp4
 #EXTINF:-1 tvg-name="A Maldição de Valburga (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hBPCankcTQci3ZYxnuzkfPtZ2Qr.jpg" group-title="TERROR",A Maldição de Valburga (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1869842.mp4
 #EXTINF:-1 tvg-name="Annabelle 2: A Criacao do Mal (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//AtlcH0f8mEQGKVIBSgV4GgkTZMr.jpg" group-title="TERROR",Annabelle 2: A Criacao do Mal (2017)
@@ -1421,6 +1433,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1869766.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869763.mp4
 #EXTINF:-1 tvg-name="A Bruxa dos Mortos: Baghead (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//hV1duOiPt8o4JxUltlSbYXMJehf.jpg" group-title="TERROR",A Bruxa dos Mortos: Baghead (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1869759.mp4
+#EXTINF:-1 tvg-name="O Segredo da Paróquia (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//jP2rFPYlGeDYM1aNegGkeJgZWhM.jpg" group-title="TERROR",O Segredo da Paróquia (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1869753.mp4
 #EXTINF:-1 tvg-name="A Maldição do Boneco (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//gvzB7AyfhaGzJ4aRDbEAjf2ZjdN.jpg" group-title="TERROR",A Maldição do Boneco (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1869746.mp4
 #EXTINF:-1 tvg-name="Sombras Sinistras (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kPL5m3KgUa7VmZwvmiVE9D7BtDg.jpg" group-title="TERROR",Sombras Sinistras (2021)
@@ -1465,6 +1479,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1869672.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869663.mp4
 #EXTINF:-1 tvg-name="Fuja da Luz (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7uRmvy5PIe6FysvbxxvVBfU7ffP.jpg" group-title="TERROR",Fuja da Luz (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1869661.mp4
+#EXTINF:-1 tvg-name="Isca (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//lpDbjUc6RawYC4UJj1YAn9OW802.jpg" group-title="TERROR",Isca (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1869654.mp4
 #EXTINF:-1 tvg-name="Lenda Maldita (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5KHs3UCf68eWTg6fP5AM6N6E7q5.jpg" group-title="TERROR",Lenda Maldita (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1869651.mp4
 #EXTINF:-1 tvg-name="O Sacrifício (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//fRsRPuLU78Tvx2E5SkTHCvNSswV.jpg" group-title="TERROR",O Sacrifício (2021)
@@ -1483,8 +1499,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1869626.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869623.mp4
 #EXTINF:-1 tvg-name="A Lenda de Candyman (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//3HCrzTPjnPM8vJ882weWK3w9Clt.jpg" group-title="TERROR",A Lenda de Candyman (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1869621.mp4
-#EXTINF:-1 tvg-name="A Hora Da Sua Morte (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hpJp4wp7Qf60LELHYDg0larbPEk.jpg" group-title="TERROR",A Hora Da Sua Morte (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1869618.mp4
 #EXTINF:-1 tvg-name="O Rebanho (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//2ZZeSKqhbteQ7lDZnse9DmpIQDC.jpg" group-title="TERROR",O Rebanho (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1869614.mp4
 #EXTINF:-1 tvg-name="Fresh (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//tlu71AgaL3EQBBCNGsAwZLPbV5D.jpg" group-title="TERROR",Fresh (2022)
@@ -1501,8 +1515,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1869593.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869590.mp4
 #EXTINF:-1 tvg-name="Demônios do Passado (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//sNd82Y9zto0OIgpghOOe15g8Pbi.jpg" group-title="TERROR",Demônios do Passado (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1869586.mp4
-#EXTINF:-1 tvg-name="Aileen Wuornos: Mente Assassina (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//7JqtbHj6TecZzC6JEbgTLFrYCto.jpg" group-title="TERROR",Aileen Wuornos: Mente Assassina (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1869583.mp4
 #EXTINF:-1 tvg-name="Visões Mortais (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//aG68lR36HbEASelSpwK7PHi8N9H.jpg" group-title="TERROR",Visões Mortais (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1869579.mp4
 #EXTINF:-1 tvg-name="A Maldição de Rose (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//17fqc7EvBTAvc0xqrOwjgiuLa3p.jpg" group-title="TERROR",A Maldição de Rose (2020)
@@ -1543,10 +1555,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1869519.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869515.mp4
 #EXTINF:-1 tvg-name="A Maldição de Medeia (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//hYVv0a0WqKzsPrnIR26WvCumUiu.jpg" group-title="TERROR",A Maldição de Medeia (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1869512.mp4
+#EXTINF:-1 tvg-name="Vozes na Escuridão (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//oawvK7MlAtKIkeOfgKjhhJ7pYD9.jpg" group-title="TERROR",Vozes na Escuridão (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1869508.mp4
 #EXTINF:-1 tvg-name="Experimento do Medo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//1C4YUhiBZkvhZedpSLFeVtWV8IT.jpg" group-title="TERROR",Experimento do Medo (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1869498.mp4
-#EXTINF:-1 tvg-name="Pânico na Floresta: A Fundação (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//j29PMbzHVnz6KhjVOUUWkprvkTp.jpg" group-title="TERROR",Pânico na Floresta: A Fundação (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1869494.mp4
 #EXTINF:-1 tvg-name="Vozes do Passado (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pySMhUBTjJX5QQwUVTX4XxoyZaw.jpg" group-title="TERROR",Vozes do Passado (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1869491.mp4
 #EXTINF:-1 tvg-name="A Primeira Profecia (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//tINXSJfPiVGrTZTHFz5TFDh6SeX.jpg" group-title="TERROR",A Primeira Profecia (2024)
@@ -1635,8 +1647,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1869313.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869306.mp4
 #EXTINF:-1 tvg-name="MEB - Matadouro Extra Blood (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//kdpLhM7nvhCUXDt0rtxPEmWVlJ6.jpg" group-title="TERROR",MEB - Matadouro Extra Blood (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1869304.mp4
-#EXTINF:-1 tvg-name="O Enforcador (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//5MWVUSfuwnGJsjfdH6Y1l95FZbf.jpg" group-title="TERROR",O Enforcador (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1869302.mp4
 #EXTINF:-1 tvg-name="O Caçador de Espíritos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4ANVucaJtWX6NwaT4WM5kNA6UvB.jpg" group-title="TERROR",O Caçador de Espíritos (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1869298.mp4
 #EXTINF:-1 tvg-name="Jack: A Caixa Maldita 2 - O Despertar (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uRzhyPrwsfHxSKIvywkKw0Noy6D.jpg" group-title="TERROR",Jack: A Caixa Maldita 2 - O Despertar (2022)
@@ -1653,8 +1663,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1869274.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869271.mp4
 #EXTINF:-1 tvg-name="A Casa dos 1000 Corpos (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//jN1cpttVUjNqbhzRXDt8QVPtGh8.jpg" group-title="TERROR",A Casa dos 1000 Corpos (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1869268.mp4
-#EXTINF:-1 tvg-name="Deep Web: O Show da Morte (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//800mv7NGYi96MoU5oy6Yd9zizcZ.jpg" group-title="TERROR",Deep Web: O Show da Morte (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1869264.mp4
 #EXTINF:-1 tvg-name="Sugar Dead  - A Baby teve um Baby! (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ub43P92mw43tUCID8aCgGdknnK0.jpg" group-title="TERROR",Sugar Dead  - A Baby teve um Baby! (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1869256.mp4
 #EXTINF:-1 tvg-name="O Palhaço de Green Bay (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//1CrKX9qeRXFz9GIGlbj9UPtXb7G.jpg" group-title="TERROR",O Palhaço de Green Bay (2019)
@@ -1763,12 +1771,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1869093.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1869089.mp4
 #EXTINF:-1 tvg-name="O Jogo Do Abismo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//enqsTKKNtSdk8o0quDBa5Rdm1S5.jpg" group-title="TERROR",O Jogo Do Abismo (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1869086.mp4
-#EXTINF:-1 tvg-name="O Juramento - Pledge (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//7EAX0daHdlOYqErmPZVEhPSz7pP.jpg" group-title="TERROR",O Juramento - Pledge (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1869083.mp4
 #EXTINF:-1 tvg-name="Zona Z (2024)" tvg-logo="https://image.tmdb.org/t/p/w500/nS1u84WTIAnn7KPYg5Nd1xVVQew.jpg" group-title="TERROR",Zona Z (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1869079.mp4
-#EXTINF:-1 tvg-name="Infancia Sombria (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//tgjsMTXN6zczRS4ocEkYikLlQSa.jpg" group-title="TERROR",Infancia Sombria (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1869076.mp4
 #EXTINF:-1 tvg-name="Pense Antes de Clicar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//g7x0H6stB1K5BrPuqcjMUV4XVMM.jpg" group-title="TERROR",Pense Antes de Clicar (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1869069.mp4
 #EXTINF:-1 tvg-name="Jardim do Éden (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//oQZWVRQMOgLp1WUt63VLSa6B9GR.jpg" group-title="TERROR",Jardim do Éden (2025)
@@ -1877,6 +1881,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868885.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868879.mp4
 #EXTINF:-1 tvg-name="Malum (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//m1rcLLs0KmS8Cg60sLoMZC2OyDR.jpg" group-title="TERROR",Malum (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868875.mp4
+#EXTINF:-1 tvg-name="Let It Snow (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//rAeQaySpt5iSdK8eWOpBnSB8mGQ.jpg" group-title="TERROR",Let It Snow (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1868872.mp4
 #EXTINF:-1 tvg-name="Paralisia (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//14yjlCTSr6UZbd528OGDjHivmlz.jpg" group-title="TERROR",Paralisia (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868869.mp4
 #EXTINF:-1 tvg-name="As Ruínas (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//4dspmmI4uEnDycLPkuZZEVDczfC.jpg" group-title="TERROR",As Ruínas (2008)
@@ -1891,8 +1897,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1868857.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868854.mp4
 #EXTINF:-1 tvg-name="Cadaver (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//uwf7FawiYVwnaP8S6ReLLziqWmj.jpg" group-title="TERROR",Cadaver (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1868850.mp4
-#EXTINF:-1 tvg-name="Ele Esta La Fora (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//pi9Zo4uIATSe8cQ96cCOWJ1qdGw.jpg" group-title="TERROR",Ele Esta La Fora (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1868847.mp4
 #EXTINF:-1 tvg-name="Don't Turn Out the Lights (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//81DfMbLBzrO51fyau7t3YCff3VE.jpg" group-title="TERROR",Don't Turn Out the Lights (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1868844.mp4
 #EXTINF:-1 tvg-name="Convite Perigoso (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hAAC304Kwb81GHuS7T4Tv6IAdgW.jpg" group-title="TERROR",Convite Perigoso (2024)
@@ -1909,8 +1913,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868829.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868825.mp4
 #EXTINF:-1 tvg-name="Antes da Lua Cheia (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//zt2tOXReO8GmJeTmSoM0AgIM0jm.jpg" group-title="TERROR",Antes da Lua Cheia (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1868822.mp4
-#EXTINF:-1 tvg-name="Nós Somos Zumbis (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//paSiHFmq0ueWTczdDzajwNZnBii.jpg" group-title="TERROR",Nós Somos Zumbis (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1868818.mp4
+#EXTINF:-1 tvg-name="A Armadilha do Diabo (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3aSpIz1wwQ93lFNpX342bwEC1ZM.jpg" group-title="TERROR",A Armadilha do Diabo (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1868815.mp4
 #EXTINF:-1 tvg-name="Contos do Além Túmulo: O Bordel de Sangue (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//ofV7KGd0hmDJPGv29Zec4iUqFEj.jpg" group-title="TERROR",Contos do Além Túmulo: O Bordel de Sangue (1996)
 http://zzzip.lat:80/movie/65689527/29278256/1868808.mp4
 #EXTINF:-1 tvg-name="A Mansão do Inferno (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//z1NGwmUwCcoX1G5pmFqlQLA2Cds.jpg" group-title="TERROR",A Mansão do Inferno (1980)
@@ -1995,6 +1999,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868675.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868668.mp4
 #EXTINF:-1 tvg-name="Alguém Entre Nós (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//aylctgv7m6sWh9knEPcjgdj3arJ.jpg" group-title="TERROR",Alguém Entre Nós (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868664.mp4
+#EXTINF:-1 tvg-name="Retiro Mortal 2 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//qMI6ZgfGaMfarMW8T4oPz96sVtZ.jpg" group-title="TERROR",Retiro Mortal 2 (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1868661.mp4
 #EXTINF:-1 tvg-name="#SemSaída (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fUCIj47O9v5zktS81hRWktUVnSR.jpg" group-title="TERROR",#SemSaída (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1868657.mp4
 #EXTINF:-1 tvg-name="A Maldição da Casa Usher (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//876Hnx0M7rXHcoDaAG92dN58CbQ.jpg" group-title="TERROR",A Maldição da Casa Usher (2021)
@@ -2009,8 +2015,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1868644.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868640.mp4
 #EXTINF:-1 tvg-name="Sua Alma Será Minha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dOnXC5ihEBN9HQGYR3huiXyQgok.jpg" group-title="TERROR",Sua Alma Será Minha (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868637.mp4
-#EXTINF:-1 tvg-name="Um Pesadelo Sem Fim (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1cic7s5p0DRdsvshzZVyEtNUJPn.jpg" group-title="TERROR",Um Pesadelo Sem Fim (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1868634.mp4
 #EXTINF:-1 tvg-name="O Jogo do Elevador (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zWfE8QVHRq0tEcgJlud394YQl2k.jpg" group-title="TERROR",O Jogo do Elevador (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868630.mp4
 #EXTINF:-1 tvg-name="Guardião do Espelho (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//c8TKPJutWisUpE9Hum5Xde3i9pL.jpg" group-title="TERROR",Guardião do Espelho (2025)
@@ -2067,6 +2071,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868552.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868548.mp4
 #EXTINF:-1 tvg-name="Charlie, Você Está Aí? (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//t2dwWZ5pDvxieFBhh25Lyg1ZLie.jpg" group-title="TERROR",Charlie, Você Está Aí? (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1868545.mp4
+#EXTINF:-1 tvg-name="A Última Invocação (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7Q0YoCdFZ4nIjiWjOFdExPiyiJL.jpg" group-title="TERROR",A Última Invocação (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1868544.mp4
 #EXTINF:-1 tvg-name="O Pranto do Mal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//bsvqCSfQ4tYaHerrgrAFdECD1nj.jpg" group-title="TERROR",O Pranto do Mal (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1868540.mp4
 #EXTINF:-1 tvg-name="Cíntia - A Criatura (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//wdw5oSacotvxregDHYOEvVJMogG.jpg" group-title="TERROR",Cíntia - A Criatura (2018)
@@ -2085,6 +2091,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1868518.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868517.mp4
 #EXTINF:-1 tvg-name="Motel Melati (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7A3FqDq22gx9Z9TuWFPGh5qqEcu.jpg" group-title="TERROR",Motel Melati (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868514.mp4
+#EXTINF:-1 tvg-name="Enquanto Ela Dorme (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//sdOGk3kovDEXzPUSmepsZ1eDGbG.jpg" group-title="TERROR",Enquanto Ela Dorme (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1868511.mp4
 #EXTINF:-1 tvg-name="O Ourives (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//2CKqzCpqK1tRxWsT9NoV43EDkNY.jpg" group-title="TERROR",O Ourives (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868507.mp4
 #EXTINF:-1 tvg-name="O Closet (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gXSYeYlbx3XYHi9zeZdvjEKatTZ.jpg" group-title="TERROR",O Closet (2020)
@@ -2093,16 +2101,22 @@ http://zzzip.lat:80/movie/65689527/29278256/1868504.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868500.mp4
 #EXTINF:-1 tvg-name="O Acampamento do Medo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dRdgD67ZKFPZLsMQ3Hngq85n3uh.jpg" group-title="TERROR",O Acampamento do Medo (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868497.mp4
+#EXTINF:-1 tvg-name="Hipnose (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//doNw8DOOIatMR7voYWIOO2R15zC.jpg" group-title="TERROR",Hipnose (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1868493.mp4
 #EXTINF:-1 tvg-name="Uma Floresta Misteriosa (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//lRYfzeaFTNkyWl2TOfPVk0m5ndA.jpg" group-title="TERROR",Uma Floresta Misteriosa (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868489.mp4
 #EXTINF:-1 tvg-name="Encurralados em Veneza (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bjT1tfmW5HblRFsQNZRkx8XwrTp.jpg" group-title="TERROR",Encurralados em Veneza (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868485.mp4
+#EXTINF:-1 tvg-name="Schlitter (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cxHNFQLl1QYZojHJEIBxi0mtxj5.jpg" group-title="TERROR",Schlitter (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1868475.mp4
 #EXTINF:-1 tvg-name="Fantasma no Cemitério (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//jOmfC54e0LfoxEEMNbFEhUUA7cj.jpg" group-title="TERROR",Fantasma no Cemitério (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1868471.mp4
 #EXTINF:-1 tvg-name="Bad Candy (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9HRQiPxTGsUpP9hqCC1R5D1gQZT.jpg" group-title="TERROR",Bad Candy (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868464.mp4
 #EXTINF:-1 tvg-name="Play Dead: Nos Bastidores Da Morte (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//zeiwFQzyMNp6JBwCfSspG5ZcoLp.jpg" group-title="TERROR",Play Dead: Nos Bastidores Da Morte (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868461.mp4
+#EXTINF:-1 tvg-name="Um Rio Muito Frio (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//8jSGDVXQmEhLL4A1vrUCFG2Xmtd.jpg" group-title="TERROR",Um Rio Muito Frio (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1868457.mp4
 #EXTINF:-1 tvg-name="The Mean One (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//wiwHTiPdMAH9A0ZTKjz9Hh5faC3.jpg" group-title="TERROR",The Mean One (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868451.mp4
 #EXTINF:-1 tvg-name="Cadáver (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//jbYvBVXbNW3eVZqKNB4FxMpSvci.jpg" group-title="TERROR",Cadáver (2020)
@@ -2123,24 +2137,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1868427.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868423.mp4
 #EXTINF:-1 tvg-name="Aquelas Que Vocês Não Queimaram (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//sY6bxdIjXCYdKR7bNZHzO6B4Tg8.jpg" group-title="TERROR",Aquelas Que Vocês Não Queimaram (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1868416.mp4
-#EXTINF:-1 tvg-name="A Sombra do Mal (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6LyFyzc2TGioGjmueMb4vD2HTvv.jpg" group-title="TERROR",A Sombra do Mal (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1868413.mp4
 #EXTINF:-1 tvg-name="A Ilha (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wMK1SeyE1MgEuemnmqPQeKiyMLQ.jpg" group-title="TERROR",A Ilha (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1868409.mp4
-#EXTINF:-1 tvg-name="A Viúva (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9tCiLEgKlgrJ4EWWr1DPdhFR7Sb.jpg" group-title="TERROR",A Viúva (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1868406.mp4
 #EXTINF:-1 tvg-name="Benny Loves You (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//3RE9DNBCvuso5OPZPg71ryntNjx.jpg" group-title="TERROR",Benny Loves You (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1868402.mp4
 #EXTINF:-1 tvg-name="Pesadelos Reais (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//bgtyyIzmu01ALSl0MRZuJMdbasf.jpg" group-title="TERROR",Pesadelos Reais (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1868395.mp4
 #EXTINF:-1 tvg-name="Vigiados (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gsOyXyBWMtzXXRQ3PVLSk8Fsvz5.jpg" group-title="TERROR",Vigiados (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1868392.mp4
+#EXTINF:-1 tvg-name="Bull Shark (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//xI4ayBULTnKRD78dFYYFADYDyWz.jpg" group-title="TERROR",Bull Shark (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1868389.mp4
 #EXTINF:-1 tvg-name="Bem-Vindo ao Círculo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//dvnBcWKW9j681cTGuGWQgVdoE8H.jpg" group-title="TERROR",Bem-Vindo ao Círculo (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1868385.mp4
 #EXTINF:-1 tvg-name="Jack: A Caixa Maldita (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8kejSfDi4eM9JcjdX1mEbMXDzju.jpg" group-title="TERROR",Jack: A Caixa Maldita (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1868382.mp4
-#EXTINF:-1 tvg-name="Instinto Materno (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//rAbreodoriF4LeyEjm3DrypFMTB.jpg" group-title="TERROR",Instinto Materno (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1868379.mp4
 #EXTINF:-1 tvg-name="A Marca do Medo (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//oXn36a7EdPRQy4BZFqYWWF9QrtC.jpg" group-title="TERROR",A Marca do Medo (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1868377.mp4
 #EXTINF:-1 tvg-name="Skinamarink: Canção de Ninar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yYI9HBPxVzPZosQBJOXV2QGdcZK.jpg" group-title="TERROR",Skinamarink: Canção de Ninar (2023)
@@ -2293,10 +2303,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1868119.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1868112.mp4
 #EXTINF:-1 tvg-name="Um Conto Sangrento (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//od8nP58YAXbqV3NEf6nlOZddF59.jpg" group-title="TERROR",Um Conto Sangrento (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868109.mp4
+#EXTINF:-1 tvg-name="O Chapeleiro Louco (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//caJNuRJkwNmhNtssEynFW6IQl0i.jpg" group-title="TERROR",O Chapeleiro Louco (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1868106.mp4
 #EXTINF:-1 tvg-name="The Power: Horror na Escuridão (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lZ4x0TqcUulNfqqNbe9YWW2gTd1.jpg" group-title="TERROR",The Power: Horror na Escuridão (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868103.mp4
-#EXTINF:-1 tvg-name="Raiva (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1xIvYJ6HcmD5lcXlaOhChPxLLcY.jpg" group-title="TERROR",Raiva (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1868096.mp4
+#EXTINF:-1 tvg-name="30 Dias de Noite 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//b3B9y2KRlBCveMKuQERbajuJzRK.jpg" group-title="TERROR",30 Dias de Noite 1 (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1868086.mp4
 #EXTINF:-1 tvg-name="O Ritual: Presença Maligna (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//1iD6CkuA6p97hvbVojMuAxwqTo2.jpg" group-title="TERROR",O Ritual: Presença Maligna (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1868083.mp4
 #EXTINF:-1 tvg-name="Rainha de Espadas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//amo0kVRHtc7Ju4ngqCJKfTzCOa.jpg" group-title="TERROR",Rainha de Espadas (2021)
@@ -2381,16 +2393,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1867920.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867916.mp4
 #EXTINF:-1 tvg-name="A Centopeia Humana (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//9CJBXYOs1dpmMZzvHm8XTbKfNos.jpg" group-title="TERROR",A Centopeia Humana (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1867913.mp4
-#EXTINF:-1 tvg-name="Sobrenatural: A Origem (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//9yZXbaDPmc8qT4vLQSnf4LAPv1J.jpg" group-title="TERROR",Sobrenatural: A Origem (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1867909.mp4
 #EXTINF:-1 tvg-name="As Almas que Dançam no Escuro (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//e4lIqS2Nr0L47ZhvOrefy5sICZR.jpg" group-title="TERROR",As Almas que Dançam no Escuro (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1867901.mp4
 #EXTINF:-1 tvg-name="Exterminadores do Além Contra a Loira do Banheiro (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//nLsVyAJuFZPlQQPaC3LFpK750k1.jpg" group-title="TERROR",Exterminadores do Além Contra a Loira do Banheiro (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1867898.mp4
 #EXTINF:-1 tvg-name="Uma Noite Alucinante: A Morte do Demônio (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//dCdXagFYR7WwaHuVmZgzw4F0KpP.jpg" group-title="TERROR",Uma Noite Alucinante: A Morte do Demônio (1981)
 http://zzzip.lat:80/movie/65689527/29278256/1867891.mp4
-#EXTINF:-1 tvg-name="O Grito 2 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//f5k6okNJeMv78MHjvSwGC170F5z.jpg" group-title="TERROR",O Grito 2 (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1867888.mp4
 #EXTINF:-1 tvg-name="A Noiva de Chucky (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//e3vZH4CFaz6QImytJ1V9IBD5LFT.jpg" group-title="TERROR",A Noiva de Chucky (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1867878.mp4
 #EXTINF:-1 tvg-name="O Colecionador de Corpos 1 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//2MpepGlOCJpIF5LMY80eQYStSta.jpg" group-title="TERROR",O Colecionador de Corpos 1 (2009)
@@ -2399,6 +2407,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1867874.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867871.mp4
 #EXTINF:-1 tvg-name="Jogo Perigoso: Vítimas do Legado (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//r3cbG9vXgbP3PypCR9ILP7b6aSE.jpg" group-title="TERROR",Jogo Perigoso: Vítimas do Legado (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867870.mp4
+#EXTINF:-1 tvg-name="Inverno de Sangue em Veneza (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//9rOCKHdxeiMRlCH1lrNl0HYBaam.jpg" group-title="TERROR",Inverno de Sangue em Veneza (1973)
+http://zzzip.lat:80/movie/65689527/29278256/1867866.mp4
+#EXTINF:-1 tvg-name="Passageiro 666 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lUwStG9I5MXpLkV0yV1HYRCwxB9.jpg" group-title="TERROR",Passageiro 666 (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1867863.mp4
 #EXTINF:-1 tvg-name="Enquanto Você Dorme (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5mF2F4AihZbYn5BWsm10KBSQQAJ.jpg" group-title="TERROR",Enquanto Você Dorme (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1867860.mp4
 #EXTINF:-1 tvg-name="O Mal Mora Aqui (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//sa2BEa8uIw0Gugtr6CJUusvgl6K.jpg" group-title="TERROR",O Mal Mora Aqui (2024)
@@ -2413,10 +2425,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1867846.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867843.mp4
 #EXTINF:-1 tvg-name="Abominável Criatura (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//hJEB6KJKBfScwJEwUEf7oDqro3g.jpg" group-title="TERROR",Abominável Criatura (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1867839.mp4
+#EXTINF:-1 tvg-name="A Última Exorcista (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//wbtBmiAOoRWSGReK5cOnzxKR334.jpg" group-title="TERROR",A Última Exorcista (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1867836.mp4
 #EXTINF:-1 tvg-name="O Massacre da Maré Vermelha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pG8b6ahq2ZJIrqojFBQFRYhVmO7.jpg" group-title="TERROR",O Massacre da Maré Vermelha (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867829.mp4
 #EXTINF:-1 tvg-name="Killer Sofa Legendado - 2019" tvg-logo="https://image.tmdb.org/t/p/w780/mu2DMZpMsajDyexM5n6xt34iy71.jpg" group-title="TERROR",Killer Sofa Legendado - 2019
 http://zzzip.lat:80/movie/65689527/29278256/1867826.mp4
+#EXTINF:-1 tvg-name="O Convento (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8QxMELawAmT6IUEIJEvof1Dhasd.jpg" group-title="TERROR",O Convento (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1867822.mp4
 #EXTINF:-1 tvg-name="Don't Look: A Morte te Aguarda (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//3AlvJYQhQ62XRmUk9tMpzeUEBI3.jpg" group-title="TERROR",Don't Look: A Morte te Aguarda (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1867821.mp4
 #EXTINF:-1 tvg-name="Um Lobo entre Nós (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//i17UiQgqHatZxlfaFQsnvPhYhyi.jpg" group-title="TERROR",Um Lobo entre Nós (2021)
@@ -2425,8 +2441,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1867818.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867814.mp4
 #EXTINF:-1 tvg-name="Noites Brutais (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//tA5OE1P8GAEuASNtus5zhJrooI4.jpg" group-title="TERROR",Noites Brutais (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867811.mp4
-#EXTINF:-1 tvg-name="O Exorcista: O Devoto (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//m2Ubk7aBWywqtHhYHbmlS4ylBOU.jpg" group-title="TERROR",O Exorcista: O Devoto (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1867807.mp4
 #EXTINF:-1 tvg-name="Presença (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//v9KyEvkhBUeasEE4NiNjG6FOoyv.jpg" group-title="TERROR",Presença (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1867797.mp4
 #EXTINF:-1 tvg-name="Meu Cunhado é Um Vampiro (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//w1hyHgP4fyrW9tEqlX472bMgLO9.jpg" group-title="TERROR",Meu Cunhado é Um Vampiro (2023)
@@ -2437,10 +2451,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1867786.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867782.mp4
 #EXTINF:-1 tvg-name="Em Confinamento (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qV5vEMXsCKakk2usQ4QLhiJa00h.jpg" group-title="TERROR",Em Confinamento (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867779.mp4
+#EXTINF:-1 tvg-name="Confinado (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vDpjYWzMTQg5lQ53hlck7NX9TJB.jpg" group-title="TERROR",Confinado (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1867776.mp4
 #EXTINF:-1 tvg-name="A Freira (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//28vxo5DvV0nHWTbYQL8gN3hmuli.jpg" group-title="TERROR",A Freira (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1867759.mp4
-#EXTINF:-1 tvg-name="Obsessao Secreta (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//uQRwtMCDKVqNm88A1CMg0Tj7dpq.jpg" group-title="TERROR",Obsessao Secreta (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1867751.mp4
 #EXTINF:-1 tvg-name="A Maldição da Fazenda Grady (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fja6GIKIhgH0z27j49v5OIOApkg.jpg" group-title="TERROR",A Maldição da Fazenda Grady (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1867744.mp4
 #EXTINF:-1 tvg-name="Fantasma e CIA (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8tGZbqePTre2AnpMeC1nqAHhLhZ.jpg" group-title="TERROR",Fantasma e CIA (2023)
@@ -2471,20 +2485,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1867698.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1867694.mp4
 #EXTINF:-1 tvg-name="Não Solte! (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//8YwdoPD89FZImGD5wi9cSx1y8rQ.jpg" group-title="TERROR",Não Solte! (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1867688.mp4
-#EXTINF:-1 tvg-name="Carona Aterrorizante (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//2fyv8VPNOMZRoL239rJZqBgycSu.jpg" group-title="TERROR",Carona Aterrorizante (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1867684.mp4
 #EXTINF:-1 tvg-name="A Hora do Vampiro (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ybGTVT8kDF4vUi2iew9e2RPvJWm.jpg" group-title="TERROR",A Hora do Vampiro (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1867676.mp4
-#EXTINF:-1 tvg-name="Os Estranhos: Capítulo 1 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vjyZvt5qMJ5xQAzQ8JvT0arlpkK.jpg" group-title="TERROR",Os Estranhos: Capítulo 1 (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1867669.mp4
 #EXTINF:-1 tvg-name="Fale Comigo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7U3lC4YnHD8zpeoxbY6Hsj9jyeu.jpg" group-title="TERROR",Fale Comigo (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1867666.mp4
 #EXTINF:-1 tvg-name="A Babá (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//h8UP8VbSsUVqtGRMpAJN5FPfSty.jpg" group-title="TERROR",A Babá (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867663.mp4
 #EXTINF:-1 tvg-name="I Saw the TV Glow (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//q01inF0310hkfGL9Z5T6yuneIQI.jpg" group-title="TERROR",I Saw the TV Glow (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1867655.mp4
-#EXTINF:-1 tvg-name="The Unbinding (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wVlc9qveTJDPx82MQZVy6Dz6FW3.jpg" group-title="TERROR",The Unbinding (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1867146.mp4
 #EXTINF:-1 tvg-name="A Maldição do Boneco Robert (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//zrEpRwFOKDKzDStnHRwFhZKkY1O.jpg" group-title="TERROR",A Maldição do Boneco Robert (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1866039.mp4
 #EXTINF:-1 tvg-name="A Academia do Diabo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tCd9zcdjHcidTkGNgwRx4hhXkI5.jpg" group-title="TERROR",A Academia do Diabo (2023)
@@ -2495,28 +2503,24 @@ http://zzzip.lat:80/movie/65689527/29278256/1865361.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860995.mp4
 #EXTINF:-1 tvg-name="The Furies (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//az3rk3vp1DmhM3KmpPNfDWW6mhN.jpg" group-title="TERROR",The Furies (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1860954.mp4
-#EXTINF:-1 tvg-name="Um Romance do Alem (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//aqbHiqyusCA3UzEBcRk2qIXwxgL.jpg" group-title="TERROR",Um Romance do Alem (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1860949.mp4
 #EXTINF:-1 tvg-name="A Mao Armada (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//y0MFoalgfvG3ZI4JGwBvd6xuOV2.jpg" group-title="TERROR",A Mao Armada (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1860768.mp4
 #EXTINF:-1 tvg-name="V para Vingança (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7Ll9OLh4TQiGwQeOoEB7epgIUkf.jpg" group-title="TERROR",V para Vingança (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859753.mp4
-#EXTINF:-1 tvg-name="O Último Destino (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rq5cNezZ1M74uysOsNdWIn7pGH.jpg" group-title="TERROR",O Último Destino (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1859443.mp4
-#EXTINF:-1 tvg-name="Terror no Deserto (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//md4YiWgaR40nicvbPIq7BCE4qQY.jpg" group-title="TERROR",Terror no Deserto (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1859307.mp4
 #EXTINF:-1 tvg-name="Hotel Inferno 2: A Catedral da Dor (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//5G5HaQIfIWCKnvO8siCBA7cKz2f.jpg" group-title="TERROR",Hotel Inferno 2: A Catedral da Dor (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859104.mp4
 #EXTINF:-1 tvg-name="Projeto Caca ao Lobo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uM0wcqCNbKfVowUKko7fvzOSSdf.jpg" group-title="TERROR",Projeto Caca ao Lobo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859081.mp4
-#EXTINF:-1 tvg-name="O Exterminador de Seitas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uZnx4jO0hzM528k4RCEniVJa8Uj.jpg" group-title="TERROR",O Exterminador de Seitas (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858852.mp4
 #EXTINF:-1 tvg-name="O Inimigo Está Por Perto (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//bc6CI6cTv30SDWtSutfHb6aGix.jpg" group-title="TERROR",O Inimigo Está Por Perto (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858355.mp4
+#EXTINF:-1 tvg-name="Hex - Salto Mortal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qQ5lZboPw8gI0UdVuk7oifLXpeg.jpg" group-title="TERROR",Hex - Salto Mortal (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1858317.mp4
 #EXTINF:-1 tvg-name="Get Duked! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//b52nqFj5XrBNA7MhqcnENvFsHtx.jpg" group-title="TERROR",Get Duked! (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1858176.mp4
 #EXTINF:-1 tvg-name="Madrugada dos Mortos (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//1ZwFI4EA9xGo3aJV9Ulqx7Y37Rz.jpg" group-title="TERROR",Madrugada dos Mortos (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1857979.mp4
+#EXTINF:-1 tvg-name="O Ataque dos Tubarões (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//oEkB4NcjO7qFZKzjqWmUOuKmdQl.jpg" group-title="TERROR",O Ataque dos Tubarões (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1857927.mp4
 #EXTINF:-1 tvg-name="Do Céu ao Inferno (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yGfLZSEjg9Yw70qo7hJcxyyqvuC.jpg" group-title="TERROR",Do Céu ao Inferno (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1857909.mp4
 #EXTINF:-1 tvg-name="Inferno no Pântano (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ygbHafMDeuwpZcGAh9cjs9c5FUA.jpg" group-title="TERROR",Inferno no Pântano (2025)
