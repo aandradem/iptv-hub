@@ -1,0 +1,73 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="br#tv-boa-vista-hd" tvg-name="GLOBO RR - AMAZONICA BOA VISTA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_PR_HD.png" group-title="GLOBO | NORTE",GLOBO RR - AMAZONICA BOA VISTA SD
+http://zzzip.lat:80/65689527/29278256/1773737
+#EXTINF:-1 tvg-id="br#tv-boa-vista-hd" tvg-name="GLOBO RR - AMAZONICA BOA VISTA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_PR_HD.png" group-title="GLOBO | NORTE",GLOBO RR - AMAZONICA BOA VISTA HD
+http://zzzip.lat:80/65689527/29278256/1773736
+#EXTINF:-1 tvg-id="EPTVSuldeMinas.br" tvg-name="GLOBO RR - AMAZONICA BOA VISTA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_PR_HD.png" group-title="GLOBO | NORTE",GLOBO RR - AMAZONICA BOA VISTA FHD
+http://zzzip.lat:80/65689527/29278256/1773735
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO AM - REDE AMAZONICA ITACOATIARA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA ITACOATIARA SD
+http://zzzip.lat:80/65689527/29278256/235450
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO AM - REDE AMAZONICA ITACOATIARA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA ITACOATIARA HD
+http://zzzip.lat:80/65689527/29278256/235451
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO AM - REDE AMAZONICA ITACOATIARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA ITACOATIARA FHD
+http://zzzip.lat:80/65689527/29278256/235452
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AM - REDE AMAZONICA PARINTINS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA PARINTINS SD
+http://zzzip.lat:80/65689527/29278256/235453
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AM - REDE AMAZONICA PARINTINS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA PARINTINS HD
+http://zzzip.lat:80/65689527/29278256/235454
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO AM - REDE AMAZONICA PARINTINS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO AM - REDE AMAZONICA PARINTINS FHD
+http://zzzip.lat:80/65689527/29278256/235455
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL ALTAMIRA SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL ALTAMIRA SD
+http://zzzip.lat:80/65689527/29278256/235456
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL ALTAMIRA HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL ALTAMIRA HD
+http://zzzip.lat:80/65689527/29278256/235457
+#EXTINF:-1 tvg-id="br#globo-tv-internacional" tvg-name="GLOBO PA - LIBERAL ALTAMIRA FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL ALTAMIRA FHD
+http://zzzip.lat:80/65689527/29278256/235458
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL BELÉM SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL BELÉM SD
+http://zzzip.lat:80/65689527/29278256/235459
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL BELÉM HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL BELÉM HD
+http://zzzip.lat:80/65689527/29278256/235460
+#EXTINF:-1 tvg-id="br#recordtv-belem-hd" tvg-name="GLOBO PA - LIBERAL BELÉM FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL BELÉM FHD
+http://zzzip.lat:80/65689527/29278256/235461
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL CASTANHAL SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL CASTANHAL SD
+http://zzzip.lat:80/65689527/29278256/235462
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL CASTANHAL HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL CASTANHAL HD
+http://zzzip.lat:80/65689527/29278256/235463
+#EXTINF:-1 tvg-id="TVLiberal.br" tvg-name="GLOBO PA - LIBERAL CASTANHAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL CASTANHAL FHD
+http://zzzip.lat:80/65689527/29278256/235464
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL MARABÁ SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL MARABÁ SD
+http://zzzip.lat:80/65689527/29278256/235465
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL MARABÁ HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL MARABÁ HD
+http://zzzip.lat:80/65689527/29278256/235466
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL MARABÁ FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL MARABÁ FHD
+http://zzzip.lat:80/65689527/29278256/235467
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - LIBERAL PARAGOMINAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAGOMINAS SD
+http://zzzip.lat:80/65689527/29278256/235468
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - LIBERAL PARAGOMINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAGOMINAS HD
+http://zzzip.lat:80/65689527/29278256/235469
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - LIBERAL PARAGOMINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAGOMINAS FHD
+http://zzzip.lat:80/65689527/29278256/235470
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL PARAUAPEBAS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAUAPEBAS SD
+http://zzzip.lat:80/65689527/29278256/235471
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL PARAUAPEBAS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAUAPEBAS HD
+http://zzzip.lat:80/65689527/29278256/235472
+#EXTINF:-1 tvg-id="br#globo-sp" tvg-name="GLOBO PA - LIBERAL PARAUAPEBAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - LIBERAL PARAUAPEBAS FHD
+http://zzzip.lat:80/65689527/29278256/235473
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - TAPAJOS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - TAPAJOS SD
+http://zzzip.lat:80/65689527/29278256/235474
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - TAPAJOS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - TAPAJOS HD
+http://zzzip.lat:80/65689527/29278256/235475
+#EXTINF:-1 tvg-id="br#globo-tv-tribuna" tvg-name="GLOBO PA - TAPAJOS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO PA - TAPAJOS FHD
+http://zzzip.lat:80/65689527/29278256/235476
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO RO - REDE AMAZONICA CACOAL SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RO - REDE AMAZONICA CACOAL SD
+http://zzzip.lat:80/65689527/29278256/235480
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO RO - REDE AMAZONICA CACOAL HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RO - REDE AMAZONICA CACOAL HD
+http://zzzip.lat:80/65689527/29278256/235481
+#EXTINF:-1 tvg-id="RedeAmazonicaManaus.br" tvg-name="GLOBO RO - REDE AMAZONICA CACOAL FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RO - REDE AMAZONICA CACOAL FHD
+http://zzzip.lat:80/65689527/29278256/235482
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO RR - REDE AMAZONICA RORAINOPOLIS SD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RR - REDE AMAZONICA RORAINOPOLIS SD
+http://zzzip.lat:80/65689527/29278256/235489
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO RR - REDE AMAZONICA RORAINOPOLIS HD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RR - REDE AMAZONICA RORAINOPOLIS HD
+http://zzzip.lat:80/65689527/29278256/235490
+#EXTINF:-1 tvg-id="br#rede-amazonica-rio-branco" tvg-name="GLOBO RR - REDE AMAZONICA RORAINOPOLIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/GLOBO_RS_HD.png" group-title="GLOBO | NORTE",GLOBO RR - REDE AMAZONICA RORAINOPOLIS FHD
+http://zzzip.lat:80/65689527/29278256/235491

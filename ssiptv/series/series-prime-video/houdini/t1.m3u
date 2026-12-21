@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Houdini S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/5xebcymBtuIhigE1Q1P8R1cSUxn.jpg" group-title="SERIES | PRIME VIDEO",Houdini S01E01
+http://zzzip.lat:80/series/65689527/29278256/2028999.mp4
+#EXTINF:-1 tvg-name="Houdini S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/eQeGaIkTCDH9bjveO35u113vwcJ.jpg" group-title="SERIES | PRIME VIDEO",Houdini S01E02
+http://zzzip.lat:80/series/65689527/29278256/2029000.mp4

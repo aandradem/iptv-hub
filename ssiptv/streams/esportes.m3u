@@ -1,0 +1,95 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SPORTS SD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="ESPORTES",BAND SPORTS SD
+http://zzzip.lat:80/65689527/29278256/232865
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SPORTS HD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="ESPORTES",BAND SPORTS HD
+http://zzzip.lat:80/65689527/29278256/232866
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="BAND SPORTS FHD" tvg-logo="https://img.onetv.plus/icones_channels/BAND_Sports_HD.png" group-title="ESPORTES",BAND SPORTS FHD
+http://zzzip.lat:80/65689527/29278256/232867
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="XSPORTS SD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" group-title="ESPORTES",XSPORTS SD
+http://zzzip.lat:80/65689527/29278256/828935
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="XSPORTS HD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" group-title="ESPORTES",XSPORTS HD
+http://zzzip.lat:80/65689527/29278256/828934
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="XSPORTS FHD" tvg-logo="https://www.areavip.com.br/wp-content/uploads/2025/04/x-sports-1200x675.jpg" group-title="ESPORTES",XSPORTS FHD
+http://zzzip.lat:80/65689527/29278256/828933
+#EXTINF:-1 tvg-id="GETV.br" tvg-name="GE TV HD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV HD
+http://zzzip.lat:80/65689527/29278256/1608808
+#EXTINF:-1 tvg-id="GETV.br" tvg-name="GE TV FHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV FHD
+http://zzzip.lat:80/65689527/29278256/232869
+#EXTINF:-1 tvg-id="GETV.br" tvg-name="GE TV UHD" tvg-logo="https://s2.glbimg.com/K9UcXFImxDOqgbOJEn_yT-YCEV4=/285x285/https://s2.glbimg.com/gpHRWkVEklSy9sLihfB1e7s44zE=/filters:fill(transparent,false)/https://i.s3.glbimg.com/v1/AUTH_c3c606ff68e7478091d1ca496f9c5625/internal_photos/bs/2022/o/l/K09AXlQK2RbJTlBMlDMA/logo-ge-fast.png" group-title="ESPORTES",GE TV UHD
+http://zzzip.lat:80/65689527/29278256/1713269
+#EXTINF:-1 tvg-id="NSports.br" tvg-name="NSPORTS SD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" group-title="ESPORTES",NSPORTS SD
+http://zzzip.lat:80/65689527/29278256/1772685
+#EXTINF:-1 tvg-id="NSports.br" tvg-name="NSPORTS HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" group-title="ESPORTES",NSPORTS HD
+http://zzzip.lat:80/65689527/29278256/233152
+#EXTINF:-1 tvg-id="NSports.br" tvg-name="NSPORTS FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_NSPORTS_1.png" group-title="ESPORTES",NSPORTS FHD
+http://zzzip.lat:80/65689527/29278256/232892
+#EXTINF:-1 tvg-id="br#golf-channel" tvg-name="GOLF CHANNEL HD" tvg-logo="https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj" group-title="ESPORTES",GOLF CHANNEL HD
+http://zzzip.lat:80/65689527/29278256/1767708
+#EXTINF:-1 tvg-id="br#golf-channel" tvg-name="GOLF CHANNEL FHD" tvg-logo="https://yt3.googleusercontent.com/zHz7-c46LKuIHqerXf7sABPcAR2DxVHkZLg4G2uH4b1OH7O6P13hLNHbFWNYLgxEuoZhWogq7g=s160-c-k-c0x00ffffff-no-rj" group-title="ESPORTES",GOLF CHANNEL FHD
+http://zzzip.lat:80/65689527/29278256/1767709
+#EXTINF:-1 tvg-id="Eurosport1.pt" tvg-name="EUROSPORT 1 HD¹" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_1.png" group-title="ESPORTES",EUROSPORT 1 HD¹
+http://zzzip.lat:80/65689527/29278256/1773966
+#EXTINF:-1 tvg-id="Eurosport1.pt" tvg-name="EUROSPORT 1 HD²" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_1.png" group-title="ESPORTES",EUROSPORT 1 HD²
+http://zzzip.lat:80/65689527/29278256/1773967
+#EXTINF:-1 tvg-id="Eurosport2.pt" tvg-name="EUROSPORT 2 HD²" tvg-logo="https://img.onetv.plus/icones_channels/EUROSPORT_2.png" group-title="ESPORTES",EUROSPORT 2 HD²
+http://zzzip.lat:80/65689527/29278256/1773968
+#EXTINF:-1 tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 01 HD¹" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" group-title="ESPORTES",ONEFOOTBALL 01 HD¹
+http://zzzip.lat:80/65689527/29278256/234507
+#EXTINF:-1 tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 02 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" group-title="ESPORTES",ONEFOOTBALL 02 HD²
+http://zzzip.lat:80/65689527/29278256/234509
+#EXTINF:-1 tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 03 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" group-title="ESPORTES",ONEFOOTBALL 03 HD²
+http://zzzip.lat:80/65689527/29278256/234510
+#EXTINF:-1 tvg-id="br#globo-natal" tvg-name="ONEFOOTBALL 04 HD²" tvg-logo="https://m.media-amazon.com/images/I/31B1Ty+1SzL.png" group-title="ESPORTES",ONEFOOTBALL 04 HD²
+http://zzzip.lat:80/65689527/29278256/234511
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="DAZN 01 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN.png" group-title="ESPORTES",DAZN 01 HD
+http://zzzip.lat:80/65689527/29278256/234497
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="DAZN 02 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_2.png" group-title="ESPORTES",DAZN 02 HD
+http://zzzip.lat:80/65689527/29278256/234499
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="DAZN 03 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN3.png" group-title="ESPORTES",DAZN 03 HD
+http://zzzip.lat:80/65689527/29278256/234501
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="DAZN 04 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_4.png" group-title="ESPORTES",DAZN 04 HD
+http://zzzip.lat:80/65689527/29278256/234503
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="DAZN 05 HD" tvg-logo="https://img.onetv.plus/icones_channels/DAZN_5.png" group-title="ESPORTES",DAZN 05 HD
+http://zzzip.lat:80/65689527/29278256/234505
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 1 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png" group-title="ESPORTES",ELEVEN SPORTS 1 SD
+http://zzzip.lat:80/65689527/29278256/233154
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 1 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_1_PT.png" group-title="ESPORTES",ELEVEN SPORTS 1 HD
+http://zzzip.lat:80/65689527/29278256/233153
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 2 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png" group-title="ESPORTES",ELEVEN SPORTS 2 SD
+http://zzzip.lat:80/65689527/29278256/233156
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 2 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_2_PT.png" group-title="ESPORTES",ELEVEN SPORTS 2 HD
+http://zzzip.lat:80/65689527/29278256/233155
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 3 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png" group-title="ESPORTES",ELEVEN SPORTS 3 SD
+http://zzzip.lat:80/65689527/29278256/233158
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 3 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_3_PT.png" group-title="ESPORTES",ELEVEN SPORTS 3 HD
+http://zzzip.lat:80/65689527/29278256/233157
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 4 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png" group-title="ESPORTES",ELEVEN SPORTS 4 SD
+http://zzzip.lat:80/65689527/29278256/233159
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 4 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_4_PT.png" group-title="ESPORTES",ELEVEN SPORTS 4 HD
+http://zzzip.lat:80/65689527/29278256/233160
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 5 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png" group-title="ESPORTES",ELEVEN SPORTS 5 SD
+http://zzzip.lat:80/65689527/29278256/233161
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 5 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_5_PT.png" group-title="ESPORTES",ELEVEN SPORTS 5 HD
+http://zzzip.lat:80/65689527/29278256/233162
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 6 SD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png" group-title="ESPORTES",ELEVEN SPORTS 6 SD
+http://zzzip.lat:80/65689527/29278256/233163
+#EXTINF:-1 tvg-id="UnivespTV.br" tvg-name="ELEVEN SPORTS 6 HD" tvg-logo="https://img.onetv.plus/icones_channels/ELEVEN_SPORTS_6_PT.png" group-title="ESPORTES",ELEVEN SPORTS 6 HD
+http://zzzip.lat:80/65689527/29278256/233164
+#EXTINF:-1 tvg-id="" tvg-name="APPLE TV HD" tvg-logo="https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png" group-title="ESPORTES",APPLE TV HD
+http://zzzip.lat:80/65689527/29278256/1605474
+#EXTINF:-1 tvg-id="" tvg-name="APPLE TV FHD" tvg-logo="https://hyken.com/wp-content/uploads/2023/01/Apple-TV-Logo-2019-present.png" group-title="ESPORTES",APPLE TV FHD
+http://zzzip.lat:80/65689527/29278256/1605475
+#EXTINF:-1 tvg-id="" tvg-name="NFL TV HD" tvg-logo="https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png" group-title="ESPORTES",NFL TV HD
+http://zzzip.lat:80/65689527/29278256/829095
+#EXTINF:-1 tvg-id="" tvg-name="NFL TV FHD" tvg-logo="https://www.auvaromaia.com/wp-content/uploads/2025/09/NFL.png" group-title="ESPORTES",NFL TV FHD
+http://zzzip.lat:80/65689527/29278256/1608807
+#EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="RED BULL TV HD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" group-title="ESPORTES",RED BULL TV HD
+http://zzzip.lat:80/65689527/29278256/232870
+#EXTINF:-1 tvg-id="" tvg-name="RED BULL TV FHD" tvg-logo="https://img.redbull.com/images/e_trim:10:transparent/c_crop,x_0,y_0,h_733,w_1100/c_fill,w_900,h_600/bo_5px_solid_rgb:00000000/q_auto:best,f_auto/redbullcom/2017/09/14/c91a6d75-c4e7-4146-aa33-618e5d3b3e2c/red-bull-tv" group-title="ESPORTES",RED BULL TV FHD
+http://zzzip.lat:80/65689527/29278256/1774631
+#EXTINF:-1 tvg-id="" tvg-name="MR OLYMPIA HD¹" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" group-title="ESPORTES",MR OLYMPIA HD¹
+http://zzzip.lat:80/65689527/29278256/1773743
+#EXTINF:-1 tvg-id="" tvg-name="MR OLYMPIA HD²" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" group-title="ESPORTES",MR OLYMPIA HD²
+http://zzzip.lat:80/65689527/29278256/1773744
+#EXTINF:-1 tvg-id="" tvg-name="MR OLYMPIA HD³" tvg-logo="https://e7.pngegg.com/pngimages/109/568/png-clipart-2017-mr-olympia-arnold-sports-festival-2008-mr-olympia-bodybuilding-physical-fitness-bodybuilding-text-trademark-thumbnail.png" group-title="ESPORTES",MR OLYMPIA HD³
+http://zzzip.lat:80/65689527/29278256/1773745

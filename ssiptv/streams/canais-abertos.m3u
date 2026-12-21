@@ -1,0 +1,101 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AGROMAIS HD" tvg-logo="https://img.onetv.plus/icones_channels/AgroMais.png" group-title="CANAIS ABERTOS",AGROMAIS HD
+http://zzzip.lat:80/65689527/29278256/674104
+#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AGROMAIS FHD" tvg-logo="https://img.onetv.plus/icones_channels/AgroMais.png" group-title="CANAIS ABERTOS",AGROMAIS FHD
+http://zzzip.lat:80/65689527/29278256/674103
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="CANAL DO BOI HD" tvg-logo="https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png" group-title="CANAIS ABERTOS",CANAL DO BOI HD
+http://zzzip.lat:80/65689527/29278256/674203
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="CANAL DO BOI FHD" tvg-logo="https://img.onetv.plus/icones_channels/Canal_do_Boi_HD.png" group-title="CANAIS ABERTOS",CANAL DO BOI FHD
+http://zzzip.lat:80/65689527/29278256/674202
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-name="CANAL FUTURA SD" tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA SD
+http://zzzip.lat:80/65689527/29278256/1773698
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-name="CANAL FUTURA HD" tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA HD
+http://zzzip.lat:80/65689527/29278256/1773697
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-name="CANAL FUTURA FHD" tvg-logo="https://cdn.mitvstatic.com/channels/br_futura-hd_m.png" group-title="CANAIS ABERTOS",CANAL FUTURA FHD
+http://zzzip.lat:80/65689527/29278256/1773696
+#EXTINF:-1 tvg-id="br#tv-a-critica-hd" tvg-name="CANAL TV A CRÍTICA HD" tvg-logo="https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg" group-title="CANAIS ABERTOS",CANAL TV A CRÍTICA HD
+http://zzzip.lat:80/65689527/29278256/235939
+#EXTINF:-1 tvg-id="br#tv-a-critica-hd" tvg-name="CANAL TV A CRÍTICA FHD" tvg-logo="https://1.bp.blogspot.com/-gBtPX2dQgI8/XPUp4Ve3-VI/AAAAAAAACkM/z5MRB4216tQNecer404Bm9DjajL4cUZMwCLcBGAs/s1600/download%2B%25288%2529.jpg" group-title="CANAIS ABERTOS",CANAL TV A CRÍTICA FHD
+http://zzzip.lat:80/65689527/29278256/235938
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="CANAL TV BRASIL HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_brasil_2.png" group-title="CANAIS ABERTOS",CANAL TV BRASIL HD
+http://zzzip.lat:80/65689527/29278256/235941
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="CANAL TV BRASIL FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_brasil_2.png" group-title="CANAIS ABERTOS",CANAL TV BRASIL FHD
+http://zzzip.lat:80/65689527/29278256/235940
+#EXTINF:-1 tvg-id="24HAnimes" tvg-name="CANAL TV CULTURA HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Cultura.png" group-title="CANAIS ABERTOS",CANAL TV CULTURA HD
+http://zzzip.lat:80/65689527/29278256/235943
+#EXTINF:-1 tvg-id="24HAnimes" tvg-name="CANAL TV CULTURA FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Cultura.png" group-title="CANAIS ABERTOS",CANAL TV CULTURA FHD
+http://zzzip.lat:80/65689527/29278256/235942
+#EXTINF:-1 tvg-id="br#tv-diario-1" tvg-name="CANAL TV DIARIO HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Diario_HD.png" group-title="CANAIS ABERTOS",CANAL TV DIARIO HD
+http://zzzip.lat:80/65689527/29278256/235945
+#EXTINF:-1 tvg-id="br#tv-diario-1" tvg-name="CANAL TV DIARIO FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Diario_HD.png" group-title="CANAIS ABERTOS",CANAL TV DIARIO FHD
+http://zzzip.lat:80/65689527/29278256/235944
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="CANAL TV JUSTIÇA HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Justica.png" group-title="CANAIS ABERTOS",CANAL TV JUSTIÇA HD
+http://zzzip.lat:80/65689527/29278256/235949
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="CANAL TV JUSTIÇA FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Justica.png" group-title="CANAIS ABERTOS",CANAL TV JUSTIÇA FHD
+http://zzzip.lat:80/65689527/29278256/235948
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="CANAL TV SENADO HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Senado.png" group-title="CANAIS ABERTOS",CANAL TV SENADO HD
+http://zzzip.lat:80/65689527/29278256/235951
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="CANAL TV SENADO FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_Senado.png" group-title="CANAIS ABERTOS",CANAL TV SENADO FHD
+http://zzzip.lat:80/65689527/29278256/235950
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-name="REDE MINAS SD" tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS SD
+http://zzzip.lat:80/65689527/29278256/1774443
+#EXTINF:-1 tvg-id="br#rede-minas-hd" tvg-name="REDE MINAS HD" tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS HD
+http://zzzip.lat:80/65689527/29278256/1773702
+#EXTINF:-1 tvg-id="br#rede-minas-hd" tvg-name="REDE MINAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/REDE_MINAS.png" group-title="CANAIS ABERTOS",REDE MINAS FHD
+http://zzzip.lat:80/65689527/29278256/235954
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV SD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV SD
+http://zzzip.lat:80/65689527/29278256/671621
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV HD
+http://zzzip.lat:80/65689527/29278256/235937
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV FHD
+http://zzzip.lat:80/65689527/29278256/235936
+#EXTINF:-1 tvg-id="br#redetv-porto-velho" tvg-name="REDE TV ESPÍRITO SANTO" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV ESPÍRITO SANTO
+http://zzzip.lat:80/65689527/29278256/671614
+#EXTINF:-1 tvg-id="br#rede-tv-pampa" tvg-name="REDE TV PAMPA HD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PAMPA HD
+http://zzzip.lat:80/65689527/29278256/671616
+#EXTINF:-1 tvg-id="br#rede-tv-pampa" tvg-name="REDE TV PAMPA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PAMPA FHD
+http://zzzip.lat:80/65689527/29278256/671615
+#EXTINF:-1 tvg-id="br#tv-pantanal" tvg-name="REDE TV PANTANAL" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV PANTANAL
+http://zzzip.lat:80/65689527/29278256/671619
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV TOCANTINS HD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV TOCANTINS HD
+http://zzzip.lat:80/65689527/29278256/671617
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV TOCANTINS FHD" tvg-logo="https://img.onetv.plus/icones_channels/Rede_TV!_HD.png" group-title="CANAIS ABERTOS",REDE TV TOCANTINS FHD
+http://zzzip.lat:80/65689527/29278256/2052534
+#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="TERRA VIVA HD" tvg-logo="https://img.onetv.plus/icones_channels/Terra_Viva.png" group-title="CANAIS ABERTOS",TERRA VIVA HD
+http://zzzip.lat:80/65689527/29278256/676754
+#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="TERRA VIVA FHD" tvg-logo="https://img.onetv.plus/icones_channels/Terra_Viva.png" group-title="CANAIS ABERTOS",TERRA VIVA FHD
+http://zzzip.lat:80/65689527/29278256/676753
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV CAMARA SD" tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA SD
+http://zzzip.lat:80/65689527/29278256/1774525
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV CAMARA HD" tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA HD
+http://zzzip.lat:80/65689527/29278256/1774524
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV CAMARA FHD" tvg-logo="https://img.onetv.plus/icones_channels/TV_CAMARA.png" group-title="CANAIS ABERTOS",TV CAMARA FHD
+http://zzzip.lat:80/65689527/29278256/235955
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV ESCOLA SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2hgAdDhyJcJWxZ5aahKp5mFLBCIe7cLZZHw&s" group-title="CANAIS ABERTOS",TV ESCOLA SD
+http://zzzip.lat:80/65689527/29278256/676755
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV ESCOLA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2hgAdDhyJcJWxZ5aahKp5mFLBCIe7cLZZHw&s" group-title="CANAIS ABERTOS",TV ESCOLA HD
+http://zzzip.lat:80/65689527/29278256/1774526
+#EXTINF:-1 tvg-id="br#cnt" tvg-name="CNT SD" tvg-logo="http://www.tmsimg.com/assets/s36928_ll_h3_aa.png" group-title="CANAIS ABERTOS",CNT SD
+http://zzzip.lat:80/65689527/29278256/1601664
+#EXTINF:-1 tvg-id="br#cnt" tvg-name="CNT HD" tvg-logo="http://www.tmsimg.com/assets/s36928_ll_h3_aa.png" group-title="CANAIS ABERTOS",CNT HD
+http://zzzip.lat:80/65689527/29278256/1601663
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="CANAL RURAL HD 1" tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 1
+http://zzzip.lat:80/65689527/29278256/1770178
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="CANAL RURAL HD 2" tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 2
+http://zzzip.lat:80/65689527/29278256/1770179
+#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="CANAL RURAL HD 3" tvg-logo="https://img.onetv.plus/icones_channels/Canal_Rural.png" group-title="CANAIS ABERTOS",CANAL RURAL HD 3
+http://zzzip.lat:80/65689527/29278256/1770180
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia SD" tvg-logo="https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png" group-title="CANAIS ABERTOS",TVE Bahia SD
+http://zzzip.lat:80/65689527/29278256/1773695
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia HD" tvg-logo="https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png" group-title="CANAIS ABERTOS",TVE Bahia HD
+http://zzzip.lat:80/65689527/29278256/1773694
+#EXTINF:-1 tvg-id="TVEBahia.br" tvg-name="TVE Bahia FHD" tvg-logo="https://sinaprobahia.com.br/wp-content/uploads/2019/09/tve-1.png" group-title="CANAIS ABERTOS",TVE Bahia FHD
+http://zzzip.lat:80/65689527/29278256/1773693
+#EXTINF:-1 tvg-id="TVE.br" tvg-name="TVE SD" tvg-logo="https://img.onetv.plus/icones_channels/TVE.png" group-title="CANAIS ABERTOS",TVE SD
+http://zzzip.lat:80/65689527/29278256/1773701
+#EXTINF:-1 tvg-id="TVE.br" tvg-name="TVE HD" tvg-logo="https://img.onetv.plus/icones_channels/TVE.png" group-title="CANAIS ABERTOS",TVE HD
+http://zzzip.lat:80/65689527/29278256/1773700
+#EXTINF:-1 tvg-id="TVE.br" tvg-name="TVE FHD" tvg-logo="https://img.onetv.plus/icones_channels/TVE.png" group-title="CANAIS ABERTOS",TVE FHD
+http://zzzip.lat:80/65689527/29278256/1773699
+#EXTINF:-1 tvg-id="br#rede-familia-hd" tvg-name="REDE FAMILIA RFTV FHD" tvg-logo="https://img.onetv.plus/icones_channels/REDE_FAMILIA.png" group-title="CANAIS ABERTOS",REDE FAMILIA RFTV FHD
+http://zzzip.lat:80/65689527/29278256/1773703

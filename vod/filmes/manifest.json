@@ -1,0 +1,3126 @@
+{
+  "modo": "categoria_letra",
+  "total_itens": 44553,
+  "particoes": [
+    {
+      "chave": "24h-cinema_c",
+      "arquivo": "24h-cinema_c.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "acao_0-9",
+      "arquivo": "acao_0-9.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "acao_a",
+      "arquivo": "acao_a.json",
+      "quantidade": 170
+    },
+    {
+      "chave": "acao_b",
+      "arquivo": "acao_b.json",
+      "quantidade": 62
+    },
+    {
+      "chave": "acao_c",
+      "arquivo": "acao_c.json",
+      "quantidade": 107
+    },
+    {
+      "chave": "acao_d",
+      "arquivo": "acao_d.json",
+      "quantidade": 50
+    },
+    {
+      "chave": "acao_e",
+      "arquivo": "acao_e.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "acao_f",
+      "arquivo": "acao_f.json",
+      "quantidade": 43
+    },
+    {
+      "chave": "acao_g",
+      "arquivo": "acao_g.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "acao_h",
+      "arquivo": "acao_h.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "acao_i",
+      "arquivo": "acao_i.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "acao_j",
+      "arquivo": "acao_j.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "acao_k",
+      "arquivo": "acao_k.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "acao_l",
+      "arquivo": "acao_l.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "acao_m",
+      "arquivo": "acao_m.json",
+      "quantidade": 59
+    },
+    {
+      "chave": "acao_n",
+      "arquivo": "acao_n.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "acao_o",
+      "arquivo": "acao_o.json",
+      "quantidade": 184
+    },
+    {
+      "chave": "acao_p",
+      "arquivo": "acao_p.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "acao_q",
+      "arquivo": "acao_q.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "acao_r",
+      "arquivo": "acao_r.json",
+      "quantidade": 51
+    },
+    {
+      "chave": "acao_s",
+      "arquivo": "acao_s.json",
+      "quantidade": 76
+    },
+    {
+      "chave": "acao_t",
+      "arquivo": "acao_t.json",
+      "quantidade": 66
+    },
+    {
+      "chave": "acao_u",
+      "arquivo": "acao_u.json",
+      "quantidade": 78
+    },
+    {
+      "chave": "acao_v",
+      "arquivo": "acao_v.json",
+      "quantidade": 37
+    },
+    {
+      "chave": "acao_w",
+      "arquivo": "acao_w.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "acao_x",
+      "arquivo": "acao_x.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "acao_y",
+      "arquivo": "acao_y.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "acao_z",
+      "arquivo": "acao_z.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "adultos-em-alta_a",
+      "arquivo": "adultos-em-alta_a.json",
+      "quantidade": 136
+    },
+    {
+      "chave": "adultos-em-alta_b",
+      "arquivo": "adultos-em-alta_b.json",
+      "quantidade": 79
+    },
+    {
+      "chave": "adultos-em-alta_c",
+      "arquivo": "adultos-em-alta_c.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "adultos-em-alta_d",
+      "arquivo": "adultos-em-alta_d.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "adultos-em-alta_f",
+      "arquivo": "adultos-em-alta_f.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "adultos-em-alta_g",
+      "arquivo": "adultos-em-alta_g.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "adultos-em-alta_h",
+      "arquivo": "adultos-em-alta_h.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "adultos-em-alta_i",
+      "arquivo": "adultos-em-alta_i.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "adultos-em-alta_j",
+      "arquivo": "adultos-em-alta_j.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "adultos-em-alta_k",
+      "arquivo": "adultos-em-alta_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "adultos-em-alta_l",
+      "arquivo": "adultos-em-alta_l.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "adultos-em-alta_m",
+      "arquivo": "adultos-em-alta_m.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "adultos-em-alta_n",
+      "arquivo": "adultos-em-alta_n.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "adultos-em-alta_p",
+      "arquivo": "adultos-em-alta_p.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "adultos-em-alta_q",
+      "arquivo": "adultos-em-alta_q.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "adultos-em-alta_r",
+      "arquivo": "adultos-em-alta_r.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "adultos-em-alta_s",
+      "arquivo": "adultos-em-alta_s.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "adultos-em-alta_t",
+      "arquivo": "adultos-em-alta_t.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "adultos-em-alta_v",
+      "arquivo": "adultos-em-alta_v.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "adultos-em-alta_x",
+      "arquivo": "adultos-em-alta_x.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p2",
+      "arquivo": "adultos-em-alta_x_p2.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p3",
+      "arquivo": "adultos-em-alta_x_p3.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p4",
+      "arquivo": "adultos-em-alta_x_p4.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p5",
+      "arquivo": "adultos-em-alta_x_p5.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p6",
+      "arquivo": "adultos-em-alta_x_p6.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p7",
+      "arquivo": "adultos-em-alta_x_p7.json",
+      "quantidade": 1500
+    },
+    {
+      "chave": "adultos-em-alta_x_p8",
+      "arquivo": "adultos-em-alta_x_p8.json",
+      "quantidade": 387
+    },
+    {
+      "chave": "animacao_a",
+      "arquivo": "animacao_a.json",
+      "quantidade": 134
+    },
+    {
+      "chave": "animacao_b",
+      "arquivo": "animacao_b.json",
+      "quantidade": 84
+    },
+    {
+      "chave": "animacao_c",
+      "arquivo": "animacao_c.json",
+      "quantidade": 45
+    },
+    {
+      "chave": "animacao_d",
+      "arquivo": "animacao_d.json",
+      "quantidade": 65
+    },
+    {
+      "chave": "animacao_e",
+      "arquivo": "animacao_e.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "animacao_f",
+      "arquivo": "animacao_f.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "animacao_g",
+      "arquivo": "animacao_g.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "animacao_h",
+      "arquivo": "animacao_h.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "animacao_i",
+      "arquivo": "animacao_i.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "animacao_j",
+      "arquivo": "animacao_j.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "animacao_k",
+      "arquivo": "animacao_k.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "animacao_l",
+      "arquivo": "animacao_l.json",
+      "quantidade": 59
+    },
+    {
+      "chave": "animacao_m",
+      "arquivo": "animacao_m.json",
+      "quantidade": 76
+    },
+    {
+      "chave": "animacao_n",
+      "arquivo": "animacao_n.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "animacao_o",
+      "arquivo": "animacao_o.json",
+      "quantidade": 145
+    },
+    {
+      "chave": "animacao_p",
+      "arquivo": "animacao_p.json",
+      "quantidade": 75
+    },
+    {
+      "chave": "animacao_q",
+      "arquivo": "animacao_q.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "animacao_r",
+      "arquivo": "animacao_r.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "animacao_s",
+      "arquivo": "animacao_s.json",
+      "quantidade": 70
+    },
+    {
+      "chave": "animacao_t",
+      "arquivo": "animacao_t.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "animacao_u",
+      "arquivo": "animacao_u.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "animacao_v",
+      "arquivo": "animacao_v.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "animacao_w",
+      "arquivo": "animacao_w.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "animacao_x",
+      "arquivo": "animacao_x.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "animacao_y",
+      "arquivo": "animacao_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "animacao_z",
+      "arquivo": "animacao_z.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "aventura_0-9",
+      "arquivo": "aventura_0-9.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "aventura_a",
+      "arquivo": "aventura_a.json",
+      "quantidade": 166
+    },
+    {
+      "chave": "aventura_b",
+      "arquivo": "aventura_b.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "aventura_c",
+      "arquivo": "aventura_c.json",
+      "quantidade": 77
+    },
+    {
+      "chave": "aventura_d",
+      "arquivo": "aventura_d.json",
+      "quantidade": 49
+    },
+    {
+      "chave": "aventura_e",
+      "arquivo": "aventura_e.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "aventura_f",
+      "arquivo": "aventura_f.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "aventura_g",
+      "arquivo": "aventura_g.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "aventura_h",
+      "arquivo": "aventura_h.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "aventura_i",
+      "arquivo": "aventura_i.json",
+      "quantidade": 19
+    },
+    {
+      "chave": "aventura_j",
+      "arquivo": "aventura_j.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "aventura_k",
+      "arquivo": "aventura_k.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "aventura_l",
+      "arquivo": "aventura_l.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "aventura_m",
+      "arquivo": "aventura_m.json",
+      "quantidade": 76
+    },
+    {
+      "chave": "aventura_n",
+      "arquivo": "aventura_n.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "aventura_o",
+      "arquivo": "aventura_o.json",
+      "quantidade": 167
+    },
+    {
+      "chave": "aventura_p",
+      "arquivo": "aventura_p.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "aventura_q",
+      "arquivo": "aventura_q.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "aventura_r",
+      "arquivo": "aventura_r.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "aventura_s",
+      "arquivo": "aventura_s.json",
+      "quantidade": 61
+    },
+    {
+      "chave": "aventura_t",
+      "arquivo": "aventura_t.json",
+      "quantidade": 62
+    },
+    {
+      "chave": "aventura_u",
+      "arquivo": "aventura_u.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "aventura_v",
+      "arquivo": "aventura_v.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "aventura_w",
+      "arquivo": "aventura_w.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "aventura_x",
+      "arquivo": "aventura_x.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "aventura_z",
+      "arquivo": "aventura_z.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "cinema-tv_a",
+      "arquivo": "cinema-tv_a.json",
+      "quantidade": 146
+    },
+    {
+      "chave": "cinema-tv_b",
+      "arquivo": "cinema-tv_b.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "cinema-tv_c",
+      "arquivo": "cinema-tv_c.json",
+      "quantidade": 83
+    },
+    {
+      "chave": "cinema-tv_d",
+      "arquivo": "cinema-tv_d.json",
+      "quantidade": 58
+    },
+    {
+      "chave": "cinema-tv_e",
+      "arquivo": "cinema-tv_e.json",
+      "quantidade": 44
+    },
+    {
+      "chave": "cinema-tv_f",
+      "arquivo": "cinema-tv_f.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "cinema-tv_g",
+      "arquivo": "cinema-tv_g.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "cinema-tv_h",
+      "arquivo": "cinema-tv_h.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "cinema-tv_i",
+      "arquivo": "cinema-tv_i.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "cinema-tv_j",
+      "arquivo": "cinema-tv_j.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "cinema-tv_k",
+      "arquivo": "cinema-tv_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "cinema-tv_l",
+      "arquivo": "cinema-tv_l.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "cinema-tv_m",
+      "arquivo": "cinema-tv_m.json",
+      "quantidade": 55
+    },
+    {
+      "chave": "cinema-tv_n",
+      "arquivo": "cinema-tv_n.json",
+      "quantidade": 53
+    },
+    {
+      "chave": "cinema-tv_o",
+      "arquivo": "cinema-tv_o.json",
+      "quantidade": 113
+    },
+    {
+      "chave": "cinema-tv_p",
+      "arquivo": "cinema-tv_p.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "cinema-tv_q",
+      "arquivo": "cinema-tv_q.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "cinema-tv_r",
+      "arquivo": "cinema-tv_r.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "cinema-tv_s",
+      "arquivo": "cinema-tv_s.json",
+      "quantidade": 52
+    },
+    {
+      "chave": "cinema-tv_t",
+      "arquivo": "cinema-tv_t.json",
+      "quantidade": 45
+    },
+    {
+      "chave": "cinema-tv_u",
+      "arquivo": "cinema-tv_u.json",
+      "quantidade": 98
+    },
+    {
+      "chave": "cinema-tv_v",
+      "arquivo": "cinema-tv_v.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "cinema-tv_w",
+      "arquivo": "cinema-tv_w.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "cinema-tv_y",
+      "arquivo": "cinema-tv_y.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "cinema-tv_z",
+      "arquivo": "cinema-tv_z.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "comedia_0-9",
+      "arquivo": "comedia_0-9.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "comedia_a",
+      "arquivo": "comedia_a.json",
+      "quantidade": 244
+    },
+    {
+      "chave": "comedia_b",
+      "arquivo": "comedia_b.json",
+      "quantidade": 64
+    },
+    {
+      "chave": "comedia_c",
+      "arquivo": "comedia_c.json",
+      "quantidade": 96
+    },
+    {
+      "chave": "comedia_d",
+      "arquivo": "comedia_d.json",
+      "quantidade": 100
+    },
+    {
+      "chave": "comedia_e",
+      "arquivo": "comedia_e.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "comedia_f",
+      "arquivo": "comedia_f.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "comedia_g",
+      "arquivo": "comedia_g.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "comedia_h",
+      "arquivo": "comedia_h.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "comedia_i",
+      "arquivo": "comedia_i.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "comedia_j",
+      "arquivo": "comedia_j.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "comedia_k",
+      "arquivo": "comedia_k.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "comedia_l",
+      "arquivo": "comedia_l.json",
+      "quantidade": 53
+    },
+    {
+      "chave": "comedia_m",
+      "arquivo": "comedia_m.json",
+      "quantidade": 128
+    },
+    {
+      "chave": "comedia_n",
+      "arquivo": "comedia_n.json",
+      "quantidade": 53
+    },
+    {
+      "chave": "comedia_o",
+      "arquivo": "comedia_o.json",
+      "quantidade": 228
+    },
+    {
+      "chave": "comedia_p",
+      "arquivo": "comedia_p.json",
+      "quantidade": 79
+    },
+    {
+      "chave": "comedia_q",
+      "arquivo": "comedia_q.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "comedia_r",
+      "arquivo": "comedia_r.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "comedia_s",
+      "arquivo": "comedia_s.json",
+      "quantidade": 92
+    },
+    {
+      "chave": "comedia_t",
+      "arquivo": "comedia_t.json",
+      "quantidade": 121
+    },
+    {
+      "chave": "comedia_u",
+      "arquivo": "comedia_u.json",
+      "quantidade": 99
+    },
+    {
+      "chave": "comedia_v",
+      "arquivo": "comedia_v.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "comedia_w",
+      "arquivo": "comedia_w.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "comedia_x",
+      "arquivo": "comedia_x.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "comedia_y",
+      "arquivo": "comedia_y.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "comedia_z",
+      "arquivo": "comedia_z.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "crime_0-9",
+      "arquivo": "crime_0-9.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "crime_a",
+      "arquivo": "crime_a.json",
+      "quantidade": 177
+    },
+    {
+      "chave": "crime_b",
+      "arquivo": "crime_b.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "crime_c",
+      "arquivo": "crime_c.json",
+      "quantidade": 121
+    },
+    {
+      "chave": "crime_d",
+      "arquivo": "crime_d.json",
+      "quantidade": 70
+    },
+    {
+      "chave": "crime_e",
+      "arquivo": "crime_e.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "crime_f",
+      "arquivo": "crime_f.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "crime_g",
+      "arquivo": "crime_g.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "crime_h",
+      "arquivo": "crime_h.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "crime_i",
+      "arquivo": "crime_i.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "crime_j",
+      "arquivo": "crime_j.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "crime_k",
+      "arquivo": "crime_k.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "crime_l",
+      "arquivo": "crime_l.json",
+      "quantidade": 50
+    },
+    {
+      "chave": "crime_m",
+      "arquivo": "crime_m.json",
+      "quantidade": 61
+    },
+    {
+      "chave": "crime_n",
+      "arquivo": "crime_n.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "crime_o",
+      "arquivo": "crime_o.json",
+      "quantidade": 207
+    },
+    {
+      "chave": "crime_p",
+      "arquivo": "crime_p.json",
+      "quantidade": 51
+    },
+    {
+      "chave": "crime_q",
+      "arquivo": "crime_q.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "crime_r",
+      "arquivo": "crime_r.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "crime_s",
+      "arquivo": "crime_s.json",
+      "quantidade": 72
+    },
+    {
+      "chave": "crime_t",
+      "arquivo": "crime_t.json",
+      "quantidade": 58
+    },
+    {
+      "chave": "crime_u",
+      "arquivo": "crime_u.json",
+      "quantidade": 49
+    },
+    {
+      "chave": "crime_v",
+      "arquivo": "crime_v.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "crime_w",
+      "arquivo": "crime_w.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "crime_z",
+      "arquivo": "crime_z.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "documentario_0-9",
+      "arquivo": "documentario_0-9.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "documentario_a",
+      "arquivo": "documentario_a.json",
+      "quantidade": 179
+    },
+    {
+      "chave": "documentario_b",
+      "arquivo": "documentario_b.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "documentario_c",
+      "arquivo": "documentario_c.json",
+      "quantidade": 99
+    },
+    {
+      "chave": "documentario_d",
+      "arquivo": "documentario_d.json",
+      "quantidade": 77
+    },
+    {
+      "chave": "documentario_e",
+      "arquivo": "documentario_e.json",
+      "quantidade": 73
+    },
+    {
+      "chave": "documentario_f",
+      "arquivo": "documentario_f.json",
+      "quantidade": 56
+    },
+    {
+      "chave": "documentario_g",
+      "arquivo": "documentario_g.json",
+      "quantidade": 19
+    },
+    {
+      "chave": "documentario_h",
+      "arquivo": "documentario_h.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "documentario_i",
+      "arquivo": "documentario_i.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "documentario_j",
+      "arquivo": "documentario_j.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "documentario_k",
+      "arquivo": "documentario_k.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "documentario_l",
+      "arquivo": "documentario_l.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "documentario_m",
+      "arquivo": "documentario_m.json",
+      "quantidade": 83
+    },
+    {
+      "chave": "documentario_n",
+      "arquivo": "documentario_n.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "documentario_o",
+      "arquivo": "documentario_o.json",
+      "quantidade": 174
+    },
+    {
+      "chave": "documentario_p",
+      "arquivo": "documentario_p.json",
+      "quantidade": 61
+    },
+    {
+      "chave": "documentario_q",
+      "arquivo": "documentario_q.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "documentario_r",
+      "arquivo": "documentario_r.json",
+      "quantidade": 35
+    },
+    {
+      "chave": "documentario_s",
+      "arquivo": "documentario_s.json",
+      "quantidade": 78
+    },
+    {
+      "chave": "documentario_t",
+      "arquivo": "documentario_t.json",
+      "quantidade": 98
+    },
+    {
+      "chave": "documentario_u",
+      "arquivo": "documentario_u.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "documentario_v",
+      "arquivo": "documentario_v.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "documentario_w",
+      "arquivo": "documentario_w.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "documentario_y",
+      "arquivo": "documentario_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "documentario_z",
+      "arquivo": "documentario_z.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "drama_0-9",
+      "arquivo": "drama_0-9.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "drama_a",
+      "arquivo": "drama_a.json",
+      "quantidade": 299
+    },
+    {
+      "chave": "drama_b",
+      "arquivo": "drama_b.json",
+      "quantidade": 73
+    },
+    {
+      "chave": "drama_c",
+      "arquivo": "drama_c.json",
+      "quantidade": 107
+    },
+    {
+      "chave": "drama_d",
+      "arquivo": "drama_d.json",
+      "quantidade": 78
+    },
+    {
+      "chave": "drama_e",
+      "arquivo": "drama_e.json",
+      "quantidade": 77
+    },
+    {
+      "chave": "drama_f",
+      "arquivo": "drama_f.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "drama_g",
+      "arquivo": "drama_g.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "drama_h",
+      "arquivo": "drama_h.json",
+      "quantidade": 35
+    },
+    {
+      "chave": "drama_i",
+      "arquivo": "drama_i.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "drama_j",
+      "arquivo": "drama_j.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "drama_k",
+      "arquivo": "drama_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "drama_l",
+      "arquivo": "drama_l.json",
+      "quantidade": 52
+    },
+    {
+      "chave": "drama_m",
+      "arquivo": "drama_m.json",
+      "quantidade": 121
+    },
+    {
+      "chave": "drama_n",
+      "arquivo": "drama_n.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "drama_o",
+      "arquivo": "drama_o.json",
+      "quantidade": 250
+    },
+    {
+      "chave": "drama_p",
+      "arquivo": "drama_p.json",
+      "quantidade": 86
+    },
+    {
+      "chave": "drama_q",
+      "arquivo": "drama_q.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "drama_r",
+      "arquivo": "drama_r.json",
+      "quantidade": 54
+    },
+    {
+      "chave": "drama_s",
+      "arquivo": "drama_s.json",
+      "quantidade": 99
+    },
+    {
+      "chave": "drama_t",
+      "arquivo": "drama_t.json",
+      "quantidade": 86
+    },
+    {
+      "chave": "drama_u",
+      "arquivo": "drama_u.json",
+      "quantidade": 110
+    },
+    {
+      "chave": "drama_v",
+      "arquivo": "drama_v.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "drama_w",
+      "arquivo": "drama_w.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "drama_y",
+      "arquivo": "drama_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "drama_z",
+      "arquivo": "drama_z.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "familia_a",
+      "arquivo": "familia_a.json",
+      "quantidade": 161
+    },
+    {
+      "chave": "familia_b",
+      "arquivo": "familia_b.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "familia_c",
+      "arquivo": "familia_c.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "familia_d",
+      "arquivo": "familia_d.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "familia_e",
+      "arquivo": "familia_e.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "familia_f",
+      "arquivo": "familia_f.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "familia_g",
+      "arquivo": "familia_g.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "familia_h",
+      "arquivo": "familia_h.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "familia_i",
+      "arquivo": "familia_i.json",
+      "quantidade": 12
+    },
+    {
+      "chave": "familia_j",
+      "arquivo": "familia_j.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "familia_k",
+      "arquivo": "familia_k.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "familia_l",
+      "arquivo": "familia_l.json",
+      "quantidade": 34
+    },
+    {
+      "chave": "familia_m",
+      "arquivo": "familia_m.json",
+      "quantidade": 67
+    },
+    {
+      "chave": "familia_n",
+      "arquivo": "familia_n.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "familia_o",
+      "arquivo": "familia_o.json",
+      "quantidade": 187
+    },
+    {
+      "chave": "familia_p",
+      "arquivo": "familia_p.json",
+      "quantidade": 74
+    },
+    {
+      "chave": "familia_q",
+      "arquivo": "familia_q.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "familia_r",
+      "arquivo": "familia_r.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "familia_s",
+      "arquivo": "familia_s.json",
+      "quantidade": 50
+    },
+    {
+      "chave": "familia_t",
+      "arquivo": "familia_t.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "familia_u",
+      "arquivo": "familia_u.json",
+      "quantidade": 81
+    },
+    {
+      "chave": "familia_v",
+      "arquivo": "familia_v.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "familia_w",
+      "arquivo": "familia_w.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "familia_x",
+      "arquivo": "familia_x.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "familia_z",
+      "arquivo": "familia_z.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "fantasia_0-9",
+      "arquivo": "fantasia_0-9.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "fantasia_a",
+      "arquivo": "fantasia_a.json",
+      "quantidade": 194
+    },
+    {
+      "chave": "fantasia_b",
+      "arquivo": "fantasia_b.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "fantasia_c",
+      "arquivo": "fantasia_c.json",
+      "quantidade": 56
+    },
+    {
+      "chave": "fantasia_d",
+      "arquivo": "fantasia_d.json",
+      "quantidade": 71
+    },
+    {
+      "chave": "fantasia_e",
+      "arquivo": "fantasia_e.json",
+      "quantidade": 49
+    },
+    {
+      "chave": "fantasia_f",
+      "arquivo": "fantasia_f.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "fantasia_g",
+      "arquivo": "fantasia_g.json",
+      "quantidade": 19
+    },
+    {
+      "chave": "fantasia_h",
+      "arquivo": "fantasia_h.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "fantasia_i",
+      "arquivo": "fantasia_i.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "fantasia_j",
+      "arquivo": "fantasia_j.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "fantasia_k",
+      "arquivo": "fantasia_k.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "fantasia_l",
+      "arquivo": "fantasia_l.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "fantasia_m",
+      "arquivo": "fantasia_m.json",
+      "quantidade": 66
+    },
+    {
+      "chave": "fantasia_n",
+      "arquivo": "fantasia_n.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "fantasia_o",
+      "arquivo": "fantasia_o.json",
+      "quantidade": 182
+    },
+    {
+      "chave": "fantasia_p",
+      "arquivo": "fantasia_p.json",
+      "quantidade": 54
+    },
+    {
+      "chave": "fantasia_q",
+      "arquivo": "fantasia_q.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "fantasia_r",
+      "arquivo": "fantasia_r.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "fantasia_s",
+      "arquivo": "fantasia_s.json",
+      "quantidade": 64
+    },
+    {
+      "chave": "fantasia_t",
+      "arquivo": "fantasia_t.json",
+      "quantidade": 43
+    },
+    {
+      "chave": "fantasia_u",
+      "arquivo": "fantasia_u.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "fantasia_v",
+      "arquivo": "fantasia_v.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "fantasia_w",
+      "arquivo": "fantasia_w.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "fantasia_x",
+      "arquivo": "fantasia_x.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "fantasia_y",
+      "arquivo": "fantasia_y.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "fantasia_z",
+      "arquivo": "fantasia_z.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "faroeste_a",
+      "arquivo": "faroeste_a.json",
+      "quantidade": 52
+    },
+    {
+      "chave": "faroeste_b",
+      "arquivo": "faroeste_b.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "faroeste_c",
+      "arquivo": "faroeste_c.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "faroeste_d",
+      "arquivo": "faroeste_d.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "faroeste_e",
+      "arquivo": "faroeste_e.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "faroeste_f",
+      "arquivo": "faroeste_f.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "faroeste_g",
+      "arquivo": "faroeste_g.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "faroeste_h",
+      "arquivo": "faroeste_h.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "faroeste_i",
+      "arquivo": "faroeste_i.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "faroeste_j",
+      "arquivo": "faroeste_j.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "faroeste_k",
+      "arquivo": "faroeste_k.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "faroeste_l",
+      "arquivo": "faroeste_l.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "faroeste_m",
+      "arquivo": "faroeste_m.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "faroeste_n",
+      "arquivo": "faroeste_n.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "faroeste_o",
+      "arquivo": "faroeste_o.json",
+      "quantidade": 75
+    },
+    {
+      "chave": "faroeste_p",
+      "arquivo": "faroeste_p.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "faroeste_q",
+      "arquivo": "faroeste_q.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "faroeste_r",
+      "arquivo": "faroeste_r.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "faroeste_s",
+      "arquivo": "faroeste_s.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "faroeste_t",
+      "arquivo": "faroeste_t.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "faroeste_u",
+      "arquivo": "faroeste_u.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "faroeste_v",
+      "arquivo": "faroeste_v.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "faroeste_w",
+      "arquivo": "faroeste_w.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "faroeste_x",
+      "arquivo": "faroeste_x.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "faroeste_z",
+      "arquivo": "faroeste_z.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "ficcao-cientifica_0-9",
+      "arquivo": "ficcao-cientifica_0-9.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "ficcao-cientifica_a",
+      "arquivo": "ficcao-cientifica_a.json",
+      "quantidade": 197
+    },
+    {
+      "chave": "ficcao-cientifica_b",
+      "arquivo": "ficcao-cientifica_b.json",
+      "quantidade": 37
+    },
+    {
+      "chave": "ficcao-cientifica_c",
+      "arquivo": "ficcao-cientifica_c.json",
+      "quantidade": 76
+    },
+    {
+      "chave": "ficcao-cientifica_d",
+      "arquivo": "ficcao-cientifica_d.json",
+      "quantidade": 59
+    },
+    {
+      "chave": "ficcao-cientifica_e",
+      "arquivo": "ficcao-cientifica_e.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "ficcao-cientifica_f",
+      "arquivo": "ficcao-cientifica_f.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "ficcao-cientifica_g",
+      "arquivo": "ficcao-cientifica_g.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "ficcao-cientifica_h",
+      "arquivo": "ficcao-cientifica_h.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "ficcao-cientifica_i",
+      "arquivo": "ficcao-cientifica_i.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "ficcao-cientifica_j",
+      "arquivo": "ficcao-cientifica_j.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "ficcao-cientifica_k",
+      "arquivo": "ficcao-cientifica_k.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "ficcao-cientifica_l",
+      "arquivo": "ficcao-cientifica_l.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "ficcao-cientifica_m",
+      "arquivo": "ficcao-cientifica_m.json",
+      "quantidade": 71
+    },
+    {
+      "chave": "ficcao-cientifica_n",
+      "arquivo": "ficcao-cientifica_n.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "ficcao-cientifica_o",
+      "arquivo": "ficcao-cientifica_o.json",
+      "quantidade": 139
+    },
+    {
+      "chave": "ficcao-cientifica_p",
+      "arquivo": "ficcao-cientifica_p.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "ficcao-cientifica_q",
+      "arquivo": "ficcao-cientifica_q.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "ficcao-cientifica_r",
+      "arquivo": "ficcao-cientifica_r.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "ficcao-cientifica_s",
+      "arquivo": "ficcao-cientifica_s.json",
+      "quantidade": 70
+    },
+    {
+      "chave": "ficcao-cientifica_t",
+      "arquivo": "ficcao-cientifica_t.json",
+      "quantidade": 43
+    },
+    {
+      "chave": "ficcao-cientifica_u",
+      "arquivo": "ficcao-cientifica_u.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "ficcao-cientifica_v",
+      "arquivo": "ficcao-cientifica_v.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "ficcao-cientifica_w",
+      "arquivo": "ficcao-cientifica_w.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "ficcao-cientifica_x",
+      "arquivo": "ficcao-cientifica_x.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "ficcao-cientifica_y",
+      "arquivo": "ficcao-cientifica_y.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "ficcao-cientifica_z",
+      "arquivo": "ficcao-cientifica_z.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "filmes-4k_a",
+      "arquivo": "filmes-4k_a.json",
+      "quantidade": 273
+    },
+    {
+      "chave": "filmes-4k_b",
+      "arquivo": "filmes-4k_b.json",
+      "quantidade": 63
+    },
+    {
+      "chave": "filmes-4k_c",
+      "arquivo": "filmes-4k_c.json",
+      "quantidade": 113
+    },
+    {
+      "chave": "filmes-4k_d",
+      "arquivo": "filmes-4k_d.json",
+      "quantidade": 87
+    },
+    {
+      "chave": "filmes-4k_e",
+      "arquivo": "filmes-4k_e.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "filmes-4k_f",
+      "arquivo": "filmes-4k_f.json",
+      "quantidade": 51
+    },
+    {
+      "chave": "filmes-4k_g",
+      "arquivo": "filmes-4k_g.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "filmes-4k_h",
+      "arquivo": "filmes-4k_h.json",
+      "quantidade": 49
+    },
+    {
+      "chave": "filmes-4k_i",
+      "arquivo": "filmes-4k_i.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "filmes-4k_j",
+      "arquivo": "filmes-4k_j.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "filmes-4k_k",
+      "arquivo": "filmes-4k_k.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "filmes-4k_l",
+      "arquivo": "filmes-4k_l.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "filmes-4k_m",
+      "arquivo": "filmes-4k_m.json",
+      "quantidade": 117
+    },
+    {
+      "chave": "filmes-4k_n",
+      "arquivo": "filmes-4k_n.json",
+      "quantidade": 50
+    },
+    {
+      "chave": "filmes-4k_o",
+      "arquivo": "filmes-4k_o.json",
+      "quantidade": 206
+    },
+    {
+      "chave": "filmes-4k_p",
+      "arquivo": "filmes-4k_p.json",
+      "quantidade": 89
+    },
+    {
+      "chave": "filmes-4k_q",
+      "arquivo": "filmes-4k_q.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "filmes-4k_r",
+      "arquivo": "filmes-4k_r.json",
+      "quantidade": 50
+    },
+    {
+      "chave": "filmes-4k_s",
+      "arquivo": "filmes-4k_s.json",
+      "quantidade": 84
+    },
+    {
+      "chave": "filmes-4k_t",
+      "arquivo": "filmes-4k_t.json",
+      "quantidade": 79
+    },
+    {
+      "chave": "filmes-4k_u",
+      "arquivo": "filmes-4k_u.json",
+      "quantidade": 63
+    },
+    {
+      "chave": "filmes-4k_v",
+      "arquivo": "filmes-4k_v.json",
+      "quantidade": 35
+    },
+    {
+      "chave": "filmes-4k_w",
+      "arquivo": "filmes-4k_w.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "filmes-4k_x",
+      "arquivo": "filmes-4k_x.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "filmes-4k_y",
+      "arquivo": "filmes-4k_y.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "filmes-4k_z",
+      "arquivo": "filmes-4k_z.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "guerra_0-9",
+      "arquivo": "guerra_0-9.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "guerra_a",
+      "arquivo": "guerra_a.json",
+      "quantidade": 108
+    },
+    {
+      "chave": "guerra_b",
+      "arquivo": "guerra_b.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "guerra_c",
+      "arquivo": "guerra_c.json",
+      "quantidade": 37
+    },
+    {
+      "chave": "guerra_d",
+      "arquivo": "guerra_d.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "guerra_e",
+      "arquivo": "guerra_e.json",
+      "quantidade": 19
+    },
+    {
+      "chave": "guerra_f",
+      "arquivo": "guerra_f.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "guerra_g",
+      "arquivo": "guerra_g.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "guerra_h",
+      "arquivo": "guerra_h.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "guerra_i",
+      "arquivo": "guerra_i.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "guerra_j",
+      "arquivo": "guerra_j.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "guerra_k",
+      "arquivo": "guerra_k.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "guerra_l",
+      "arquivo": "guerra_l.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "guerra_m",
+      "arquivo": "guerra_m.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "guerra_n",
+      "arquivo": "guerra_n.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "guerra_o",
+      "arquivo": "guerra_o.json",
+      "quantidade": 88
+    },
+    {
+      "chave": "guerra_p",
+      "arquivo": "guerra_p.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "guerra_q",
+      "arquivo": "guerra_q.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "guerra_r",
+      "arquivo": "guerra_r.json",
+      "quantidade": 17
+    },
+    {
+      "chave": "guerra_s",
+      "arquivo": "guerra_s.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "guerra_t",
+      "arquivo": "guerra_t.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "guerra_u",
+      "arquivo": "guerra_u.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "guerra_v",
+      "arquivo": "guerra_v.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "guerra_w",
+      "arquivo": "guerra_w.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "guerra_z",
+      "arquivo": "guerra_z.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "historia_a",
+      "arquivo": "historia_a.json",
+      "quantidade": 121
+    },
+    {
+      "chave": "historia_b",
+      "arquivo": "historia_b.json",
+      "quantidade": 19
+    },
+    {
+      "chave": "historia_c",
+      "arquivo": "historia_c.json",
+      "quantidade": 45
+    },
+    {
+      "chave": "historia_d",
+      "arquivo": "historia_d.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "historia_e",
+      "arquivo": "historia_e.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "historia_f",
+      "arquivo": "historia_f.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "historia_g",
+      "arquivo": "historia_g.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "historia_h",
+      "arquivo": "historia_h.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "historia_i",
+      "arquivo": "historia_i.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "historia_j",
+      "arquivo": "historia_j.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "historia_k",
+      "arquivo": "historia_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "historia_l",
+      "arquivo": "historia_l.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "historia_m",
+      "arquivo": "historia_m.json",
+      "quantidade": 49
+    },
+    {
+      "chave": "historia_n",
+      "arquivo": "historia_n.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "historia_o",
+      "arquivo": "historia_o.json",
+      "quantidade": 138
+    },
+    {
+      "chave": "historia_p",
+      "arquivo": "historia_p.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "historia_q",
+      "arquivo": "historia_q.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "historia_r",
+      "arquivo": "historia_r.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "historia_s",
+      "arquivo": "historia_s.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "historia_t",
+      "arquivo": "historia_t.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "historia_u",
+      "arquivo": "historia_u.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "historia_v",
+      "arquivo": "historia_v.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "historia_w",
+      "arquivo": "historia_w.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "historia_x",
+      "arquivo": "historia_x.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "historia_z",
+      "arquivo": "historia_z.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "lancamento_0-9",
+      "arquivo": "lancamento_0-9.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "lancamento_a",
+      "arquivo": "lancamento_a.json",
+      "quantidade": 139
+    },
+    {
+      "chave": "lancamento_b",
+      "arquivo": "lancamento_b.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "lancamento_c",
+      "arquivo": "lancamento_c.json",
+      "quantidade": 73
+    },
+    {
+      "chave": "lancamento_d",
+      "arquivo": "lancamento_d.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "lancamento_e",
+      "arquivo": "lancamento_e.json",
+      "quantidade": 46
+    },
+    {
+      "chave": "lancamento_f",
+      "arquivo": "lancamento_f.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "lancamento_g",
+      "arquivo": "lancamento_g.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "lancamento_h",
+      "arquivo": "lancamento_h.json",
+      "quantidade": 23
+    },
+    {
+      "chave": "lancamento_i",
+      "arquivo": "lancamento_i.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "lancamento_j",
+      "arquivo": "lancamento_j.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "lancamento_k",
+      "arquivo": "lancamento_k.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "lancamento_l",
+      "arquivo": "lancamento_l.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "lancamento_m",
+      "arquivo": "lancamento_m.json",
+      "quantidade": 73
+    },
+    {
+      "chave": "lancamento_n",
+      "arquivo": "lancamento_n.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "lancamento_o",
+      "arquivo": "lancamento_o.json",
+      "quantidade": 130
+    },
+    {
+      "chave": "lancamento_p",
+      "arquivo": "lancamento_p.json",
+      "quantidade": 53
+    },
+    {
+      "chave": "lancamento_q",
+      "arquivo": "lancamento_q.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "lancamento_r",
+      "arquivo": "lancamento_r.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "lancamento_s",
+      "arquivo": "lancamento_s.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "lancamento_t",
+      "arquivo": "lancamento_t.json",
+      "quantidade": 56
+    },
+    {
+      "chave": "lancamento_u",
+      "arquivo": "lancamento_u.json",
+      "quantidade": 66
+    },
+    {
+      "chave": "lancamento_v",
+      "arquivo": "lancamento_v.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "lancamento_w",
+      "arquivo": "lancamento_w.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "lancamento_y",
+      "arquivo": "lancamento_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "lancamento_z",
+      "arquivo": "lancamento_z.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "legendado_a",
+      "arquivo": "legendado_a.json",
+      "quantidade": 1407
+    },
+    {
+      "chave": "legendado_b",
+      "arquivo": "legendado_b.json",
+      "quantidade": 320
+    },
+    {
+      "chave": "legendado_c",
+      "arquivo": "legendado_c.json",
+      "quantidade": 586
+    },
+    {
+      "chave": "legendado_d",
+      "arquivo": "legendado_d.json",
+      "quantidade": 440
+    },
+    {
+      "chave": "legendado_e",
+      "arquivo": "legendado_e.json",
+      "quantidade": 348
+    },
+    {
+      "chave": "legendado_f",
+      "arquivo": "legendado_f.json",
+      "quantidade": 272
+    },
+    {
+      "chave": "legendado_g",
+      "arquivo": "legendado_g.json",
+      "quantidade": 184
+    },
+    {
+      "chave": "legendado_h",
+      "arquivo": "legendado_h.json",
+      "quantidade": 192
+    },
+    {
+      "chave": "legendado_i",
+      "arquivo": "legendado_i.json",
+      "quantidade": 190
+    },
+    {
+      "chave": "legendado_j",
+      "arquivo": "legendado_j.json",
+      "quantidade": 165
+    },
+    {
+      "chave": "legendado_k",
+      "arquivo": "legendado_k.json",
+      "quantidade": 72
+    },
+    {
+      "chave": "legendado_l",
+      "arquivo": "legendado_l.json",
+      "quantidade": 251
+    },
+    {
+      "chave": "legendado_m",
+      "arquivo": "legendado_m.json",
+      "quantidade": 583
+    },
+    {
+      "chave": "legendado_n",
+      "arquivo": "legendado_n.json",
+      "quantidade": 292
+    },
+    {
+      "chave": "legendado_o",
+      "arquivo": "legendado_o.json",
+      "quantidade": 1190
+    },
+    {
+      "chave": "legendado_p",
+      "arquivo": "legendado_p.json",
+      "quantidade": 415
+    },
+    {
+      "chave": "legendado_q",
+      "arquivo": "legendado_q.json",
+      "quantidade": 101
+    },
+    {
+      "chave": "legendado_r",
+      "arquivo": "legendado_r.json",
+      "quantidade": 259
+    },
+    {
+      "chave": "legendado_s",
+      "arquivo": "legendado_s.json",
+      "quantidade": 500
+    },
+    {
+      "chave": "legendado_t",
+      "arquivo": "legendado_t.json",
+      "quantidade": 542
+    },
+    {
+      "chave": "legendado_u",
+      "arquivo": "legendado_u.json",
+      "quantidade": 434
+    },
+    {
+      "chave": "legendado_v",
+      "arquivo": "legendado_v.json",
+      "quantidade": 210
+    },
+    {
+      "chave": "legendado_w",
+      "arquivo": "legendado_w.json",
+      "quantidade": 69
+    },
+    {
+      "chave": "legendado_x",
+      "arquivo": "legendado_x.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "legendado_y",
+      "arquivo": "legendado_y.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "legendado_z",
+      "arquivo": "legendado_z.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "misterio_0-9",
+      "arquivo": "misterio_0-9.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "misterio_a",
+      "arquivo": "misterio_a.json",
+      "quantidade": 205
+    },
+    {
+      "chave": "misterio_b",
+      "arquivo": "misterio_b.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "misterio_c",
+      "arquivo": "misterio_c.json",
+      "quantidade": 57
+    },
+    {
+      "chave": "misterio_d",
+      "arquivo": "misterio_d.json",
+      "quantidade": 44
+    },
+    {
+      "chave": "misterio_e",
+      "arquivo": "misterio_e.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "misterio_f",
+      "arquivo": "misterio_f.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "misterio_g",
+      "arquivo": "misterio_g.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "misterio_h",
+      "arquivo": "misterio_h.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "misterio_i",
+      "arquivo": "misterio_i.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "misterio_j",
+      "arquivo": "misterio_j.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "misterio_k",
+      "arquivo": "misterio_k.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "misterio_l",
+      "arquivo": "misterio_l.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "misterio_m",
+      "arquivo": "misterio_m.json",
+      "quantidade": 69
+    },
+    {
+      "chave": "misterio_n",
+      "arquivo": "misterio_n.json",
+      "quantidade": 34
+    },
+    {
+      "chave": "misterio_o",
+      "arquivo": "misterio_o.json",
+      "quantidade": 184
+    },
+    {
+      "chave": "misterio_p",
+      "arquivo": "misterio_p.json",
+      "quantidade": 59
+    },
+    {
+      "chave": "misterio_q",
+      "arquivo": "misterio_q.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "misterio_r",
+      "arquivo": "misterio_r.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "misterio_s",
+      "arquivo": "misterio_s.json",
+      "quantidade": 47
+    },
+    {
+      "chave": "misterio_t",
+      "arquivo": "misterio_t.json",
+      "quantidade": 64
+    },
+    {
+      "chave": "misterio_u",
+      "arquivo": "misterio_u.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "misterio_v",
+      "arquivo": "misterio_v.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "misterio_w",
+      "arquivo": "misterio_w.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "misterio_x",
+      "arquivo": "misterio_x.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "misterio_z",
+      "arquivo": "misterio_z.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "musica_a",
+      "arquivo": "musica_a.json",
+      "quantidade": 100
+    },
+    {
+      "chave": "musica_b",
+      "arquivo": "musica_b.json",
+      "quantidade": 43
+    },
+    {
+      "chave": "musica_c",
+      "arquivo": "musica_c.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "musica_d",
+      "arquivo": "musica_d.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "musica_e",
+      "arquivo": "musica_e.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "musica_f",
+      "arquivo": "musica_f.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "musica_g",
+      "arquivo": "musica_g.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "musica_h",
+      "arquivo": "musica_h.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "musica_i",
+      "arquivo": "musica_i.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "musica_j",
+      "arquivo": "musica_j.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "musica_k",
+      "arquivo": "musica_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "musica_l",
+      "arquivo": "musica_l.json",
+      "quantidade": 25
+    },
+    {
+      "chave": "musica_m",
+      "arquivo": "musica_m.json",
+      "quantidade": 56
+    },
+    {
+      "chave": "musica_n",
+      "arquivo": "musica_n.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "musica_o",
+      "arquivo": "musica_o.json",
+      "quantidade": 63
+    },
+    {
+      "chave": "musica_p",
+      "arquivo": "musica_p.json",
+      "quantidade": 21
+    },
+    {
+      "chave": "musica_q",
+      "arquivo": "musica_q.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "musica_r",
+      "arquivo": "musica_r.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "musica_s",
+      "arquivo": "musica_s.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "musica_t",
+      "arquivo": "musica_t.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "musica_u",
+      "arquivo": "musica_u.json",
+      "quantidade": 20
+    },
+    {
+      "chave": "musica_v",
+      "arquivo": "musica_v.json",
+      "quantidade": 12
+    },
+    {
+      "chave": "musica_w",
+      "arquivo": "musica_w.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "musica_x",
+      "arquivo": "musica_x.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "musica_y",
+      "arquivo": "musica_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "musica_z",
+      "arquivo": "musica_z.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "romance_0-9",
+      "arquivo": "romance_0-9.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "romance_a",
+      "arquivo": "romance_a.json",
+      "quantidade": 290
+    },
+    {
+      "chave": "romance_b",
+      "arquivo": "romance_b.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "romance_c",
+      "arquivo": "romance_c.json",
+      "quantidade": 118
+    },
+    {
+      "chave": "romance_d",
+      "arquivo": "romance_d.json",
+      "quantidade": 82
+    },
+    {
+      "chave": "romance_e",
+      "arquivo": "romance_e.json",
+      "quantidade": 92
+    },
+    {
+      "chave": "romance_f",
+      "arquivo": "romance_f.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "romance_g",
+      "arquivo": "romance_g.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "romance_h",
+      "arquivo": "romance_h.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "romance_i",
+      "arquivo": "romance_i.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "romance_j",
+      "arquivo": "romance_j.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "romance_k",
+      "arquivo": "romance_k.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "romance_l",
+      "arquivo": "romance_l.json",
+      "quantidade": 45
+    },
+    {
+      "chave": "romance_m",
+      "arquivo": "romance_m.json",
+      "quantidade": 95
+    },
+    {
+      "chave": "romance_n",
+      "arquivo": "romance_n.json",
+      "quantidade": 66
+    },
+    {
+      "chave": "romance_o",
+      "arquivo": "romance_o.json",
+      "quantidade": 170
+    },
+    {
+      "chave": "romance_p",
+      "arquivo": "romance_p.json",
+      "quantidade": 82
+    },
+    {
+      "chave": "romance_q",
+      "arquivo": "romance_q.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "romance_r",
+      "arquivo": "romance_r.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "romance_s",
+      "arquivo": "romance_s.json",
+      "quantidade": 92
+    },
+    {
+      "chave": "romance_t",
+      "arquivo": "romance_t.json",
+      "quantidade": 74
+    },
+    {
+      "chave": "romance_u",
+      "arquivo": "romance_u.json",
+      "quantidade": 129
+    },
+    {
+      "chave": "romance_v",
+      "arquivo": "romance_v.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "romance_w",
+      "arquivo": "romance_w.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "romance_y",
+      "arquivo": "romance_y.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "romance_z",
+      "arquivo": "romance_z.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "terror_0-9",
+      "arquivo": "terror_0-9.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "terror_a",
+      "arquivo": "terror_a.json",
+      "quantidade": 238
+    },
+    {
+      "chave": "terror_b",
+      "arquivo": "terror_b.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "terror_c",
+      "arquivo": "terror_c.json",
+      "quantidade": 89
+    },
+    {
+      "chave": "terror_d",
+      "arquivo": "terror_d.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "terror_e",
+      "arquivo": "terror_e.json",
+      "quantidade": 44
+    },
+    {
+      "chave": "terror_f",
+      "arquivo": "terror_f.json",
+      "quantidade": 38
+    },
+    {
+      "chave": "terror_g",
+      "arquivo": "terror_g.json",
+      "quantidade": 16
+    },
+    {
+      "chave": "terror_h",
+      "arquivo": "terror_h.json",
+      "quantidade": 48
+    },
+    {
+      "chave": "terror_i",
+      "arquivo": "terror_i.json",
+      "quantidade": 26
+    },
+    {
+      "chave": "terror_j",
+      "arquivo": "terror_j.json",
+      "quantidade": 15
+    },
+    {
+      "chave": "terror_k",
+      "arquivo": "terror_k.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "terror_l",
+      "arquivo": "terror_l.json",
+      "quantidade": 13
+    },
+    {
+      "chave": "terror_m",
+      "arquivo": "terror_m.json",
+      "quantidade": 66
+    },
+    {
+      "chave": "terror_n",
+      "arquivo": "terror_n.json",
+      "quantidade": 42
+    },
+    {
+      "chave": "terror_o",
+      "arquivo": "terror_o.json",
+      "quantidade": 213
+    },
+    {
+      "chave": "terror_p",
+      "arquivo": "terror_p.json",
+      "quantidade": 72
+    },
+    {
+      "chave": "terror_q",
+      "arquivo": "terror_q.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "terror_r",
+      "arquivo": "terror_r.json",
+      "quantidade": 28
+    },
+    {
+      "chave": "terror_s",
+      "arquivo": "terror_s.json",
+      "quantidade": 73
+    },
+    {
+      "chave": "terror_t",
+      "arquivo": "terror_t.json",
+      "quantidade": 74
+    },
+    {
+      "chave": "terror_u",
+      "arquivo": "terror_u.json",
+      "quantidade": 27
+    },
+    {
+      "chave": "terror_v",
+      "arquivo": "terror_v.json",
+      "quantidade": 39
+    },
+    {
+      "chave": "terror_w",
+      "arquivo": "terror_w.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "terror_x",
+      "arquivo": "terror_x.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "terror_y",
+      "arquivo": "terror_y.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "terror_z",
+      "arquivo": "terror_z.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "thriller_0-9",
+      "arquivo": "thriller_0-9.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "thriller_a",
+      "arquivo": "thriller_a.json",
+      "quantidade": 232
+    },
+    {
+      "chave": "thriller_b",
+      "arquivo": "thriller_b.json",
+      "quantidade": 43
+    },
+    {
+      "chave": "thriller_c",
+      "arquivo": "thriller_c.json",
+      "quantidade": 83
+    },
+    {
+      "chave": "thriller_d",
+      "arquivo": "thriller_d.json",
+      "quantidade": 60
+    },
+    {
+      "chave": "thriller_e",
+      "arquivo": "thriller_e.json",
+      "quantidade": 41
+    },
+    {
+      "chave": "thriller_f",
+      "arquivo": "thriller_f.json",
+      "quantidade": 36
+    },
+    {
+      "chave": "thriller_g",
+      "arquivo": "thriller_g.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "thriller_h",
+      "arquivo": "thriller_h.json",
+      "quantidade": 24
+    },
+    {
+      "chave": "thriller_i",
+      "arquivo": "thriller_i.json",
+      "quantidade": 37
+    },
+    {
+      "chave": "thriller_j",
+      "arquivo": "thriller_j.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "thriller_k",
+      "arquivo": "thriller_k.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "thriller_l",
+      "arquivo": "thriller_l.json",
+      "quantidade": 29
+    },
+    {
+      "chave": "thriller_m",
+      "arquivo": "thriller_m.json",
+      "quantidade": 67
+    },
+    {
+      "chave": "thriller_n",
+      "arquivo": "thriller_n.json",
+      "quantidade": 30
+    },
+    {
+      "chave": "thriller_o",
+      "arquivo": "thriller_o.json",
+      "quantidade": 205
+    },
+    {
+      "chave": "thriller_p",
+      "arquivo": "thriller_p.json",
+      "quantidade": 84
+    },
+    {
+      "chave": "thriller_q",
+      "arquivo": "thriller_q.json",
+      "quantidade": 8
+    },
+    {
+      "chave": "thriller_r",
+      "arquivo": "thriller_r.json",
+      "quantidade": 45
+    },
+    {
+      "chave": "thriller_s",
+      "arquivo": "thriller_s.json",
+      "quantidade": 76
+    },
+    {
+      "chave": "thriller_t",
+      "arquivo": "thriller_t.json",
+      "quantidade": 65
+    },
+    {
+      "chave": "thriller_u",
+      "arquivo": "thriller_u.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "thriller_v",
+      "arquivo": "thriller_v.json",
+      "quantidade": 33
+    },
+    {
+      "chave": "thriller_w",
+      "arquivo": "thriller_w.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "thriller_x",
+      "arquivo": "thriller_x.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "thriller_z",
+      "arquivo": "thriller_z.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "variados_0-9",
+      "arquivo": "variados_0-9.json",
+      "quantidade": 3
+    },
+    {
+      "chave": "variados_a",
+      "arquivo": "variados_a.json",
+      "quantidade": 31
+    },
+    {
+      "chave": "variados_b",
+      "arquivo": "variados_b.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "variados_c",
+      "arquivo": "variados_c.json",
+      "quantidade": 22
+    },
+    {
+      "chave": "variados_d",
+      "arquivo": "variados_d.json",
+      "quantidade": 12
+    },
+    {
+      "chave": "variados_e",
+      "arquivo": "variados_e.json",
+      "quantidade": 14
+    },
+    {
+      "chave": "variados_f",
+      "arquivo": "variados_f.json",
+      "quantidade": 6
+    },
+    {
+      "chave": "variados_g",
+      "arquivo": "variados_g.json",
+      "quantidade": 9
+    },
+    {
+      "chave": "variados_h",
+      "arquivo": "variados_h.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "variados_i",
+      "arquivo": "variados_i.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "variados_j",
+      "arquivo": "variados_j.json",
+      "quantidade": 2
+    },
+    {
+      "chave": "variados_l",
+      "arquivo": "variados_l.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "variados_m",
+      "arquivo": "variados_m.json",
+      "quantidade": 18
+    },
+    {
+      "chave": "variados_n",
+      "arquivo": "variados_n.json",
+      "quantidade": 7
+    },
+    {
+      "chave": "variados_o",
+      "arquivo": "variados_o.json",
+      "quantidade": 32
+    },
+    {
+      "chave": "variados_p",
+      "arquivo": "variados_p.json",
+      "quantidade": 11
+    },
+    {
+      "chave": "variados_q",
+      "arquivo": "variados_q.json",
+      "quantidade": 1
+    },
+    {
+      "chave": "variados_r",
+      "arquivo": "variados_r.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "variados_s",
+      "arquivo": "variados_s.json",
+      "quantidade": 12
+    },
+    {
+      "chave": "variados_t",
+      "arquivo": "variados_t.json",
+      "quantidade": 12
+    },
+    {
+      "chave": "variados_u",
+      "arquivo": "variados_u.json",
+      "quantidade": 10
+    },
+    {
+      "chave": "variados_v",
+      "arquivo": "variados_v.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "variados_w",
+      "arquivo": "variados_w.json",
+      "quantidade": 5
+    },
+    {
+      "chave": "variados_y",
+      "arquivo": "variados_y.json",
+      "quantidade": 4
+    },
+    {
+      "chave": "variados_z",
+      "arquivo": "variados_z.json",
+      "quantidade": 2
+    }
+  ]
+}
