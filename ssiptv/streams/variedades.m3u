@@ -117,3 +117,121 @@ http://zzzip.lat:80/65689527/29278256/2052531
 http://zzzip.lat:80/65689527/29278256/2053439
 #EXTINF:-1 tvg-id="" tvg-name="FUEL TV FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s" group-title="VARIEDADES",FUEL TV FHD
 http://zzzip.lat:80/65689527/29278256/2053440
+#EXTINF:-1 tvg-id="br#curta-hd" tvg-name="CURTA! SD" tvg-logo="https://img.onetv.plus/icones_channels/Curta_HD.png" group-title="VARIEDADES",CURTA! SD
+http://zzzip.lat:80/65689527/29278256/235751.m3u8
+#EXTINF:-1 tvg-id="br#curta-hd" tvg-name="CURTA! HD" tvg-logo="https://img.onetv.plus/icones_channels/Curta_HD.png" group-title="VARIEDADES",CURTA! HD
+http://zzzip.lat:80/65689527/29278256/235752.m3u8
+#EXTINF:-1 tvg-id="br#curta-hd" tvg-name="CURTA! FHD" tvg-logo="https://img.onetv.plus/icones_channels/Curta_HD.png" group-title="VARIEDADES",CURTA! FHD
+http://zzzip.lat:80/65689527/29278256/235753.m3u8
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FASHION TV SD" tvg-logo="https://img.onetv.plus/icones_channels/Fashion_TV.png" group-title="VARIEDADES",FASHION TV SD
+http://zzzip.lat:80/65689527/29278256/235754.m3u8
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FASHION TV HD" tvg-logo="https://img.onetv.plus/icones_channels/Fashion_TV.png" group-title="VARIEDADES",FASHION TV HD
+http://zzzip.lat:80/65689527/29278256/235755.m3u8
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FASHION TV FHD" tvg-logo="https://img.onetv.plus/icones_channels/Fashion_TV.png" group-title="VARIEDADES",FASHION TV FHD
+http://zzzip.lat:80/65689527/29278256/235756.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="FOOD NETWORK SD" tvg-logo="https://img.onetv.plus/icones_channels/Food_network_HD.png" group-title="VARIEDADES",FOOD NETWORK SD
+http://zzzip.lat:80/65689527/29278256/235757.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="FOOD NETWORK HD" tvg-logo="https://img.onetv.plus/icones_channels/Food_network_HD.png" group-title="VARIEDADES",FOOD NETWORK HD
+http://zzzip.lat:80/65689527/29278256/235758.m3u8
+#EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="FOOD NETWORK FHD" tvg-logo="https://img.onetv.plus/icones_channels/Food_network_HD.png" group-title="VARIEDADES",FOOD NETWORK FHD
+http://zzzip.lat:80/65689527/29278256/235759.m3u8
+#EXTINF:-1 tvg-id="br#gnt-hd" tvg-name="GNT SD" tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png" group-title="VARIEDADES",GNT SD
+http://zzzip.lat:80/65689527/29278256/235760.m3u8
+#EXTINF:-1 tvg-id="br#gnt-hd" tvg-name="GNT HD" tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png" group-title="VARIEDADES",GNT HD
+http://zzzip.lat:80/65689527/29278256/235761.m3u8
+#EXTINF:-1 tvg-id="br#gnt-hd" tvg-name="GNT FHD" tvg-logo="https://img.onetv.plus/icones_channels/GNT_HD.png" group-title="VARIEDADES",GNT FHD
+http://zzzip.lat:80/65689527/29278256/235762.m3u8
+#EXTINF:-1 tvg-id="br#lifetime-hd" tvg-name="LIFETIME SD" tvg-logo="https://img.onetv.plus/icones_channels/LIFE_TIME.png" group-title="VARIEDADES",LIFETIME SD
+http://zzzip.lat:80/65689527/29278256/235763.m3u8
+#EXTINF:-1 tvg-id="br#lifetime-hd" tvg-name="LIFETIME HD" tvg-logo="https://img.onetv.plus/icones_channels/LIFE_TIME.png" group-title="VARIEDADES",LIFETIME HD
+http://zzzip.lat:80/65689527/29278256/235764.m3u8
+#EXTINF:-1 tvg-id="br#lifetime-hd" tvg-name="LIFETIME FHD" tvg-logo="https://img.onetv.plus/icones_channels/LIFE_TIME.png" group-title="VARIEDADES",LIFETIME FHD
+http://zzzip.lat:80/65689527/29278256/235765.m3u8
+#EXTINF:-1 tvg-id="ModoViagem.br" tvg-name="MODO VIAGEM SD" tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM SD
+http://zzzip.lat:80/65689527/29278256/235766.m3u8
+#EXTINF:-1 tvg-id="ModoViagem.br" tvg-name="MODO VIAGEM HD" tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM HD
+http://zzzip.lat:80/65689527/29278256/235767.m3u8
+#EXTINF:-1 tvg-id="ModoViagem.br" tvg-name="MODO VIAGEM FHD" tvg-logo="https://img.onetv.plus/icones_channels/Modo_Viagem_HD.png" group-title="VARIEDADES",MODO VIAGEM FHD
+http://zzzip.lat:80/65689527/29278256/235768.m3u8
+#EXTINF:-1 tvg-id="SaborArte.br" tvg-name="SABOR & ARTE SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s" group-title="VARIEDADES",SABOR & ARTE SD
+http://zzzip.lat:80/65689527/29278256/809290.m3u8
+#EXTINF:-1 tvg-id="SaborArte.br" tvg-name="SABOR & ARTE HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s" group-title="VARIEDADES",SABOR & ARTE HD
+http://zzzip.lat:80/65689527/29278256/676764.m3u8
+#EXTINF:-1 tvg-id="SaborArte.br" tvg-name="SABOR & ARTE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6apU7FCrS95ZEA_eAu7BCchif_ZTJKdTqw&s" group-title="VARIEDADES",SABOR & ARTE FHD
+http://zzzip.lat:80/65689527/29278256/676763.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.br" tvg-name="TNT NOVELAS SD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS SD
+http://zzzip.lat:80/65689527/29278256/236047.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.br" tvg-name="TNT NOVELAS HD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS HD
+http://zzzip.lat:80/65689527/29278256/236048.m3u8
+#EXTINF:-1 tvg-id="TNTNovelas.br" tvg-name="TNT NOVELAS FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_HD.png" group-title="VARIEDADES",TNT NOVELAS FHD
+http://zzzip.lat:80/65689527/29278256/236049.m3u8
+#EXTINF:-1 tvg-id="br#travel-box-brazil-hd" tvg-name="TRAVEL BOX BRAZIL SD" tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL SD
+http://zzzip.lat:80/65689527/29278256/809291.m3u8
+#EXTINF:-1 tvg-id="br#travel-box-brazil-hd" tvg-name="TRAVEL BOX BRAZIL HD" tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL HD
+http://zzzip.lat:80/65689527/29278256/676766.m3u8
+#EXTINF:-1 tvg-id="br#travel-box-brazil-hd" tvg-name="TRAVEL BOX BRAZIL FHD" tvg-logo="https://img.onetv.plus/icones_channels/Travel_Box_Brazil_HD.png" group-title="VARIEDADES",TRAVEL BOX BRAZIL FHD
+http://zzzip.lat:80/65689527/29278256/676765.m3u8
+#EXTINF:-1 tvg-id="br#viva-hd" tvg-name="VIVA SD" tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA SD
+http://zzzip.lat:80/65689527/29278256/235773.m3u8
+#EXTINF:-1 tvg-id="br#viva-hd" tvg-name="VIVA HD" tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA HD
+http://zzzip.lat:80/65689527/29278256/235774.m3u8
+#EXTINF:-1 tvg-id="br#viva-hd" tvg-name="VIVA FHD" tvg-logo="http://www.tmsimg.com/assets/s94120_ll_h3_aa.png" group-title="VARIEDADES",VIVA FHD
+http://zzzip.lat:80/65689527/29278256/235775.m3u8
+#EXTINF:-1 tvg-id="br#off-hd" tvg-name="CANAL OFF SD" tvg-logo="https://img.onetv.plus/icones_channels/OFF_HD.png" group-title="VARIEDADES",CANAL OFF SD
+http://zzzip.lat:80/65689527/29278256/235708.m3u8
+#EXTINF:-1 tvg-id="br#off-hd" tvg-name="CANAL OFF HD" tvg-logo="https://img.onetv.plus/icones_channels/OFF_HD.png" group-title="VARIEDADES",CANAL OFF HD
+http://zzzip.lat:80/65689527/29278256/235709.m3u8
+#EXTINF:-1 tvg-id="br#off-hd" tvg-name="CANAL OFF FHD" tvg-logo="https://img.onetv.plus/icones_channels/OFF_HD.png" group-title="VARIEDADES",CANAL OFF FHD
+http://zzzip.lat:80/65689527/29278256/235710.m3u8
+#EXTINF:-1 tvg-id="br#multishow-hd" tvg-name="MULTISHOW SD" tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW SD
+http://zzzip.lat:80/65689527/29278256/235698.m3u8
+#EXTINF:-1 tvg-id="br#multishow-hd" tvg-name="MULTISHOW HD" tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW HD
+http://zzzip.lat:80/65689527/29278256/235699.m3u8
+#EXTINF:-1 tvg-id="br#multishow-hd" tvg-name="MULTISHOW FHD" tvg-logo="https://img.onetv.plus/icones_channels/MULTISHOW_HD.png" group-title="VARIEDADES",MULTISHOW FHD
+http://zzzip.lat:80/65689527/29278256/235700.m3u8
+#EXTINF:-1 tvg-id="br#fish-tv-hd" tvg-name="FISH TV FHD" tvg-logo="https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png" group-title="VARIEDADES",FISH TV FHD
+http://zzzip.lat:80/65689527/29278256/1338662.m3u8
+#EXTINF:-1 tvg-id="br#fish-tv-hd" tvg-name="FISH TV HD" tvg-logo="https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png" group-title="VARIEDADES",FISH TV HD
+http://zzzip.lat:80/65689527/29278256/1338663.m3u8
+#EXTINF:-1 tvg-id="br#fish-tv-hd" tvg-name="FISH TV SD" tvg-logo="https://bravi.tv/wp-content/uploads/2019/09/Logo-Fish-TV-versao-mono-principal-1-1.png" group-title="VARIEDADES",FISH TV SD
+http://zzzip.lat:80/65689527/29278256/1338664.m3u8
+#EXTINF:-1 tvg-id="br#rede-brasil-hd" tvg-name="REDE BRASIL HD" tvg-logo="https://rbsm.com.br/wp-content/uploads/2022/08/logo-rede-brasil-png.png" group-title="VARIEDADES",REDE BRASIL HD
+http://zzzip.lat:80/65689527/29278256/1338665.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr" tvg-name="TRACE BRAZUCA SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA SD
+http://zzzip.lat:80/65689527/29278256/1773706.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr" tvg-name="TRACE BRAZUCA HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA HD
+http://zzzip.lat:80/65689527/29278256/1773705.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr" tvg-name="TRACE BRAZUCA FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn1IjvWOk_dpNtwYmj9EYtLdyPpUK-_8h2wQ&s" group-title="VARIEDADES",TRACE BRAZUCA FHD
+http://zzzip.lat:80/65689527/29278256/1773704.m3u8
+#EXTINF:-1 tvg-id="br#woohoo-hd" tvg-name="WOOHOO SD" tvg-logo="https://img.onetv.plus/icones_channels/Woohoo.png" group-title="VARIEDADES",WOOHOO SD
+http://zzzip.lat:80/65689527/29278256/1773709.m3u8
+#EXTINF:-1 tvg-id="br#woohoo-hd" tvg-name="WOOHOO HD" tvg-logo="https://img.onetv.plus/icones_channels/Woohoo.png" group-title="VARIEDADES",WOOHOO HD
+http://zzzip.lat:80/65689527/29278256/1773708.m3u8
+#EXTINF:-1 tvg-id="br#woohoo-hd" tvg-name="WOOHOO FHD" tvg-logo="https://img.onetv.plus/icones_channels/Woohoo.png" group-title="VARIEDADES",WOOHOO FHD
+http://zzzip.lat:80/65689527/29278256/1773707.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.br" tvg-name="UNIVERSAL REALITY SD" tvg-logo="https://d2lmwphfp1cp4f.cloudfront.net/16067356/16067356.png" group-title="VARIEDADES",UNIVERSAL REALITY SD
+http://zzzip.lat:80/65689527/29278256/1773712.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.br" tvg-name="UNIVERSAL REALITY HD" tvg-logo="https://d2lmwphfp1cp4f.cloudfront.net/16067356/16067356.png" group-title="VARIEDADES",UNIVERSAL REALITY HD
+http://zzzip.lat:80/65689527/29278256/1773711.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.br" tvg-name="UNIVERSAL REALITY FHD" tvg-logo="https://d2lmwphfp1cp4f.cloudfront.net/16067356/16067356.png" group-title="VARIEDADES",UNIVERSAL REALITY FHD
+http://zzzip.lat:80/65689527/29278256/1773710.m3u8
+#EXTINF:-1 tvg-id="LMC.br" tvg-name="LMC + SD" tvg-logo="https://img.onetv.plus/icones_channels/LMC%2B.png" group-title="VARIEDADES",LMC + SD
+http://zzzip.lat:80/65689527/29278256/2053463.m3u8
+#EXTINF:-1 tvg-id="LMC.br" tvg-name="LMC + HD" tvg-logo="https://img.onetv.plus/icones_channels/LMC%2B.png" group-title="VARIEDADES",LMC + HD
+http://zzzip.lat:80/65689527/29278256/2053461.m3u8
+#EXTINF:-1 tvg-id="LMC.br" tvg-name="LMC + FHD" tvg-logo="https://img.onetv.plus/icones_channels/LMC%2B.png" group-title="VARIEDADES",LMC + FHD
+http://zzzip.lat:80/65689527/29278256/2053460.m3u8
+#EXTINF:-1 tvg-id="PLSHOP" tvg-name="POLISHOP SD" tvg-logo="http://www.tmsimg.com/assets/s75915_ll_h3_aa.png" group-title="VARIEDADES",POLISHOP SD
+http://zzzip.lat:80/65689527/29278256/1774527.m3u8
+#EXTINF:-1 tvg-id="PLSHOP" tvg-name="POLISHOP HD" tvg-logo="http://www.tmsimg.com/assets/s75915_ll_h3_aa.png" group-title="VARIEDADES",POLISHOP HD
+http://zzzip.lat:80/65689527/29278256/1774528.m3u8
+#EXTINF:-1 tvg-id="PLSHOP" tvg-name="POLISHOP FHD" tvg-logo="http://www.tmsimg.com/assets/s75915_ll_h3_aa.png" group-title="VARIEDADES",POLISHOP FHD
+http://zzzip.lat:80/65689527/29278256/1774529.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BRTVMAX HD" tvg-logo="https://yt3.googleusercontent.com/bxXQHNdDDRe29eCHZID33CKD9nf-us72fV_2FOp6ZtjihEkBr2qfkL21Yh1hKL46VU7rPtt6F1o=s900-c-k-c0x00ffffff-no-rj" group-title="VARIEDADES",BRTVMAX HD
+http://zzzip.lat:80/65689527/29278256/1774530.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BRTVMAX FHD" tvg-logo="https://yt3.googleusercontent.com/bxXQHNdDDRe29eCHZID33CKD9nf-us72fV_2FOp6ZtjihEkBr2qfkL21Yh1hKL46VU7rPtt6F1o=s900-c-k-c0x00ffffff-no-rj" group-title="VARIEDADES",BRTVMAX FHD
+http://zzzip.lat:80/65689527/29278256/2052531.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FUEL TV HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s" group-title="VARIEDADES",FUEL TV HD
+http://zzzip.lat:80/65689527/29278256/2053439.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FUEL TV FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLHCIJXYPSPASCfSb8PQmROqQDpsuumt61Q&s" group-title="VARIEDADES",FUEL TV FHD
+http://zzzip.lat:80/65689527/29278256/2053440.m3u8

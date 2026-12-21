@@ -1,6 +1,6 @@
 {
-  "modo": "categoria_letra-ANOI",
-  "total_itens": 295618,
+  "modo": "categoria_letra",
+  "total_itens": 296703,
   "particoes": [
     {
       "chave": "24h-series_a",
@@ -290,7 +290,7 @@
     {
       "chave": "animes-animes_a",
       "arquivo": "animes-animes_a.json",
-      "quantidade": 986
+      "quantidade": 1021
     },
     {
       "chave": "animes-animes_b",
@@ -1080,7 +1080,7 @@
     {
       "chave": "novelas-turcas_a_p2",
       "arquivo": "novelas-turcas_a_p2.json",
-      "quantidade": 246
+      "quantidade": 512
     },
     {
       "chave": "novelas-turcas_b",
@@ -1095,7 +1095,7 @@
     {
       "chave": "novelas-turcas_d",
       "arquivo": "novelas-turcas_d.json",
-      "quantidade": 108
+      "quantidade": 128
     },
     {
       "chave": "novelas-turcas_e",
@@ -1105,12 +1105,12 @@
     {
       "chave": "novelas-turcas_f",
       "arquivo": "novelas-turcas_f.json",
-      "quantidade": 535
+      "quantidade": 612
     },
     {
       "chave": "novelas-turcas_g",
       "arquivo": "novelas-turcas_g.json",
-      "quantidade": 170
+      "quantidade": 173
     },
     {
       "chave": "novelas-turcas_h",
@@ -1120,7 +1120,7 @@
     {
       "chave": "novelas-turcas_i",
       "arquivo": "novelas-turcas_i.json",
-      "quantidade": 150
+      "quantidade": 159
     },
     {
       "chave": "novelas-turcas_j",
@@ -1145,7 +1145,7 @@
     {
       "chave": "novelas-turcas_n",
       "arquivo": "novelas-turcas_n.json",
-      "quantidade": 75
+      "quantidade": 217
     },
     {
       "chave": "novelas-turcas_o",
@@ -1165,12 +1165,12 @@
     {
       "chave": "novelas-turcas_s",
       "arquivo": "novelas-turcas_s.json",
-      "quantidade": 537
+      "quantidade": 702
     },
     {
       "chave": "novelas-turcas_t",
       "arquivo": "novelas-turcas_t.json",
-      "quantidade": 839
+      "quantidade": 971
     },
     {
       "chave": "novelas-turcas_u",
@@ -1180,7 +1180,7 @@
     {
       "chave": "novelas-turcas_v",
       "arquivo": "novelas-turcas_v.json",
-      "quantidade": 115
+      "quantidade": 243
     },
     {
       "chave": "novelas-turcas_w",
@@ -1335,7 +1335,7 @@
     {
       "chave": "series-apple-tv_o",
       "arquivo": "series-apple-tv_o.json",
-      "quantidade": 182
+      "quantidade": 184
     },
     {
       "chave": "series-apple-tv_p",
@@ -1850,7 +1850,7 @@
     {
       "chave": "series-lancamento_d",
       "arquivo": "series-lancamento_d.json",
-      "quantidade": 371
+      "quantidade": 372
     },
     {
       "chave": "series-lancamento_e",
@@ -1890,7 +1890,7 @@
     {
       "chave": "series-lancamento_l",
       "arquivo": "series-lancamento_l.json",
-      "quantidade": 125
+      "quantidade": 126
     },
     {
       "chave": "series-lancamento_m",
@@ -1910,12 +1910,12 @@
     {
       "chave": "series-lancamento_p",
       "arquivo": "series-lancamento_p.json",
-      "quantidade": 352
+      "quantidade": 353
     },
     {
       "chave": "series-lancamento_q",
       "arquivo": "series-lancamento_q.json",
-      "quantidade": 190
+      "quantidade": 191
     },
     {
       "chave": "series-lancamento_r",
@@ -1975,7 +1975,7 @@
     {
       "chave": "series-legendado_a_p4",
       "arquivo": "series-legendado_a_p4.json",
-      "quantidade": 216
+      "quantidade": 204
     },
     {
       "chave": "series-legendado_b",
@@ -2660,7 +2660,7 @@
     {
       "chave": "series-variados_h",
       "arquivo": "series-variados_h.json",
-      "quantidade": 664
+      "quantidade": 677
     },
     {
       "chave": "series-variados_i",
@@ -2680,7 +2680,7 @@
     {
       "chave": "series-variados_l",
       "arquivo": "series-variados_l.json",
-      "quantidade": 955
+      "quantidade": 963
     },
     {
       "chave": "series-variados_m",
@@ -2720,7 +2720,7 @@
     {
       "chave": "series-variados_s_p2",
       "arquivo": "series-variados_s_p2.json",
-      "quantidade": 60
+      "quantidade": 153
     },
     {
       "chave": "series-variados_t",

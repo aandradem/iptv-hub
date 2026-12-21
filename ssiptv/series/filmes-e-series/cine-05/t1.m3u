@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="IdealTV.br" tvg-name="CINE 05" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" group-title="FILMES E SÉRIES",CINE 05
 http://zzzip.lat:80/65689527/29278256/235864
+#EXTINF:-1 tvg-id="IdealTV.br" tvg-name="CINE 05" tvg-logo="http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png" group-title="FILMES E SÉRIES",CINE 05
+http://zzzip.lat:80/65689527/29278256/235864.m3u8

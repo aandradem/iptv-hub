@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN SD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="FILMES E SÉRIES",AXN SD
 http://zzzip.lat:80/65689527/29278256/438145
+#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN SD" tvg-logo="https://img.onetv.plus/icones_channels/AXN_HD.png" group-title="FILMES E SÉRIES",AXN SD
+http://zzzip.lat:80/65689527/29278256/438145.m3u8

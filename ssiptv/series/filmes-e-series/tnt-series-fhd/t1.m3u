@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" group-title="FILMES E SÉRIES",TNT SÉRIES FHD
 http://zzzip.lat:80/65689527/29278256/438218
+#EXTINF:-1 tvg-id="TNTSeries.br" tvg-name="TNT SÉRIES FHD" tvg-logo="https://img.onetv.plus/icones_channels/TNT_SERIES_HD.png" group-title="FILMES E SÉRIES",TNT SÉRIES FHD
+http://zzzip.lat:80/65689527/29278256/438218.m3u8
