@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Segure Minha Mão (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gHdjLtqNeT0n9xlkSVJhY2Ic64j.jpg" group-title="ROMANCE",Segure Minha Mão (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2429288.mp4
 #EXTINF:-1 tvg-name="Três Homens Maus (1926)" tvg-logo="https://image.tmdb.org/t/p/w500//4x1vv1O0QMgE2sSbtSbrV68Zscr.jpg" group-title="ROMANCE",Três Homens Maus (1926)
 http://zzzip.lat:80/movie/65689527/29278256/2425849.mp4
 #EXTINF:-1 tvg-name="Anna Karenina (1948)" tvg-logo="https://image.tmdb.org/t/p/w500//fWIjqoYdNSJFJIQtT9aaeCmjCeP.jpg" group-title="ROMANCE",Anna Karenina (1948)
@@ -409,8 +411,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2053232.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053231.mp4
 #EXTINF:-1 tvg-name="Uma Mulher Diferente (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5azQzjNyl4QnLWS3XXDd1zO2gkC.jpg" group-title="ROMANCE",Uma Mulher Diferente (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2052464.mp4
-#EXTINF:-1 tvg-name="Querida, Alice (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//3hGzrqIe24f7DyD3YD5U9qUdLHX.jpg" group-title="ROMANCE",Querida, Alice (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1871323.mp4
 #EXTINF:-1 tvg-name="Minha Fera (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//z7U1sWDi4ymLvRgyrxKYLfhEI5D.jpg" group-title="ROMANCE",Minha Fera (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1869262.mp4
 #EXTINF:-1 tvg-name="Não O Tipo Da Cinderela (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//4TiaCHrH6HkJ5SX4wA3zQozLm3o.jpg" group-title="ROMANCE",Não O Tipo Da Cinderela (2018)

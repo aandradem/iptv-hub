@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Luz do Sol S01E00" tvg-logo="https://image.tmdb.org/t/p/w500//1BRaocpIEseCIqw4lhIDt1H7BoC.jpg" group-title="NOVELAS | BRASILEIRAS",Luz do Sol S01E00
+http://zzzip.lat:80/series/65689527/29278256/2429302.mp4
 #EXTINF:-1 tvg-name="Luz do Sol S01E01" tvg-logo="https://image.tmdb.org/t/p/w500//1BRaocpIEseCIqw4lhIDt1H7BoC.jpg" group-title="NOVELAS | BRASILEIRAS",Luz do Sol S01E01
 http://zzzip.lat:80/series/65689527/29278256/2415101.mp4
 #EXTINF:-1 tvg-name="Luz do Sol S01E02" tvg-logo="https://image.tmdb.org/t/p/w500//1BRaocpIEseCIqw4lhIDt1H7BoC.jpg" group-title="NOVELAS | BRASILEIRAS",Luz do Sol S01E02

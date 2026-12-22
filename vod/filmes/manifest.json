@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44528,
+  "total_itens": 44530,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -2150,7 +2150,7 @@
     {
       "chave": "lancamento_m",
       "arquivo": "lancamento_m.json",
-      "quantidade": 71
+      "quantidade": 72
     },
     {
       "chave": "lancamento_n",
@@ -2190,7 +2190,7 @@
     {
       "chave": "lancamento_u",
       "arquivo": "lancamento_u.json",
-      "quantidade": 64
+      "quantidade": 65
     },
     {
       "chave": "lancamento_v",
