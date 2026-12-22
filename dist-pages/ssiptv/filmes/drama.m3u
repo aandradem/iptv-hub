@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Pirinha (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//aIyH3ChXmofnPZroeo7oKngHm7y.jpg" group-title="DRAMA",Pirinha (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2429286.mp4
 #EXTINF:-1 tvg-name="Mãe dos Apóstolos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lMeQeBCph7nqkOkT61EUtTVPare.jpg" group-title="DRAMA",Mãe dos Apóstolos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2426622.mp4
 #EXTINF:-1 tvg-name="Quem é Reinaldo? (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//unCcONJJmjWGKAem9XrQMsuGcmB.jpg" group-title="DRAMA",Quem é Reinaldo? (2023)
@@ -3589,7 +3591,5 @@ http://zzzip.lat:80/movie/65689527/29278256/1811733.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811518.mp4
 #EXTINF:-1 tvg-name="Greed (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//5pjHob7SvZ07ZYHEh5P0mNiyVGE.jpg" group-title="DRAMA",Greed (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1808390.mp4
-#EXTINF:-1 tvg-name="Mais Uma Chance (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ljym9jQlw1HypwZxlfsjuWcjQV8.jpg" group-title="DRAMA",Mais Uma Chance (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1808050.mp4
 #EXTINF:-1 tvg-name="Caçula (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//uc2txUknq7W3ZyZN0hiwgvpoOOj.jpg" group-title="DRAMA",Caçula (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1807932.mp4
