@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44530,
+  "total_itens": 44531,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -2050,12 +2050,12 @@
     {
       "chave": "historia_s",
       "arquivo": "historia_s.json",
-      "quantidade": 41
+      "quantidade": 40
     },
     {
       "chave": "historia_t",
       "arquivo": "historia_t.json",
-      "quantidade": 31
+      "quantidade": 32
     },
     {
       "chave": "historia_u",
@@ -2520,7 +2520,7 @@
     {
       "chave": "musica_j",
       "arquivo": "musica_j.json",
-      "quantidade": 21
+      "quantidade": 22
     },
     {
       "chave": "musica_k",
@@ -2565,12 +2565,12 @@
     {
       "chave": "musica_s",
       "arquivo": "musica_s.json",
-      "quantidade": 48
+      "quantidade": 49
     },
     {
       "chave": "musica_t",
       "arquivo": "musica_t.json",
-      "quantidade": 41
+      "quantidade": 40
     },
     {
       "chave": "musica_u",

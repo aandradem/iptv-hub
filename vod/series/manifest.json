@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 298942,
+  "total_itens": 299803,
   "particoes": [
     {
       "chave": "24h-series_a",
@@ -310,7 +310,7 @@
     {
       "chave": "animes-animes_b_p3",
       "arquivo": "animes-animes_b_p3.json",
-      "quantidade": 24
+      "quantidade": 31
     },
     {
       "chave": "animes-animes_c",
@@ -330,7 +330,7 @@
     {
       "chave": "animes-animes_d_p3",
       "arquivo": "animes-animes_d_p3.json",
-      "quantidade": 177
+      "quantidade": 178
     },
     {
       "chave": "animes-animes_e",
@@ -350,12 +350,12 @@
     {
       "chave": "animes-animes_h",
       "arquivo": "animes-animes_h.json",
-      "quantidade": 833
+      "quantidade": 922
     },
     {
       "chave": "animes-animes_i",
       "arquivo": "animes-animes_i.json",
-      "quantidade": 359
+      "quantidade": 390
     },
     {
       "chave": "animes-animes_j",
@@ -370,7 +370,7 @@
     {
       "chave": "animes-animes_l",
       "arquivo": "animes-animes_l.json",
-      "quantidade": 366
+      "quantidade": 378
     },
     {
       "chave": "animes-animes_m",
@@ -380,7 +380,7 @@
     {
       "chave": "animes-animes_m_p2",
       "arquivo": "animes-animes_m_p2.json",
-      "quantidade": 117
+      "quantidade": 195
     },
     {
       "chave": "animes-animes_n",
@@ -395,12 +395,12 @@
     {
       "chave": "animes-animes_o_p2",
       "arquivo": "animes-animes_o_p2.json",
-      "quantidade": 459
+      "quantidade": 544
     },
     {
       "chave": "animes-animes_p",
       "arquivo": "animes-animes_p.json",
-      "quantidade": 1403
+      "quantidade": 1417
     },
     {
       "chave": "animes-animes_r",
@@ -415,7 +415,7 @@
     {
       "chave": "animes-animes_s_p2",
       "arquivo": "animes-animes_s_p2.json",
-      "quantidade": 1346
+      "quantidade": 1400
     },
     {
       "chave": "animes-animes_t",
@@ -425,7 +425,7 @@
     {
       "chave": "animes-animes_t_p2",
       "arquivo": "animes-animes_t_p2.json",
-      "quantidade": 164
+      "quantidade": 198
     },
     {
       "chave": "animes-animes_u",
@@ -440,7 +440,7 @@
     {
       "chave": "animes-animes_w",
       "arquivo": "animes-animes_w.json",
-      "quantidade": 304
+      "quantidade": 308
     },
     {
       "chave": "animes-animes_y",
@@ -920,7 +920,7 @@
     {
       "chave": "novelas-mexicanas_d",
       "arquivo": "novelas-mexicanas_d.json",
-      "quantidade": 464
+      "quantidade": 506
     },
     {
       "chave": "novelas-mexicanas_e",
@@ -965,7 +965,7 @@
     {
       "chave": "novelas-mexicanas_p",
       "arquivo": "novelas-mexicanas_p.json",
-      "quantidade": 349
+      "quantidade": 494
     },
     {
       "chave": "novelas-mexicanas_q",
@@ -990,7 +990,7 @@
     {
       "chave": "novelas-mexicanas_v",
       "arquivo": "novelas-mexicanas_v.json",
-      "quantidade": 287
+      "quantidade": 292
     },
     {
       "chave": "novelas-mexicanas_w",
@@ -1005,7 +1005,7 @@
     {
       "chave": "novelas-novelas_a",
       "arquivo": "novelas-novelas_a.json",
-      "quantidade": 837
+      "quantidade": 908
     },
     {
       "chave": "novelas-novelas_b",
@@ -1080,7 +1080,7 @@
     {
       "chave": "novelas-novelas_v",
       "arquivo": "novelas-novelas_v.json",
-      "quantidade": 160
+      "quantidade": 163
     },
     {
       "chave": "novelas-turcas_a",
@@ -1485,7 +1485,7 @@
     {
       "chave": "series-disney_g",
       "arquivo": "series-disney_g.json",
-      "quantidade": 840
+      "quantidade": 841
     },
     {
       "chave": "series-disney_h",
@@ -1525,7 +1525,7 @@
     {
       "chave": "series-disney_o",
       "arquivo": "series-disney_o.json",
-      "quantidade": 1218
+      "quantidade": 1219
     },
     {
       "chave": "series-disney_p",
@@ -1850,7 +1850,7 @@
     {
       "chave": "series-lancamento_b",
       "arquivo": "series-lancamento_b.json",
-      "quantidade": 155
+      "quantidade": 156
     },
     {
       "chave": "series-lancamento_c",
@@ -1900,7 +1900,7 @@
     {
       "chave": "series-lancamento_l",
       "arquivo": "series-lancamento_l.json",
-      "quantidade": 126
+      "quantidade": 127
     },
     {
       "chave": "series-lancamento_m",
@@ -1920,17 +1920,17 @@
     {
       "chave": "series-lancamento_p",
       "arquivo": "series-lancamento_p.json",
-      "quantidade": 353
+      "quantidade": 361
     },
     {
       "chave": "series-lancamento_q",
       "arquivo": "series-lancamento_q.json",
-      "quantidade": 191
+      "quantidade": 192
     },
     {
       "chave": "series-lancamento_r",
       "arquivo": "series-lancamento_r.json",
-      "quantidade": 190
+      "quantidade": 191
     },
     {
       "chave": "series-lancamento_s",
@@ -1940,7 +1940,7 @@
     {
       "chave": "series-lancamento_t",
       "arquivo": "series-lancamento_t.json",
-      "quantidade": 450
+      "quantidade": 456
     },
     {
       "chave": "series-lancamento_u",
@@ -1985,7 +1985,7 @@
     {
       "chave": "series-legendado_a_p4",
       "arquivo": "series-legendado_a_p4.json",
-      "quantidade": 204
+      "quantidade": 189
     },
     {
       "chave": "series-legendado_b",
@@ -2075,7 +2075,7 @@
     {
       "chave": "series-legendado_m_p2",
       "arquivo": "series-legendado_m_p2.json",
-      "quantidade": 1047
+      "quantidade": 1010
     },
     {
       "chave": "series-legendado_n",
@@ -2150,7 +2150,7 @@
     {
       "chave": "series-legendado_t_p3",
       "arquivo": "series-legendado_t_p3.json",
-      "quantidade": 1063
+      "quantidade": 1025
     },
     {
       "chave": "series-legendado_u",
@@ -2460,7 +2460,7 @@
     {
       "chave": "series-prime-video_a_p2",
       "arquivo": "series-prime-video_a_p2.json",
-      "quantidade": 1243
+      "quantidade": 1248
     },
     {
       "chave": "series-prime-video_b",
@@ -2625,7 +2625,7 @@
     {
       "chave": "series-variados_a_p2",
       "arquivo": "series-variados_a_p2.json",
-      "quantidade": 1144
+      "quantidade": 1288
     },
     {
       "chave": "series-variados_b",
@@ -2645,7 +2645,7 @@
     {
       "chave": "series-variados_c_p2",
       "arquivo": "series-variados_c_p2.json",
-      "quantidade": 161
+      "quantidade": 165
     },
     {
       "chave": "series-variados_d",
@@ -2655,7 +2655,7 @@
     {
       "chave": "series-variados_d_p2",
       "arquivo": "series-variados_d_p2.json",
-      "quantidade": 11
+      "quantidade": 18
     },
     {
       "chave": "series-variados_e",
@@ -2665,7 +2665,7 @@
     {
       "chave": "series-variados_f",
       "arquivo": "series-variados_f.json",
-      "quantidade": 653
+      "quantidade": 655
     },
     {
       "chave": "series-variados_g",
@@ -2685,7 +2685,7 @@
     {
       "chave": "series-variados_j",
       "arquivo": "series-variados_j.json",
-      "quantidade": 821
+      "quantidade": 822
     },
     {
       "chave": "series-variados_k",
@@ -2695,7 +2695,7 @@
     {
       "chave": "series-variados_l",
       "arquivo": "series-variados_l.json",
-      "quantidade": 970
+      "quantidade": 983
     },
     {
       "chave": "series-variados_m",
@@ -2725,7 +2725,7 @@
     {
       "chave": "series-variados_r",
       "arquivo": "series-variados_r.json",
-      "quantidade": 732
+      "quantidade": 752
     },
     {
       "chave": "series-variados_s",
@@ -2750,7 +2750,7 @@
     {
       "chave": "series-variados_t_p3",
       "arquivo": "series-variados_t_p3.json",
-      "quantidade": 48
+      "quantidade": 78
     },
     {
       "chave": "series-variados_u",
@@ -2760,17 +2760,17 @@
     {
       "chave": "series-variados_v",
       "arquivo": "series-variados_v.json",
-      "quantidade": 896
+      "quantidade": 901
     },
     {
       "chave": "series-variados_w",
       "arquivo": "series-variados_w.json",
-      "quantidade": 227
+      "quantidade": 247
     },
     {
       "chave": "series-variados_x",
       "arquivo": "series-variados_x.json",
-      "quantidade": 90
+      "quantidade": 95
     },
     {
       "chave": "series-variados_y",
