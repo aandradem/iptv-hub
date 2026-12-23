@@ -1,31 +1,61 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A Vila S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E01
+http://zzzip.lat:80/series/65689527/29278256/2431496.mp4
 #EXTINF:-1 tvg-name="A Vila S04E01" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E01
 http://zzzip.lat:80/series/65689527/29278256/2389501.mp4
+#EXTINF:-1 tvg-name="A Vila S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E02
+http://zzzip.lat:80/series/65689527/29278256/2431498.mp4
 #EXTINF:-1 tvg-name="A Vila S04E02" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E02
 http://zzzip.lat:80/series/65689527/29278256/2389505.mp4
+#EXTINF:-1 tvg-name="A Vila S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E03
+http://zzzip.lat:80/series/65689527/29278256/2431500.mp4
 #EXTINF:-1 tvg-name="A Vila S04E03" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E03
 http://zzzip.lat:80/series/65689527/29278256/2389509.mp4
+#EXTINF:-1 tvg-name="A Vila S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E04
+http://zzzip.lat:80/series/65689527/29278256/2431502.mp4
 #EXTINF:-1 tvg-name="A Vila S04E04" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E04
 http://zzzip.lat:80/series/65689527/29278256/2389513.mp4
+#EXTINF:-1 tvg-name="A Vila S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E05
+http://zzzip.lat:80/series/65689527/29278256/2431504.mp4
 #EXTINF:-1 tvg-name="A Vila S04E05" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E05
 http://zzzip.lat:80/series/65689527/29278256/2389517.mp4
+#EXTINF:-1 tvg-name="A Vila S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E06
+http://zzzip.lat:80/series/65689527/29278256/2431506.mp4
 #EXTINF:-1 tvg-name="A Vila S04E06" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E06
 http://zzzip.lat:80/series/65689527/29278256/2389521.mp4
+#EXTINF:-1 tvg-name="A Vila S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E07
+http://zzzip.lat:80/series/65689527/29278256/2431508.mp4
 #EXTINF:-1 tvg-name="A Vila S04E07" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E07
 http://zzzip.lat:80/series/65689527/29278256/2389525.mp4
+#EXTINF:-1 tvg-name="A Vila S04E08" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E08
+http://zzzip.lat:80/series/65689527/29278256/2431510.mp4
 #EXTINF:-1 tvg-name="A Vila S04E08" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E08
 http://zzzip.lat:80/series/65689527/29278256/2389529.mp4
+#EXTINF:-1 tvg-name="A Vila S04E09" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E09
+http://zzzip.lat:80/series/65689527/29278256/2431512.mp4
 #EXTINF:-1 tvg-name="A Vila S04E09" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E09
 http://zzzip.lat:80/series/65689527/29278256/2389533.mp4
+#EXTINF:-1 tvg-name="A Vila S04E10" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E10
+http://zzzip.lat:80/series/65689527/29278256/2431514.mp4
 #EXTINF:-1 tvg-name="A Vila S04E10" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E10
 http://zzzip.lat:80/series/65689527/29278256/2389537.mp4
+#EXTINF:-1 tvg-name="A Vila S04E11" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E11
+http://zzzip.lat:80/series/65689527/29278256/2431516.mp4
 #EXTINF:-1 tvg-name="A Vila S04E11" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E11
 http://zzzip.lat:80/series/65689527/29278256/2389541.mp4
+#EXTINF:-1 tvg-name="A Vila S04E12" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E12
+http://zzzip.lat:80/series/65689527/29278256/2431518.mp4
 #EXTINF:-1 tvg-name="A Vila S04E12" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E12
 http://zzzip.lat:80/series/65689527/29278256/2389545.mp4
+#EXTINF:-1 tvg-name="A Vila S04E13" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E13
+http://zzzip.lat:80/series/65689527/29278256/2431520.mp4
 #EXTINF:-1 tvg-name="A Vila S04E13" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E13
 http://zzzip.lat:80/series/65689527/29278256/2389549.mp4
+#EXTINF:-1 tvg-name="A Vila S04E14" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E14
+http://zzzip.lat:80/series/65689527/29278256/2431522.mp4
 #EXTINF:-1 tvg-name="A Vila S04E14" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E14
 http://zzzip.lat:80/series/65689527/29278256/2389553.mp4
+#EXTINF:-1 tvg-name="A Vila S04E15" tvg-logo="https://image.tmdb.org/t/p/w500//jEiqhviTe1FjexWUr2npxiJuYmV.jpg" group-title="SERIES | VARIADOS",A Vila S04E15
+http://zzzip.lat:80/series/65689527/29278256/2431524.mp4
 #EXTINF:-1 tvg-name="A Vila S04E15" tvg-logo="https://image.tmdb.org/t/p/w500//ea14sxdpokNfJ1i1mfAyjXBjPix.jpg" group-title="SERIES | VARIADOS",A Vila S04E15
 http://zzzip.lat:80/series/65689527/29278256/2389557.mp4
