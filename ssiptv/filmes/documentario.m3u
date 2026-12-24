@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A Última Vanguarda (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3vofEQv7u52WWLXcAUtOxiUzy8l.jpg" group-title="DOCUMENTÁRIO",A Última Vanguarda (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2431606.mp4
+#EXTINF:-1 tvg-name="O Gráfico Amador (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rnSCHg7Z7jqphS5Y3BRBIHa9KTT.jpg" group-title="DOCUMENTÁRIO",O Gráfico Amador (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2431605.mp4
+#EXTINF:-1 tvg-name="Dois Sertões (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gQZM4RPprGRONqILwKNiIN6wT4S.jpg" group-title="DOCUMENTÁRIO",Dois Sertões (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431603.mp4
+#EXTINF:-1 tvg-name="O Que Pode O Corpo? (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dhzXTPgBuLPGLkifsRxPIFKQcoQ.jpg" group-title="DOCUMENTÁRIO",O Que Pode O Corpo? (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2431601.mp4
 #EXTINF:-1 tvg-name="25 (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//d0v6PnoZgSIsk5jQVrwge7C7iMC.jpg" group-title="DOCUMENTÁRIO",25 (1977)
 http://zzzip.lat:80/movie/65689527/29278256/2424762.mp4
 #EXTINF:-1 tvg-name="In the Dirt (1972)" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",In the Dirt (1972)
@@ -1553,8 +1561,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1865992.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865990.mp4
 #EXTINF:-1 tvg-name="Identity Crisis (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//exn8EHcWO00Sb7LtZG4h4xLboiS.jpg" group-title="DOCUMENTÁRIO",Identity Crisis (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1865987.mp4
-#EXTINF:-1 tvg-name="Michigan Hell House (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vzWTylrVtGDuhRfiokCW9lmn3r.jpg" group-title="DOCUMENTÁRIO",Michigan Hell House (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1865983.mp4
 #EXTINF:-1 tvg-name="O Alpinista (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//f0XIr409rXPzSuD9mXkTORapTcn.jpg" group-title="DOCUMENTÁRIO",O Alpinista (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1865980.mp4
 #EXTINF:-1 tvg-name="Cher e o Elefante Solitário (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nFYtX5MDzh8TCqKcaREDoENPJDt.jpg" group-title="DOCUMENTÁRIO",Cher e o Elefante Solitário (2021)
@@ -2555,8 +2561,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1864180.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864177.mp4
 #EXTINF:-1 tvg-name="O Desmonte do Monte (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//kYt45V9W9tUUyWNdQUOyoX7p2Gb.jpg" group-title="DOCUMENTÁRIO",O Desmonte do Monte (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1864173.mp4
-#EXTINF:-1 tvg-name="Caçando Assassinos: Morte na Montanha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//c0JpWqxEoeaQdD0n2Bqn5EvhAhA.jpg" group-title="DOCUMENTÁRIO",Caçando Assassinos: Morte na Montanha (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1864172.mp4
 #EXTINF:-1 tvg-name="Olhar Instigado (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//bgNnCZj6TdujoYPjufLus2dHFkh.jpg" group-title="DOCUMENTÁRIO",Olhar Instigado (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1864169.mp4
 #EXTINF:-1 tvg-name="O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lAmAyvrKvfkbDonZC758HwKVXIu.jpg" group-title="DOCUMENTÁRIO",O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)

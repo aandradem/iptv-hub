@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 300010,
+  "total_itens": 300055,
   "particoes": [
     {
       "chave": "24h-series_a",
@@ -1100,7 +1100,7 @@
     {
       "chave": "novelas-turcas_c",
       "arquivo": "novelas-turcas_c.json",
-      "quantidade": 295
+      "quantidade": 311
     },
     {
       "chave": "novelas-turcas_d",
@@ -1285,7 +1285,7 @@
     {
       "chave": "series-apple-tv_b",
       "arquivo": "series-apple-tv_b.json",
-      "quantidade": 105
+      "quantidade": 106
     },
     {
       "chave": "series-apple-tv_c",
@@ -1365,7 +1365,7 @@
     {
       "chave": "series-apple-tv_s",
       "arquivo": "series-apple-tv_s.json",
-      "quantidade": 556
+      "quantidade": 557
     },
     {
       "chave": "series-apple-tv_t",
@@ -1865,7 +1865,7 @@
     {
       "chave": "series-lancamento_e",
       "arquivo": "series-lancamento_e.json",
-      "quantidade": 291
+      "quantidade": 296
     },
     {
       "chave": "series-lancamento_f",
@@ -1900,7 +1900,7 @@
     {
       "chave": "series-lancamento_l",
       "arquivo": "series-lancamento_l.json",
-      "quantidade": 127
+      "quantidade": 128
     },
     {
       "chave": "series-lancamento_m",
@@ -1910,7 +1910,7 @@
     {
       "chave": "series-lancamento_n",
       "arquivo": "series-lancamento_n.json",
-      "quantidade": 140
+      "quantidade": 141
     },
     {
       "chave": "series-lancamento_o",
@@ -1920,12 +1920,12 @@
     {
       "chave": "series-lancamento_p",
       "arquivo": "series-lancamento_p.json",
-      "quantidade": 361
+      "quantidade": 362
     },
     {
       "chave": "series-lancamento_q",
       "arquivo": "series-lancamento_q.json",
-      "quantidade": 192
+      "quantidade": 193
     },
     {
       "chave": "series-lancamento_r",
@@ -1935,7 +1935,7 @@
     {
       "chave": "series-lancamento_s",
       "arquivo": "series-lancamento_s.json",
-      "quantidade": 476
+      "quantidade": 489
     },
     {
       "chave": "series-lancamento_t",
@@ -2465,7 +2465,7 @@
     {
       "chave": "series-prime-video_b",
       "arquivo": "series-prime-video_b.json",
-      "quantidade": 948
+      "quantidade": 950
     },
     {
       "chave": "series-prime-video_c",
@@ -2590,7 +2590,7 @@
     {
       "chave": "series-prime-video_t_p2",
       "arquivo": "series-prime-video_t_p2.json",
-      "quantidade": 697
+      "quantidade": 700
     },
     {
       "chave": "series-prime-video_u",

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Nas Mãos de Deus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//uFZfqW7vrI0CdJl8C9U4wRORDM3.jpg" group-title="FAMÍLIA",Nas Mãos de Deus (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2431599.mp4
 #EXTINF:-1 tvg-name="Uma Peça Pra Lá de Divertida (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//oLwsCudpKpEVRJhqyupBy92Xvcl.jpg" group-title="FAMÍLIA",Uma Peça Pra Lá de Divertida (2014)
 http://zzzip.lat:80/movie/65689527/29278256/2429287.mp4
 #EXTINF:-1 tvg-name="A Queridinha da Família (1934)" tvg-logo="https://image.tmdb.org/t/p/w500//e5l9pDPZedJIbb1JxCjX9m7nbfg.jpg" group-title="FAMÍLIA",A Queridinha da Família (1934)
@@ -85,6 +87,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2393588.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2388042.mp4
 #EXTINF:-1 tvg-name="O Hóspede Quer Bananas (1996) (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//jUUmcIakW0U271O4AQZPYINxX9G.jpg" group-title="FAMÍLIA",O Hóspede Quer Bananas (1996) (1996)
 http://zzzip.lat:80/movie/65689527/29278256/2388013.mp4
+#EXTINF:-1 tvg-name="As Tartarugas Ninja 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//trqwtP3SaCPUonSe360y0oIprRi.jpg" group-title="FAMÍLIA",As Tartarugas Ninja 2 (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2387977.mp4
 #EXTINF:-1 tvg-name="Mergulho em uma Paixão (1991) (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//cgwiDmTNksZU7qeiWxtbJLUtZ6B.jpg" group-title="FAMÍLIA",Mergulho em uma Paixão (1991) (1991)
 http://zzzip.lat:80/movie/65689527/29278256/2387932.mp4
 #EXTINF:-1 tvg-name="A Guerra dos Botões (1962) (1962)" tvg-logo="https://image.tmdb.org/t/p/w500//4uNeCTtiNeEhqxxXKcoS9yZZx0C.jpg" group-title="FAMÍLIA",A Guerra dos Botões (1962) (1962)
@@ -99,6 +103,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387715.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387677.mp4
 #EXTINF:-1 tvg-name="Zoando na TV (1999) (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//6RUfwLVTuAjCQsoC3itgcwqUGm3.jpg" group-title="FAMÍLIA",Zoando na TV (1999) (1999)
 http://zzzip.lat:80/movie/65689527/29278256/2387657.mp4
+#EXTINF:-1 tvg-name="3 Ninjas Contra-Atacam (1994) (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//p0Sg52iqA6fAnWF35mmtUPxwOz5.jpg" group-title="FAMÍLIA",3 Ninjas Contra-Atacam (1994) (1994)
+http://zzzip.lat:80/movie/65689527/29278256/2387544.mp4
 #EXTINF:-1 tvg-name="Surpresa em Dobro (2009) (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//tv2wLc1iu1YeootT3fn6AdQzoMm.jpg" group-title="FAMÍLIA",Surpresa em Dobro (2009) (2009)
 http://zzzip.lat:80/movie/65689527/29278256/2387542.mp4
 #EXTINF:-1 tvg-name="O Professor (1971) (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//wq1dLee5FDZ1wKhXP8ciyJiY0KC.jpg" group-title="FAMÍLIA",O Professor (1971) (1971)
@@ -107,26 +113,28 @@ http://zzzip.lat:80/movie/65689527/29278256/2387530.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387517.mp4
 #EXTINF:-1 tvg-name="Jogo da Vida (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//8T2UY7AJX2ZlKmRkmcICeDzEiEj.jpg" group-title="FAMÍLIA",Jogo da Vida (2012) (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2387471.mp4
+#EXTINF:-1 tvg-name="Jimmy Neutron: O Menino Gênio (2001) (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//wOjPRjDvx56P4GtFSKB1gt33ES0.jpg" group-title="FAMÍLIA",Jimmy Neutron: O Menino Gênio (2001) (2001)
+http://zzzip.lat:80/movie/65689527/29278256/2387469.mp4
 #EXTINF:-1 tvg-name="No Meio da Rua (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//khPz8KAy889M5DKePL8lMcz1UFM.jpg" group-title="FAMÍLIA",No Meio da Rua (2006) (2006)
 http://zzzip.lat:80/movie/65689527/29278256/2387458.mp4
 #EXTINF:-1 tvg-name="O Mágico Inesquecível (1978) (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//amLl7xmdgQLTSJp9Z4O6XfFqOEE.jpg" group-title="FAMÍLIA",O Mágico Inesquecível (1978) (1978)
 http://zzzip.lat:80/movie/65689527/29278256/2387450.mp4
 #EXTINF:-1 tvg-name="Tarzan 2: A Lenda Começa (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//8gpBvzDwph6GAmdFmx0K5HDhidk.jpg" group-title="FAMÍLIA",Tarzan 2: A Lenda Começa (2005) (2005)
 http://zzzip.lat:80/movie/65689527/29278256/2387439.mp4
+#EXTINF:-1 tvg-name="Dora: Diga Hello para a Aventura (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//2CMMwyLpjpT6qjeNPsvByr5wjMi.jpg" group-title="FAMÍLIA",Dora: Diga Hello para a Aventura (2023) (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2387392.mp4
+#EXTINF:-1 tvg-name="Os Caca Fantasmas (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//2op0542aMkfq8la0JinfCLEDEXL.jpg" group-title="FAMÍLIA",Os Caca Fantasmas (1988)
+http://zzzip.lat:80/movie/65689527/29278256/2387383.mp4
 #EXTINF:-1 tvg-name="No Ritmo De Um Sonho (2011) (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//gf7SJAkO6X6wLXgaCPLgL5Yvdmk.jpg" group-title="FAMÍLIA",No Ritmo De Um Sonho (2011) (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2387324.mp4
 #EXTINF:-1 tvg-name="Lembranças de Outra Vida (1995) (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//hdPqKnAHjuR8NjnCDevMs0AWOaw.jpg" group-title="FAMÍLIA",Lembranças de Outra Vida (1995) (1995)
 http://zzzip.lat:80/movie/65689527/29278256/2387315.mp4
 #EXTINF:-1 tvg-name="Pequenos Segredos (2002) (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//g6yKhJVKyd22tMTkFQOMXVnbkrE.jpg" group-title="FAMÍLIA",Pequenos Segredos (2002) (2002)
 http://zzzip.lat:80/movie/65689527/29278256/2387305.mp4
-#EXTINF:-1 tvg-name="Hitpig! (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qi5uj0LOm9N4ewGdndquv8jTBEe.jpg" group-title="FAMÍLIA",Hitpig! (2024) (2024)
-http://zzzip.lat:80/movie/65689527/29278256/2387182.mp4
 #EXTINF:-1 tvg-name="Caixa de Memórias (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//qnlOiLKMumQ93ygykApf5lOxSix.jpg" group-title="FAMÍLIA",Caixa de Memórias (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2387152.mp4
 #EXTINF:-1 tvg-name="Os Irmãos Mai (2013) (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//6izVToEfVpMQaXDaFqGtQepthoE.jpg" group-title="FAMÍLIA",Os Irmãos Mai (2013) (2013)
 http://zzzip.lat:80/movie/65689527/29278256/2387118.mp4
-#EXTINF:-1 tvg-name="As Aventuras de Pinóquio (1996) (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//4zbjlAHPZyusy0i4Okx8SL3wWBf.jpg" group-title="FAMÍLIA",As Aventuras de Pinóquio (1996) (1996)
-http://zzzip.lat:80/movie/65689527/29278256/2387109.mp4
 #EXTINF:-1 tvg-name="Soltando os Cachorros (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//tqnHWmp3GtFDchkn6L9UaGeDES6.jpg" group-title="FAMÍLIA",Soltando os Cachorros (2006) (2006)
 http://zzzip.lat:80/movie/65689527/29278256/2387102.mp4
 #EXTINF:-1 tvg-name="Uma Aventura do Zico (1998) (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//zSnwoOBegJQpMLfHW1hsthZ6UVq.jpg" group-title="FAMÍLIA",Uma Aventura do Zico (1998) (1998)
@@ -157,8 +165,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386700.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386646.mp4
 #EXTINF:-1 tvg-name="Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//jT3NbEB4gZAct1FmLNVKyuj1DcW.jpg" group-title="FAMÍLIA",Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul (2025) (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2386617.mp4
-#EXTINF:-1 tvg-name="Barbie: O Quebra-Nozes (2001) (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//arRbQ5Ntq9w9SFCqgWWstVePhOV.jpg" group-title="FAMÍLIA",Barbie: O Quebra-Nozes (2001) (2001)
-http://zzzip.lat:80/movie/65689527/29278256/2386600.mp4
 #EXTINF:-1 tvg-name="Os Aventureiros – A Origem (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//qKyfHivRX3wRbY4zgN1oFdjqBqH.jpg" group-title="FAMÍLIA",Os Aventureiros – A Origem (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2385216.mp4
 #EXTINF:-1 tvg-name="Patas, Ossos & Rock’n’Roll (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//yQqEHbFCZFgRxmxhqCOMK3IS3dO.jpg" group-title="FAMÍLIA",Patas, Ossos & Rock’n’Roll (2014)
@@ -167,10 +173,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2385187.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385186.mp4
 #EXTINF:-1 tvg-name="A Forja – O Poder da Transformação (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zMXWRL4uhtpNTXVeMHsFHmXQRt0.jpg" group-title="FAMÍLIA",A Forja – O Poder da Transformação (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2385182.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo! E a Espad‪a‬ (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//2ylRZmNKmSL6jRJrPPCJWSleocy.jpg" group-title="FAMÍLIA",Scooby-Doo! E a Espad‪a‬ (2021)
+http://zzzip.lat:80/movie/65689527/29278256/2384362.mp4
 #EXTINF:-1 tvg-name="A Princesa Encantada: Era Uma Vez… (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//pfMgyj2afebT8LVrDVYHniDk3XJ.jpg" group-title="FAMÍLIA",A Princesa Encantada: Era Uma Vez… (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2384359.mp4
-#EXTINF:-1 tvg-name="Tigrão: O Filme (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//3nxLh8WuOt2GCRjrk11fKjz77bJ.jpg" group-title="FAMÍLIA",Tigrão: O Filme (2000)
-http://zzzip.lat:80/movie/65689527/29278256/2381819.mp4
 #EXTINF:-1 tvg-name="O Garoto-Formiga (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//fdCz4EO46osXxZ93MNO4Uvb33mr.jpg" group-title="FAMÍLIA",O Garoto-Formiga (2013)
 http://zzzip.lat:80/movie/65689527/29278256/2381134.mp4
 #EXTINF:-1 tvg-name="Férias da Família Johnson (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//el5lxDNvRi6beBeZgsfFVn5wquw.jpg" group-title="FAMÍLIA",Férias da Família Johnson (2004)
@@ -181,10 +187,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2381095.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2381094.mp4
 #EXTINF:-1 tvg-name="My Brother's Keeper (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//SJsEwa1pwL7FMmsgSvebxBZT9b.jpg" group-title="FAMÍLIA",My Brother's Keeper (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2381093.mp4
-#EXTINF:-1 tvg-name="Entre Penas e Bicadas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//3BIc3S5Z383n9A621qljPchychE.jpg" group-title="FAMÍLIA",Entre Penas e Bicadas (2021)
-http://zzzip.lat:80/movie/65689527/29278256/2381082.mp4
-#EXTINF:-1 tvg-name="As Irmãs Vampiras 3: Viagem para a Transilvânia (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//kqb8ZTkpwN4dtrt0MR3vS4zEWdA.jpg" group-title="FAMÍLIA",As Irmãs Vampiras 3: Viagem para a Transilvânia (2016)
-http://zzzip.lat:80/movie/65689527/29278256/2367546.mp4
+#EXTINF:-1 tvg-name="Boonie Bears: Inverno Mágico (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//mdBdHCSRSdOlupoINRFlRrQNfxO.jpg" group-title="FAMÍLIA",Boonie Bears: Inverno Mágico (2015)
+http://zzzip.lat:80/movie/65689527/29278256/2381081.mp4
 #EXTINF:-1 tvg-name="Um Esquadrão Muito Louco (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tYncvBIU8RRzZYairpuwbhSD24D.jpg" group-title="FAMÍLIA",Um Esquadrão Muito Louco (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2367101.mp4
 #EXTINF:-1 tvg-name="Bambi, Uma Aventura na Floresta (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pm4eFHE5hL0YennQkmQftofTEmd.jpg" group-title="FAMÍLIA",Bambi, Uma Aventura na Floresta (2024)
@@ -193,12 +197,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2365383.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2365382.mp4
 #EXTINF:-1 tvg-name="Meu Amigo Dino: Retorno ao Mundo Perdido (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3Uo2baDjwhkCW265GGrlMOW29y8.jpg" group-title="FAMÍLIA",Meu Amigo Dino: Retorno ao Mundo Perdido (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2365381.mp4
-#EXTINF:-1 tvg-name="Oddbods: Natal Atrapalhado (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//4VdXOmioxBypDBEvq3jZt0kLrxy.jpg" group-title="FAMÍLIA",Oddbods: Natal Atrapalhado (2018)
-http://zzzip.lat:80/movie/65689527/29278256/2365323.mp4
 #EXTINF:-1 tvg-name="Forjando Campeões 2 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ujQLhp17eOpz9UsadZaogTuC1bd.jpg" group-title="FAMÍLIA",Forjando Campeões 2 (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2348634.mp4
-#EXTINF:-1 tvg-name="A Maçã e o Bicho da Maçã (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//kcJT1miHO9KC16YJh4gGnUxEPWg.jpg" group-title="FAMÍLIA",A Maçã e o Bicho da Maçã (2009)
-http://zzzip.lat:80/movie/65689527/29278256/2347582.mp4
 #EXTINF:-1 tvg-name="Mentes Que Brilham (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//s7VVdL0dYDvxkFv1BXZDkC8kXBm.jpg" group-title="FAMÍLIA",Mentes Que Brilham (1991)
 http://zzzip.lat:80/movie/65689527/29278256/2344280.mp4
 #EXTINF:-1 tvg-name="Uma Carta de Natal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//5qj2SSQPYsN7LNeunjIfkHguInH.jpg" group-title="FAMÍLIA",Uma Carta de Natal (2024)
@@ -215,6 +215,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2335094.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2334422.mp4
 #EXTINF:-1 tvg-name="Além da Sala de Aula (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//to3V05xmLAfIIQrp14GvTgGhvYS.jpg" group-title="FAMÍLIA",Além da Sala de Aula (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2334421.mp4
+#EXTINF:-1 tvg-name="Os Boxtrolls (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//uIvX4d9H6V2nSHuDGLo7JVZuOID.jpg" group-title="FAMÍLIA",Os Boxtrolls (2014)
+http://zzzip.lat:80/movie/65689527/29278256/2330716.mp4
 #EXTINF:-1 tvg-name="Fuga de Ravenshead (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ss7yvN0PAKX16lNOGVGTPQiujgD.jpg" group-title="FAMÍLIA",Fuga de Ravenshead (2010)
 http://zzzip.lat:80/movie/65689527/29278256/2330715.mp4
 #EXTINF:-1 tvg-name="Beatriz Vira-folhas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vOGhRR60Xzfxdj1u4QqFnHCBJae.jpg" group-title="FAMÍLIA",Beatriz Vira-folhas (2023)
@@ -231,26 +233,20 @@ http://zzzip.lat:80/movie/65689527/29278256/2325813.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325359.mp4
 #EXTINF:-1 tvg-name="Poropopó (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//h8BArXgNdlOwm21P3aF5OoNgvcQ.jpg" group-title="FAMÍLIA",Poropopó (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2325242.mp4
-#EXTINF:-1 tvg-name="Ursinho Pooh: Tempo de Agradecimento (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//espdkA0As9l7RUF3Sj1F1B29sR.jpg" group-title="FAMÍLIA",Ursinho Pooh: Tempo de Agradecimento (1999)
-http://zzzip.lat:80/movie/65689527/29278256/2323987.mp4
-#EXTINF:-1 tvg-name="Ursinho Pooh: Um Ano Muito Feliz (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//tWzNuIJE4OcVma9Fg8kQIrp4eCZ.jpg" group-title="FAMÍLIA",Ursinho Pooh: Um Ano Muito Feliz (2002)
-http://zzzip.lat:80/movie/65689527/29278256/2323934.mp4
 #EXTINF:-1 tvg-name="A Dama e o Vagabundo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//vnBl7huZPEPsxD2ZmqZqRBI3efr.jpg" group-title="FAMÍLIA",A Dama e o Vagabundo (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2070879.mp4
 #EXTINF:-1 tvg-name="Juntos para Sempre (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//9xARxrBE38tWUmHLTZy5NyGcLQ9.jpg" group-title="FAMÍLIA",Juntos para Sempre (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2070878.mp4
-#EXTINF:-1 tvg-name="Dumbo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4EoFz2i2h2OYtv51dAddVYeZXcj.jpg" group-title="FAMÍLIA",Dumbo (2019)
-http://zzzip.lat:80/movie/65689527/29278256/2070877.mp4
 #EXTINF:-1 tvg-name="Dora e a Cidade Perdida (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//zn6uvrCTymyl9dYkoU2XDODC8IC.jpg" group-title="FAMÍLIA",Dora e a Cidade Perdida (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2070754.mp4
 #EXTINF:-1 tvg-name="Samia - Correndo Atrás de um Sonho (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kqlZ6QPITs6jGg9wMdEsR9pKWGm.jpg" group-title="FAMÍLIA",Samia - Correndo Atrás de um Sonho (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2069196.mp4
-#EXTINF:-1 tvg-name="Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//76KW3XYGLcDqN0mBeUVudAd0avY.jpg" group-title="FAMÍLIA",Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)
-http://zzzip.lat:80/movie/65689527/29278256/2069152.mp4
-#EXTINF:-1 tvg-name="No Mundo da Lua (2015) (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//uKo4ESyXRTJt45YKN8ImCockJRY.jpg" group-title="FAMÍLIA",No Mundo da Lua (2015) (2015)
-http://zzzip.lat:80/movie/65689527/29278256/2068404.mp4
+#EXTINF:-1 tvg-name="Em Busca do Vale Encantado X: A Grande Migração (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//o0SOb16IJF0pxe1UtuYcWA4NCHX.jpg" group-title="FAMÍLIA",Em Busca do Vale Encantado X: A Grande Migração (2003)
+http://zzzip.lat:80/movie/65689527/29278256/2069151.mp4
 #EXTINF:-1 tvg-name="Papai Bate um Bolão (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//dxnNBSI3jrvkgH7MeMTWZTli6tH.jpg" group-title="FAMÍLIA",Papai Bate um Bolão (2005)
 http://zzzip.lat:80/movie/65689527/29278256/2055964.mp4
+#EXTINF:-1 tvg-name="Um Conto de Natal (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//38NCcPC1zJ6hzQYvzPor5uguvDs.jpg" group-title="FAMÍLIA",Um Conto de Natal (2001)
+http://zzzip.lat:80/movie/65689527/29278256/2054275.mp4
 #EXTINF:-1 tvg-name="D.P.A. 4: O Fantástico Reino de Ondion (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nbof7tfNUpLsecCuYAKTBq27TDz.jpg" group-title="FAMÍLIA",D.P.A. 4: O Fantástico Reino de Ondion (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2053574.mp4
 #EXTINF:-1 tvg-name="Minha Filha É Um Quarterback (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//mrejNUR8giaAYIJkaLztELRrVXe.jpg" group-title="FAMÍLIA",Minha Filha É Um Quarterback (2008)
@@ -289,8 +285,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1864003.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863999.mp4
 #EXTINF:-1 tvg-name="O Voo do Navegador (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//b5JF37cP5Hj7AeNdBevDpjy1aOf.jpg" group-title="FAMÍLIA",O Voo do Navegador (1986)
 http://zzzip.lat:80/movie/65689527/29278256/1863993.mp4
-#EXTINF:-1 tvg-name="Encolhi a Professora (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//pKMOSVrgpTbEfa0E27EdQmSkyxD.jpg" group-title="FAMÍLIA",Encolhi a Professora (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1863990.mp4
+#EXTINF:-1 tvg-name="Ninguem Segura Esse Bebe (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//dOpzTdejvtegkHGk5Uf5ILspXVe.jpg" group-title="FAMÍLIA",Ninguem Segura Esse Bebe (1994)
+http://zzzip.lat:80/movie/65689527/29278256/1863986.mp4
 #EXTINF:-1 tvg-name="Tigre (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//x53VVMCKNiEABqRgeXjEa2gGbRB.jpg" group-title="FAMÍLIA",Tigre (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1863983.mp4
 #EXTINF:-1 tvg-name="And the Breadwinner Is (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fELjp7LpQv8g5JENmRk6SMI7nFj.jpg" group-title="FAMÍLIA",And the Breadwinner Is (2025)
@@ -327,6 +323,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863913.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863909.mp4
 #EXTINF:-1 tvg-name="Alvin e os Esquilos (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//gDRrwSY68lDFobLaVLZNDdX9mKp.jpg" group-title="FAMÍLIA",Alvin e os Esquilos (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1863903.mp4
+#EXTINF:-1 tvg-name="Postman Pat: The Movie (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//xgglC10ULiTtmfIu60wDP4OCmiC.jpg" group-title="FAMÍLIA",Postman Pat: The Movie (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1863899.mp4
 #EXTINF:-1 tvg-name="Doces ou Travessuras (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fV58h19dy7Swa3oU5eY8AQCznsJ.jpg" group-title="FAMÍLIA",Doces ou Travessuras (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863895.mp4
 #EXTINF:-1 tvg-name="Filhos do Paraiso (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//coUGwSsdWBfRe6mbYQPYTMpnfcM.jpg" group-title="FAMÍLIA",Filhos do Paraiso (1997)
@@ -337,8 +335,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863885.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863881.mp4
 #EXTINF:-1 tvg-name="Nice View (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//tQnIsgXkAWH4iLrY79GArjCzMDq.jpg" group-title="FAMÍLIA",Nice View (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1863880.mp4
-#EXTINF:-1 tvg-name="Lua de Cristal (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//ykEm0EvCtGI0727XK6xt7fCbUlQ.jpg" group-title="FAMÍLIA",Lua de Cristal (1990)
-http://zzzip.lat:80/movie/65689527/29278256/1863877.mp4
 #EXTINF:-1 tvg-name="Papai Noel Existe (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//3szP5h7tSJdWsX12Wmf0uWOphSR.jpg" group-title="FAMÍLIA",Papai Noel Existe (1984)
 http://zzzip.lat:80/movie/65689527/29278256/1863874.mp4
 #EXTINF:-1 tvg-name="Desventuras em Serie (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//uwyMKPAG56T8SkiwMrmkkB6Gqmc.jpg" group-title="FAMÍLIA",Desventuras em Serie (2004)
@@ -373,12 +369,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1863813.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863810.mp4
 #EXTINF:-1 tvg-name="O Presente (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//pLgGhDX0wTzdAkTLXAqrdONgiCd.jpg" group-title="FAMÍLIA",O Presente (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1863806.mp4
+#EXTINF:-1 tvg-name="Tom e Jerry  O Anel Magico (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//7w9htTCL9ikMzoduvAQfSm6bDIK.jpg" group-title="FAMÍLIA",Tom e Jerry  O Anel Magico (2002)
+http://zzzip.lat:80/movie/65689527/29278256/1863805.mp4
 #EXTINF:-1 tvg-name="Pequenos Espioes 1 (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//h7GC3f0YBKw6DrLXxdFNMZ1BhwR.jpg" group-title="FAMÍLIA",Pequenos Espioes 1 (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1863802.mp4
 #EXTINF:-1 tvg-name="Os Seus, os Meus e os Nossos (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//5AQ9RLdv5Po91B7s7MNPQmqHtjt.jpg" group-title="FAMÍLIA",Os Seus, os Meus e os Nossos (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1863792.mp4
-#EXTINF:-1 tvg-name="Cacadores de Dragoes (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//m32peFDjg0GLBYq6n88hX9EKa6Q.jpg" group-title="FAMÍLIA",Cacadores de Dragoes (2008)
-http://zzzip.lat:80/movie/65689527/29278256/1863788.mp4
+#EXTINF:-1 tvg-name="Barbie: Um Natal Perfeito (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//rdWcoJMn7ZwXpTTChNy1OIqwit3.jpg" group-title="FAMÍLIA",Barbie: Um Natal Perfeito (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1863785.mp4
 #EXTINF:-1 tvg-name="O Rapaz e o Monstro (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//o3KuY5C8RWQ8BpAqqTbwi7hRtPZ.jpg" group-title="FAMÍLIA",O Rapaz e o Monstro (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1863781.mp4
 #EXTINF:-1 tvg-name="Doutora Brinquedos - Veterinaria (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//cCy5vLXRQkCAHOB5BPN4XIquxIt.jpg" group-title="FAMÍLIA",Doutora Brinquedos - Veterinaria (2015)
@@ -387,8 +385,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863778.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863776.mp4
 #EXTINF:-1 tvg-name="Paraiso Perdido O Caminho Para Eternidade 2 (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//nHRiCbGRtNLnX0r3vOcKTbg3XUn.jpg" group-title="FAMÍLIA",Paraiso Perdido O Caminho Para Eternidade 2 (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1863774.mp4
-#EXTINF:-1 tvg-name="As Tartarugas Ninja III (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//vQ4DQb617N4ipB7LPfUIfGR3X9P.jpg" group-title="FAMÍLIA",As Tartarugas Ninja III (1993)
-http://zzzip.lat:80/movie/65689527/29278256/1863770.mp4
 #EXTINF:-1 tvg-name="Aposentados e Curiosos (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cqMM9MH2m3b8pGu457ZY1HQueSW.jpg" group-title="FAMÍLIA",Aposentados e Curiosos (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1863764.mp4
 #EXTINF:-1 tvg-name="Digimon Adventure tri - Capitulo 3 Confissao (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//kY6foWRGKPk2u6BykQiAiWqKlZg.jpg" group-title="FAMÍLIA",Digimon Adventure tri - Capitulo 3 Confissao (2016)
@@ -415,6 +411,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863717.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863710.mp4
 #EXTINF:-1 tvg-name="A Pequena Travessa (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//zH9UWgUiDGEilm5j0rm2SRLy6fN.jpg" group-title="FAMÍLIA",A Pequena Travessa (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863702.mp4
+#EXTINF:-1 tvg-name="A Nova Onda do Kronk (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//7g5Y8bLhThN91pqhJs7KVylwIXi.jpg" group-title="FAMÍLIA",A Nova Onda do Kronk (2005)
+http://zzzip.lat:80/movie/65689527/29278256/1863699.mp4
 #EXTINF:-1 tvg-name="Meu Pequeno Ladrao (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//snMFrUGLpwYVLyWRpnv803QnpV6.jpg" group-title="FAMÍLIA",Meu Pequeno Ladrao (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1863695.mp4
 #EXTINF:-1 tvg-name="18 Presentes (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//drfRlZj5ax9QYXqHJpbnzFnc5TB.jpg" group-title="FAMÍLIA",18 Presentes (2020)
@@ -429,8 +427,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863681.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863669.mp4
 #EXTINF:-1 tvg-name="Corina Uma Baba Perfeita (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//pYZOe1JWOSsXdczMn4ssZSBULPo.jpg" group-title="FAMÍLIA",Corina Uma Baba Perfeita (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1863663.mp4
-#EXTINF:-1 tvg-name="Se Meu Fusca Falasse 2 (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//j4NQTMsVEHgqacmxvnenF7HX7GA.jpg" group-title="FAMÍLIA",Se Meu Fusca Falasse 2 (1997)
-http://zzzip.lat:80/movie/65689527/29278256/1863661.mp4
+#EXTINF:-1 tvg-name="LEGO DC Comics Super Herois: Liga da Justica vs Liga Bizarro (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//seXV7qj6OnbVj5TgjRoVTj9OfVU.jpg" group-title="FAMÍLIA",LEGO DC Comics Super Herois: Liga da Justica vs Liga Bizarro (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1863658.mp4
 #EXTINF:-1 tvg-name="Le Pupille (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5mxAnaVatajEs8wmJzYV9J9HdfO.jpg" group-title="FAMÍLIA",Le Pupille (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1863655.mp4
 #EXTINF:-1 tvg-name="Team Marco (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lgEnZXUE2U6dqXZPU8fZbuBkViB.jpg" group-title="FAMÍLIA",Team Marco (2020)
@@ -509,8 +507,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863526.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863522.mp4
 #EXTINF:-1 tvg-name="Oliver! (1968)" tvg-logo="https://image.tmdb.org/t/p/w500//1XJgoaOWKrqxkKeBKWLKSigqG8c.jpg" group-title="FAMÍLIA",Oliver! (1968)
 http://zzzip.lat:80/movie/65689527/29278256/1863519.mp4
-#EXTINF:-1 tvg-name="Quero Ser Grande (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//6RP9H4BobYPU1J2BfgcvYkWJcAY.jpg" group-title="FAMÍLIA",Quero Ser Grande (1988)
-http://zzzip.lat:80/movie/65689527/29278256/1863516.mp4
 #EXTINF:-1 tvg-name="Duma (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//opoDxQW9S6SaiP8rY7urw16QVTL.jpg" group-title="FAMÍLIA",Duma (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1863512.mp4
 #EXTINF:-1 tvg-name="Tropa Zero (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//l4TLFNVqGq62ULC7xf0g4IZ5hoi.jpg" group-title="FAMÍLIA",Tropa Zero (2019)
@@ -527,8 +523,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863482.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863479.mp4
 #EXTINF:-1 tvg-name="Missao Quase Impossivel (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ccoL6SB1efI9epaLrqxwHVZ8uKN.jpg" group-title="FAMÍLIA",Missao Quase Impossivel (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1863472.mp4
-#EXTINF:-1 tvg-name="Klaus (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//guyZW9AQdTMp2F4esttjyIMMK1k.jpg" group-title="FAMÍLIA",Klaus (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1863469.mp4
 #EXTINF:-1 tvg-name="O Diario Da Princesa 1 (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg" group-title="FAMÍLIA",O Diario Da Princesa 1 (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1863465.mp4
 #EXTINF:-1 tvg-name="Flicka 2 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//arHrxRFzIx06eYhijR5SmrRU6gG.jpg" group-title="FAMÍLIA",Flicka 2 (2010)
@@ -539,8 +533,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863461.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863454.mp4
 #EXTINF:-1 tvg-name="O Filho do Ace Ventura (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//yj8a9BMuIUgeKhKZRWJVeKE5jXl.jpg" group-title="FAMÍLIA",O Filho do Ace Ventura (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1863451.mp4
-#EXTINF:-1 tvg-name="Fixies - Amigos Secretos (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//9zaToGTmlWfRBAzsk4vYWMtM1bD.jpg" group-title="FAMÍLIA",Fixies - Amigos Secretos (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1863443.mp4
+#EXTINF:-1 tvg-name="Pinóquio (1940) (1940)" tvg-logo="https://image.tmdb.org/t/p/w500//vu1nTbBoQPCtdvrUOe6UFxa8wIr.jpg" group-title="FAMÍLIA",Pinóquio (1940) (1940)
+http://zzzip.lat:80/movie/65689527/29278256/1863447.mp4
 #EXTINF:-1 tvg-name="Luccas Neto em: A Gincana Na Netoland (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pX0diuVyLlOOs6YiqXrdpDVEQoX.jpg" group-title="FAMÍLIA",Luccas Neto em: A Gincana Na Netoland (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1863433.mp4
 #EXTINF:-1 tvg-name="Algo para Acreditar (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//bmLmEBlSDluFzEWwdEoqCFAThdS.jpg" group-title="FAMÍLIA",Algo para Acreditar (2020)
@@ -583,10 +577,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1863361.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863358.mp4
 #EXTINF:-1 tvg-name="Luccas Neto em: O Hotel Mágico (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ggVEV9z7k3Fd2DqnDiSudVCgCU3.jpg" group-title="FAMÍLIA",Luccas Neto em: O Hotel Mágico (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1863354.mp4
-#EXTINF:-1 tvg-name="Barbie: Super Princesa (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//89KU9Zk4l1EEDdS88wzvReAwVlj.jpg" group-title="FAMÍLIA",Barbie: Super Princesa (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1863353.mp4
 #EXTINF:-1 tvg-name="Jumanji - Bem-Vindo a Selva (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//uT1pHr90KqQGMucv7YgyPdxhMiC.jpg" group-title="FAMÍLIA",Jumanji - Bem-Vindo a Selva (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1863350.mp4
+#EXTINF:-1 tvg-name="Dias de Inverno (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//3f8WNiywufXSLXitLUq8vk8LOh2.jpg" group-title="FAMÍLIA",Dias de Inverno (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1863347.mp4
 #EXTINF:-1 tvg-name="Oz - Magico e Poderoso (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//oh4J8VEdORbZkajRlJDQqHvM5tj.jpg" group-title="FAMÍLIA",Oz - Magico e Poderoso (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1863343.mp4
 #EXTINF:-1 tvg-name="O Pequeno Spirou (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//oSGAjR1pm8jpKCWEqOTnstLNlCl.jpg" group-title="FAMÍLIA",O Pequeno Spirou (2017)
@@ -613,6 +607,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863292.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863288.mp4
 #EXTINF:-1 tvg-name="Dormindo Fora de Casa (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//8R4lpFHyMXY4A8CVc9WeLUO1IgB.jpg" group-title="FAMÍLIA",Dormindo Fora de Casa (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1863285.mp4
+#EXTINF:-1 tvg-name="Dr. Dolittle (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//tLrchGMIkdo1KamQJA6fwvDQEy0.jpg" group-title="FAMÍLIA",Dr. Dolittle (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1863282.mp4
 #EXTINF:-1 tvg-name="Uma Virada do Destino (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//dfrMP4fB1YOBLTDwWx1QmmWTKmf.jpg" group-title="FAMÍLIA",Uma Virada do Destino (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1863279.mp4
 #EXTINF:-1 tvg-name="Soul Surfer: Coragem de Viver (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//q1Lj4O99guQTPNsPGiUgsxfFvXK.jpg" group-title="FAMÍLIA",Soul Surfer: Coragem de Viver (2011)
@@ -629,14 +625,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1863263.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863256.mp4
 #EXTINF:-1 tvg-name="Um Tio Quase Perfeito (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//vxBG1DIwfnNTzq6BIHIkWIXdR4t.jpg" group-title="FAMÍLIA",Um Tio Quase Perfeito (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1863253.mp4
-#EXTINF:-1 tvg-name="Bernie, o Golfinho (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//lHqItazez95c6Ar1z4va6ngTQlD.jpg" group-title="FAMÍLIA",Bernie, o Golfinho (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1863239.mp4
-#EXTINF:-1 tvg-name="O Jardim Secreto (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//fVeMN35BExINaKiO78ThVTwn1xS.jpg" group-title="FAMÍLIA",O Jardim Secreto (1993)
-http://zzzip.lat:80/movie/65689527/29278256/1863236.mp4
 #EXTINF:-1 tvg-name="O Clube das Babás (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//juT5eKRDhmluaiVhymjViyXArCq.jpg" group-title="FAMÍLIA",O Clube das Babás (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1863233.mp4
 #EXTINF:-1 tvg-name="Tempo De Esperanca (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//mD7nhUJvF4JTRclQaQfktVFnABF.jpg" group-title="FAMÍLIA",Tempo De Esperanca (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1863230.mp4
+#EXTINF:-1 tvg-name="Abracadabra (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//kIzKIA43hE26HRV77RTYtZwjOSM.jpg" group-title="FAMÍLIA",Abracadabra (1993)
+http://zzzip.lat:80/movie/65689527/29278256/1863226.mp4
 #EXTINF:-1 tvg-name="Perdido pra Cachorro 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//XGGblbJN5OTqsspH6BZnOTBILs.jpg" group-title="FAMÍLIA",Perdido pra Cachorro 2 (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1863223.mp4
 #EXTINF:-1 tvg-name="Querida! Encolhi as Crianças (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//9Jlqv5VpNxEzgcdm5jNHEDqOKdt.jpg" group-title="FAMÍLIA",Querida! Encolhi as Crianças (1989)
@@ -671,6 +665,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1863166.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863162.mp4
 #EXTINF:-1 tvg-name="Christopher Robin - Um Reencontro Inesquecivel (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//zTlGXx2A1JwdaLvLQXmb0lYBdDt.jpg" group-title="FAMÍLIA",Christopher Robin - Um Reencontro Inesquecivel (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863159.mp4
+#EXTINF:-1 tvg-name="Diário de um Banana 4: Caindo na Estrada (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//dsVyfkAdTDZWNMiaY39nYwrheZQ.jpg" group-title="FAMÍLIA",Diário de um Banana 4: Caindo na Estrada (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1863156.mp4
 #EXTINF:-1 tvg-name="O Zelador Animal (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//k8XEkCbaBwjdHMhBgG3PLEmY0sv.jpg" group-title="FAMÍLIA",O Zelador Animal (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1863149.mp4
 #EXTINF:-1 tvg-name="Imagine Só (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//5NpLfSEcvoMPjScMMSl0KsBD17p.jpg" group-title="FAMÍLIA",Imagine Só (2009)
@@ -707,10 +703,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863099.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863095.mp4
 #EXTINF:-1 tvg-name="Uma Aventura e Tanto (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//euVG3Rjmd5HSOjzixfxO7qf9DKH.jpg" group-title="FAMÍLIA",Uma Aventura e Tanto (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1863092.mp4
-#EXTINF:-1 tvg-name="Tomorrowland - Um Lugar Onde Nada e impossivel (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//i7vf2ByJw8V7FLQNc2HYxHTNned.jpg" group-title="FAMÍLIA",Tomorrowland - Um Lugar Onde Nada e impossivel (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1863089.mp4
-#EXTINF:-1 tvg-name="Uma Viagem Extraordinária (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//1Wh07S9BnTV6QxaSCT1Nj4uQSwJ.jpg" group-title="FAMÍLIA",Uma Viagem Extraordinária (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1863085.mp4
 #EXTINF:-1 tvg-name="Esqueceram de Mim 2: Perdido em Nova York (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//6s8Xy1HMPa0FAZIFu2J4V4HUDeC.jpg" group-title="FAMÍLIA",Esqueceram de Mim 2: Perdido em Nova York (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1863082.mp4
 #EXTINF:-1 tvg-name="Tudo Que Uma Garota Quer (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//Xa1yPowcEEP1ec3zVRAFobRCiy.jpg" group-title="FAMÍLIA",Tudo Que Uma Garota Quer (2003)
@@ -751,8 +743,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863008.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863004.mp4
 #EXTINF:-1 tvg-name="Fala Serio Mae (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//p4YiseA6zPrXQMAJ7dj9GxCTHmo.jpg" group-title="FAMÍLIA",Fala Serio Mae (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1862994.mp4
-#EXTINF:-1 tvg-name="A Era do Gelo 3 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//pW4i32dbjMcMDLIHdzbhN2CgBR4.jpg" group-title="FAMÍLIA",A Era do Gelo 3 (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1862991.mp4
 #EXTINF:-1 tvg-name="Epiphany Amor e Perdao (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//6xuz2X8VXlMMINDwY5UZNKUhaeI.jpg" group-title="FAMÍLIA",Epiphany Amor e Perdao (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1862987.mp4
 #EXTINF:-1 tvg-name="Popeye (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//hCCp4pESgYY6uTFARYf4UYV1BdU.jpg" group-title="FAMÍLIA",Popeye (1980)
@@ -763,8 +753,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862980.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862977.mp4
 #EXTINF:-1 tvg-name="Cada um tem a Gemea que Merece (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//cklXRmdNUmXSkM0gMAz30pkzGGx.jpg" group-title="FAMÍLIA",Cada um tem a Gemea que Merece (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1862974.mp4
-#EXTINF:-1 tvg-name="O Mistério de Robin Hood (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//uc4pjBZk3IUuVZwCjQH7gwPyfoA.jpg" group-title="FAMÍLIA",O Mistério de Robin Hood (1990)
-http://zzzip.lat:80/movie/65689527/29278256/1862961.mp4
 #EXTINF:-1 tvg-name="A Hora da Virada (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//lzKhuEM6bf4ypZb4uQqQOqqyPXa.jpg" group-title="FAMÍLIA",A Hora da Virada (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1862947.mp4
 #EXTINF:-1 tvg-name="Esqueceram de Mim (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//pmtroTSObvJpIofRx9JN1QjsWTB.jpg" group-title="FAMÍLIA",Esqueceram de Mim (1990)
@@ -795,6 +783,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1862884.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862881.mp4
 #EXTINF:-1 tvg-name="Meu Marido Virou um Cachorro (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//geGmY1YtD3Xp0cimMPQWIL0d8zZ.jpg" group-title="FAMÍLIA",Meu Marido Virou um Cachorro (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1862874.mp4
+#EXTINF:-1 tvg-name="Fada Madrinha (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//3NGfIT0w5twxgkvSTA7lQpW2K14.jpg" group-title="FAMÍLIA",Fada Madrinha (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1862870.mp4
 #EXTINF:-1 tvg-name="Flora e Ulysses (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//zv1NUGF2nv3smvfsLDIXEwstWpC.jpg" group-title="FAMÍLIA",Flora e Ulysses (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1862867.mp4
 #EXTINF:-1 tvg-name="A aventura de ARI: meu amigo robô (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//jJjkjLEndc8PrBPVumnLZExoYEl.jpg" group-title="FAMÍLIA",A aventura de ARI: meu amigo robô (2021)
@@ -821,6 +811,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1862823.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862820.mp4
 #EXTINF:-1 tvg-name="Marley & Eu (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//pwRypr5XwMJFztJ5DfS8qK10V4t.jpg" group-title="FAMÍLIA",Marley & Eu (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1862816.mp4
+#EXTINF:-1 tvg-name="Dr. Dolittle 2 (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//mznxoYMKFOmJt7TOn12XHy4YiH1.jpg" group-title="FAMÍLIA",Dr. Dolittle 2 (2001)
+http://zzzip.lat:80/movie/65689527/29278256/1862810.mp4
 #EXTINF:-1 tvg-name="O Casamento dos Trapalhões (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//qYtgB6HN3jVD5kCYt4fgwVeepZT.jpg" group-title="FAMÍLIA",O Casamento dos Trapalhões (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1862806.mp4
 #EXTINF:-1 tvg-name="10 Horas Para o Natal (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//zQF84E6xXSPur1gEbyKJ2P1BECp.jpg" group-title="FAMÍLIA",10 Horas Para o Natal (2020)
@@ -849,8 +841,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862746.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862742.mp4
 #EXTINF:-1 tvg-name="Na Rédea Curta (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rkGIrww1XY61uKVHi3jPW3HCSN8.jpg" group-title="FAMÍLIA",Na Rédea Curta (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1862739.mp4
-#EXTINF:-1 tvg-name="O Bicho Vai Pegar 1 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//t6n81JDmbKnjjdagHmPx3gSGVNr.jpg" group-title="FAMÍLIA",O Bicho Vai Pegar 1 (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1862736.mp4
 #EXTINF:-1 tvg-name="Os Heróis Trapalhões: Uma Aventura na Selva (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//453yiNegbpWSsQQLNUCs1McIIS7.jpg" group-title="FAMÍLIA",Os Heróis Trapalhões: Uma Aventura na Selva (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1862732.mp4
 #EXTINF:-1 tvg-name="Jack (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//9W6UI8UQ4YdLCAaPFd0lcKJ1tX4.jpg" group-title="FAMÍLIA",Jack (1996)
@@ -899,8 +889,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862601.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862598.mp4
 #EXTINF:-1 tvg-name="Beanie (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bDmciui64L8MzAFWWIt405N9Kvz.jpg" group-title="FAMÍLIA",Beanie (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1862592.mp4
-#EXTINF:-1 tvg-name="A Família Noel (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//xOkrJgY9oHl0FMkR8VqOgYEmp7f.jpg" group-title="FAMÍLIA",A Família Noel (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1862589.mp4
 #EXTINF:-1 tvg-name="A Turma dos Geeks (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//g1tbXOXLMqqxIANtIapzwiJVDCS.jpg" group-title="FAMÍLIA",A Turma dos Geeks (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1862584.mp4
 #EXTINF:-1 tvg-name="Um Natal com Teddy (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mDKmfsU32us6F5N9Nhh8nCRd4NN.jpg" group-title="FAMÍLIA",Um Natal com Teddy (2022)
@@ -931,6 +919,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1862539.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862536.mp4
 #EXTINF:-1 tvg-name="Pesos Pesados (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//9asfY7y9qhonc888JdTrYRNXjE8.jpg" group-title="FAMÍLIA",Pesos Pesados (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1862533.mp4
+#EXTINF:-1 tvg-name="Leo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gSOVog7ydsaF1YpgAqBqnKYFGY.jpg" group-title="FAMÍLIA",Leo (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1862529.mp4
 #EXTINF:-1 tvg-name="Trocados (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//qvzfsE88SJAKql3IGl2Y2KdQpAV.jpg" group-title="FAMÍLIA",Trocados (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1862526.mp4
 #EXTINF:-1 tvg-name="Pica-Pau: As Férias no Acampamento (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dtZcntP9YCOi04iga6tR6UnZqAO.jpg" group-title="FAMÍLIA",Pica-Pau: As Férias no Acampamento (2024)
@@ -939,8 +929,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862523.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862519.mp4
 #EXTINF:-1 tvg-name="Benji - Um Cão Desafia a Selva (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//tTqPFRq3zKaEdssojDEf5ghGJKI.jpg" group-title="FAMÍLIA",Benji - Um Cão Desafia a Selva (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1862513.mp4
-#EXTINF:-1 tvg-name="Wallace & Gromit - Avengança (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9kzs6gPSOWqqjZz1eHWEvNTW9Dx.jpg" group-title="FAMÍLIA",Wallace & Gromit - Avengança (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1862509.mp4
 #EXTINF:-1 tvg-name="Deu a Louca na História: O Filme (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//joJGjHPtqgZs8RhcrIRWKdRIJJB.jpg" group-title="FAMÍLIA",Deu a Louca na História: O Filme (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1862503.mp4
 #EXTINF:-1 tvg-name="O Diabólico Agente D.C. (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//lPQuyy0oW6xU520f5CpLphrdN4g.jpg" group-title="FAMÍLIA",O Diabólico Agente D.C. (1997)
@@ -1011,8 +999,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862372.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862362.mp4
 #EXTINF:-1 tvg-name="Crescer Não é Brincadeira (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//c8HEdeEEp9KL30t4ws7dz6npakc.jpg" group-title="FAMÍLIA",Crescer Não é Brincadeira (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1862358.mp4
-#EXTINF:-1 tvg-name="Alice dos Anjos (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//1eaNYp8sgO0SUPoolQPIzICvvfM.jpg" group-title="FAMÍLIA",Alice dos Anjos (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1862355.mp4
 #EXTINF:-1 tvg-name="Sr. Carrinho e os Cavaleiros Templários (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//qWuCK5h5o7pQDILZgQYHSIc59TX.jpg" group-title="FAMÍLIA",Sr. Carrinho e os Cavaleiros Templários (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1862352.mp4
 #EXTINF:-1 tvg-name="Babe - O Porquinho Atrapalhado na Cidade (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//xseIZmlJYWhZM6jspvRXQ2M1kMQ.jpg" group-title="FAMÍLIA",Babe - O Porquinho Atrapalhado na Cidade (1998)
@@ -1109,8 +1095,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862160.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862157.mp4
 #EXTINF:-1 tvg-name="Rugrats em Paris  O Filme (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//1H0c36qo2Wv3LTr2UPDDLHBkPN5.jpg" group-title="FAMÍLIA",Rugrats em Paris  O Filme (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1862154.mp4
-#EXTINF:-1 tvg-name="Tom e Jerry  A Fantastica Fabrica de Chocolates (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//zViPy2FpbtCU4kkedW3uK45aKUg.jpg" group-title="FAMÍLIA",Tom e Jerry  A Fantastica Fabrica de Chocolates (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1862150.mp4
 #EXTINF:-1 tvg-name="Uma Equipe Boa pra Cachorro (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7dy7qz736fvx3KBECpNKZNP6sRC.jpg" group-title="FAMÍLIA",Uma Equipe Boa pra Cachorro (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1862147.mp4
 #EXTINF:-1 tvg-name="Menino Maluquinho 2 A Aventura (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//9NS8fQp14xFPofYoY7Ly9YiH8rK.jpg" group-title="FAMÍLIA",Menino Maluquinho 2 A Aventura (1998)
@@ -1165,8 +1149,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862027.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862026.mp4
 #EXTINF:-1 tvg-name="Quem Vai Salvar o Natal? 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//iy4dqJmU4lfjySo0KPOCAXbQxbO.jpg" group-title="FAMÍLIA",Quem Vai Salvar o Natal? 2 (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1862009.mp4
-#EXTINF:-1 tvg-name="Atlantis: O Retorno de Milo (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//541LAj7Usd5SdgCuDCh0OnnJcmi.jpg" group-title="FAMÍLIA",Atlantis: O Retorno de Milo (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1862004.mp4
 #EXTINF:-1 tvg-name="As Novas Aventuras do Fusca (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//2owUFcJsLJw7e6k6CliDRWkoGX4.jpg" group-title="FAMÍLIA",As Novas Aventuras do Fusca (1974)
 http://zzzip.lat:80/movie/65689527/29278256/1862001.mp4
 #EXTINF:-1 tvg-name="O Mistério dos Escavadores (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//kxdmkyKXS31wOjGAhJFYkj2KnBg.jpg" group-title="FAMÍLIA",O Mistério dos Escavadores (2003)
@@ -1229,10 +1211,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861870.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861867.mp4
 #EXTINF:-1 tvg-name="Percy Jackson e Ladrao de Raios (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//bcTRDr6wTCEjSeXCGEmHrGhwPqf.jpg" group-title="FAMÍLIA",Percy Jackson e Ladrao de Raios (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1861864.mp4
-#EXTINF:-1 tvg-name="Os Casagrandes: O Filme (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//yRD3xPQuEbANBcSWiEfiydKQRkz.jpg" group-title="FAMÍLIA",Os Casagrandes: O Filme (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1861860.mp4
-#EXTINF:-1 tvg-name="O Cão e a Raposa (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//2GcEm7Oq65yCVZ7Xo89mm9aAwMJ.jpg" group-title="FAMÍLIA",O Cão e a Raposa (1981)
-http://zzzip.lat:80/movie/65689527/29278256/1861854.mp4
 #EXTINF:-1 tvg-name="As Férias de Mr. Bean (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//xzv9PbBGTQChXinU6bIPfz1cqPb.jpg" group-title="FAMÍLIA",As Férias de Mr. Bean (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1861850.mp4
 #EXTINF:-1 tvg-name="Uma Quedinha de Natal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//p9wwj23RF3Nqjj0EzxsDx0s2aV7.jpg" group-title="FAMÍLIA",Uma Quedinha de Natal (2022)
@@ -1249,6 +1227,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861823.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861820.mp4
 #EXTINF:-1 tvg-name="Doze é Demais (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//kWFxqnDGY5D9dYZn97bikXpB5DR.jpg" group-title="FAMÍLIA",Doze é Demais (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861816.mp4
+#EXTINF:-1 tvg-name="Um Conto Sobre o Tempo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2yE8knDkIZWSQACQEmxX7HdUtlP.jpg" group-title="FAMÍLIA",Um Conto Sobre o Tempo (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1861813.mp4
 #EXTINF:-1 tvg-name="CJ7 - O Brinquedo Mágico (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//dPPMfNgrSLmsQ5MQ9gCy53ZHrX5.jpg" group-title="FAMÍLIA",CJ7 - O Brinquedo Mágico (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1861806.mp4
 #EXTINF:-1 tvg-name="Nanny McPhee 2: E as Lições Mágicas (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//cS5VhYcpa74KcResDTrCsI5C4Ro.jpg" group-title="FAMÍLIA",Nanny McPhee 2: E as Lições Mágicas (2010)
@@ -1269,8 +1249,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861776.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861769.mp4
 #EXTINF:-1 tvg-name="Entre Pais e Filhos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mBDcrIfS05tey1qF575wxMICqSy.jpg" group-title="FAMÍLIA",Entre Pais e Filhos (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1861766.mp4
-#EXTINF:-1 tvg-name="Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//e8hmNAAcRCUa1jJBLl5J10oBTBf.jpg" group-title="FAMÍLIA",Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1861763.mp4
 #EXTINF:-1 tvg-name="Pinóquio (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//hVPMjz4GXxxS4dMcaxTComi3KzR.jpg" group-title="FAMÍLIA",Pinóquio (2022) (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861753.mp4
 #EXTINF:-1 tvg-name="Férias de Verão (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//mcMj1XhDPyxa0xuZ9aNrbPVs1CJ.jpg" group-title="FAMÍLIA",Férias de Verão (2023)
@@ -1331,6 +1309,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861655.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861651.mp4
 #EXTINF:-1 tvg-name="Victoria e Mistério (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dLPNyA7ijz3T3cu2tLSkSQajXwY.jpg" group-title="FAMÍLIA",Victoria e Mistério (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1861648.mp4
+#EXTINF:-1 tvg-name="A Princesa e o Feitiço do Tempo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//t6Q6B0Iv3n9Vrrc4VcYgYS8y28y.jpg" group-title="FAMÍLIA",A Princesa e o Feitiço do Tempo (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1861643.mp4
 #EXTINF:-1 tvg-name="Abracadabra 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//8G7EaPTocE0ok3YNxo972woo9EP.jpg" group-title="FAMÍLIA",Abracadabra 2 (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861640.mp4
 #EXTINF:-1 tvg-name="Modo Herói (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//z8BgAXmIwPlK54wtqdeWrBXYXNt.jpg" group-title="FAMÍLIA",Modo Herói (2021)
@@ -1343,6 +1323,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861627.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861624.mp4
 #EXTINF:-1 tvg-name="Um Filme Minecraft (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//4VtkIaj76TpQNfhDHXQDdT9uBN5.jpg" group-title="FAMÍLIA",Um Filme Minecraft (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1861620.mp4
+#EXTINF:-1 tvg-name="Faça Um Desejo! (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//801RIZKpUeSrXjgmWGiiurzERls.jpg" group-title="FAMÍLIA",Faça Um Desejo! (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1861618.mp4
 #EXTINF:-1 tvg-name="Copperman - Um Herói Especial (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qgyTgQ6xoeuqHLcTLOIV0ZfCtYO.jpg" group-title="FAMÍLIA",Copperman - Um Herói Especial (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1861616.mp4
 #EXTINF:-1 tvg-name="12 Horas Para o Fim do Mundo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//gurQloozD4oBjjCBhqm3KPjxWxL.jpg" group-title="FAMÍLIA",12 Horas Para o Fim do Mundo (2022)
@@ -1383,22 +1365,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1861546.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861544.mp4
 #EXTINF:-1 tvg-name="Ali Babá e os Quarenta Ladrões (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//AuoLAGJvUFGv6LtvWv2EgtCJWfw.jpg" group-title="FAMÍLIA",Ali Babá e os Quarenta Ladrões (1972)
 http://zzzip.lat:80/movie/65689527/29278256/1861542.mp4
-#EXTINF:-1 tvg-name="A Fada do Dente (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7Biyu5aP0o86GjxnffsHThYN4h1.jpg" group-title="FAMÍLIA",A Fada do Dente (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1861535.mp4
 #EXTINF:-1 tvg-name="Rock My Heart (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//mFl6xsdaDNzM4KxhJOIJkq9wXBp.jpg" group-title="FAMÍLIA",Rock My Heart (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1861534.mp4
 #EXTINF:-1 tvg-name="Reuniao De Família Natal Especial (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//dQBdhl5ogydQVjoWIqagC6jJPzi.jpg" group-title="FAMÍLIA",Reuniao De Família Natal Especial (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1861528.mp4
-#EXTINF:-1 tvg-name="Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//vLHoUumoFz32rDuPWDpJv3RwlEM.jpg" group-title="FAMÍLIA",Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)
-http://zzzip.lat:80/movie/65689527/29278256/1861523.mp4
 #EXTINF:-1 tvg-name="A Família Buscapé (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//1yEKkVxRHhHBG1Wk6kxxhMN5nhX.jpg" group-title="FAMÍLIA",A Família Buscapé (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1861521.mp4
 #EXTINF:-1 tvg-name="Pequeno Milagre (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//bzqTL1SqO7sD1KPwbiJDAZg46cm.jpg" group-title="FAMÍLIA",Pequeno Milagre (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1861519.mp4
 #EXTINF:-1 tvg-name="Felix, o Coelho de Brinquedo e a Máquina do Tempo (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//gjPhcHGQZpHUwl0t7q6DK4llRaH.jpg" group-title="FAMÍLIA",Felix, o Coelho de Brinquedo e a Máquina do Tempo (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1861515.mp4
-#EXTINF:-1 tvg-name="Pelotão em Apuros (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//uycZHrly1ICGjR2ESI3BSghMlAy.jpg" group-title="FAMÍLIA",Pelotão em Apuros (1995)
-http://zzzip.lat:80/movie/65689527/29278256/1861512.mp4
 #EXTINF:-1 tvg-name="Tres Solteiroes e Uma Pequena Dama (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//y9OHrYrbtKy3dYUt1kEuUTNRAiP.jpg" group-title="FAMÍLIA",Tres Solteiroes e Uma Pequena Dama (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1861509.mp4
 #EXTINF:-1 tvg-name="McFarland dos EUA (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//gRUt7qBLmtFMNIE4aJVleHZghlO.jpg" group-title="FAMÍLIA",McFarland dos EUA (2015)
@@ -1425,8 +1401,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861473.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861471.mp4
 #EXTINF:-1 tvg-name="Um Novo Conto de Cinderela (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//31xYCkp7c7CGDwx8tv7F5yeKJKR.jpg" group-title="FAMÍLIA",Um Novo Conto de Cinderela (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1861466.mp4
-#EXTINF:-1 tvg-name="Super Urso: Um Resgate na Cidade Grande (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mOQEn51mD518IXuILNWezEwyOAE.jpg" group-title="FAMÍLIA",Super Urso: Um Resgate na Cidade Grande (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1861462.mp4
 #EXTINF:-1 tvg-name="Hora do Recreio: Novas Aventuras na 5ª Série (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//nHN3oEaXpwhKZ6CZeqkzUOJBZN9.jpg" group-title="FAMÍLIA",Hora do Recreio: Novas Aventuras na 5ª Série (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1861458.mp4
 #EXTINF:-1 tvg-name="David e os Duendes de Natal (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//bGAkhpLoDsNddSRybFsrNM6kfAF.jpg" group-title="FAMÍLIA",David e os Duendes de Natal (2021)
@@ -1435,6 +1409,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861454.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861451.mp4
 #EXTINF:-1 tvg-name="Acampamento em Família (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qG9fOheV8chlcKjQdUgJaJXrzkf.jpg" group-title="FAMÍLIA",Acampamento em Família (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861448.mp4
+#EXTINF:-1 tvg-name="Ponyo - Uma Amizade que Veio do Mar (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//cvpsmNWc8nyePJMbyMc9X5lLN6L.jpg" group-title="FAMÍLIA",Ponyo - Uma Amizade que Veio do Mar (2008)
+http://zzzip.lat:80/movie/65689527/29278256/1861443.mp4
 #EXTINF:-1 tvg-name="Camp Hideout (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vewc24PINgGkyTfvWP1MyAhPjLX.jpg" group-title="FAMÍLIA",Camp Hideout (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861440.mp4
 #EXTINF:-1 tvg-name="Um Fiasco de Férias (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//z04mF3GTUTc2cXuiyooNQvfmfcM.jpg" group-title="FAMÍLIA",Um Fiasco de Férias (2024)
@@ -1445,8 +1421,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861433.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861430.mp4
 #EXTINF:-1 tvg-name="Pequenos Mágicos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//1iB5W30WIGuKRWuPA8dmnN0ChWH.jpg" group-title="FAMÍLIA",Pequenos Mágicos (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861427.mp4
-#EXTINF:-1 tvg-name="O Instituto de Mágica (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//q9HpD5BzdWtIYAplALJ3x2FdVne.jpg" group-title="FAMÍLIA",O Instituto de Mágica (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1861424.mp4
 #EXTINF:-1 tvg-name="Jornada Para Belém (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tv0Ta1lAIZYuLKAcQhnRTe8bUTV.jpg" group-title="FAMÍLIA",Jornada Para Belém (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861420.mp4
 #EXTINF:-1 tvg-name="O Despertar do Tigre (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//w2efaHolCVmubFWZDxFgkc0ZKnx.jpg" group-title="FAMÍLIA",O Despertar do Tigre (2022)
@@ -1455,8 +1429,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861417.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861413.mp4
 #EXTINF:-1 tvg-name="Aventura em Duas Rodas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//gVKYg7HseTtYFavutwC2mZJn8iO.jpg" group-title="FAMÍLIA",Aventura em Duas Rodas (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1861409.mp4
-#EXTINF:-1 tvg-name="É Hora de Viajar! (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//xtTambRPnkw3WpnP7yK8QWQyCXa.jpg" group-title="FAMÍLIA",É Hora de Viajar! (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1861401.mp4
+#EXTINF:-1 tvg-name="Meu Querido Elfo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//1Cwg2mv8ONhAFyo8ChPQ8vtfPNN.jpg" group-title="FAMÍLIA",Meu Querido Elfo (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1861406.mp4
 #EXTINF:-1 tvg-name="Cuidado com Meu Guarda-Costas (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//5x16VwAR8dVIVdKpM3AsZIzvTdG.jpg" group-title="FAMÍLIA",Cuidado com Meu Guarda-Costas (1980)
 http://zzzip.lat:80/movie/65689527/29278256/1861395.mp4
 #EXTINF:-1 tvg-name="O Quebra Nozes e os Quatro Reinos (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ywVUrTIDztdNYqk7emPOxq7Am9R.jpg" group-title="FAMÍLIA",O Quebra Nozes e os Quatro Reinos (2018)
@@ -1467,8 +1441,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861388.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861385.mp4
 #EXTINF:-1 tvg-name="Marley & Eu 2 Filhote Encrenqueiro (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//x10cgSz3ePjbls4Eyufu9ySopvQ.jpg" group-title="FAMÍLIA",Marley & Eu 2 Filhote Encrenqueiro (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1861378.mp4
-#EXTINF:-1 tvg-name="Caminhando com Dinossauros (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//lPWg4tgJpyPAuViHQnQHaGBPH8h.jpg" group-title="FAMÍLIA",Caminhando com Dinossauros (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1861371.mp4
+#EXTINF:-1 tvg-name="A.R.C.H.I.E. 2 - Missão Impecável (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//5ZDrgpohqmVcofQ0ljOvNAYHr3i.jpg" group-title="FAMÍLIA",A.R.C.H.I.E. 2 - Missão Impecável (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1861375.mp4
 #EXTINF:-1 tvg-name="Garfield - O Filme (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//sFkRpWVC9PDop5IGvcHF1ZeGqIQ.jpg" group-title="FAMÍLIA",Garfield - O Filme (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1861367.mp4
 #EXTINF:-1 tvg-name="Minha Amiga Palma (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//zSPMIVPsV25N2eww4AfE7JEHpOE.jpg" group-title="FAMÍLIA",Minha Amiga Palma (2021)
@@ -1549,6 +1523,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861218.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861215.mp4
 #EXTINF:-1 tvg-name="Um Gato de Rua Chamado Bob (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//cEJ4i5O3Bjd9gLKmJBQJ1R7iwhJ.jpg" group-title="FAMÍLIA",Um Gato de Rua Chamado Bob (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1861211.mp4
+#EXTINF:-1 tvg-name="Jim Knopf e os 13 Piratas (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6DKRfX1gHnjiSyz0Kf8azP6kvLA.jpg" group-title="FAMÍLIA",Jim Knopf e os 13 Piratas (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1861207.mp4
 #EXTINF:-1 tvg-name="Uma Chance para Recomeçar (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//jrQIRVYVEl98jZrZJYCGtTj2ks7.jpg" group-title="FAMÍLIA",Uma Chance para Recomeçar (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1861204.mp4
 #EXTINF:-1 tvg-name="A Maldição de Bridge Hollow (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//f4hdxB3gErjNJtfWBU9rMdhiNbU.jpg" group-title="FAMÍLIA",A Maldição de Bridge Hollow (2022)
@@ -1567,6 +1543,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1861184.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861182.mp4
 #EXTINF:-1 tvg-name="Mary para Prefeita (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//nkaJZGeVm0nR3i1n8Kc1Ja2rwsk.jpg" group-title="FAMÍLIA",Mary para Prefeita (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1861179.mp4
+#EXTINF:-1 tvg-name="Snoopy Apresenta: São as Pequenas Coisas, Charlie Brown (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//q5gVKsYkWmz1pklu4JBmac1wr2.jpg" group-title="FAMÍLIA",Snoopy Apresenta: São as Pequenas Coisas, Charlie Brown (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1861175.mp4
 #EXTINF:-1 tvg-name="Plano em Família (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//3CezGI4ORSgVKk5Ch3UUWtL7SET.jpg" group-title="FAMÍLIA",Plano em Família (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861174.mp4
 #EXTINF:-1 tvg-name="Aprendiz de Espiã: Na Cidade Eterna (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//CaJcAlbA4a2jzwWcWl4M8ojgit.jpg" group-title="FAMÍLIA",Aprendiz de Espiã: Na Cidade Eterna (2024)
@@ -1579,8 +1557,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861163.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861159.mp4
 #EXTINF:-1 tvg-name="Alibi.com 2 (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//hiMcN5jpDEeT1ZytPuNwad7XxBE.jpg" group-title="FAMÍLIA",Alibi.com 2 (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861153.mp4
-#EXTINF:-1 tvg-name="O Menino que Queria Ser Rei (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//bu0BurnKgnobJoCEXUsHKxvlXd4.jpg" group-title="FAMÍLIA",O Menino que Queria Ser Rei (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1861150.mp4
 #EXTINF:-1 tvg-name="Sonic 2: O Filme (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//aT2vdnR3qifI21f7fHTqYW5iAAz.jpg" group-title="FAMÍLIA",Sonic 2: O Filme (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861148.mp4
 #EXTINF:-1 tvg-name="Esquadrão Secreto (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pCl8JaMDkibswcNuEFLoDVNmO4k.jpg" group-title="FAMÍLIA",Esquadrão Secreto (2022)
@@ -1625,22 +1601,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1861067.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861058.mp4
 #EXTINF:-1 tvg-name="Vivendo na Eternidade (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//ahvmDquJV5IP5QaTvlgV3zhDNAx.jpg" group-title="FAMÍLIA",Vivendo na Eternidade (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1857678.mp4
-#EXTINF:-1 tvg-name="A Bela e a Fera: O Natal Encantado (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//bkNjZN0gQtlsA0ZkAr3weIh9m7C.jpg" group-title="FAMÍLIA",A Bela e a Fera: O Natal Encantado (1997)
-http://zzzip.lat:80/movie/65689527/29278256/1857600.mp4
 #EXTINF:-1 tvg-name="Asterix e Obelix: Missao Cleopatra (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//aNjN12FPTVIRo548TQdaYtjJ8XC.jpg" group-title="FAMÍLIA",Asterix e Obelix: Missao Cleopatra (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1857598.mp4
-#EXTINF:-1 tvg-name="Uma Aventura Lego (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//yFAP5ePJuKaiFNm0h3hi3P3p19E.jpg" group-title="FAMÍLIA",Uma Aventura Lego (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1857388.mp4
 #EXTINF:-1 tvg-name="Dr Dolittle 4 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//cN2WUr3VbJPT5isKDJfIQsCmkQx.jpg" group-title="FAMÍLIA",Dr Dolittle 4 (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1857372.mp4
-#EXTINF:-1 tvg-name="Sete Minutos Depois da Meia Noite (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2YyikxaXMqouiyBmO6I1OUf5T9v.jpg" group-title="FAMÍLIA",Sete Minutos Depois da Meia Noite (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1857331.mp4
+#EXTINF:-1 tvg-name="O Ultimo Grande Heroi (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//tEzmqkjzlGINuADqWYmS148xGgP.jpg" group-title="FAMÍLIA",O Ultimo Grande Heroi (1993)
+http://zzzip.lat:80/movie/65689527/29278256/1857321.mp4
 #EXTINF:-1 tvg-name="A História sem Fim (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//l6UYR4bzSRIiWbOzi5Y475xLkXe.jpg" group-title="FAMÍLIA",A História sem Fim (1984)
 http://zzzip.lat:80/movie/65689527/29278256/1857269.mp4
-#EXTINF:-1 tvg-name="Cronicas De Natal Parte Dois (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//axIreLP9hr0ENvr5kR1sncxuYue.jpg" group-title="FAMÍLIA",Cronicas De Natal Parte Dois (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1857207.mp4
-#EXTINF:-1 tvg-name="Reino Escondido (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//pwtlAQWMXLosi1gLBbdBqy5VT76.jpg" group-title="FAMÍLIA",Reino Escondido (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1857190.mp4
 #EXTINF:-1 tvg-name="Era uma Vez: Anastasia (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//h106wFGiYoqasneT0L1OnIgV20c.jpg" group-title="FAMÍLIA",Era uma Vez: Anastasia (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1857180.mp4
 #EXTINF:-1 tvg-name="O Cristal Encantado (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//4XvmHnJdjcvd2OYBqylEQs2q6IY.jpg" group-title="FAMÍLIA",O Cristal Encantado (1982)
@@ -1649,18 +1617,22 @@ http://zzzip.lat:80/movie/65689527/29278256/1857121.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857033.mp4
 #EXTINF:-1 tvg-name="Peter Pan (2003) (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//awEvZFJf4ZZneqIaN9Nvw1zFcWQ.jpg" group-title="FAMÍLIA",Peter Pan (2003) (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1857015.mp4
+#EXTINF:-1 tvg-name="O Bom Gigante Amigo (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//tAbbJPbRnY8TRwFure08S7SWnM9.jpg" group-title="FAMÍLIA",O Bom Gigante Amigo (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1856830.mp4
 #EXTINF:-1 tvg-name="16 Desejos (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//cl8nemnK7RZ9U9wxOTEGnzKiU4t.jpg" group-title="FAMÍLIA",16 Desejos (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1856828.mp4
+#EXTINF:-1 tvg-name="Sereias - Elas Existem (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//ydje305YYUys5m0O1O95gm4mwCw.jpg" group-title="FAMÍLIA",Sereias - Elas Existem (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1856819.mp4
 #EXTINF:-1 tvg-name="A Fantastica Fábrica de Chocolate (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//o1BtZCp1t7ZpLJu9lLEJ4STKUR3.jpg" group-title="FAMÍLIA",A Fantastica Fábrica de Chocolate (2005) (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1856814.mp4
+#EXTINF:-1 tvg-name="A Montanha Enfeitiçada (1975)" tvg-logo="https://image.tmdb.org/t/p/w500//8zQqwec4ZFATE06jjdAW4U9Rq9L.jpg" group-title="FAMÍLIA",A Montanha Enfeitiçada (1975)
+http://zzzip.lat:80/movie/65689527/29278256/1856811.mp4
 #EXTINF:-1 tvg-name="Meu Monstro de Estimação (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//bwnaWwmYSaTaW5NSUzeaXjC2aNw.jpg" group-title="FAMÍLIA",Meu Monstro de Estimação (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1856807.mp4
 #EXTINF:-1 tvg-name="Luccas Neto em: O Plano dos Vilões (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//p4ck2CY4r01FXkOXz4TwJcaSiPf.jpg" group-title="FAMÍLIA",Luccas Neto em: O Plano dos Vilões (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1856806.mp4
 #EXTINF:-1 tvg-name="Detetives do Predio Azul 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2LH9E43vriqJNO8YMGENmfE0uhK.jpg" group-title="FAMÍLIA",Detetives do Predio Azul 2 (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1856803.mp4
-#EXTINF:-1 tvg-name="Alice no Mundo da Internet (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5TFbrqLvB6eCXSbe208SUVzAyBd.jpg" group-title="FAMÍLIA",Alice no Mundo da Internet (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1856777.mp4
 #EXTINF:-1 tvg-name="Uma Dobra no Tempo (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//wbevoY1JitEd1EmSAaZOsozCUND.jpg" group-title="FAMÍLIA",Uma Dobra no Tempo (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1856746.mp4
 #EXTINF:-1 tvg-name="A Chave Mágica (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//xZMmUOzxIWEd8ClJjJZCC33UmVu.jpg" group-title="FAMÍLIA",A Chave Mágica (1995)
@@ -1669,32 +1641,28 @@ http://zzzip.lat:80/movie/65689527/29278256/1856736.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856715.mp4
 #EXTINF:-1 tvg-name="Virei um Gato (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//fZXms7VBxpRZlJbunf2CRMW0hyJ.jpg" group-title="FAMÍLIA",Virei um Gato (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1856680.mp4
-#EXTINF:-1 tvg-name="Gato de Botas (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//gD4lcOcr6OUzaznwrYP99jqgQ6a.jpg" group-title="FAMÍLIA",Gato de Botas (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1856614.mp4
+#EXTINF:-1 tvg-name="Jumanji (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//vgpXmVaVyUL7GGiDeiK1mKEKzcX.jpg" group-title="FAMÍLIA",Jumanji (1995)
+http://zzzip.lat:80/movie/65689527/29278256/1856641.mp4
 #EXTINF:-1 tvg-name="Aquamarine (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//ygaNIj6w1BWOeMFcgRBw9q168RG.jpg" group-title="FAMÍLIA",Aquamarine (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1856423.mp4
-#EXTINF:-1 tvg-name="Pokémon o Filme: Eu Escolho Você! (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//Aip9h0zIzKHTdSxoZHdOWweQTrI.jpg" group-title="FAMÍLIA",Pokémon o Filme: Eu Escolho Você! (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1856417.mp4
-#EXTINF:-1 tvg-name="A Pedra Magica (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//ry3eJ1mfV5fqe0I7dIi5c5VENjh.jpg" group-title="FAMÍLIA",A Pedra Magica (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1856362.mp4
+#EXTINF:-1 tvg-name="Pokémon: Giratina e o Cavaleiro do Céu (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//tWb8LkgBcobNi6azuACIFDNJzmU.jpg" group-title="FAMÍLIA",Pokémon: Giratina e o Cavaleiro do Céu (2008)
+http://zzzip.lat:80/movie/65689527/29278256/1856420.mp4
+#EXTINF:-1 tvg-name="Barbie Butterfly e a Princesa Fairy (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//4KqzZZLf9sWPJiAFlRCH8kNEUky.jpg" group-title="FAMÍLIA",Barbie Butterfly e a Princesa Fairy (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1856396.mp4
 #EXTINF:-1 tvg-name="A Família Addams (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mDCIHb6BJ27PhdAz36JWc4chKlb.jpg" group-title="FAMÍLIA",A Família Addams (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1856304.mp4
 #EXTINF:-1 tvg-name="Indomáveis (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lRfobPWMv6PSRyu5C5JKCZcHJM1.jpg" group-title="FAMÍLIA",Indomáveis (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1856284.mp4
-#EXTINF:-1 tvg-name="Monster High: O Filme (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//9dUOgkKhmPjsJ4pi5QkES5AubRP.jpg" group-title="FAMÍLIA",Monster High: O Filme (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1856260.mp4
 #EXTINF:-1 tvg-name="Uma Jornada Mágica (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wCMuH4tQHJGSJ0GAJUFAugoB6jr.jpg" group-title="FAMÍLIA",Uma Jornada Mágica (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1856225.mp4
-#EXTINF:-1 tvg-name="O Parque dos Sonhos (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//sxybUNiRTGSCkOOWtOf3kDse43v.jpg" group-title="FAMÍLIA",O Parque dos Sonhos (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1856211.mp4
 #EXTINF:-1 tvg-name="Malévola: Dona do Mal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2VlGbVShN1qQx6WbshMA4Ex04qJ.jpg" group-title="FAMÍLIA",Malévola: Dona do Mal (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1856171.mp4
 #EXTINF:-1 tvg-name="Bibi, A Bruxinha (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//9r7epbLqqtjtlkvRpCwVHIiGkB.jpg" group-title="FAMÍLIA",Bibi, A Bruxinha (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1856014.mp4
-#EXTINF:-1 tvg-name="200 Wolf (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//euv7pScUHGekVkq3yBzeA3IxDb7.jpg" group-title="FAMÍLIA",200 Wolf (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1855988.mp4
 #EXTINF:-1 tvg-name="Três Desejos Para Cinderela (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//nBISCMr66cAOGe3xW8l23tsOjH.jpg" group-title="FAMÍLIA",Três Desejos Para Cinderela (1973)
 http://zzzip.lat:80/movie/65689527/29278256/1855922.mp4
+#EXTINF:-1 tvg-name="Descobrindo o Natal (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8DOkbSDl6ZDmNshnPkDx3vKnKHR.jpg" group-title="FAMÍLIA",Descobrindo o Natal (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1855783.mp4
 #EXTINF:-1 tvg-name="Vinski - O Herói Invisível (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//aJmRMWtz33UPB1LG5epgXw3lKjU.jpg" group-title="FAMÍLIA",Vinski - O Herói Invisível (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1855762.mp4
 #EXTINF:-1 tvg-name="Caçadores de Trolls: A Ascensão dos Titãs (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ypPh0GKzLIP9vyO8eFmu4jCzkHi.jpg" group-title="FAMÍLIA",Caçadores de Trolls: A Ascensão dos Titãs (2021)
@@ -1721,6 +1689,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1855371.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855310.mp4
 #EXTINF:-1 tvg-name="A Princesinha (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//cZZPfGiiuCRx6tIbY6tESpbRmuE.jpg" group-title="FAMÍLIA",A Princesinha (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1855273.mp4
+#EXTINF:-1 tvg-name="Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kIzMlyaIFWWkFDVbla2O10kYe1b.jpg" group-title="FAMÍLIA",Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1855230.mp4
 #EXTINF:-1 tvg-name="Stardust - O Mistério da Estrela (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//A4SVyLxB7WGzW8GGiKs3pizTUte.jpg" group-title="FAMÍLIA",Stardust - O Mistério da Estrela (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1855167.mp4
 #EXTINF:-1 tvg-name="Uma Noite no Museu 3 - O Segredo da Tumba (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//cfrWSuTUhu6nEhzU4ysnlaLm0fQ.jpg" group-title="FAMÍLIA",Uma Noite no Museu 3 - O Segredo da Tumba (2014)
@@ -1733,48 +1703,54 @@ http://zzzip.lat:80/movie/65689527/29278256/1855037.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855004.mp4
 #EXTINF:-1 tvg-name="Amigos Imaginários (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cn04pOVOFybrdHbuQjzGHVxFj7F.jpg" group-title="FAMÍLIA",Amigos Imaginários (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1854922.mp4
-#EXTINF:-1 tvg-name="A Lenda de Ochi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//WqxyyacuNBonVEm3VVh01BK1a3.jpg" group-title="FAMÍLIA",A Lenda de Ochi (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1854866.mp4
+#EXTINF:-1 tvg-name="Confissoes de Adolescente (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//x4yH3NWxnkazjzfcwHIElJCawZF.jpg" group-title="FAMÍLIA",Confissoes de Adolescente (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1827703.mp4
 #EXTINF:-1 tvg-name="De Volta ao Sitio do Picapau Amarelo - 0" tvg-logo="https://image.tmdb.org/t/p/w500//ym3rGiCx5MKhtNInhEZ11YWsTr9.jpg" group-title="FAMÍLIA",De Volta ao Sitio do Picapau Amarelo - 0
 http://zzzip.lat:80/movie/65689527/29278256/1827573.mp4
 #EXTINF:-1 tvg-name="American Girl - Lea e a Grande Aventura no Brasil (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//elZAC89jDArw7nBCNCSrILMZBMB.jpg" group-title="FAMÍLIA",American Girl - Lea e a Grande Aventura no Brasil (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1827530.mp4
 #EXTINF:-1 tvg-name="Digimon Adventure tri - Capitulo 4 Perda (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//uzI11Ee6jSfYqz42x03AaKxgvmk.jpg" group-title="FAMÍLIA",Digimon Adventure tri - Capitulo 4 Perda (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1827486.mp4
-#EXTINF:-1 tvg-name="A Fuga do Planeta Terra (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//bvAc19zBSi10JzMqjtN8f3LkTAs.jpg" group-title="FAMÍLIA",A Fuga do Planeta Terra (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1827482.mp4
 #EXTINF:-1 tvg-name="Amazonia (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//spHMuvgrZnP0AqtwdeHaHlUUsHN.jpg" group-title="FAMÍLIA",Amazonia (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1827469.mp4
 #EXTINF:-1 tvg-name="Cão Espião (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9zXKFZ6nBubH5NM3WBVQNL8VgBi.jpg" group-title="FAMÍLIA",Cão Espião (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1827297.mp4
 #EXTINF:-1 tvg-name="O Pequeno Gangster (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//gs60oRyetJStIlIECaWNvC2g3SN.jpg" group-title="FAMÍLIA",O Pequeno Gangster (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1827291.mp4
+#EXTINF:-1 tvg-name="Uma Tia da Pesada (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2Hqi5IFKksTwmTnXmCk43aHaYej.jpg" group-title="FAMÍLIA",Uma Tia da Pesada (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1827286.mp4
+#EXTINF:-1 tvg-name="Tainá 3: A Origem (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//rl4PLInhMLGxRS8sjYQhmnteU71.jpg" group-title="FAMÍLIA",Tainá 3: A Origem (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1827278.mp4
 #EXTINF:-1 tvg-name="Madagascar 3 (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//zyN6YnhqkcHwTelwVhA3qLrA6Rq.jpg" group-title="FAMÍLIA",Madagascar 3 (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1826691.mp4
 #EXTINF:-1 tvg-name="O Pequeno Orfao (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//9cdGOnHbMVqoUNcRfRNAKVZv3nm.jpg" group-title="FAMÍLIA",O Pequeno Orfao (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1826688.mp4
 #EXTINF:-1 tvg-name="Tainá 2 - A Aventura Continua (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//aIBdGH3AV2Hni30KWwuq76XN1ty.jpg" group-title="FAMÍLIA",Tainá 2 - A Aventura Continua (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1826589.mp4
+#EXTINF:-1 tvg-name="Luccas Neto em: O Meu Aniversário (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jYvm8UD5ETdiUJ4rFGgfFdedgcS.jpg" group-title="FAMÍLIA",Luccas Neto em: O Meu Aniversário (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1826492.mp4
 #EXTINF:-1 tvg-name="Ivy e Bean (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//622G9bcbZWFT61ZUhPfZhhMKilq.jpg" group-title="FAMÍLIA",Ivy e Bean (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1826491.mp4
 #EXTINF:-1 tvg-name="Peter Pan & Wendy (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//AkWxiUsc32qJHLwt7vt5AvUFNlx.jpg" group-title="FAMÍLIA",Peter Pan & Wendy (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1826472.mp4
-#EXTINF:-1 tvg-name="Meu Amigo Pinguim (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ftNBZMJWl9ECHtOwZ8p5Lmkksc5.jpg" group-title="FAMÍLIA",Meu Amigo Pinguim (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1826451.mp4
 #EXTINF:-1 tvg-name="Pocahontas II: Uma Jornada Para o Novo Mundo (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//xNsHnGRoGYziVpz0D6hS4x78y2A.jpg" group-title="FAMÍLIA",Pocahontas II: Uma Jornada Para o Novo Mundo (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1826394.mp4
 #EXTINF:-1 tvg-name="Show Dogs: O Agente Canino (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//x7xXm9EDs5YTnGjczAATJ5jsown.jpg" group-title="FAMÍLIA",Show Dogs: O Agente Canino (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1826376.mp4
-#EXTINF:-1 tvg-name="A Cidade das Criancas (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//berKaNhug7HHl5RHVeI2ksfwKOX.jpg" group-title="FAMÍLIA",A Cidade das Criancas (2008)
-http://zzzip.lat:80/movie/65689527/29278256/1826304.mp4
+#EXTINF:-1 tvg-name="O Outro Lado do Ceu (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//oVghb1iiBMUth0I1viekeznyQC.jpg" group-title="FAMÍLIA",O Outro Lado do Ceu (2001)
+http://zzzip.lat:80/movie/65689527/29278256/1826179.mp4
 #EXTINF:-1 tvg-name="Shaun, o Carneiro: O Filme (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//uAx85MUf14GYGg4ivHlCEFORjDc.jpg" group-title="FAMÍLIA",Shaun, o Carneiro: O Filme (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1826113.mp4
 #EXTINF:-1 tvg-name="As Tartarugas Ninja (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//nwfK3An4hoXU3eojgZQ8Ef76KpS.jpg" group-title="FAMÍLIA",As Tartarugas Ninja (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1826109.mp4
 #EXTINF:-1 tvg-name="Robosapien - Meu Melhor Amigo (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//gaqSskw7kNNpyZjtW5QA8nnKQUn.jpg" group-title="FAMÍLIA",Robosapien - Meu Melhor Amigo (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1826053.mp4
+#EXTINF:-1 tvg-name="Surpresas da Vida (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//dbLyWQPdiGGBWWbxYvS3dMl5KGq.jpg" group-title="FAMÍLIA",Surpresas da Vida (2004)
+http://zzzip.lat:80/movie/65689527/29278256/1826050.mp4
 #EXTINF:-1 tvg-name="Lena and Snowball (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//Llw9iGzmObrbdv5CAeb3DYVXdv.jpg" group-title="FAMÍLIA",Lena and Snowball (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1826047.mp4
+#EXTINF:-1 tvg-name="Tom e Jerry  O Magico de Oz (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//kUs6z0aZdJo99rJ62voOlF0BUOr.jpg" group-title="FAMÍLIA",Tom e Jerry  O Magico de Oz (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1825979.mp4
 #EXTINF:-1 tvg-name="O Reino dos Gatos (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//zCmU60poVbBhPdzIipgHNEDJuly.jpg" group-title="FAMÍLIA",O Reino dos Gatos (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1825976.mp4
 #EXTINF:-1 tvg-name="Frozen Febre Congelante (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//gowwCKxLvqnkMzlImDW3ONJWMu1.jpg" group-title="FAMÍLIA",Frozen Febre Congelante (2015)
@@ -1801,16 +1777,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1825656.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825646.mp4
 #EXTINF:-1 tvg-name="A Última Onça Negra (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//i0DDkuvNDRgZeGYSUvWIEuG6Zid.jpg" group-title="FAMÍLIA",A Última Onça Negra (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1825597.mp4
-#EXTINF:-1 tvg-name="Transformers - O Filme (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//aslDKZTS15jWfOjwlzUq6tSvVN.jpg" group-title="FAMÍLIA",Transformers - O Filme (1986)
-http://zzzip.lat:80/movie/65689527/29278256/1825546.mp4
 #EXTINF:-1 tvg-name="Caninos Brancos 2: A Lenda do Lobo Branco (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//26Nq0VH8HDs0QtOjSpfYcKatviJ.jpg" group-title="FAMÍLIA",Caninos Brancos 2: A Lenda do Lobo Branco (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1825525.mp4
 #EXTINF:-1 tvg-name="Um Garoto no Palácio de Aladdin (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//o7FvvU9nLcQWjMhvq02RLT4weRt.jpg" group-title="FAMÍLIA",Um Garoto no Palácio de Aladdin (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1825521.mp4
+#EXTINF:-1 tvg-name="Pokémon o Filme: Preto - Victini e Reshiram (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//74GV0SdGJTsXdC8Q56VFJOu6TDJ.jpg" group-title="FAMÍLIA",Pokémon o Filme: Preto - Victini e Reshiram (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1825518.mp4
 #EXTINF:-1 tvg-name="Robin Hood, O Trapalhão da Floresta (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//pj0Sl8OEtCpQlhoJsCHQb8PMMqh.jpg" group-title="FAMÍLIA",Robin Hood, O Trapalhão da Floresta (1974)
 http://zzzip.lat:80/movie/65689527/29278256/1825512.mp4
-#EXTINF:-1 tvg-name="As Aristogatas (1970)" tvg-logo="https://image.tmdb.org/t/p/w500//fUGpWGkEO0dkHqXgACid3mNrCsD.jpg" group-title="FAMÍLIA",As Aristogatas (1970)
-http://zzzip.lat:80/movie/65689527/29278256/1825451.mp4
 #EXTINF:-1 tvg-name="Chico Bento e a Goiabeira Maraviosa (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//d2K7Zhw9yRjzoa4HBbrjt7aqlgT.jpg" group-title="FAMÍLIA",Chico Bento e a Goiabeira Maraviosa (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1825424.mp4
 #EXTINF:-1 tvg-name="O Tesouro Perdido (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//jBHbH1qPhksi4SWfXIS02bbRyEL.jpg" group-title="FAMÍLIA",O Tesouro Perdido (2020)
@@ -1835,62 +1809,78 @@ http://zzzip.lat:80/movie/65689527/29278256/1825264.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825260.mp4
 #EXTINF:-1 tvg-name="D.P.A. 3: O Filme - Uma Aventura no Fim do Mundo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//orXhDQCtC086ccqUdkwOwZqN0kQ.jpg" group-title="FAMÍLIA",D.P.A. 3: O Filme - Uma Aventura no Fim do Mundo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1825254.mp4
-#EXTINF:-1 tvg-name="O Fantástico Sr. Raposo (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//shnKG2crnnCEToZHdxsiM2uDsKs.jpg" group-title="FAMÍLIA",O Fantástico Sr. Raposo (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1825242.mp4
 #EXTINF:-1 tvg-name="Zoom: Academia de Super-Heróis (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//72jIErd8SMsEmqfhFqTadusECvL.jpg" group-title="FAMÍLIA",Zoom: Academia de Super-Heróis (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1825227.mp4
 #EXTINF:-1 tvg-name="Belle e Sebastian - Amigos para Sempre (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fWTtiXp8wVe47lGGdeROpbCtaUh.jpg" group-title="FAMÍLIA",Belle e Sebastian - Amigos para Sempre (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1825224.mp4
 #EXTINF:-1 tvg-name="Uma Estranha de Los Angeles (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//2cAt2hUoP0mmWrJMryCwlm43ieD.jpg" group-title="FAMÍLIA",Uma Estranha de Los Angeles (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1825221.mp4
-#EXTINF:-1 tvg-name="Pe Grande vs. Papai Noel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//9ddlxGb9F00vtNF0tDX17VldCZN.jpg" group-title="FAMÍLIA",Pe Grande vs. Papai Noel (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1825026.mp4
+#EXTINF:-1 tvg-name="Uma Aventura de Natal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//kGH3HQTib0J2NxDaNSddCmy1vwm.jpg" group-title="FAMÍLIA",Uma Aventura de Natal (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1825216.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo na Ilha dos Zumbis (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//fxYjPxMgtbAzsisNRyR0jB9wEOt.jpg" group-title="FAMÍLIA",Scooby-Doo na Ilha dos Zumbis (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1825035.mp4
 #EXTINF:-1 tvg-name="Sussuros do Coracao (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//5q752lJ1XoRwj6yKVx999avJ8eO.jpg" group-title="FAMÍLIA",Sussuros do Coracao (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1825017.mp4
 #EXTINF:-1 tvg-name="A Cancao do Oceano (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//neoB6fj4MIiMMc0OKBa2z5OVUum.jpg" group-title="FAMÍLIA",A Cancao do Oceano (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1825008.mp4
+#EXTINF:-1 tvg-name="Gat Bull (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//xfY5c9AVzxnMMQH1fj1mkG0SzFf.jpg" group-title="FAMÍLIA",Gat Bull (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1825005.mp4
+#EXTINF:-1 tvg-name="Asterix Conquista a America (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//9wa5KnDRiWKk5REMtUPbUiX8aqT.jpg" group-title="FAMÍLIA",Asterix Conquista a America (1994)
+http://zzzip.lat:80/movie/65689527/29278256/1825001.mp4
+#EXTINF:-1 tvg-name="Lego Friends - Para Sempre Amigas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//iVcwSDfkxXbnBAixNcS4DgopU9x.jpg" group-title="FAMÍLIA",Lego Friends - Para Sempre Amigas (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1824915.mp4
 #EXTINF:-1 tvg-name="Barbie e suas Irmas em uma Aventura de Cavalos (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//e7pCbv0usfvd7ZWv7rQX02dyG1A.jpg" group-title="FAMÍLIA",Barbie e suas Irmas em uma Aventura de Cavalos (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1824897.mp4
-#EXTINF:-1 tvg-name="Os Jogos no Refugio das Fadas (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//uAC5CuzOjfKbSmBoEmzYYWZjtnl.jpg" group-title="FAMÍLIA",Os Jogos no Refugio das Fadas (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1824875.mp4
-#EXTINF:-1 tvg-name="Leao de Juda (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//ysnE6Vdz38l5WXy0s3TyxTDro3m.jpg" group-title="FAMÍLIA",Leao de Juda (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1824834.mp4
+#EXTINF:-1 tvg-name="Toy Story de Terror (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//l322MKyX8QDXd0ndsXKf8YObfl2.jpg" group-title="FAMÍLIA",Toy Story de Terror (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1824831.mp4
 #EXTINF:-1 tvg-name="LEGO: As Aventuras de Clutch Powers (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//y6zNplF1R6WrNizxEkzmuGlufcU.jpg" group-title="FAMÍLIA",LEGO: As Aventuras de Clutch Powers (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1824821.mp4
+#EXTINF:-1 tvg-name="Os Viloes da Disney (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//oV6q3SbgVjRD5Dhzo3lYx7viqUQ.jpg" group-title="FAMÍLIA",Os Viloes da Disney (2002)
+http://zzzip.lat:80/movie/65689527/29278256/1824809.mp4
 #EXTINF:-1 tvg-name="Batman Sem Limites Instintos Animais (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//bCGWV1F0uz3NkX7BQD7XtpfDcP.jpg" group-title="FAMÍLIA",Batman Sem Limites Instintos Animais (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1824777.mp4
 #EXTINF:-1 tvg-name="Um Monstro em Paris (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//sK9nmpWH3YRamFTIdTHpAOXGrh2.jpg" group-title="FAMÍLIA",Um Monstro em Paris (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1824703.mp4
+#EXTINF:-1 tvg-name="Doraemon: Nobita e Os Herois do Espaco (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//wDMyAnbQuq9qaMd3ScV5raNMogA.jpg" group-title="FAMÍLIA",Doraemon: Nobita e Os Herois do Espaco (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1824688.mp4
 #EXTINF:-1 tvg-name="Rebellious (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kUAP8vw4Bklp9Z01H9K0k6iRihk.jpg" group-title="FAMÍLIA",Rebellious (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1824685.mp4
-#EXTINF:-1 tvg-name="Child of Kamiari Month (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//giByHdz551UBfwNQQZ0hBR2MeHk.jpg" group-title="FAMÍLIA",Child of Kamiari Month (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1824672.mp4
-#EXTINF:-1 tvg-name="Bons de Bico (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//usFXJJBD5hfDgpsKVPlRjKlqw7g.jpg" group-title="FAMÍLIA",Bons de Bico (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1824603.mp4
+#EXTINF:-1 tvg-name="Planeta 51 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//cQqvFrUBOitSvw0kXehYq3vOY1G.jpg" group-title="FAMÍLIA",Planeta 51 (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1824648.mp4
+#EXTINF:-1 tvg-name="Ta Dando Onda 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//iWlSZXOgzE3VkPsIfXj8eiIQlMl.jpg" group-title="FAMÍLIA",Ta Dando Onda 2 (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1824615.mp4
 #EXTINF:-1 tvg-name="Os Croods (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7k9w3RgKYoJ9MCwdBY0ZBxC323L.jpg" group-title="FAMÍLIA",Os Croods (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1824600.mp4
 #EXTINF:-1 tvg-name="A Casa Monstro (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//qBEpDF693Bql7roL6LY3SsNHg52.jpg" group-title="FAMÍLIA",A Casa Monstro (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1824597.mp4
+#EXTINF:-1 tvg-name="A Pequena Sereia: A História de Ariel (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//qW6uvSFzHIJm9Y8ZfFuTl71HxMh.jpg" group-title="FAMÍLIA",A Pequena Sereia: A História de Ariel (2008)
+http://zzzip.lat:80/movie/65689527/29278256/1824587.mp4
 #EXTINF:-1 tvg-name="Barbie Dreamtopia Festival Da Alegria (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//z2yMr33rR7LwGGgDNkyEuIjzgfc.jpg" group-title="FAMÍLIA",Barbie Dreamtopia Festival Da Alegria (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1824575.mp4
 #EXTINF:-1 tvg-name="Madagascar 2 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//j4If0LljCT2v6CZc86ah3kTshDw.jpg" group-title="FAMÍLIA",Madagascar 2 (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1824571.mp4
+#EXTINF:-1 tvg-name="Octonautas e o Circulo de Fogo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//aGFtQaLlhpQ2zmmx9dcx8dNYLuI.jpg" group-title="FAMÍLIA",Octonautas e o Circulo de Fogo (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1824568.mp4
 #EXTINF:-1 tvg-name="O Bicho Vai Pegar 4 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//z2dwEPtt8xBP6DSehwuwOGskokL.jpg" group-title="FAMÍLIA",O Bicho Vai Pegar 4 (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1824558.mp4
 #EXTINF:-1 tvg-name="Marnie E Os Amigos (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//nqLdu8Rsmn7G4vsTC53hkJkOZvr.jpg" group-title="FAMÍLIA",Marnie E Os Amigos (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1824552.mp4
-#EXTINF:-1 tvg-name="A História de Nessie (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//pvSdPkQSsXVHCLWE92RMvZcB8GA.jpg" group-title="FAMÍLIA",A História de Nessie (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1824546.mp4
+#EXTINF:-1 tvg-name="Anastasia (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//smQgJ2EO14Pey5Z1JF0xgl1cXH0.jpg" group-title="FAMÍLIA",Anastasia (1997)
+http://zzzip.lat:80/movie/65689527/29278256/1824549.mp4
 #EXTINF:-1 tvg-name="O Poderoso Chefinho (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//sUJzHEA9Ft1JXoae7QeNYSBhY4q.jpg" group-title="FAMÍLIA",O Poderoso Chefinho (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1824540.mp4
-#EXTINF:-1 tvg-name="Boogey Um Monstro Adorável (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mghRagZrG8ZGVmmc72o09k98COR.jpg" group-title="FAMÍLIA",Boogey Um Monstro Adorável (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1824472.mp4
-#EXTINF:-1 tvg-name="As Aventuras de Tadeo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//aDzLeKUiCqsZewE6HXndTxr5WgL.jpg" group-title="FAMÍLIA",As Aventuras de Tadeo (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1824459.mp4
+#EXTINF:-1 tvg-name="O Ritmo da Selva: O Filme (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//eRCfJ7jItEnk0AnLUHTuWA2dT1U.jpg" group-title="FAMÍLIA",O Ritmo da Selva: O Filme (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1824478.mp4
 #EXTINF:-1 tvg-name="Os Irmãos Willoughby (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//8DnmmpThvdY1PrOAJoL3rDEI4el.jpg" group-title="FAMÍLIA",Os Irmãos Willoughby (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1824455.mp4
+#EXTINF:-1 tvg-name="Pocahontas (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//q5MYFXVy8UQ1ds76fdJs6AJbMzv.jpg" group-title="FAMÍLIA",Pocahontas (1995)
+http://zzzip.lat:80/movie/65689527/29278256/1824437.mp4
+#EXTINF:-1 tvg-name="Barbie e as Tres Mosqueteiras (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//aulv0DUM41tmEM9BoDVaczBojsz.jpg" group-title="FAMÍLIA",Barbie e as Tres Mosqueteiras (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1824425.mp4
 #EXTINF:-1 tvg-name="A Abelha Maya: O Filme (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//smg2Uf596BuwztwQmb8lt2wAzDk.jpg" group-title="FAMÍLIA",A Abelha Maya: O Filme (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1824422.mp4
+#EXTINF:-1 tvg-name="A Familia do Futuro (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//uR9rV69x4saB2vh9yfgQ5PA5E0r.jpg" group-title="FAMÍLIA",A Familia do Futuro (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1824420.mp4
 #EXTINF:-1 tvg-name="Barbie e o Portal Secreto (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//uhaUcohBo40n9Uf8CtKW6Q1aUA4.jpg" group-title="FAMÍLIA",Barbie e o Portal Secreto (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1824415.mp4
 #EXTINF:-1 tvg-name="Sammy: A Grande Fuga (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//1pqJ7jN247L9loMwi0iaSvKt8RX.jpg" group-title="FAMÍLIA",Sammy: A Grande Fuga (2012)
@@ -1901,32 +1891,38 @@ http://zzzip.lat:80/movie/65689527/29278256/1824403.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1824393.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo! Gol de Fantasma (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//mxIH63VTEYXhpycuHCaYq95jAhK.jpg" group-title="FAMÍLIA",Scooby-Doo! Gol de Fantasma (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1824390.mp4
-#EXTINF:-1 tvg-name="Sonhos S.A. (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//atlvvY0QnnW5WrW0UEWfcpdIIX9.jpg" group-title="FAMÍLIA",Sonhos S.A. (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1824350.mp4
+#EXTINF:-1 tvg-name="Pokémon o Filme: Kyurem contra a Espada da Justiça (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//gtk5xlSO59CYc6Ul82ZGlSExRWp.jpg" group-title="FAMÍLIA",Pokémon o Filme: Kyurem contra a Espada da Justiça (2012)
+http://zzzip.lat:80/movie/65689527/29278256/1824372.mp4
 #EXTINF:-1 tvg-name="Barbie e o Segredo das Fadas (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//u3OiN7HWxi9S8lcRqkmLVJ0BP1u.jpg" group-title="FAMÍLIA",Barbie e o Segredo das Fadas (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1824345.mp4
 #EXTINF:-1 tvg-name="Rio (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//pPvCSyQCY6Xtl78Qo9o0YStUj6o.jpg" group-title="FAMÍLIA",Rio (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1824343.mp4
-#EXTINF:-1 tvg-name="Soul (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//bzDAfXoqNAvWUe7uss2NE3BmRqy.jpg" group-title="FAMÍLIA",Soul (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1824326.mp4
-#EXTINF:-1 tvg-name="Kubo e as Cordas Mágicas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//ict1oX2qqv59k2NKnlAX4rXdGeg.jpg" group-title="FAMÍLIA",Kubo e as Cordas Mágicas (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1824319.mp4
+#EXTINF:-1 tvg-name="Mulan 1 (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//bj3iSjLlkwHtJrPmvHXa8P7edI9.jpg" group-title="FAMÍLIA",Mulan 1 (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1824305.mp4
 #EXTINF:-1 tvg-name="Escola de Magia (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//w8K4fa8VUrBYI9QjSOVpF3nqTph.jpg" group-title="FAMÍLIA",Escola de Magia (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1824293.mp4
 #EXTINF:-1 tvg-name="O Espanta Tubaroes (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//7CPBvGiryIQkylibEm0YbLUvBEB.jpg" group-title="FAMÍLIA",O Espanta Tubaroes (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1824287.mp4
 #EXTINF:-1 tvg-name="Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//xkr8i5zDRVnV4OiNjvfWXr0OsVN.jpg" group-title="FAMÍLIA",Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1824284.mp4
-#EXTINF:-1 tvg-name="Tito e os Passaros (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//3ymTnRmZ9F7WICOAmYNMECF7bgQ.jpg" group-title="FAMÍLIA",Tito e os Passaros (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1824281.mp4
 #EXTINF:-1 tvg-name="Polly Pocket Aventura Na Baía Mágica (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//v6DaQcVaXNNecDlrga9UqxiFuEM.jpg" group-title="FAMÍLIA",Polly Pocket Aventura Na Baía Mágica (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1824248.mp4
 #EXTINF:-1 tvg-name="Poli, O Fusquinha de Polícia (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//nh65HisHokHajVOtdwIs02s6nQI.jpg" group-title="FAMÍLIA",Poli, O Fusquinha de Polícia (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1824221.mp4
-#EXTINF:-1 tvg-name="Kung Fu Panda 3 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//veg496jJXgEgdYV8avk3m6ZjOEg.jpg" group-title="FAMÍLIA",Kung Fu Panda 3 (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1824174.mp4
+#EXTINF:-1 tvg-name="Snoopy & Charlie Brown: Peanuts, o Filme (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//lnBbIL2gYex4aVomvZOg5ZGtOOa.jpg" group-title="FAMÍLIA",Snoopy & Charlie Brown: Peanuts, o Filme (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1824189.mp4
+#EXTINF:-1 tvg-name="As Aventuras de Robinson Crusoé (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//hDd30gFdkZh3U3pf6m4yEFtX41U.jpg" group-title="FAMÍLIA",As Aventuras de Robinson Crusoé (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1824172.mp4
+#EXTINF:-1 tvg-name="UP Altas Aventuras (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//6FnpYYl90HeR2tnAgOTaa7jk8oD.jpg" group-title="FAMÍLIA",UP Altas Aventuras (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1824154.mp4
+#EXTINF:-1 tvg-name="Toy Story 4 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//csiyO6q8rR74pfgJDjwINzhoick.jpg" group-title="FAMÍLIA",Toy Story 4 (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1824131.mp4
 #EXTINF:-1 tvg-name="Formiguinhaz (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//plM5vyLRiiVrVlLC7bQPVmjSwN2.jpg" group-title="FAMÍLIA",Formiguinhaz (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1824102.mp4
+#EXTINF:-1 tvg-name="Um Espião Animal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//aAOKVhTESY4tMqjDPn3KW4ugnFn.jpg" group-title="FAMÍLIA",Um Espião Animal (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1824004.mp4
+#EXTINF:-1 tvg-name="Pokémon: Mewtwo Contra-Ataca! Evolução (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//54TouWa5dWkxPtuzoqVEbgUWBVT.jpg" group-title="FAMÍLIA",Pokémon: Mewtwo Contra-Ataca! Evolução (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1824001.mp4
 #EXTINF:-1 tvg-name="Zarafa (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//r2QvKG2gjG2Jv53rMTQcrCoKBj4.jpg" group-title="FAMÍLIA",Zarafa (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1823962.mp4
 #EXTINF:-1 tvg-name="Planeta Do Tesouro (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//4GJnKM1CLylmp8phkyiITiwu7L.jpg" group-title="FAMÍLIA",Planeta Do Tesouro (2002)
@@ -1937,6 +1933,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1823908.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823893.mp4
 #EXTINF:-1 tvg-name="Um Panda em Apuros (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//bMfqHLb6UJHVFH2lqy1wt9gQ1lG.jpg" group-title="FAMÍLIA",Um Panda em Apuros (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823881.mp4
+#EXTINF:-1 tvg-name="Stitch! O Filme (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//rnTWmgv2o0pS6FcZTDHzjFNeI7X.jpg" group-title="FAMÍLIA",Stitch! O Filme (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1823872.mp4
+#EXTINF:-1 tvg-name="Marte Precisa de Mães (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//uCT6HwfN2xPvmrIT7OCxpKnNFtQ.jpg" group-title="FAMÍLIA",Marte Precisa de Mães (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1823869.mp4
 #EXTINF:-1 tvg-name="Next Gen (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg" group-title="FAMÍLIA",Next Gen (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1823854.mp4
 #EXTINF:-1 tvg-name="Selvagem (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//tDnDREbW2eNjd9KvjVKtnNf5A5Y.jpg" group-title="FAMÍLIA",Selvagem (2006) (2006)
@@ -1945,42 +1945,50 @@ http://zzzip.lat:80/movie/65689527/29278256/1823836.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823833.mp4
 #EXTINF:-1 tvg-name="O Mundo dos Pequeninos (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//yovlgDFP53N7IW7O4irM6INBxmp.jpg" group-title="FAMÍLIA",O Mundo dos Pequeninos (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1823815.mp4
+#EXTINF:-1 tvg-name="O Serviço de Entregas da Kiki (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//eM4mDoXpOTwqMldmCy76cftok9m.jpg" group-title="FAMÍLIA",O Serviço de Entregas da Kiki (1989)
+http://zzzip.lat:80/movie/65689527/29278256/1823800.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo e Krypto - O Supercão (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8z9OuOrPwF9OOPnmA7wuH2AeJL.jpg" group-title="FAMÍLIA",Scooby-Doo e Krypto - O Supercão (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1823770.mp4
 #EXTINF:-1 tvg-name="Corrida Maluca (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jNkFUC28vdSYXYpSyUEsiBenekc.jpg" group-title="FAMÍLIA",Corrida Maluca (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1823746.mp4
-#EXTINF:-1 tvg-name="Scrooge: Um Conto de Natal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//2jR1JmDCOKbOIfTc3a9pQV36EpZ.jpg" group-title="FAMÍLIA",Scrooge: Um Conto de Natal (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1823743.mp4
-#EXTINF:-1 tvg-name="Um Gato de Sorte (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//nn7raMhfVvhyvLIUdYg2ObQgowX.jpg" group-title="FAMÍLIA",Um Gato de Sorte (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1823728.mp4
-#EXTINF:-1 tvg-name="Wendell & Wild (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//s7XxXJ7ponaLAkxiySRxox2Ssc4.jpg" group-title="FAMÍLIA",Wendell & Wild (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1823716.mp4
+#EXTINF:-1 tvg-name="Bernardo e Bianca (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//wQzrtMYlWgiirWSx9Sf19UUtkV0.jpg" group-title="FAMÍLIA",Bernardo e Bianca (1977)
+http://zzzip.lat:80/movie/65689527/29278256/1823710.mp4
 #EXTINF:-1 tvg-name="As Memórias de Marnie (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//q8dKK0OdBR91gEJWRdo9osvxvM6.jpg" group-title="FAMÍLIA",As Memórias de Marnie (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1823689.mp4
 #EXTINF:-1 tvg-name="Companhia das Focas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//swLTLv0IcmXTLF0BzjYd8W9mcD4.jpg" group-title="FAMÍLIA",Companhia das Focas (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823660.mp4
-#EXTINF:-1 tvg-name="LEGO Disney Frozen: Operation Puffins (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//cmW3OY1W1wwjpYEWZu1jJlOcZ56.jpg" group-title="FAMÍLIA",LEGO Disney Frozen: Operation Puffins (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1823638.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo e o Abominável Homem das Neves (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//tOlvwlIImnHTjH1KmiPdJU2LagX.jpg" group-title="FAMÍLIA",Scooby-Doo e o Abominável Homem das Neves (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1823635.mp4
 #EXTINF:-1 tvg-name="O Grande Mauricinho (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qcCZnuFQv6faxbXUb9pa8Le5ujB.jpg" group-title="FAMÍLIA",O Grande Mauricinho (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1823609.mp4
-#EXTINF:-1 tvg-name="Miraculous: As Aventuras de Ladybug - O Filme (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//oa9tkk1vF5pefeHHWJzRK3Lo1jo.jpg" group-title="FAMÍLIA",Miraculous: As Aventuras de Ladybug - O Filme (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1823587.mp4
+#EXTINF:-1 tvg-name="As Múmias e o Anel Perdido (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//olT9HuXfnMVFqDGjLhllKe5EuQP.jpg" group-title="FAMÍLIA",As Múmias e o Anel Perdido (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1823603.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo! e a Maldição do 13° Fantasma (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//s15MGIrZnM5vAeJBrDI76iqiBS8.jpg" group-title="FAMÍLIA",Scooby-Doo! e a Maldição do 13° Fantasma (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1823599.mp4
 #EXTINF:-1 tvg-name="Patrulha Canina: O Filme (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//56V3xa8ymXzOQLFGsiU9T1sDmfI.jpg" group-title="FAMÍLIA",Patrulha Canina: O Filme (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823584.mp4
-#EXTINF:-1 tvg-name="Barbie - O Poder das Sereias (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//8qb8cLDBAWdahrtixN2mQdI6e52.jpg" group-title="FAMÍLIA",Barbie - O Poder das Sereias (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1823578.mp4
-#EXTINF:-1 tvg-name="Amarelo e o Novo Preto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//4ECcgq6Znqqbf7QdVCQQHWn3Fzu.jpg" group-title="FAMÍLIA",Amarelo e o Novo Preto (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1823572.mp4
+#EXTINF:-1 tvg-name="Lulu, a Rinoceronte (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//oQfssZKB647pCwrOAQsbIGa4eNF.jpg" group-title="FAMÍLIA",Lulu, a Rinoceronte (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1823575.mp4
+#EXTINF:-1 tvg-name="Marcel, a Concha de Sapatos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//8hIj0OJI6NDMqOQTt9miZlAVIQP.jpg" group-title="FAMÍLIA",Marcel, a Concha de Sapatos (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1823535.mp4
 #EXTINF:-1 tvg-name="Stuart Little 3 (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//5BeiCNKNtAtN3tqzVtqhn1hyoKI.jpg" group-title="FAMÍLIA",Stuart Little 3 (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1823520.mp4
 #EXTINF:-1 tvg-name="Operacao Presente (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//8eOg1Yrb3ASxWqw1xj4zBP9s1rq.jpg" group-title="FAMÍLIA",Operacao Presente (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1823472.mp4
 #EXTINF:-1 tvg-name="O Grilo e a Formiga (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//9U4oa0E53WcEERxqOLl0enyzH2J.jpg" group-title="FAMÍLIA",O Grilo e a Formiga (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1823469.mp4
+#EXTINF:-1 tvg-name="Norm e os Invenciveis (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2PUZIS8mzAY6DxoXIIzCvQyDf93.jpg" group-title="FAMÍLIA",Norm e os Invenciveis (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1823451.mp4
+#EXTINF:-1 tvg-name="Monkey King Reborn (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//xZYTo8hxbqCvXhrn0hXhZ1lKY7G.jpg" group-title="FAMÍLIA",Monkey King Reborn (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1823420.mp4
 #EXTINF:-1 tvg-name="Lego DC Super Hero Girls - Escola de Super Vilas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//cQ8F8QNaAM4dHvDk5ef2RrO4iM4.jpg" group-title="FAMÍLIA",Lego DC Super Hero Girls - Escola de Super Vilas (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1823418.mp4
 #EXTINF:-1 tvg-name="As Aventuras de Azur e Asmar (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//wRubk6Wv4njMyglt6Tnexswg1CI.jpg" group-title="FAMÍLIA",As Aventuras de Azur e Asmar (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1823416.mp4
 #EXTINF:-1 tvg-name="O Senhor dos Milagres (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//zUkcxO06ZetdAampAgNLinTUQh0.jpg" group-title="FAMÍLIA",O Senhor dos Milagres (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1823407.mp4
+#EXTINF:-1 tvg-name="Toy Story  Esquecidos Pelo Tempo (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//qNxLl8aRtbkJLLd0UQn8i41D7W8.jpg" group-title="FAMÍLIA",Toy Story  Esquecidos Pelo Tempo (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1823398.mp4
 #EXTINF:-1 tvg-name="Digimon Adventure 02: Revenge of Diaboromon (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//xE2FzwcFOEh1EPb13oZE0UU0znx.jpg" group-title="FAMÍLIA",Digimon Adventure 02: Revenge of Diaboromon (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1823378.mp4
 #EXTINF:-1 tvg-name="Tom e Jerry - Aventuras em Marte (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//xvfmedPUfRfInXx4ZB5ezP01V7N.jpg" group-title="FAMÍLIA",Tom e Jerry - Aventuras em Marte (2005)
@@ -1989,12 +1997,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1823362.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823352.mp4
 #EXTINF:-1 tvg-name="Norm e os Invencíveis - Uma Aventura nas Férias (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ohWU8bPbAK5WEAboIabivld9Hyw.jpg" group-title="FAMÍLIA",Norm e os Invencíveis - Uma Aventura nas Férias (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1823346.mp4
-#EXTINF:-1 tvg-name="Masha e o Urso  Vol 1 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//uSi7AgeqUvVZDuUm76HKOwO48Ml.jpg" group-title="FAMÍLIA",Masha e o Urso  Vol 1 (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1823344.mp4
 #EXTINF:-1 tvg-name="Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//qGDWTXGbsH1PDPVeURhIYdtDVea.jpg" group-title="FAMÍLIA",Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1823298.mp4
-#EXTINF:-1 tvg-name="Amigos Alienígenas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//yZY8LoT91xzaWa08m3YqBynA4Jb.jpg" group-title="FAMÍLIA",Amigos Alienígenas (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1823295.mp4
+#EXTINF:-1 tvg-name="O Rei Macaco (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//bmwK5QCznqUT8bcDR7qROrxqgov.jpg" group-title="FAMÍLIA",O Rei Macaco (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1823245.mp4
 #EXTINF:-1 tvg-name="Os Sneetches (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//w9I5XZ0izVJ0CHqInfv5X9sl2o0.jpg" group-title="FAMÍLIA",Os Sneetches (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1823236.mp4
 #EXTINF:-1 tvg-name="A Espada Era a Lei (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//skbkDIP7QW1QJzT8P778bmqxp2Y.jpg" group-title="FAMÍLIA",A Espada Era a Lei (1963)
@@ -2003,28 +2009,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1823233.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823203.mp4
 #EXTINF:-1 tvg-name="A Bailarina (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//xKPMlQ3v6KJD3u6ik3urzGesh5g.jpg" group-title="FAMÍLIA",A Bailarina (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1823184.mp4
-#EXTINF:-1 tvg-name="Barbie e as Agentes Secretas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//vk5RC1h4h5t50Opic3yo4hH8qAq.jpg" group-title="FAMÍLIA",Barbie e as Agentes Secretas (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1823141.mp4
-#EXTINF:-1 tvg-name="O Galinho Chicken Little (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//fUCBkuNWpAIfH6yhuRzujy5Zjv0.jpg" group-title="FAMÍLIA",O Galinho Chicken Little (2005)
-http://zzzip.lat:80/movie/65689527/29278256/1823118.mp4
 #EXTINF:-1 tvg-name="A Menina e o Dragão (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//m6Hc2Ta5PiMaqMLeudG9dOIAAOp.jpg" group-title="FAMÍLIA",A Menina e o Dragão (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1823102.mp4
 #EXTINF:-1 tvg-name="O Poderoso Chefinho 2: Negócios da Família (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//2wBy31OCllFS1pSHkTnInxoHXOX.jpg" group-title="FAMÍLIA",O Poderoso Chefinho 2: Negócios da Família (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823096.mp4
+#EXTINF:-1 tvg-name="O Jogo de Geri (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//aWw2EZ1p0onNYlOdAfVOFcnUe44.jpg" group-title="FAMÍLIA",O Jogo de Geri (1997)
+http://zzzip.lat:80/movie/65689527/29278256/1823071.mp4
 #EXTINF:-1 tvg-name="O Rei Leão (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wrHr8eEJYDAA7WYybyH162s4oZ4.jpg" group-title="FAMÍLIA",O Rei Leão (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823056.mp4
 #EXTINF:-1 tvg-name="Plankton: O Filme (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//xODFawcWmxx2vn7rCw3KrdZmtmy.jpg" group-title="FAMÍLIA",Plankton: O Filme (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1823037.mp4
 #EXTINF:-1 tvg-name="Futebol em Apuros (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//1WHeh743USzQoCrzPQYUKEDsTjZ.jpg" group-title="FAMÍLIA",Futebol em Apuros (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1823025.mp4
-#EXTINF:-1 tvg-name="Próxima Parada: Lar Doce Lar (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9TtAmtq6iJfzh6qG4euG6eoUQDm.jpg" group-title="FAMÍLIA",Próxima Parada: Lar Doce Lar (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1823022.mp4
-#EXTINF:-1 tvg-name="Crazy Racing (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//i99kjvBWWwH1qtUDt3TBIFz6gAz.jpg" group-title="FAMÍLIA",Crazy Racing (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1823019.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo! Gostosuras ou Travessuras (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//iauo38WI2GhdGAvplbzV6Q8ErWY.jpg" group-title="FAMÍLIA",Scooby-Doo! Gostosuras ou Travessuras (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1823001.mp4
-#EXTINF:-1 tvg-name="Curtas dos Minions 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jL2xuJkM4eO0L4jbVWkjHEt5Sp6.jpg" group-title="FAMÍLIA",Curtas dos Minions 2 (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1822997.mp4
 #EXTINF:-1 tvg-name="Curtas dos Minions Volume 1 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//fYu3K8m4kax8C54XkcpefjcvdZh.jpg" group-title="FAMÍLIA",Curtas dos Minions Volume 1 (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1822988.mp4
 #EXTINF:-1 tvg-name="Barbie & Chelsea: O Aniversário Perdido (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//i2pMxkhKpDjMHXxmgAYVKXfGVxP.jpg" group-title="FAMÍLIA",Barbie & Chelsea: O Aniversário Perdido (2021)
@@ -2037,46 +2035,42 @@ http://zzzip.lat:80/movie/65689527/29278256/1822973.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1822966.mp4
 #EXTINF:-1 tvg-name="You're a Good Sport, Charlie Brown (1975)" tvg-logo="https://image.tmdb.org/t/p/w500//wSi3Xh3daiKU0jYPrdansdoOEZF.jpg" group-title="FAMÍLIA",You're a Good Sport, Charlie Brown (1975)
 http://zzzip.lat:80/movie/65689527/29278256/1822962.mp4
-#EXTINF:-1 tvg-name="Okko e Os Espíritos (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//lYai9w83Ega6FiznyriW49rFXUY.jpg" group-title="FAMÍLIA",Okko e Os Espíritos (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1822950.mp4
 #EXTINF:-1 tvg-name="Aviões (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//4KrnsveRY7O6YR2X0j1vGrEksIZ.jpg" group-title="FAMÍLIA",Aviões (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1822949.mp4
-#EXTINF:-1 tvg-name="Lava (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//SAYI5SHLGbMSY3vApWRbpgqErn.jpg" group-title="FAMÍLIA",Lava (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1822946.mp4
+#EXTINF:-1 tvg-name="Descendentes: O Casamento Real (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//qzNIgQ4hjeNFln9DdLuJmNXVV9j.jpg" group-title="FAMÍLIA",Descendentes: O Casamento Real (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1822934.mp4
+#EXTINF:-1 tvg-name="O menino, a toupeira, a raposa e o cavalo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//765XUik0cbyWHITgE22FhpA8elG.jpg" group-title="FAMÍLIA",O menino, a toupeira, a raposa e o cavalo (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1822891.mp4
+#EXTINF:-1 tvg-name="Poli II - O Fusquinha da Polícia (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//bxw14KauuXSj4C2fZi0jlGkq2l4.jpg" group-title="FAMÍLIA",Poli II - O Fusquinha da Polícia (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1822856.mp4
 #EXTINF:-1 tvg-name="Cinderela (1950)" tvg-logo="https://image.tmdb.org/t/p/w500//Acj5mmoZQ5lKLNpU2y0XQCt5rNb.jpg" group-title="FAMÍLIA",Cinderela (1950)
 http://zzzip.lat:80/movie/65689527/29278256/1822847.mp4
 #EXTINF:-1 tvg-name="As Aventuras do Coelho Brer (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//q8K6Ry03ZZq18ZTECkqpJBbizE3.jpg" group-title="FAMÍLIA",As Aventuras do Coelho Brer (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1822832.mp4
+#EXTINF:-1 tvg-name="Felix E O Tesouro de Morga (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//a4uzmvJEQ251fXF0L4G7D1RdRai.jpg" group-title="FAMÍLIA",Felix E O Tesouro de Morga (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1822799.mp4
 #EXTINF:-1 tvg-name="Leroy & Stitch (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//1LCfRArffse3PnqkACooOHkWcry.jpg" group-title="FAMÍLIA",Leroy & Stitch (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1822766.mp4
+#EXTINF:-1 tvg-name="Teen Titans Go! See Space Jam (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//7bdNPv3vsLXhUTrVhweTSGiqEwp.jpg" group-title="FAMÍLIA",Teen Titans Go! See Space Jam (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1822748.mp4
+#EXTINF:-1 tvg-name="A Jornada de Vivo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//6zkuUksWocdM8HKfmQGEZWuFuJT.jpg" group-title="FAMÍLIA",A Jornada de Vivo (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1822730.mp4
 #EXTINF:-1 tvg-name="Snoopy Apresenta: Um Musical de Verão (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//czkpKcxrnIqrtZdjM409n9r4JAQ.jpg" group-title="FAMÍLIA",Snoopy Apresenta: Um Musical de Verão (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1822700.mp4
-#EXTINF:-1 tvg-name="Tina & Téo - A Pedra Encantada (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ut8SaCGdk8qGMhQanT9BAhJKKUU.jpg" group-title="FAMÍLIA",Tina & Téo - A Pedra Encantada (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1822691.mp4
-#EXTINF:-1 tvg-name="Bolt: Supercão (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//puAIiFICbqLehrE8X884ZbNxI8N.jpg" group-title="FAMÍLIA",Bolt: Supercão (2008)
-http://zzzip.lat:80/movie/65689527/29278256/1822685.mp4
-#EXTINF:-1 tvg-name="Snoopy Apresenta: Feliz Ano Novo, Lucy! (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//bqx5WTWPX4H4g9LUCmnrtg9BIPZ.jpg" group-title="FAMÍLIA",Snoopy Apresenta: Feliz Ano Novo, Lucy! (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1822643.mp4
-#EXTINF:-1 tvg-name="Nem Que a Vaca Tussa (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//h6Sm61aFV7UVFMHWrzrSRRjVhiD.jpg" group-title="FAMÍLIA",Nem Que a Vaca Tussa (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1822640.mp4
 #EXTINF:-1 tvg-name="Os Simpsons: O Bem, o Bart e o Loki (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5hO4RYsWZqP7U9ikLZquJAB3oSH.jpg" group-title="FAMÍLIA",Os Simpsons: O Bem, o Bart e o Loki (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1822637.mp4
-#EXTINF:-1 tvg-name="Universidade Monstros (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//gRNSCtyFGspt1iVKWzQZ9sJiTYW.jpg" group-title="FAMÍLIA",Universidade Monstros (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1822619.mp4
 #EXTINF:-1 tvg-name="Pokémon 6: Jirachi - Realizador de Desejos (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//fIULywQnT4pAJxAhJFNo9yaYRBq.jpg" group-title="FAMÍLIA",Pokémon 6: Jirachi - Realizador de Desejos (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1822610.mp4
 #EXTINF:-1 tvg-name="Epa! Cadê o Noé? (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//tWQgAbAWp1Iu0f3dTQnTYnEEpUW.jpg" group-title="FAMÍLIA",Epa! Cadê o Noé? (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1822604.mp4
 #EXTINF:-1 tvg-name="É Doce! (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4oCmkNaTfS4gJRiml2US95t1Nte.jpg" group-title="FAMÍLIA",É Doce! (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1822556.mp4
-#EXTINF:-1 tvg-name="Hotel Transilvânia: Transformonstrão (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//9PbtCo5IIkd26WPQfZUpPyn6fTz.jpg" group-title="FAMÍLIA",Hotel Transilvânia: Transformonstrão (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1822544.mp4
 #EXTINF:-1 tvg-name="As Meninas Superpoderosas: O Filme (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//qUW6cgfzc7Sg2WG337HENcELiF0.jpg" group-title="FAMÍLIA",As Meninas Superpoderosas: O Filme (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1822505.mp4
+#EXTINF:-1 tvg-name="Patrulha Canina: Air Rescue (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lX0KM1qp417LYTBQDZ3ue9ObpUo.jpg" group-title="FAMÍLIA",Patrulha Canina: Air Rescue (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1822502.mp4
 #EXTINF:-1 tvg-name="Felicidade é Um Cobertor Quente, Charlie Brown (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//yjRcn8painrtKiOy0zagyAwH4IH.jpg" group-title="FAMÍLIA",Felicidade é Um Cobertor Quente, Charlie Brown (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1822499.mp4
-#EXTINF:-1 tvg-name="Snoopy Apresenta: A Escola da Lucy (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ikvLmYOsYjy5qoGS9Lpu092rO6z.jpg" group-title="FAMÍLIA",Snoopy Apresenta: A Escola da Lucy (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1822466.mp4
 #EXTINF:-1 tvg-name="Moana 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dnqgkKoIGf6hErzRm6VtaK1OJrD.jpg" group-title="FAMÍLIA",Moana 2 (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1822418.mp4
 #EXTINF:-1 tvg-name="Transformers: O Início (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9yPuNAZQd5m5iKpQV2MDAfcwW9N.jpg" group-title="FAMÍLIA",Transformers: O Início (2024)
