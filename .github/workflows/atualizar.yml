@@ -2,7 +2,7 @@ name: Atualizar Catálogo e VOD
 
 on:
   schedule:
-    - cron: "0 9 * * *" # 06:00 BRT
+    - cron: '0 9 * * *' # 06:00 BRT
   workflow_dispatch:
 
 permissions:
@@ -24,8 +24,7 @@ jobs:
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
-          cache: "pip"
+          python-version: '3.11'
 
       - name: Instalar dependências
         run: |
@@ -36,27 +35,25 @@ jobs:
             pip install requests urllib3
           fi
 
-      - name: Preparar diretório de cache
-        run: mkdir -p data .cache/xtream
-
       - name: Restaurar cache de fontes e capas
         uses: actions/cache@v4
         with:
-          path: |
-            data/
-            .cache/xtream/
+          path: data/cache_xtream
           key: vod-cache-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
             vod-cache-${{ runner.os }}-
+
+      - name: Preparar diretório de cache
+        run: mkdir -p data/cache_xtream
 
       - name: Gerar listas VOD e guia
         env:
           M3U_FONTE_URL: ${{ secrets.M3U_FONTE_URL }}
           M3U_RESERVA_URL: ${{ secrets.M3U_RESERVA_URL }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-          HTTP_TIMEOUT: "10"
-          REQUEST_TIMEOUT: "10"
-          MAX_RETRIES: "1"
+          HTTP_TIMEOUT: 10
+          REQUEST_TIMEOUT: 10
+          MAX_RETRIES: 1
           M3U_USER_AGENT: ${{ secrets.M3U_USER_AGENT }}
           M3U_REFERER: ${{ secrets.M3U_REFERER }}
         run: |
@@ -66,12 +63,14 @@ jobs:
       - name: Salvar alterações se houver mudança
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add vod/ filmes.m3u canais.m3u completa.m3u guia.txt epg.json versao.json 2>/dev/null || true
+          
           if git diff --cached --quiet; then
-            echo "Nenhuma alteração no catálogo VOD."
+            echo "Nenhuma alteração no catálogo VOD"
             exit 0
           fi
+          
           git commit -m "chore(vod): atualizacao automatica $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
