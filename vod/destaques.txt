@@ -1,50 +1,50 @@
-F|A Casa da Armadilha|FILMES | Lançamentos
-F|A Carta de Natal|FILMES | Lançamentos
-F|A Casa dos Segredos Enterrados|FILMES | Lançamentos
-F|10DANCE|FILMES | Lançamentos
-F|31 Minutos Natal Escaldante|FILMES | Lançamentos
-F|A Casa do Engano|FILMES | Lançamentos
-F|A Ascensão dos Mortos|FILMES | Lançamentos
-F|A Arte das Oito Armas|FILMES | Lançamentos
-F|A Casa Mágica da Gabby O Filme|FILMES | Lançamentos
-F|A Armadilha do Diabo|FILMES | Lançamentos
-F|A Cidade que Ainda Sonha|FILMES | Lançamentos
-F|A Corrida dos 100 Metros|FILMES | Lançamentos
-F|A Escolha de Natal|FILMES | Lançamentos
-F|A Garota Artificial|FILMES | Lançamentos
-F|A Convidada|FILMES | Lançamentos
-F|A Estrela de Natal|FILMES | Lançamentos
-F|A Família McMullen|FILMES | Lançamentos
-F|A Garota no Banco de Trás|FILMES | Lançamentos
-F|A Grande Inundação|FILMES | Lançamentos
-F|A Hora dos Valentes|FILMES | Lançamentos
-F|A Lista Perversa do Sr. Scrooge|FILMES | Lançamentos
-F|A Maldição da Primeira Colheita|FILMES | Lançamentos
-F|A Lenda Em Busca do Medalhão Sagrado|FILMES | Lançamentos
-F|A Leste de Wall|FILMES | Lançamentos
-F|A Meia-Irmã Feia|FILMES | Lançamentos
-F|A Magia Começa na Rocha Encantada|FILMES | Lançamentos
-F|A Névoa da Guerra|FILMES | Lançamentos
-F|A Morada dos Lobisomens|FILMES | Lançamentos
-F|A Mao Que Balanca O Berco|FILMES | Lançamentos
-F|A Onda|FILMES | Lançamentos
-F|A Própria Carne|FILMES | Lançamentos
-F|A Palavra|FILMES | Lançamentos
-F|A Rainha da Comédia|FILMES | Lançamentos
-F|A Rebelião de 1907|FILMES | Lançamentos
-F|A Paixão Segundo G.H|FILMES | Lançamentos
-F|A Sogra Perfeita 2|FILMES | Lançamentos
-F|A Semeadura|FILMES | Lançamentos
-F|A Última Noite|FILMES | Lançamentos
-F|Adult Swim's The Elephant|FILMES | Lançamentos
-F|Aldeia dos Sussurros|FILMES | Lançamentos
-F|Alma em chamas|FILMES | Lançamentos
-F|Aldeotas|FILMES | Lançamentos
-F|Alvo da Máfia|FILMES | Lançamentos
-F|Além-mundo|FILMES | Lançamentos
-F|Amanhecer Sangrento|FILMES | Lançamentos
-F|Amor e Vinho|FILMES | Lançamentos
-F|Amor|FILMES | Lançamentos
-F|Amor em Cena|FILMES | Lançamentos
-F|Antes da Lua Cheia|FILMES | Lançamentos
-F|Antes do Fim do Mundo|FILMES | Lançamentos
+F|Fé em Cena (2026)|LANÇAMENTO
+F|Enclausurada (2026)|LANÇAMENTO
+F|As Novas Desventuras de Cliff Booth (2026)|LANÇAMENTO
+F|Dando o Troco (2026)|LANÇAMENTO
+F|Se Eu Fosse Você 3 (2026)|LANÇAMENTO
+F|A Última Vanguarda (2024)|DOCUMENTÁRIO
+F|O Gráfico Amador (2024)|DOCUMENTÁRIO
+F|Vidas Trocadas (2023)|DRAMA
+F|Dois Sertões (2023)|DOCUMENTÁRIO
+F|Recife Assombrado 2 - A Maldição De Branca Dias (2025)|TERROR
+F|O Que Pode O Corpo? (2024)|DOCUMENTÁRIO
+F|Dolores Duran: O Coração da Noite (2023)|MÚSICA
+F|Nas Mãos de Deus (2024)|FAMÍLIA
+F|Jair Rodrigues - Deixa Que Digam (2023)|MÚSICA
+F|Marcha das Onças (2026)|LANÇAMENTO
+F|Untold: A Virada dos Giants (2026)|LANÇAMENTO
+F|Segure Minha Mão (2024)|ROMANCE
+F|Uma Peça Pra Lá de Divertida (2014)|FAMÍLIA
+F|Pirinha (2024)|DRAMA
+F|Tornado de Fogo (2023)|AÇÃO
+F|Morre (2024)|TERROR
+F|Palhaço Assassino (2025)|TERROR
+F|A Galerista (2026)|LANÇAMENTO
+F|Ponto Sem Retorno (2026)|LANÇAMENTO
+F|Viva Marilia (2026)|LANÇAMENTO
+F|Zona Zero (2026)|LANÇAMENTO
+F|Quem Matou a Viuva do Banqueiro (2026)|LANÇAMENTO
+F|Gonzaguinha Da Maior Liberdade (2026)|LANÇAMENTO
+F|A 14 Emenda (2026)|LANÇAMENTO
+F|Romance de Outro Mundo (2026)|LANÇAMENTO
+F|Cara de Barro (2026)|LANÇAMENTO
+F|O Diario de um Banana no Natal Apertem os Cintos (2026)|LANÇAMENTO
+F|A Garota no Porao (2026)|LANÇAMENTO
+F|A Magia do Natal (2026)|LANÇAMENTO
+F|A Plantacao (2026)|LANÇAMENTO
+F|Jao Memorias Postumas (2026)|LANÇAMENTO
+F|Marcos Outro Mundo E Possivel (2026)|LANÇAMENTO
+F|Minha Namorada Feminista e Doida (2026)|LANÇAMENTO
+F|Forjado na Guerra (2026)|LANÇAMENTO
+F|Sacrificio (2026)|LANÇAMENTO
+F|Secrets (2026)|LANÇAMENTO
+F|Um Sonho de Ferias (2026)|LANÇAMENTO
+F|A Divina Comedia Inferno (2026)|LANÇAMENTO
+F|Como Roubar um Banco (2026)|LANÇAMENTO
+F|I Want Your Sex (2026)|LANÇAMENTO
+F|Permafrost (2026)|LANÇAMENTO
+F|Transacao Perigosa 3 (2026)|LANÇAMENTO
+F|Bolao da Firma (2026)|LANÇAMENTO
+F|A Minha Historia Ja Fala Por Mim (2026)|LANÇAMENTO
+F|Jean Michel Basquiat (2026)|LANÇAMENTO

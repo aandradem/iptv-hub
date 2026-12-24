@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T03:46:04.443002+00:00",
+  "updated_at": "2026-12-24T19:40:38.256453+00:00",
   "origem": "remoto:M3U_FONTE_URL",
-  "filmes": 30162,
-  "series": 286192,
+  "filmes": 44061,
+  "series": 300198,
   "letras_filmes": [
     "#",
     "A",
