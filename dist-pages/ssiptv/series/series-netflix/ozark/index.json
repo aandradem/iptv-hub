@@ -1,1 +1,1 @@
-{"nomeSerie": "Ozark", "logo": "https://image.tmdb.org/t/p/w300/5YgXy4ktJBO6ID7oJ1rYnjoxb7A.jpg", "temporadas": [{"num": 1, "qtd": 30, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 30, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 30, "arquivo": "t3.m3u"}, {"num": 4, "qtd": 42, "arquivo": "t4.m3u"}]}
+{"nomeSerie": "Ozark", "logo": "https://image.tmdb.org/t/p/w300/5YgXy4ktJBO6ID7oJ1rYnjoxb7A.jpg", "temporadas": [{"num": 1, "qtd": 10, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 10, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 10, "arquivo": "t3.m3u"}, {"num": 4, "qtd": 14, "arquivo": "t4.m3u"}]}
