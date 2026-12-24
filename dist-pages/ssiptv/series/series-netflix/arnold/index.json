@@ -1,1 +1,1 @@
-{"nomeSerie": "Arnold", "logo": "https://image.tmdb.org/t/p/w300/wEITtgnJfHwWKbHqNmdmycfH6Ja.jpg", "temporadas": [{"num": 1, "qtd": 3, "arquivo": "t1.m3u"}]}
+{"nomeSerie": "Arnold", "logo": "https://image.tmdb.org/t/p/w300/wEITtgnJfHwWKbHqNmdmycfH6Ja.jpg", "temporadas": [{"num": 1, "qtd": 50, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 46, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 28, "arquivo": "t3.m3u"}, {"num": 4, "qtd": 46, "arquivo": "t4.m3u"}]}
