@@ -63,8 +63,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2406414.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2405609.mp4
 #EXTINF:-1 tvg-name="The List (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//ykjPHZY0FqnZ85bfUpZ8EOClp0a.jpg" group-title="ROMANCE",The List (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2405605.mp4
-#EXTINF:-1 tvg-name="Kötü Çocuk (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1v7pUkiUFLuvTHEiAWuS6BjHCQw.jpg" group-title="ROMANCE",Kötü Çocuk (2017)
-http://zzzip.lat:80/movie/65689527/29278256/2405603.mp4
 #EXTINF:-1 tvg-name="İkimizin Yerine (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//xdVEvb0WCzzcZxcf2DP8RCCZp1n.jpg" group-title="ROMANCE",İkimizin Yerine (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2405599.mp4
 #EXTINF:-1 tvg-name="Aşk Uykusu (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//3W4nECPPSuJ1bnTzFIheDQplwiL.jpg" group-title="ROMANCE",Aşk Uykusu (2017)
@@ -411,8 +409,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2053232.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053231.mp4
 #EXTINF:-1 tvg-name="Uma Mulher Diferente (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5azQzjNyl4QnLWS3XXDd1zO2gkC.jpg" group-title="ROMANCE",Uma Mulher Diferente (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2052464.mp4
-#EXTINF:-1 tvg-name="Querida, Alice (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//3hGzrqIe24f7DyD3YD5U9qUdLHX.jpg" group-title="ROMANCE",Querida, Alice (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1871323.mp4
+#EXTINF:-1 tvg-name="O Sorriso de Mona Lisa (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//ImjEyKaxAspC5TcUslkeTYveHv.jpg" group-title="ROMANCE",O Sorriso de Mona Lisa (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1876054.mp4
+#EXTINF:-1 tvg-name="Olhar de Anjo (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//rdfs35cXY8BPQnVCoXVBCFmCCWN.jpg" group-title="ROMANCE",Olhar de Anjo (2001)
+http://zzzip.lat:80/movie/65689527/29278256/1873492.mp4
 #EXTINF:-1 tvg-name="Minha Fera (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//z7U1sWDi4ymLvRgyrxKYLfhEI5D.jpg" group-title="ROMANCE",Minha Fera (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1869262.mp4
 #EXTINF:-1 tvg-name="Não O Tipo Da Cinderela (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//4TiaCHrH6HkJ5SX4wA3zQozLm3o.jpg" group-title="ROMANCE",Não O Tipo Da Cinderela (2018)
@@ -595,8 +595,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1819860.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1819857.mp4
 #EXTINF:-1 tvg-name="Te amo mais (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ejIl3nmGJndOiNGP9SMfou9xAMA.jpg" group-title="ROMANCE",Te amo mais (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1819854.mp4
-#EXTINF:-1 tvg-name="Coracoes Apaixonados (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//qIDayrHsVptwU8nHpWef0h2MKn7.jpg" group-title="ROMANCE",Coracoes Apaixonados (1998)
-http://zzzip.lat:80/movie/65689527/29278256/1819848.mp4
 #EXTINF:-1 tvg-name="Ironias do Amor (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//2et1Cqn1UMax63jSGBNAtt7LCGO.jpg" group-title="ROMANCE",Ironias do Amor (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1819845.mp4
 #EXTINF:-1 tvg-name="Muito Barulho Por Nada (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//hMU3oUyaMr1fuCBTpBAxMxAJwCE.jpg" group-title="ROMANCE",Muito Barulho Por Nada (1993)
@@ -1485,6 +1483,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1818564.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1818561.mp4
 #EXTINF:-1 tvg-name="Amor e Tulipas (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//48bxtOU9pO45buUxiNAuvK3Nbel.jpg" group-title="ROMANCE",Amor e Tulipas (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1818558.mp4
+#EXTINF:-1 tvg-name="Romeu + Julieta (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//anxOZzK9xStnzVdxQZxBA9E2ZGS.jpg" group-title="ROMANCE",Romeu + Julieta (1996)
+http://zzzip.lat:80/movie/65689527/29278256/1818555.mp4
 #EXTINF:-1 tvg-name="Recém-Casados (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//59qslSGcqImMmx1muC5XbpFBnWP.jpg" group-title="ROMANCE",Recém-Casados (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1818552.mp4
 #EXTINF:-1 tvg-name="Alice Júnior (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fJWlPBsPIiHKRyHD6SiCNmzlmUp.jpg" group-title="ROMANCE",Alice Júnior (2020)
