@@ -1,1 +1,1 @@
-{"nomeSerie": "Travelers", "logo": "https://image.tmdb.org/t/p/w300/7LTFtTq3EVFimRDJQTSSDiE6dP4.jpg", "temporadas": [{"num": 1, "qtd": 20, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 24, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 20, "arquivo": "t3.m3u"}]}
+{"nomeSerie": "Travelers", "logo": "https://image.tmdb.org/t/p/w300/7LTFtTq3EVFimRDJQTSSDiE6dP4.jpg", "temporadas": [{"num": 1, "qtd": 10, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 12, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 10, "arquivo": "t3.m3u"}]}
