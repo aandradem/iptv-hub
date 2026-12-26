@@ -1,1 +1,1 @@
-{"nomeSerie": "O Agente Noturno", "logo": "https://image.tmdb.org/t/p/w300/okYHysTvqCUtOKna5yBe6ulVyym.jpg", "temporadas": [{"num": 1, "qtd": 20, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 20, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 20, "arquivo": "t3.m3u"}]}
+{"nomeSerie": "O Agente Noturno", "logo": "https://image.tmdb.org/t/p/w300/okYHysTvqCUtOKna5yBe6ulVyym.jpg", "temporadas": [{"num": 1, "qtd": 10, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 10, "arquivo": "t2.m3u"}, {"num": 3, "qtd": 10, "arquivo": "t3.m3u"}]}

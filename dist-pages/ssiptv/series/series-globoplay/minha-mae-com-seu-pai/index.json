@@ -1,1 +1,1 @@
-{"nomeSerie": "Minha Mae com seu Pai", "logo": "https://image.tmdb.org/t/p/w300/A0gOqtwkMoT0Raw0CWC6i3rW7Mp.jpg", "temporadas": [{"num": 1, "qtd": 20, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 20, "arquivo": "t2.m3u"}]}
+{"nomeSerie": "Minha Mae com seu Pai", "logo": "https://image.tmdb.org/t/p/w300/A0gOqtwkMoT0Raw0CWC6i3rW7Mp.jpg", "temporadas": [{"num": 1, "qtd": 10, "arquivo": "t1.m3u"}, {"num": 2, "qtd": 10, "arquivo": "t2.m3u"}]}
