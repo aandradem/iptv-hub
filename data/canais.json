@@ -7728,45 +7728,171 @@
     "tvg_id": "24HMusicas"
   },
   {
-    "nome": "13H00 - AL-AHLI x AL-NASSR 1",
+    "nome": "09H30 - ASTON VILLA X LEEDS 1",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "13H00 - AL-AHLI x AL-NASSR 2",
+    "nome": "09H30 - ASTON VILLA X LEEDS 2",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "13H00 - AL-AHLI x AL-NASSR 3",
+    "nome": "09H30 - ASTON VILLA X LEEDS 3",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": "ESPN4.br"
   },
   {
-    "nome": "13H00 - AL-AHLI x AL-NASSR 4",
+    "nome": "09H30 - ASTON VILLA X LEEDS 4",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/BAND_Sports_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": "ESPN4.br"
   },
   {
-    "nome": "15H00 - OLYMPIACOS X AEK ATENAS 1",
+    "nome": "12H00 - EVERTON X SUNDERLAND 1",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15H00 - OLYMPIACOS X AEK ATENAS 2",
+    "nome": "12H00 - EVERTON X SUNDERLAND 2",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15H00 - OLYMPIACOS X AEK ATENAS 3",
+    "nome": "12H00 - EVERTON X SUNDERLAND 3",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://yt3.googleusercontent.com/_4n7GVq5nBYFo0FDqAbO_0k2YXro0GPp2rf3wmG5KIcjpYgAdlv6R2ZBzIHLso6wwY2LugdB=s900-c-k-c0x00ffffff-no-rj",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": "EsportesPPV"
+  },
+  {
+    "nome": "12H00 - EVERTON X SUNDERLAND 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - FULHAM X BRIGHTON 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - FULHAM X BRIGHTON 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - FULHAM X BRIGHTON 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - FULHAM X BRIGHTON 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - IPSWICH X BRENTFORD 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - IPSWICH X BRENTFORD 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - IPSWICH X BRENTFORD 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - IPSWICH X BRENTFORD 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - TOTTENHAM HOTSPUR X BOURNEMOUTH 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - TOTTENHAM HOTSPUR X BOURNEMOUTH 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - TOTTENHAM HOTSPUR X BOURNEMOUTH 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "12H00 - TOTTENHAM HOTSPUR X BOURNEMOUTH 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "14H30 - HULL CITY X LIVERPOOL 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "14H30 - HULL CITY X LIVERPOOL 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "14H30 - HULL CITY X LIVERPOOL 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "14H30 - HULL CITY X LIVERPOOL 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H00 - NEWCASTLE UNITED X MANCHESTER CITY 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H00 - NEWCASTLE UNITED X MANCHESTER CITY 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H00 - NEWCASTLE UNITED X MANCHESTER CITY 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H00 - NEWCASTLE UNITED X MANCHESTER CITY 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
   }
 ]
