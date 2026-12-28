@@ -1,5 +1,25 @@
 Yu-Gi-Oh|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342508|https://image.tmdb.org/t/p/w500/o8Ha2eebaQYZv9QuyLTjFbnNS4w.png
 Yu Yu Hakusho|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342509|https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png
+Yowayowa Sensei S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432554.mp4|https://image.tmdb.org/t/p/w300/nhVAZ2nrUjJsODFWQ81PEDI3MNa.jpg
+Yowayowa Sensei S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432553.mp4|https://image.tmdb.org/t/p/w300/5XCTPXXErYfYNfaCRksr1CBr7Ki.jpg
+Yowayowa Sensei S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432552.mp4|https://image.tmdb.org/t/p/w300/qKGVamLKtny9fe1HprdjwhCIffy.jpg
+Yowayowa Sensei S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432551.mp4|https://image.tmdb.org/t/p/w300/jrvA3iSP6xnVemqJ01Tl9CbFk2w.jpg
+Yowayowa Sensei S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432550.mp4|https://image.tmdb.org/t/p/w300/kITe6BSdPmvegBjae8uBTKgP53x.jpg
+Yowayowa Sensei S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432549.mp4|https://image.tmdb.org/t/p/w300/cldM4fjEvXgw9OBf9ilaV3gEJ0H.jpg
+Young Ladies Don't Play Fighting Games S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432368.mp4|https://image.tmdb.org/t/p/w300/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg
+Young Ladies Don't Play Fighting Games S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432367.mp4|https://image.tmdb.org/t/p/w300/w1ZN1HBBRkvTLVpPVP90II3Ir2d.jpg
+Young Ladies Don't Play Fighting Games S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432366.mp4|https://image.tmdb.org/t/p/w300/p9rP8y8HnjDh3C4Bq6xehNhIkz4.jpg
+Young Ladies Don't Play Fighting Games S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432365.mp4|https://image.tmdb.org/t/p/w300/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg
+Young Ladies Don't Play Fighting Games S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432364.mp4|https://image.tmdb.org/t/p/w300/qMAK5HkY6PqaUkXkd6FONdrhzWJ.jpg
+Young Ladies Don't Play Fighting Games S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432363.mp4|https://image.tmdb.org/t/p/w300/faYE3zndbvSu6OKwYnDX8eqAwjx.jpg
+Young Ladies Don't Play Fighting Games S01E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432362.mp4|https://image.tmdb.org/t/p/w300/xZP8hcz3YOtJCOEEIKGHvRJ3ac7.jpg
+Young Ladies Don't Play Fighting Games S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432361.mp4|https://image.tmdb.org/t/p/w300/4qwYvo5pooz57uuC9FKF5DDuQ5o.jpg
+Young Ladies Don't Play Fighting Games S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432360.mp4|https://image.tmdb.org/t/p/w300/rZwEOAyF3zDhfXc7iiHEmEpfSm6.jpg
+Young Ladies Don't Play Fighting Games S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432359.mp4|https://image.tmdb.org/t/p/w300/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg
+Young Ladies Don't Play Fighting Games S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432358.mp4|https://image.tmdb.org/t/p/w300/l7e6yvTyC7ePfbK5zzfjjWBXksi.jpg
+Youth S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432093.mp4|https://image.tmdb.org/t/p/w300/zUxgGomZpN31XNXQcpDtCZIu6VW.jpg
+Youth S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432092.mp4|https://image.tmdb.org/t/p/w300/4u1e1CElAcepN5849CpdD47Io1L.jpg
+Youth S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432091.mp4|https://image.tmdb.org/t/p/w300/cnJvZPW3Nd92jL6935ImYBMIR59.jpg
 Yellowjackets S04E06|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2431720.mp4|https://image.tmdb.org/t/p/w500//xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg
 Youngers S07E12|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2429532.mp4|https://image.tmdb.org/t/p/w500//lKxZqtNp069uMUy88VNBy7TmWi3.jpg
 Youngers S06E12|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2429531.mp4|https://image.tmdb.org/t/p/w500//lKxZqtNp069uMUy88VNBy7TmWi3.jpg
@@ -532,12 +552,12 @@ You Maniac [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/292
 You and I Are Polar Opposites S02E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370455.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You and I Are Polar Opposites S02E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370454.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You and I Are Polar Opposites S02E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370453.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
-Young Ladies Don't Play Fighting Games [L] S01E12|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2367300.mp4|https://image.tmdb.org/t/p/w300/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg
+Young Ladies Don't Play Fighting Games S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2367300.mp4|https://image.tmdb.org/t/p/w300/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg
 Youth S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2367206.mp4|https://image.tmdb.org/t/p/w300/4u1e1CElAcepN5849CpdD47Io1L.jpg
 Youth S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2367205.mp4|https://image.tmdb.org/t/p/w300/cnJvZPW3Nd92jL6935ImYBMIR59.jpg
 You Maniac [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365968.mp4|https://image.tmdb.org/t/p/w300/tE1qvRWKixGCIx0ZxAuWUzSedGb.jpg
 You Maniac [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365967.mp4|https://image.tmdb.org/t/p/w300/klqGocTdFZ47x02TNOCmMKc9tRm.jpg
-Young Ladies Don't Play Fighting Games [L] S01E10|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2363594.mp4|https://image.tmdb.org/t/p/w300/gYjxPNbwye1wMMQK67I8IGSYk0I.jpg
+Young Ladies Don't Play Fighting Games S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2363594.mp4|https://image.tmdb.org/t/p/w300/gYjxPNbwye1wMMQK67I8IGSYk0I.jpg
 Yoroi-Shinden Samurai Troopers S01E21|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2361781.mp4|https://image.tmdb.org/t/p/w300/ck57fJxwaLfJpwOVS9tvdc09qtN.jpg
 Yoroi-Shinden Samurai Troopers S01E20|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2361780.mp4|https://image.tmdb.org/t/p/w300/ivyOfIaMCAMGJ0C6n8L1eVGiWKs.jpg
 Yoroi-Shinden Samurai Troopers S01E19|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2361779.mp4|https://image.tmdb.org/t/p/w300/v2JPOQbd0jlmvhGRgr1DEOTndM5.jpg
@@ -545,14 +565,14 @@ You and I Are Polar Opposites [L] S02E07|SERIES | LEGENDADO|http://zzzip.lat:80/
 You and I Are Polar Opposites [L] S02E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2360660.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You and I Are Polar Opposites [L] S02E09|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2360390.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You and I Are Polar Opposites [L] S02E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2360389.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
-Young Ladies Don't Play Fighting Games [L] S01E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348962.mp4|https://image.tmdb.org/t/p/w300/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg
+Young Ladies Don't Play Fighting Games S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2348962.mp4|https://image.tmdb.org/t/p/w300/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg
 You're Killing Me [L] S01E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348155.mp4|https://image.tmdb.org/t/p/w300/A61IrzTntjXz6OroNNg6lA7WGa6.jpg
 You're Killing Me [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348154.mp4|https://image.tmdb.org/t/p/w300/vZP67xMF1R0bu4VVsqYrIEUqcN4.jpg
 You're Killing Me [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348153.mp4|https://image.tmdb.org/t/p/w300/r4bsEgHuUsUroAbSECzJdF91qqc.jpg
 You're Killing Me [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348152.mp4|https://image.tmdb.org/t/p/w300/eKsKttlJQ9qapsNEQ1duRKLUlnG.jpg
 Yoroi-Shinden Samurai Troopers S01E18|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2347075.mp4|https://image.tmdb.org/t/p/w300/diN0gxPnONaqWUtmo3Kd4adZ0QB.jpg
 Yoroi-Shinden Samurai Troopers S01E17|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2347074.mp4|https://image.tmdb.org/t/p/w300/624yxWNIKHoAM3SB6G4G7PzfNiJ.jpg
-Young Ladies Don't Play Fighting Games [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2344184.mp4|https://image.tmdb.org/t/p/w300/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg
+Young Ladies Don't Play Fighting Games S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2344184.mp4|https://image.tmdb.org/t/p/w300/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg
 You and I Are Polar Opposites [L] S02E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343916.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You and I Are Polar Opposites [L] S02E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343915.mp4|https://image.tmdb.org/t/p/w500//xsqaVf4dtMYM9kcEgmtdDiTlkQl.jpg
 You're Killing Me [L] S01E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343899.mp4|https://image.tmdb.org/t/p/w300/xqx548SBpmQcRGaGpbtbXeo6PvD.jpg

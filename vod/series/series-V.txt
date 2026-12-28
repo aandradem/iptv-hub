@@ -1,5 +1,14 @@
 Vinland Saga|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342507|https://image.tmdb.org/t/p/w500/3gRatXdgLfzYU9q9WRwuQaIvpGQ.png
 Vis A Vis|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343018|https://image.tmdb.org/t/p/w500/6XVPDagSr5B9JR4XOWwVRX5oiOi.png
+Victoria of Many Faces S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432377.mp4|https://image.tmdb.org/t/p/w300/89cSZOBffh20Ifl6UcUGfitcV0W.jpg
+Victoria of Many Faces S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432376.mp4|https://image.tmdb.org/t/p/w300/pMlSDHkoPCa4hWuE1Ti7eeWKjpx.jpg
+Victoria of Many Faces S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432375.mp4|https://image.tmdb.org/t/p/w300/ifaEQIt9nU4A6LhPZInzdcIezOD.jpg
+Victoria of Many Faces S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432374.mp4|https://image.tmdb.org/t/p/w300/sFi42SnsezD2fGOT6HoVdwYS8XM.jpg
+Victoria of Many Faces S01E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432373.mp4|https://image.tmdb.org/t/p/w300/4cEF3A1TUXd177jumSsINrTkYBe.jpg
+Victoria of Many Faces S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432372.mp4|https://image.tmdb.org/t/p/w300/scGtjeKh0PYUbgis3cX2sdAsHuw.jpg
+Victoria of Many Faces S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432371.mp4|https://image.tmdb.org/t/p/w300/93ZvyYhXAxRDdaBfSh16oYxr8hS.jpg
+Victoria of Many Faces S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432370.mp4|https://image.tmdb.org/t/p/w300/6F9I1JbdfW4lp7XtXMd1mHcq4eI.jpg
+Victoria of Many Faces S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432369.mp4|https://image.tmdb.org/t/p/w300/accJ1RV7Yi3caWECgWlipxXV7J8.jpg
 Vizinhos S01E13|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431710.mp4|https://image.tmdb.org/t/p/w500//upMiBmmGEEfg8yRZv79LW5zSeBQ.jpg
 Vizinhos S01E12|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431709.mp4|https://image.tmdb.org/t/p/w500//upMiBmmGEEfg8yRZv79LW5zSeBQ.jpg
 Vizinhos S01E11|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431708.mp4|https://image.tmdb.org/t/p/w500//upMiBmmGEEfg8yRZv79LW5zSeBQ.jpg
@@ -763,8 +772,8 @@ Vigil [L] S03E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256
 Vigil [L] S03E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365889.mp4|https://image.tmdb.org/t/p/w300/8WWy9PHp96TYz3VCOBXRdSvNW7n.jpg
 Vigil [L] S03E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365888.mp4|https://image.tmdb.org/t/p/w300/kCo9Ruu52912liB6dujDSbkNNo9.jpg
 Vigil [L] S03E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365887.mp4|https://image.tmdb.org/t/p/w300/3fFEc9GO0FyA0TW22GeIeb5Ds1i.jpg
-Victoria of Many Faces [L] S01E09|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365721.mp4|https://image.tmdb.org/t/p/w300/89cSZOBffh20Ifl6UcUGfitcV0W.jpg
-Victoria of Many Faces [L] S01E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2365720.mp4|https://image.tmdb.org/t/p/w300/pMlSDHkoPCa4hWuE1Ti7eeWKjpx.jpg
+Victoria of Many Faces S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2365721.mp4|https://image.tmdb.org/t/p/w300/89cSZOBffh20Ifl6UcUGfitcV0W.jpg
+Victoria of Many Faces S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2365720.mp4|https://image.tmdb.org/t/p/w300/pMlSDHkoPCa4hWuE1Ti7eeWKjpx.jpg
 Vai Que Cola S14E20|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2365157.mp4|https://image.tmdb.org/t/p/w300/ieOrN7Uy4O2sHQDNieGRfjeq8ZL.jpg
 Vai Que Cola S14E19|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2365156.mp4|https://image.tmdb.org/t/p/w300/5uK0i3ZdNGyTTGz7pSIsLt9Aud.jpg
 Vai Que Cola S14E18|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2365155.mp4|https://image.tmdb.org/t/p/w300/30fo4BvKsWP5dzgcVufgQpaKhKk.jpg

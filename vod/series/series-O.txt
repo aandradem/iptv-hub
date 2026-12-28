@@ -11,6 +11,8 @@ Ozark|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342996|https://image.
 Os Vingadores A Serie|24H | MARVEL|http://zzzip.lat:80/65689527/29278256/2343024|https://image.tmdb.org/t/p/w500/91RvfAB6xYQR60vOPXcWzWWafEW.png
 O Assassino em Série de Long Island (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822000.mp4|https://image.tmdb.org/t/p/w500//lTRTHmMBoJAynzGC0VrutOpgph9.jpg
 Oitava Serie (2018)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810160.mp4|https://image.tmdb.org/t/p/w500//5cXqKpHo2vydjnaYOGbYrKbqXk8.jpg
+One Piece S23E1180|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432026.mp4|https://image.tmdb.org/t/p/w300/dLPMULo2Vz6IRjO92pTqu5GyqR2.jpg
+One Piece S23E1179|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432025.mp4|https://image.tmdb.org/t/p/w300/v4guMMGl5Oj8cjvhFRV6RVbqp9w.jpg
 Os Assassinatos de Are S02E06|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2431920.mp4|https://image.tmdb.org/t/p/w500//1TUSNZdN1HWSGDMhjre0y33y1Me.jpg
 Os Assassinatos de Are S02E05|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2431919.mp4|https://image.tmdb.org/t/p/w500//1TUSNZdN1HWSGDMhjre0y33y1Me.jpg
 Os Assassinatos de Are S02E04|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2431918.mp4|https://image.tmdb.org/t/p/w500//1TUSNZdN1HWSGDMhjre0y33y1Me.jpg

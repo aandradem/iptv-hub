@@ -1,8 +1,17 @@
+F|Não Existem Anjos Negros (2026)|LANÇAMENTO
+F|Sobrevivênc.IA (2026)|LANÇAMENTO
+F|Pecados (2026)|LANÇAMENTO
+F|O menino (2026)|LANÇAMENTO
+F|México (1986)|LANÇAMENTO
+F|Digger (2026)|LANÇAMENTO
+F|Jogos Vorazes: Amanhecer na Colheita (2026)|LANÇAMENTO
+F|Os Portões (2026)|LANÇAMENTO
+F|The Hot Seat (2026)|VARIADOS
 F|Sing: Holiday Dance-Off (2026)|LANÇAMENTO
 F|Consequências Paralelas (2026)|LANÇAMENTO
 F|Ebenezer e os Fantasmas do Natal (2026)|LANÇAMENTO
 F|O Anjo da Liberdade (2026)|LANÇAMENTO
-F|A Magia do Natal (2026)|VARIADOS
+F|A Magia do Natal (2026)|LANÇAMENTO
 F|Wedlock (1918)|DRAMA
 F|Retorno (2023)|DOCUMENTÁRIO
 F|The Vigilante (2023)|THRILLER
@@ -58,7 +67,6 @@ F|Romance de Outro Mundo (2026)|LANÇAMENTO
 F|Cara de Barro (2026)|LANÇAMENTO
 F|O Diario de um Banana no Natal Apertem os Cintos (2026)|LANÇAMENTO
 F|A Garota no Porao (2026)|LANÇAMENTO
-F|A Magia do Natal (2026)|LANÇAMENTO
 F|A Plantacao (2026)|LANÇAMENTO
 F|Jao Memorias Postumas (2026)|LANÇAMENTO
 F|Marcos Outro Mundo E Possivel (2026)|LANÇAMENTO
@@ -44369,6 +44377,728 @@ S|Fora de temporada (2024)|DRAMA
 S|Segredos de uma Novela (1991)|COMÉDIA
 S|Oitava Serie (2018)|COMÉDIA
 S|Quarta Série (2021)|COMÉDIA
+S|A Batalha dos 100 Cozinheiros S01E08|SERIES | LANÇAMENTO
+S|A Batalha dos 100 Cozinheiros S01E07|SERIES | LANÇAMENTO
+S|MARRIAGETOXIN S01E09|SERIES | LANÇAMENTO
+S|NIPPON SANGOKU A Guerra das Tres Nacoes (2026) S01E12|SERIES | LANÇAMENTO
+S|NIPPON SANGOKU A Guerra das Tres Nacoes (2026) S01E11|SERIES | LANÇAMENTO
+S|Mushoku Tensei: Jobless Reincarnation S03E14|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E13|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E12|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E11|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E10|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E09|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E08|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E07|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E06|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E05|ANIMES | ANIMES
+S|Mushoku Tensei: Jobless Reincarnation S03E04|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E11|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E10|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E09|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E08|ANIMES | ANIMES
+S|Dr. Stone S04E37|ANIMES | ANIMES
+S|Dr. Stone S04E36|ANIMES | ANIMES
+S|Dr. Stone S04E35|ANIMES | ANIMES
+S|Bem-vindos ao Wrexham S05E08|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S05E07|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S05E06|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S05E05|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S05E04|SERIES | DISNEY+
+S|The Walking Dead Dead City S03E07|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E06|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E05|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E04|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E03|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E02|SERIES | PRIME VIDEO
+S|The Walking Dead Dead City S03E01|SERIES | PRIME VIDEO
+S|Quilos Mortais Brasil S02E06|SERIES | HBO MAX
+S|Betty A Feia A Historia Continua S03E10|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E09|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E08|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E07|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E06|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E05|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E04|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E03|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E02|NOVELAS | NOVELAS
+S|Betty A Feia A Historia Continua S03E01|NOVELAS | NOVELAS
+S|Na Fazenda com Jeremy Clarkson S05E08|SERIES | PRIME VIDEO
+S|Na Fazenda com Jeremy Clarkson S05E07|SERIES | PRIME VIDEO
+S|Invasao a Paris S02E02|SERIES | VARIADOS
+S|Invasao a Paris S02E01|SERIES | VARIADOS
+S|Blogueirinha Entrevista S01E01|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E25|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E24|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E23|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E10|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E09|SERIES | LANÇAMENTO
+S|The Food Diary of Miss Maid S01E12|SERIES | LANÇAMENTO
+S|The Food Diary of Miss Maid S01E11|SERIES | LANÇAMENTO
+S|The Food Diary of Miss Maid S01E10|SERIES | LANÇAMENTO
+S|The Food Diary of Miss Maid S01E09|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E13|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E12|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E11|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E10|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E09|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E12|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E11|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E10|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E09|SERIES | LANÇAMENTO
+S|Mistress Kanan is Devilishly Easy S01E11|SERIES | LANÇAMENTO
+S|Mistress Kanan is Devilishly Easy S01E10|SERIES | LANÇAMENTO
+S|Mistress Kanan is Devilishly Easy S01E09|SERIES | LANÇAMENTO
+S|Petals of Reincarnation S01E12|SERIES | LANÇAMENTO
+S|Petals of Reincarnation S01E11|SERIES | LANÇAMENTO
+S|Petals of Reincarnation S01E10|SERIES | LANÇAMENTO
+S|Petals of Reincarnation S01E09|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E24|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E23|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E22|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E21|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E20|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E12|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E11|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E10|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E09|SERIES | LANÇAMENTO
+S|Ascendance of a Bookworm S02E12|ANIMES | ANIMES
+S|Ascendance of a Bookworm S02E11|ANIMES | ANIMES
+S|Ascendance of a Bookworm S02E10|ANIMES | ANIMES
+S|Ascendance of a Bookworm S02E09|ANIMES | ANIMES
+S|Ascendance of a Bookworm S02E08|ANIMES | ANIMES
+S|When You Can Warble? S01E12|SERIES | LANÇAMENTO
+S|When You Can Warble? S01E11|SERIES | LANÇAMENTO
+S|When You Can Warble? S01E10|SERIES | LANÇAMENTO
+S|When You Can Warble? S01E09|SERIES | LANÇAMENTO
+S|When You Can Warble? S01E08|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E12|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E11|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E10|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E09|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E08|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E06|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E06|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E05|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E04|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E03|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E02|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E01|SERIES | LANÇAMENTO
+S|AzurLane: Slow Ahead! S02E12|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E11|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E10|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E09|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E08|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E07|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E06|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E05|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E04|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E03|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E02|ANIMES | ANIMES
+S|AzurLane: Slow Ahead! S02E01|ANIMES | ANIMES
+S|I Became a Legend After My 10 Year-Long Last Stand S01E12|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E11|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E10|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E09|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E08|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E07|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E06|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E05|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E04|SERIES | LANÇAMENTO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E03|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E12|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E11|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E10|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E09|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E08|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E07|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E06|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E05|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E04|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E03|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E02|SERIES | LANÇAMENTO
+S|Grand Blue Dreaming S03E12|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E11|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E10|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E09|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E08|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E07|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E06|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E05|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E04|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E03|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E02|ANIMES | ANIMES
+S|Grand Blue Dreaming S03E01|ANIMES | ANIMES
+S|Mr. Detective. S01E12|SERIES | LANÇAMENTO
+S|Mr. Detective. S01E11|SERIES | LANÇAMENTO
+S|Mr. Detective. S01E10|SERIES | LANÇAMENTO
+S|Mr. Detective. S01E09|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E12|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E11|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E10|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E09|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E08|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E07|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E06|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E05|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E04|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E03|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E02|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E01|SERIES | LANÇAMENTO
+S|MAO S01E26|SERIES | LANÇAMENTO
+S|MAO S01E25|SERIES | LANÇAMENTO
+S|MAO S01E24|SERIES | LANÇAMENTO
+S|MAO S01E23|SERIES | LANÇAMENTO
+S|MAO S01E22|SERIES | LANÇAMENTO
+S|MAO S01E21|SERIES | LANÇAMENTO
+S|MAO S01E20|SERIES | LANÇAMENTO
+S|MAO S01E19|SERIES | LANÇAMENTO
+S|MAO S01E18|SERIES | LANÇAMENTO
+S|MAO S01E17|SERIES | LANÇAMENTO
+S|MAO S01E16|SERIES | LANÇAMENTO
+S|MAO S01E15|SERIES | LANÇAMENTO
+S|MAO S01E14|SERIES | LANÇAMENTO
+S|MAO S01E13|SERIES | LANÇAMENTO
+S|MAO S01E12|SERIES | LANÇAMENTO
+S|MAO S01E11|SERIES | LANÇAMENTO
+S|MAO S01E10|SERIES | LANÇAMENTO
+S|MAO S01E09|SERIES | LANÇAMENTO
+S|Mebius Dust S01E12|SERIES | LANÇAMENTO
+S|Mebius Dust S01E11|SERIES | LANÇAMENTO
+S|Mebius Dust S01E10|SERIES | LANÇAMENTO
+S|Mebius Dust S01E09|SERIES | LANÇAMENTO
+S|Mebius Dust S01E08|SERIES | LANÇAMENTO
+S|Mebius Dust S01E07|SERIES | LANÇAMENTO
+S|Mebius Dust S01E06|SERIES | LANÇAMENTO
+S|Mebius Dust S01E05|SERIES | LANÇAMENTO
+S|Mebius Dust S01E04|SERIES | LANÇAMENTO
+S|Mebius Dust S01E03|SERIES | LANÇAMENTO
+S|Mebius Dust S01E02|SERIES | LANÇAMENTO
+S|Mebius Dust S01E01|SERIES | LANÇAMENTO
+S|Hitori No Shita - The Outcast S06E26|ANIMES | ANIMES
+S|Hitori No Shita - The Outcast S06E25|ANIMES | ANIMES
+S|Hitori No Shita - The Outcast S06E24|ANIMES | ANIMES
+S|Hitori No Shita - The Outcast S06E23|ANIMES | ANIMES
+S|Recommendations from Iwamoto-Senpai S01E12|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E11|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E10|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E09|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E08|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E07|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E06|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E05|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E04|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E02|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E01|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E12|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E11|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E10|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E09|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E08|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E07|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E06|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E05|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E04|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E03|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E02|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E01|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E12|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E11|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E10|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E09|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E08|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E07|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E06|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E05|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E04|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E03|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E02|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E01|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E12|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E11|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E10|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E09|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E08|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E07|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E06|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E05|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E04|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E03|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E02|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E01|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E12|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E10|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E09|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E08|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E07|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E06|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E05|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E04|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E03|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E02|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E01|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E11|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E10|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E09|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E08|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E07|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E06|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E05|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E04|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E03|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E02|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E01|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E09|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E08|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E07|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E06|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E05|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E04|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E03|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E02|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E01|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E12|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E11|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E09|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E08|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E07|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E06|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E05|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E04|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E03|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E02|SERIES | LANÇAMENTO
+S|Young Ladies Don't Play Fighting Games S01E01|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E10|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E09|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E08|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E07|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E06|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E05|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E04|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E03|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E02|SERIES | LANÇAMENTO
+S|Muhtemel Aşk S01E01|SERIES | LANÇAMENTO
+S|Aile Bir İmtihandır S01E18|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E11|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E10|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E09|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E08|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E07|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E06|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E05|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E04|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E03|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E02|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E01|SERIES | LANÇAMENTO
+S|Gals Can't Be Kind to Otaku!? S01E08|SERIES | LANÇAMENTO
+S|My Ribdiculous Reincarnation S01E12|SERIES | LANÇAMENTO
+S|My Ribdiculous Reincarnation S01E11|SERIES | LANÇAMENTO
+S|My Ribdiculous Reincarnation S01E10|SERIES | LANÇAMENTO
+S|My Ribdiculous Reincarnation S01E09|SERIES | LANÇAMENTO
+S|My Ribdiculous Reincarnation S01E08|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E12|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E11|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E10|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E09|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E08|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E07|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E06|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E05|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E04|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E03|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E02|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E01|SERIES | LANÇAMENTO
+S|Karna the Guardian S01E07|SERIES | LANÇAMENTO
+S|Karna the Guardian S01E06|SERIES | LANÇAMENTO
+S|Karna the Guardian S01E05|SERIES | LANÇAMENTO
+S|Karna the Guardian S01E04|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E12|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E11|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E10|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E09|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E08|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E07|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E06|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E05|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E04|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E03|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E02|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E01|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E11|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E10|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E09|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E08|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E07|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E06|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E05|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E04|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E03|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E02|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E01|SERIES | LANÇAMENTO
+S|Jaadugar: A Witch in Mongolia S01E10|SERIES | LANÇAMENTO
+S|Jaadugar: A Witch in Mongolia S01E09|SERIES | LANÇAMENTO
+S|Jaadugar: A Witch in Mongolia S01E08|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E12|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E11|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E10|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E09|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E08|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E07|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E06|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E05|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E04|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E03|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E02|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E01|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E12|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E11|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E10|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E09|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E08|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E07|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E06|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E05|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E04|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E03|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E02|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E01|SERIES | LANÇAMENTO
+S|Saga of Tanya the Evil S02E12|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E11|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E10|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E09|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E08|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E07|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E06|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E05|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E04|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E03|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E02|ANIMES | ANIMES
+S|Saga of Tanya the Evil S02E01|ANIMES | ANIMES
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E01|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E22|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E21|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E20|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E19|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E18|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E12|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E11|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E10|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E09|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E13|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E12|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E11|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E10|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E09|SERIES | LANÇAMENTO
+S|Eren the Southpaw S01E08|SERIES | LANÇAMENTO
+S|I Want to Love You Till Your Dying Day S01E01|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E03|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E02|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E01|SERIES | LANÇAMENTO
+S|I Made Friends with the Second Prettiest Girl in My Class S01E10|SERIES | LANÇAMENTO
+S|I Made Friends with the Second Prettiest Girl in My Class S01E09|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E12|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E11|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E10|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E09|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E12|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E11|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E10|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E09|SERIES | LANÇAMENTO
+S|Meu Anjo de Vizinha Me Mima Demais S02E12|ANIMES | ANIMES
+S|Meu Anjo de Vizinha Me Mima Demais S02E11|ANIMES | ANIMES
+S|Meu Anjo de Vizinha Me Mima Demais S02E10|ANIMES | ANIMES
+S|Meu Anjo de Vizinha Me Mima Demais S02E09|ANIMES | ANIMES
+S|Haibara's Teenage New Game+ S01E12|SERIES | LANÇAMENTO
+S|Haibara's Teenage New Game+ S01E11|SERIES | LANÇAMENTO
+S|Haibara's Teenage New Game+ S01E10|SERIES | LANÇAMENTO
+S|Haibara's Teenage New Game+ S01E09|SERIES | LANÇAMENTO
+S|Let's go KAIKIGUMI S01E01|SERIES | LANÇAMENTO
+S|The Cat and the Dragon S01E03|SERIES | LANÇAMENTO
+S|The Cat and the Dragon S01E02|SERIES | LANÇAMENTO
+S|The Cat and the Dragon S01E01|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E12|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E11|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E10|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E09|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E08|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E08|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E07|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E06|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E05|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E04|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E03|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E02|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E01|SERIES | LANÇAMENTO
+S|The Beginning After the End S02E11|ANIMES | ANIMES
+S|The Beginning After the End S02E10|ANIMES | ANIMES
+S|The Warrior Princess and the Barbaric King S01E12|SERIES | LANÇAMENTO
+S|The Warrior Princess and the Barbaric King S01E11|SERIES | LANÇAMENTO
+S|The Warrior Princess and the Barbaric King S01E10|SERIES | LANÇAMENTO
+S|The Warrior Princess and the Barbaric King S01E09|SERIES | LANÇAMENTO
+S|The Warrior Princess and the Barbaric King S01E08|SERIES | LANÇAMENTO
+S|The Drops of God S01E14|SERIES | LANÇAMENTO
+S|The Drops of God S01E13|SERIES | LANÇAMENTO
+S|The Drops of God S01E12|SERIES | LANÇAMENTO
+S|The Drops of God S01E11|SERIES | LANÇAMENTO
+S|The Drops of God S01E10|SERIES | LANÇAMENTO
+S|The Drops of God S01E09|SERIES | LANÇAMENTO
+S|The Drops of God S01E08|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E01|SERIES | LANÇAMENTO
+S|A Hundred Scenes of AWAJIMA S01E11|SERIES | LANÇAMENTO
+S|A Hundred Scenes of AWAJIMA S01E10|SERIES | LANÇAMENTO
+S|A Hundred Scenes of AWAJIMA S01E09|SERIES | LANÇAMENTO
+S|A Hundred Scenes of AWAJIMA S01E08|SERIES | LANÇAMENTO
+S|Lara S01E01|SERIES | LANÇAMENTO
+S|Grow Up Show S01E01|SERIES | LANÇAMENTO
+S|Digimon Beatbreak S01E37|ANIMES | ANIMES
+S|Digimon Beatbreak S01E36|ANIMES | ANIMES
+S|Digimon Beatbreak S01E35|ANIMES | ANIMES
+S|Digimon Beatbreak S01E34|ANIMES | ANIMES
+S|Digimon Beatbreak S01E33|ANIMES | ANIMES
+S|Digimon Beatbreak S01E32|ANIMES | ANIMES
+S|Hora de Aventura: Missões Secundárias S01E20|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E19|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E18|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E17|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E16|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E15|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E14|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E13|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E12|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E11|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E10|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E09|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E08|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E07|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E06|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E05|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E04|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E03|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E02|SERIES | LANÇAMENTO
+S|Hora de Aventura: Missões Secundárias S01E01|SERIES | LANÇAMENTO
+S|Super Subbu S01E07|SERIES | LANÇAMENTO
+S|Super Subbu S01E06|SERIES | LANÇAMENTO
+S|Super Subbu S01E05|SERIES | LANÇAMENTO
+S|Super Subbu S01E04|SERIES | LANÇAMENTO
+S|Super Subbu S01E03|SERIES | LANÇAMENTO
+S|Super Subbu S01E02|SERIES | LANÇAMENTO
+S|Super Subbu S01E01|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E23|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E21|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E19|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E08|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E07|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E06|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E06|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E05|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E05|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E04|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E04|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E03|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E03|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E02|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E02|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S03E01|SERIES | LANÇAMENTO
+S|Salish e Jordan Matter S02E01|SERIES | LANÇAMENTO
+S|A Boneca S01E06|SERIES | LANÇAMENTO
+S|A Boneca S01E05|SERIES | LANÇAMENTO
+S|A Boneca S01E04|SERIES | LANÇAMENTO
+S|A Boneca S01E03|SERIES | LANÇAMENTO
+S|A Boneca S01E02|SERIES | LANÇAMENTO
+S|A Boneca S01E01|SERIES | LANÇAMENTO
+S|Escola Minerva S01E08|SERIES | LANÇAMENTO
+S|Escola Minerva S01E07|SERIES | LANÇAMENTO
+S|Escola Minerva S01E06|SERIES | LANÇAMENTO
+S|Escola Minerva S01E05|SERIES | LANÇAMENTO
+S|Escola Minerva S01E04|SERIES | LANÇAMENTO
+S|Escola Minerva S01E03|SERIES | LANÇAMENTO
+S|Escola Minerva S01E02|SERIES | LANÇAMENTO
+S|Escola Minerva S01E01|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E07|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E06|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E05|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E04|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E03|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E02|SERIES | LANÇAMENTO
+S|Instinto de Mãe S01E01|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E06|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E05|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E04|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E03|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E02|SERIES | LANÇAMENTO
+S|Ilusão Mortal S01E01|SERIES | LANÇAMENTO
+S|A Arena S01E05|SERIES | LANÇAMENTO
+S|A Arena S01E03|SERIES | LANÇAMENTO
+S|A Arena S01E01|SERIES | LANÇAMENTO
+S|Desmascarando um Monstro: Aileen Wuornos S01E02|SERIES | LANÇAMENTO
+S|Desmascarando um Monstro: Aileen Wuornos S01E01|SERIES | LANÇAMENTO
+S|Youth S01E03|SERIES | LANÇAMENTO
+S|Youth S01E02|SERIES | LANÇAMENTO
+S|Youth S01E01|SERIES | LANÇAMENTO
+S|SNOWBALL EARTH S01E13|SERIES | LANÇAMENTO
+S|SNOWBALL EARTH S01E12|SERIES | LANÇAMENTO
+S|SNOWBALL EARTH S01E11|SERIES | LANÇAMENTO
+S|SNOWBALL EARTH S01E10|SERIES | LANÇAMENTO
+S|SNOWBALL EARTH S01E09|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E11|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E10|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E09|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E08|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E07|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E06|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E05|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E04|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E03|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E02|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E01|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E13|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E12|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E11|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E10|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E09|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E08|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E07|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E06|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E05|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E04|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E03|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E02|SERIES | LANÇAMENTO
+S|The Exiled Heavy Knight Knows How to Game the System S01E01|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E12|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E11|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E10|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E09|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E08|SERIES | LANÇAMENTO
+S|Noruega: O Retorno Que Promete S01E02|SERIES | LANÇAMENTO
+S|Noruega: O Retorno Que Promete S01E01|SERIES | LANÇAMENTO
+S|A Missao S02E12|ANIMES | ANIMES
+S|A Missao S02E11|ANIMES | ANIMES
+S|A Missao S02E10|ANIMES | ANIMES
+S|A Missao S02E09|ANIMES | ANIMES
+S|A Missao S02E08|ANIMES | ANIMES
+S|Mestres do Universo: Histórias de Eternia S01E10|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E09|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E08|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E07|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E06|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E05|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E04|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E03|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E02|SERIES | LANÇAMENTO
+S|Mestres do Universo: Histórias de Eternia S01E01|SERIES | LANÇAMENTO
+S|Classroom of the Elite S04E13|ANIMES | ANIMES
+S|BAKI DOU O Samurai Invencivel S01E25|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E24|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E23|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E22|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E21|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E20|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E19|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E18|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E17|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E16|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E15|SERIES | LANÇAMENTO
+S|BAKI DOU O Samurai Invencivel S01E14|SERIES | LANÇAMENTO
+S|One Piece S23E1180|ANIMES | ANIMES
+S|One Piece S23E1179|ANIMES | ANIMES
+S|BLACK TORCH S01E12|SERIES | LANÇAMENTO
+S|Hanaori-san Still Wants to Fight in the Next Life S01E12|SERIES | LANÇAMENTO
+S|Hana Kimi S02E12|SERIES | LANÇAMENTO
+S|Hana Kimi S02E11|SERIES | LANÇAMENTO
+S|Hana Kimi S02E10|SERIES | LANÇAMENTO
+S|Hana Kimi S02E09|SERIES | LANÇAMENTO
+S|Hana Kimi S02E08|SERIES | LANÇAMENTO
+S|Hana Kimi S02E07|SERIES | LANÇAMENTO
+S|Hana Kimi S02E06|SERIES | LANÇAMENTO
+S|Hana Kimi S02E05|SERIES | LANÇAMENTO
+S|Hana Kimi S02E04|SERIES | LANÇAMENTO
+S|Hana Kimi S02E03|SERIES | LANÇAMENTO
+S|Hana Kimi S02E02|SERIES | LANÇAMENTO
+S|Hana Kimi S02E01|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E24|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E23|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E20|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E19|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E18|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E17|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E16|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E15|SERIES | LANÇAMENTO
+S|Daemons do Reino das Sombras S01E13|SERIES | LANÇAMENTO
+S|Rezero Starting Life in Another World S01E83|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E82|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E81|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E80|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E79|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E78|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E77|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E76|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E75|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E74|ANIMES | ANIMES
+S|Agents of the Four Seasons Dance of Spring (2026) S01E14|SERIES | LANÇAMENTO
+S|Agents of the Four Seasons Dance of Spring (2026) S01E13|SERIES | LANÇAMENTO
+S|Agents of the Four Seasons Dance of Spring (2026) S01E12|SERIES | LANÇAMENTO
+S|Agents of the Four Seasons Dance of Spring (2026) S01E11|SERIES | LANÇAMENTO
+S|Agents of the Four Seasons Dance of Spring (2026) S01E10|SERIES | LANÇAMENTO
+S|Mr. Osomatsu S04E13|ANIMES | ANIMES
+S|LIAR GAME S01E25|SERIES | LANÇAMENTO
+S|LIAR GAME S01E24|SERIES | LANÇAMENTO
+S|LIAR GAME S01E23|SERIES | LANÇAMENTO
+S|LIAR GAME S01E22|SERIES | LANÇAMENTO
+S|LIAR GAME S01E21|SERIES | LANÇAMENTO
+S|LIAR GAME S01E20|SERIES | LANÇAMENTO
+S|LIAR GAME S01E19|SERIES | LANÇAMENTO
+S|LIAR GAME S01E18|SERIES | LANÇAMENTO
+S|LIAR GAME S01E17|SERIES | LANÇAMENTO
+S|LIAR GAME S01E16|SERIES | LANÇAMENTO
+S|LIAR GAME S01E15|SERIES | LANÇAMENTO
+S|LIAR GAME S01E14|SERIES | LANÇAMENTO
+S|LIAR GAME S01E13|SERIES | LANÇAMENTO
+S|LIAR GAME S01E12|SERIES | LANÇAMENTO
+S|LIAR GAME S01E11|SERIES | LANÇAMENTO
+S|LIAR GAME S01E10|SERIES | LANÇAMENTO
+S|LIAR GAME S01E09|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E12|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E11|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E10|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E09|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E08|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E07|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E06|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E05|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E04|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E03|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E02|SERIES | LANÇAMENTO
+S|Please Excuse My Younger Brothers S01E01|SERIES | LANÇAMENTO
+S|Red River S01E12|SERIES | LANÇAMENTO
+S|Red River S01E11|SERIES | LANÇAMENTO
+S|Red River S01E10|SERIES | LANÇAMENTO
+S|Red River S01E09|SERIES | LANÇAMENTO
+S|Red River S01E08|SERIES | LANÇAMENTO
+S|Red River S01E07|SERIES | LANÇAMENTO
+S|Red River S01E06|SERIES | LANÇAMENTO
+S|Red River S01E05|SERIES | LANÇAMENTO
+S|Red River S01E04|SERIES | LANÇAMENTO
+S|Red River S01E03|SERIES | LANÇAMENTO
+S|Red River S01E02|SERIES | LANÇAMENTO
+S|Red River S01E01|SERIES | LANÇAMENTO
+S|No Fogo Com Bronze S01E06|SERIES | LANÇAMENTO
+S|No Fogo Com Bronze S01E05|SERIES | LANÇAMENTO
+S|No Fogo Com Bronze S01E04|SERIES | LANÇAMENTO
+S|Tip Toe S01E05|SERIES | LANÇAMENTO
+S|Tip Toe S01E04|SERIES | LANÇAMENTO
+S|Tip Toe S01E03|SERIES | LANÇAMENTO
+S|Tip Toe S01E02|SERIES | LANÇAMENTO
+S|Tip Toe S01E01|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E08|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E07|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E06|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E05|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E04|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E03|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E02|SERIES | LANÇAMENTO
+S|Calabasas Confidential S01E01|SERIES | LANÇAMENTO
+S|Irmãos S01E08|SERIES | LANÇAMENTO
+S|Irmãos S01E07|SERIES | LANÇAMENTO
 S|Miraculous: As Aventuras de LadyBug S07E06|ANIMAÇÃO | ANIMAÇÃO
 S|Tougen Anki S02E10|ANIMES | ANIMES
 S|Os Assassinatos de Are S02E06|SERIES | NETFLIX
@@ -89121,11 +89851,11 @@ S|Not Going Out [L] S15E02|SERIES | LEGENDADO
 S|The Rain S02E01|SERIES | NETFLIX
 S|The Terrors of Jordan Mendoza [L] S01E03|SERIES | LEGENDADO
 S|The Traitors Canada [L] S04E02|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E08|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E06|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E04|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E03|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E02|SERIES | LEGENDADO
+S|Escola Minerva S01E08|SERIES | LANÇAMENTO
+S|Escola Minerva S01E06|SERIES | LANÇAMENTO
+S|Escola Minerva S01E04|SERIES | LANÇAMENTO
+S|Escola Minerva S01E03|SERIES | LANÇAMENTO
+S|Escola Minerva S01E02|SERIES | LANÇAMENTO
 S|Last Night Out [L] S02E03|SERIES | LEGENDADO
 S|Youth S01E03|SERIES | LANÇAMENTO
 S|American Hostage S01E03|SERIES | LANÇAMENTO
@@ -89231,17 +89961,17 @@ S|O Último Juramento [L] S01E11|SERIES | LEGENDADO
 S|O Último Juramento [L] S01E10|SERIES | LEGENDADO
 S|O Último Juramento [L] S01E09|SERIES | LEGENDADO
 S|The Box [L] S01E06|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E12|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E10|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E09|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E08|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E07|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E06|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E05|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E04|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E03|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E02|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E01|SERIES | LEGENDADO
+S|I'm an All-Works Maid (And Proud of It)! S01E12|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E10|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E09|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E08|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E07|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E06|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E05|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E04|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E03|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E02|SERIES | LANÇAMENTO
+S|I'm an All-Works Maid (And Proud of It)! S01E01|SERIES | LANÇAMENTO
 S|Gary Barlow's Wine Tour [L] S03E05|SERIES | LEGENDADO
 S|Gardening Australia [L] S37E25|SERIES | LEGENDADO
 S|You Maniac [L] S01E05|SERIES | LEGENDADO
@@ -89278,16 +90008,16 @@ S|Grand Blue Dreaming S03E04|ANIMES | ANIMES
 S|Grand Blue Dreaming S03E03|ANIMES | ANIMES
 S|Grand Blue Dreaming S03E02|ANIMES | ANIMES
 S|Grand Blue Dreaming S03E01|ANIMES | ANIMES
-S|A Luz do Futuro [L] S01E13|SERIES | LEGENDADO
+S|A Luz do Futuro S01E13|SERIES | LANÇAMENTO
 S|High Value Target: The Hunt for Saddam S01E07|SERIES | LANÇAMENTO
-S|Was I Wrong About Her [L] S01E09|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E07|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E06|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E05|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E04|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E03|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E02|SERIES | LEGENDADO
-S|Was I Wrong About Her [L] S01E01|SERIES | LEGENDADO
+S|Was I Wrong About Her S01E09|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E07|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E06|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E05|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E04|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E03|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E02|SERIES | LANÇAMENTO
+S|Was I Wrong About Her S01E01|SERIES | LANÇAMENTO
 S|Até a Camiseta Secar S01E09|SERIES | LANÇAMENTO
 S|Até a Camiseta Secar S01E07|SERIES | LANÇAMENTO
 S|Beyond the Gates [L] S02E177|SERIES | LEGENDADO
@@ -89373,11 +90103,11 @@ S|Amor em Ruínas S01E29|SERIES | LANÇAMENTO
 S|Amor em Ruínas S01E25|SERIES | LANÇAMENTO
 S|Amor em Ruínas S01E24|SERIES | LANÇAMENTO
 S|The Elusive Samurai [L] S02E10|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E12|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E10|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E02|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E01|SERIES | LEGENDADO
-S|Lara [L] S01E02|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E12|SERIES | LANÇAMENTO
+S|Let's go KAIKIGUMI S01E10|SERIES | LANÇAMENTO
+S|Let's go KAIKIGUMI S01E02|SERIES | LANÇAMENTO
+S|Let's go KAIKIGUMI S01E01|SERIES | LANÇAMENTO
+S|Lara S01E02|SERIES | LANÇAMENTO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E20|SERIES | LEGENDADO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E19|SERIES | LEGENDADO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E18|SERIES | LEGENDADO
@@ -89473,23 +90203,23 @@ S|Welcome to Demon School! Iruma-kun S01E02|ANIMES | ANIMES
 S|Welcome to Demon School! Iruma-kun S01E01|ANIMES | ANIMES
 S|Hanaori-san Still Wants to Fight in the Next Life S01E11|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E01|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E10|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E09|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E01|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E10|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E09|SERIES | LANÇAMENTO
+S|Love Unseen Beneath the Clear Night Sky S01E01|SERIES | LANÇAMENTO
 S|Red River S01E13|SERIES | LANÇAMENTO
 S|Red River S01E12|SERIES | LANÇAMENTO
 S|Red River S01E11|SERIES | LANÇAMENTO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E14|SERIES | LEGENDADO
 S|Then Die! [L] S01E11|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E07|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E06|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E05|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E04|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E03|SERIES | LEGENDADO
+S|The Frontier Lord Begins with Zero Subjects S01E07|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E06|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E05|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E04|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E03|SERIES | LANÇAMENTO
 S|That Time I Got Reincarnated as a Slime [L] S04E24|SERIES | LEGENDADO
 S|That Time I Got Reincarnated as a Slime [L] S04E23|SERIES | LEGENDADO
-S|I Became a Legend After My 10 Year-Long Last Stand [L] S01E01|SERIES | LEGENDADO
-S|Smoking Behind the Supermarket with You [L] S01E11|SERIES | LEGENDADO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E01|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E11|SERIES | LANÇAMENTO
 S|Bungo Stray Dogs WAN! [L] S02E10|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E08|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E07|SERIES | LEGENDADO
@@ -89963,9 +90693,9 @@ S|Hora de Se Apaixonar [L] S01E03|SERIES | LEGENDADO
 S|Hora de Se Apaixonar [L] S01E02|SERIES | LEGENDADO
 S|Hora de Se Apaixonar [L] S01E01|SERIES | LEGENDADO
 S|Line of Fire [L] S01E01|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E07|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E05|SERIES | LEGENDADO
-S|Escola Minerva [L] S01E01|SERIES | LEGENDADO
+S|Escola Minerva S01E07|SERIES | LANÇAMENTO
+S|Escola Minerva S01E05|SERIES | LANÇAMENTO
+S|Escola Minerva S01E01|SERIES | LANÇAMENTO
 S|Hernán - O Grande Conquistador Espanhol S01E01|NOVELAS | MEXICANAS
 S|Backstreet Rookie [L] S01E16|SERIES | LEGENDADO
 S|Backstreet Rookie [L] S01E15|SERIES | LEGENDADO
@@ -90109,17 +90839,17 @@ S|Grand Blue Dreaming S03E12|ANIMES | ANIMES
 S|The World Is Dancing [L] S01E13|SERIES | LEGENDADO
 S|The Forsaken Saintess and Her Foodie Road Trip in Another World [L] S01E12|SERIES | LEGENDADO
 S|High Value Target: The Hunt for Saddam S01E05|SERIES | LANÇAMENTO
-S|Was I Wrong About Her [L] S01E12|SERIES | LEGENDADO
+S|Was I Wrong About Her S01E12|SERIES | LANÇAMENTO
 S|The Real Murders of Atlanta [L] S04E09|SERIES | LEGENDADO
 S|Judy Justice [L] S04E97|SERIES | LEGENDADO
 S|Beyond the Gates [L] S02E172|SERIES | LEGENDADO
 S|Popular Serizawa Acts Weird Around Me [L] S01E07|SERIES | LEGENDADO
-S|Young Ladies Don't Play Fighting Games [L] S01E12|SERIES | LEGENDADO
+S|Young Ladies Don't Play Fighting Games S01E12|SERIES | LANÇAMENTO
 S|The Insipid Prince's Furtive Grab for the Throne [L] S01E12|SERIES | LEGENDADO
 S|Skeleton Knight in Another World [L] S02E12|SERIES | LEGENDADO
 S|LIAR GAME S01E25|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E12|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E12|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E12|SERIES | LANÇAMENTO
 S|Das Cinzas ao Trono S01E24|SERIES | LANÇAMENTO
 S|Das Cinzas ao Trono S01E23|SERIES | LANÇAMENTO
 S|Das Cinzas ao Trono S01E22|SERIES | LANÇAMENTO
@@ -90550,7 +91280,7 @@ S|Grand Blue Dreaming S03E11|ANIMES | ANIMES
 S|The World Is Dancing [L] S01E12|SERIES | LEGENDADO
 S|The Forsaken Saintess and Her Foodie Road Trip in Another World [L] S01E11|SERIES | LEGENDADO
 S|High Value Target: The Hunt for Saddam S01E03|SERIES | LANÇAMENTO
-S|Was I Wrong About Her [L] S01E11|SERIES | LEGENDADO
+S|Was I Wrong About Her S01E11|SERIES | LANÇAMENTO
 S|Resolve to Solve with Miles O'Brien [L] S01E10|SERIES | LEGENDADO
 S|Resolve to Solve with Miles O'Brien [L] S01E08|SERIES | LEGENDADO
 S|Resolve to Solve with Miles O'Brien [L] S01E07|SERIES | LEGENDADO
@@ -90579,8 +91309,8 @@ S|Por Você S01E26|SERIES | LANÇAMENTO
 S|Monstros de Deus [L] S01E05|SERIES | LEGENDADO
 S|Monstros de Deus [L] S01E04|SERIES | LEGENDADO
 S|The Boy Behind Me Has A Crush On Me [L] S01E07|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E11|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E10|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E11|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E10|SERIES | LANÇAMENTO
 S|Presidente Curtis S01E08|SERIES | LANÇAMENTO
 S|A Batalha dos 100 Cozinheiros S01E05|SERIES | LANÇAMENTO
 S|MAO S01E13|SERIES | LANÇAMENTO
@@ -90627,19 +91357,19 @@ S|Floresta de Aco [L] S01E01|SERIES | LEGENDADO
 S|AzurLane: Slow Ahead! S02E12|ANIMES | ANIMES
 S|Stuart Não Consegue Salvar o Universo S01E09|SERIES | LANÇAMENTO
 S|The Insipid Prince's Furtive Grab for the Throne [L] S01E11|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E12|SERIES | LEGENDADO
-S|Lara [L] S01E12|SERIES | LEGENDADO
-S|Lara [L] S01E11|SERIES | LEGENDADO
+S|Iron Wok Jan S01E12|SERIES | LANÇAMENTO
+S|Lara S01E12|SERIES | LANÇAMENTO
+S|Lara S01E11|SERIES | LANÇAMENTO
 S|My Storm [L] S01E10|SERIES | LEGENDADO
 S|My Storm [L] S01E09|SERIES | LEGENDADO
 S|My Storm [L] S01E08|SERIES | LEGENDADO
 S|Skeleton Knight in Another World [L] S02E11|SERIES | LEGENDADO
 S|LIAR GAME S01E24|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E11|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E11|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E11|SERIES | LANÇAMENTO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E13|SERIES | LEGENDADO
 S|Doce Vingança S01E10|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E25|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E25|SERIES | LANÇAMENTO
 S|Bungo Stray Dogs WAN! [L] S02E12|SERIES | LEGENDADO
 S|Dara-san of the Reiwa Era [L] S01E12|SERIES | LEGENDADO
 S|The Classroom of a Black Cat and a Witch S01E24|SERIES | LANÇAMENTO
@@ -90677,7 +91407,7 @@ S|Reacher S04E08|SERIES | PRIME VIDEO
 S|Vídeos Paranormais [L] S12E01|SERIES | LEGENDADO
 S|The Block [L] S22E25|SERIES | LEGENDADO
 S|Gogglebox Australia [L] S24E04|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E11|SERIES | LEGENDADO
+S|Iron Wok Jan S01E11|SERIES | LANÇAMENTO
 S|The Walking Dead: Dead City [L] S02E08|SERIES | LEGENDADO
 S|The Walking Dead: Dead City [L] S02E07|SERIES | LEGENDADO
 S|The Walking Dead: Dead City [L] S02E06|SERIES | LEGENDADO
@@ -90987,7 +91717,7 @@ S|Harutora-kun [L] S01E02|SERIES | LEGENDADO
 S|Berserk: The Golden Age Arc - Memorial Edition [L] S01E01|SERIES | LEGENDADO
 S|Casos Arquivados [L] S07E15|SERIES | LEGENDADO
 S|Alone Australia [L] S04E09|SERIES | LEGENDADO
-S|I'm an All-Works Maid (And Proud of It)! [L] S01E11|SERIES | LEGENDADO
+S|I'm an All-Works Maid (And Proud of It)! S01E11|SERIES | LANÇAMENTO
 S|Leão: A Alcateia Marsh de Masai Mara S01E04|SERIES | LANÇAMENTO
 S|Leão: A Alcateia Marsh de Masai Mara S01E03|SERIES | LANÇAMENTO
 S|Leão: A Alcateia Marsh de Masai Mara S01E02|SERIES | LANÇAMENTO
@@ -91266,8 +91996,8 @@ S|OS DOOMIES S01E04|SERIES | LANÇAMENTO
 S|OS DOOMIES S01E03|SERIES | LANÇAMENTO
 S|OS DOOMIES S01E02|SERIES | LANÇAMENTO
 S|OS DOOMIES S01E01|SERIES | LANÇAMENTO
-S|Victoria of Many Faces [L] S01E09|SERIES | LEGENDADO
-S|Victoria of Many Faces [L] S01E08|SERIES | LEGENDADO
+S|Victoria of Many Faces S01E09|SERIES | LANÇAMENTO
+S|Victoria of Many Faces S01E08|SERIES | LANÇAMENTO
 S|Celebrity Hunted [L] S07E05|SERIES | LEGENDADO
 S|O Rato S01E10|SERIES | LANÇAMENTO
 S|O Rato S01E09|SERIES | LANÇAMENTO
@@ -91344,14 +92074,14 @@ S|Namorico S01E04|SERIES | LANÇAMENTO
 S|Namorico S01E03|SERIES | LANÇAMENTO
 S|Namorico S01E02|SERIES | LANÇAMENTO
 S|Namorico S01E01|SERIES | LANÇAMENTO
-S|Gutiérrez Contra o Crime [L] S01E08|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E07|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E06|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E05|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E04|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E03|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E02|SERIES | LEGENDADO
-S|Gutiérrez Contra o Crime [L] S01E01|SERIES | LEGENDADO
+S|Gutiérrez Contra o Crime S01E08|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E07|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E06|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E05|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E04|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E03|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E02|SERIES | LANÇAMENTO
+S|Gutiérrez Contra o Crime S01E01|SERIES | LANÇAMENTO
 S|The Ultimate Fighter [L] S34E12|SERIES | LEGENDADO
 S|Paramedics on Scene [L] S07E10|SERIES | LEGENDADO
 S|Paramedics on Scene [L] S07E09|SERIES | LEGENDADO
@@ -91512,7 +92242,7 @@ S|Kusunoki's Garden of Gods S01E02|SERIES | LANÇAMENTO
 S|Kusunoki's Garden of Gods S01E01|SERIES | LANÇAMENTO
 S|25 Anos de Você [L] S01E08|SERIES | LEGENDADO
 S|RILAKKUMA S01E22|SERIES | LANÇAMENTO
-S|The Cat and the Dragon [L] S01E12|SERIES | LEGENDADO
+S|The Cat and the Dragon S01E12|SERIES | LANÇAMENTO
 S|A História de Joana: A Virgem S01E65|NOVELAS | MEXICANAS
 S|A História de Joana: A Virgem S01E64|NOVELAS | MEXICANAS
 S|A História de Joana: A Virgem S01E63|NOVELAS | MEXICANAS
@@ -91571,24 +92301,24 @@ S|Flex x Cop [L] S02E10|SERIES | LEGENDADO
 S|Estrela da Casa S03E11|SERIES | GLOBOPLAY
 S|Estrela da Casa S03E09|SERIES | GLOBOPLAY
 S|Estrela da Casa S03E08|SERIES | GLOBOPLAY
-S|A Luz do Futuro [L] S01E11|SERIES | LEGENDADO
+S|A Luz do Futuro S01E11|SERIES | LANÇAMENTO
 S|Popular Serizawa Acts Weird Around Me [L] S01E04|SERIES | LEGENDADO
 S|The Elusive Samurai [L] S02E09|SERIES | LEGENDADO
 S|Then Die! [L] S01E10|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E11|SERIES | LEGENDADO
+S|The Frontier Lord Begins with Zero Subjects S01E11|SERIES | LANÇAMENTO
 S|The Drops of God S01E23|SERIES | LANÇAMENTO
 S|That Time I Got Reincarnated as a Slime [L] S04E22|SERIES | LEGENDADO
-S|I Became a Legend After My 10 Year-Long Last Stand [L] S01E11|SERIES | LEGENDADO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E11|SERIES | LANÇAMENTO
 S|BLACK TORCH S01E10|SERIES | LANÇAMENTO
 S|Rio Shore S04E11|SERIES | PARAMOUNT+
 S|Rio Shore S04E10|SERIES | PARAMOUNT+
 S|Bleach S17E42|ANIMES | ANIMES
-S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School [L] S01E11|SERIES | LEGENDADO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E11|SERIES | LANÇAMENTO
 S|Além da traição S01E08|SERIES | LANÇAMENTO
 S|Além da traição S01E07|SERIES | LANÇAMENTO
 S|The Ogre's Bride S01E11|SERIES | LANÇAMENTO
-S|Let's go KAIKIGUMI [L] S01E11|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E11|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E11|SERIES | LANÇAMENTO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E11|SERIES | LANÇAMENTO
 S|The World's Strongest Rearguard S01E11|SERIES | LANÇAMENTO
 S|Skeleton Knight in Another World [L] S02E10|SERIES | LEGENDADO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E10|SERIES | LEGENDADO
@@ -91631,7 +92361,7 @@ S|Lanchonetes Clássicas com Guy Fieri [L] S56E07|SERIES | LEGENDADO
 S|Unlucky Bae [L] S01E05|SERIES | LEGENDADO
 S|But Showers Me with Adoration [L] S01E11|SERIES | LEGENDADO
 S|The World's Strongest Rearguard S01E10|SERIES | LANÇAMENTO
-S|Grow Up Show [L] S01E11|SERIES | LEGENDADO
+S|Grow Up Show S01E11|SERIES | LANÇAMENTO
 S|My Classmate From Far Far Away S01E84|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E83|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E82|DORAMAS | DORAMAS
@@ -91650,8 +92380,8 @@ S|My Classmate From Far Far Away S01E70|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E69|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E68|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E67|DORAMAS | DORAMAS
-S|Jaadugar: A Witch in Mongolia [L] S01E12|SERIES | LEGENDADO
-S|Recommendations from Iwamoto-Senpai [L] S01E11|SERIES | LEGENDADO
+S|Jaadugar: A Witch in Mongolia S01E12|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E11|SERIES | LANÇAMENTO
 S|Welcome to Demon School! Iruma-kun S04E22|ANIMES | ANIMES
 S|Hanaori-san Still Wants to Fight in the Next Life S01E10|SERIES | LANÇAMENTO
 S|Daemons do Reino das Sombras [L] S01E23|SERIES | LEGENDADO
@@ -91710,8 +92440,8 @@ S|My Classmate From Far Far Away S01E04|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E03|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E02|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E01|DORAMAS | DORAMAS
-S|Coroado em Cem Dias [L] S01E24|SERIES | LEGENDADO
-S|KAIJU GIRL CARAMELISE [L] S01E11|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E24|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E11|SERIES | LANÇAMENTO
 S|Boston Blue S01E20|SERIES | VARIADOS
 S|Boston Blue S01E19|SERIES | VARIADOS
 S|Boston Blue S01E16|SERIES | VARIADOS
@@ -91727,11 +92457,11 @@ S|Materia Escura S02E03|SERIES | APPLE TV+
 S|Estrela da Casa S03E10|SERIES | GLOBOPLAY
 S|Amor em Ruínas S01E21|SERIES | LANÇAMENTO
 S|Amor em Ruínas S01E19|SERIES | LANÇAMENTO
-S|Chainsmoker Cat [L] S01E10|SERIES | LEGENDADO
-S|Chainsmoker Cat [L] S01E09|SERIES | LEGENDADO
-S|Chainsmoker Cat [L] S01E07|SERIES | LEGENDADO
-S|Chainsmoker Cat [L] S01E03|SERIES | LEGENDADO
-S|Smoking Behind the Supermarket with You [L] S01E10|SERIES | LEGENDADO
+S|Chainsmoker Cat S01E10|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E09|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E07|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E03|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E10|SERIES | LANÇAMENTO
 S|Estilhaços S01E09|SERIES | LANÇAMENTO
 S|A Arca [L] S03E07|SERIES | LEGENDADO
 S|A Batalha dos 100 Cozinheiros S01E06|SERIES | LANÇAMENTO
@@ -91741,8 +92471,8 @@ S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty
 S|The Exiled Heavy Knight Knows How to Game the System S01E11|SERIES | LANÇAMENTO
 S|Bungo Stray Dogs WAN! [L] S02E11|SERIES | LEGENDADO
 S|Dara-san of the Reiwa Era [L] S01E11|SERIES | LEGENDADO
-S|Mebius Dust [L] S01E10|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E12|SERIES | LEGENDADO
+S|Mebius Dust S01E10|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E12|SERIES | LANÇAMENTO
 S|Seal Team S07E10|SERIES | PARAMOUNT+
 S|Seal Team S07E09|SERIES | PARAMOUNT+
 S|Seal Team S07E08|SERIES | PARAMOUNT+
@@ -91768,14 +92498,14 @@ S|Fauda S05E02|SERIES | NETFLIX
 S|Fauda S05E01|SERIES | NETFLIX
 S|Mulheres de Azul S02E05|NOVELAS | MEXICANAS
 S|Reacher S04E07|SERIES | PRIME VIDEO
-S|A Luz do Futuro [L] S01E10|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E07|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E06|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E05|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E04|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E03|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E02|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E01|SERIES | LEGENDADO
+S|A Luz do Futuro S01E10|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E07|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E06|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E05|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E04|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E03|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E02|SERIES | LANÇAMENTO
+S|A Luz do Futuro S01E01|SERIES | LANÇAMENTO
 S|Treasure & Dirt [L] S01E05|SERIES | LEGENDADO
 S|25 Anos de Você [L] S01E07|SERIES | LEGENDADO
 S|Ted Lasso S04E06|SERIES | APPLE TV+
@@ -91786,7 +92516,7 @@ S|Harlem S03E03|SERIES | PRIME VIDEO
 S|Harlem S03E02|SERIES | PRIME VIDEO
 S|Harlem S03E01|SERIES | PRIME VIDEO
 S|Bleach [L] S17E45|SERIES | LEGENDADO
-S|I Want to Love You Till Your Dying Day [L] S01E10|SERIES | LEGENDADO
+S|I Want to Love You Till Your Dying Day S01E10|SERIES | LANÇAMENTO
 S|Por Você S01E18|SERIES | LANÇAMENTO
 S|Por Você S01E17|SERIES | LANÇAMENTO
 S|Por Você S01E16|SERIES | LANÇAMENTO
@@ -91798,19 +92528,19 @@ S|Por Você S01E09|SERIES | LANÇAMENTO
 S|Por Você S01E08|SERIES | LANÇAMENTO
 S|The Librarians: The Next Chapter [L] S02E11|SERIES | LEGENDADO
 S|Estilhaços S01E08|SERIES | LANÇAMENTO
-S|Young Ladies Don't Play Fighting Games [L] S01E10|SERIES | LEGENDADO
+S|Young Ladies Don't Play Fighting Games S01E10|SERIES | LANÇAMENTO
 S|THE GHOST IN THE SHELL S01E09|SERIES | LANÇAMENTO
 S|THE GHOST IN THE SHELL S01E03|SERIES | LANÇAMENTO
 S|Skeleton Knight in Another World [L] S02E01|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E11|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E09|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E08|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E07|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E06|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E05|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E04|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E02|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E01|SERIES | LEGENDADO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E11|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E09|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E08|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E07|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E06|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E05|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E04|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E02|SERIES | LANÇAMENTO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E01|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E96|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E95|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E94|SERIES | LANÇAMENTO
@@ -91829,14 +92559,14 @@ S|The Dark [L] S01E04|SERIES | LEGENDADO
 S|Lanchonetes Clássicas com Guy Fieri [L] S56E06|SERIES | LEGENDADO
 S|Lanternas S01E04|SERIES | LANÇAMENTO
 S|A Arca [L] S03E06|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E09|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E09|SERIES | LANÇAMENTO
 S|Presidente Curtis S01E07|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E10|ANIMES | ANIMES
 S|The Ogre's Bride S01E10|SERIES | LANÇAMENTO
 S|But Showers Me with Adoration [L] S01E10|SERIES | LEGENDADO
 S|Stuart Não Consegue Salvar o Universo S01E07|SERIES | LANÇAMENTO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E10|SERIES | LEGENDADO
-S|Lara [L] S01E10|SERIES | LEGENDADO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E10|SERIES | LANÇAMENTO
+S|Lara S01E10|SERIES | LANÇAMENTO
 S|My Classmate From Far Far Away S01E60|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E59|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E58|DORAMAS | DORAMAS
@@ -91886,7 +92616,7 @@ S|Chad Powers O Quarterback S02E01|SERIES | DISNEY+
 S|Beyond the Gates [L] S02E162|SERIES | LEGENDADO
 S|Treasure & Dirt [L] S01E04|SERIES | LEGENDADO
 S|Then Die! [L] S01E09|SERIES | LEGENDADO
-S|Chainsmoker Cat [L] S01E08|SERIES | LEGENDADO
+S|Chainsmoker Cat S01E08|SERIES | LANÇAMENTO
 S|A Nobreza do Amor (2026) S01E137|SERIES | LANÇAMENTO
 S|A Nobreza do Amor (2026) S01E126|SERIES | LANÇAMENTO
 S|One Piece S19E877|ANIMES | ANIMES
@@ -91922,9 +92652,9 @@ S|Por Você S01E11|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E09|ANIMES | ANIMES
 S|The Ogre's Bride S01E08|SERIES | LANÇAMENTO
 S|The Elusive Samurai [L] S02E08|SERIES | LEGENDADO
-S|Lara [L] S01E09|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E10|SERIES | LEGENDADO
-S|Recommendations from Iwamoto-Senpai [L] S01E08|SERIES | LEGENDADO
+S|Lara S01E09|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E10|SERIES | LANÇAMENTO
+S|Recommendations from Iwamoto-Senpai S01E08|SERIES | LANÇAMENTO
 S|Please Excuse My Younger Brothers S01E10|SERIES | LANÇAMENTO
 S|The Drops of God S01E22|SERIES | LANÇAMENTO
 S|Saga of Tanya the Evil S02E09|ANIMES | ANIMES
@@ -91976,9 +92706,9 @@ S|Estrela da Casa S03E05|SERIES | GLOBOPLAY
 S|Estrela da Casa S03E04|SERIES | GLOBOPLAY
 S|Aeroporto Area Restrita Estados Unidos S02E12|SERIES | HBO MAX
 S|The Traitors Australia [L] S03E09|SERIES | LEGENDADO
-S|I Want to Love You Till Your Dying Day [L] S01E09|SERIES | LEGENDADO
+S|I Want to Love You Till Your Dying Day S01E09|SERIES | LANÇAMENTO
 S|Patrulheiros do Alasca [L] S09E10|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E09|SERIES | LEGENDADO
+S|A Luz do Futuro S01E09|SERIES | LANÇAMENTO
 S|Resolve to Solve with Miles O'Brien [L] S01E04|SERIES | LEGENDADO
 S|Resolve to Solve with Miles O'Brien [L] S01E03|SERIES | LEGENDADO
 S|Judy Justice [L] S04E82|SERIES | LEGENDADO
@@ -92428,8 +93158,8 @@ S|Xiao Fang [L] S01E05|SERIES | LEGENDADO
 S|Xiao Fang [L] S01E03|SERIES | LEGENDADO
 S|Xiao Fang [L] S01E02|SERIES | LEGENDADO
 S|Xiao Fang [L] S01E01|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E08|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E07|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E08|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E07|SERIES | LANÇAMENTO
 S|Guerreiros Nascidos do Vento [L] S01E36|SERIES | LEGENDADO
 S|Guerreiros Nascidos do Vento [L] S01E35|SERIES | LEGENDADO
 S|Guerreiros Nascidos do Vento [L] S01E34|SERIES | LEGENDADO
@@ -92442,8 +93172,8 @@ S|Guerreiros Nascidos do Vento [L] S01E04|SERIES | LEGENDADO
 S|Guerreiros Nascidos do Vento [L] S01E03|SERIES | LEGENDADO
 S|Guerreiros Nascidos do Vento [L] S01E02|SERIES | LEGENDADO
 S|Guerreiros Nascidos do Vento [L] S01E01|SERIES | LEGENDADO
-S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School [L] S01E09|SERIES | LEGENDADO
-S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School [L] S01E08|SERIES | LEGENDADO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E09|SERIES | LANÇAMENTO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E08|SERIES | LANÇAMENTO
 S|Diarra de Detroit S02E05|SERIES | VARIADOS
 S|Fúria S01E08|SERIES | LANÇAMENTO
 S|Fúria S01E07|SERIES | LANÇAMENTO
@@ -92458,8 +93188,8 @@ S|RILAKKUMA S01E19|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E18|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E17|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E13|SERIES | LANÇAMENTO
-S|The Cat and the Dragon [L] S01E10|SERIES | LEGENDADO
-S|The Cat and the Dragon [L] S01E09|SERIES | LEGENDADO
+S|The Cat and the Dragon S01E10|SERIES | LANÇAMENTO
+S|The Cat and the Dragon S01E09|SERIES | LANÇAMENTO
 S|LIAR GAME S01E22|SERIES | LANÇAMENTO
 S|Welcome to Demon School! Iruma-kun S04E20|ANIMES | ANIMES
 S|Welcome to Demon School! Iruma-kun S04E19|ANIMES | ANIMES
@@ -92486,16 +93216,16 @@ S|NEEDY GIRL OVERDOSE S01E17|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E16|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E15|SERIES | LANÇAMENTO
 S|Os Westies: Donos do Oeste S01E08|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E21|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E21|SERIES | LANÇAMENTO
 S|That Time I Got Reincarnated as a Slime [L] S04E19|SERIES | LEGENDADO
 S|That Time I Got Reincarnated as a Slime [L] S04E18|SERIES | LEGENDADO
 S|BLACK TORCH S01E09|SERIES | LANÇAMENTO
 S|The Exiled Heavy Knight Knows How to Game the System S01E09|SERIES | LANÇAMENTO
-S|Smoking Behind the Supermarket with You [L] S01E08|SERIES | LEGENDADO
+S|Smoking Behind the Supermarket with You S01E08|SERIES | LANÇAMENTO
 S|Bungo Stray Dogs WAN! [L] S02E09|SERIES | LEGENDADO
 S|Dara-san of the Reiwa Era [L] S01E09|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E10|SERIES | LEGENDADO
-S|KAIJU GIRL CARAMELISE [L] S01E09|SERIES | LEGENDADO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E10|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E09|SERIES | LANÇAMENTO
 S|Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs [L] S02E09|SERIES | LEGENDADO
 S|Tomb Raider King S01E07|SERIES | LANÇAMENTO
 S|The Classroom of a Black Cat and a Witch S01E21|SERIES | LANÇAMENTO
@@ -92589,9 +93319,9 @@ S|The Insipid Prince's Furtive Grab for the Throne [L] S01E07|SERIES | LEGENDADO
 S|IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas [L] S01E06|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E07|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E06|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E08|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E07|SERIES | LEGENDADO
-S|Jaadugar: A Witch in Mongolia [L] S01E09|SERIES | LEGENDADO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E08|SERIES | LANÇAMENTO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E07|SERIES | LANÇAMENTO
+S|Jaadugar: A Witch in Mongolia S01E09|SERIES | LANÇAMENTO
 S|My Storm [L] S01E07|SERIES | LEGENDADO
 S|Skeleton Knight in Another World [L] S02E08|SERIES | LEGENDADO
 S|LIAR GAME S01E21|SERIES | LANÇAMENTO
@@ -92606,7 +93336,7 @@ S|Casa do Patrão S01E33|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E31|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E30|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E29|SERIES | LANÇAMENTO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E08|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E08|SERIES | LANÇAMENTO
 S|Red River S01E04|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E10|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E09|SERIES | LANÇAMENTO
@@ -92690,17 +93420,17 @@ S|The Elusive Samurai [L] S02E07|SERIES | LEGENDADO
 S|IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas [L] S01E08|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E09|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E08|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E09|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E09|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E08|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E09|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E08|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E07|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E04|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E09|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E09|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E08|SERIES | LANÇAMENTO
+S|Grow Up Show S01E09|SERIES | LANÇAMENTO
+S|Grow Up Show S01E08|SERIES | LANÇAMENTO
+S|Grow Up Show S01E07|SERIES | LANÇAMENTO
+S|Grow Up Show S01E04|SERIES | LANÇAMENTO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E16|SERIES | LEGENDADO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E15|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E09|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E05|SERIES | LEGENDADO
+S|The Oblivious Saint Can't Contain Her Power S01E09|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E05|SERIES | LANÇAMENTO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E10|SERIES | LEGENDADO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E09|SERIES | LEGENDADO
 S|Then Die! [L] S01E08|SERIES | LEGENDADO
@@ -92979,7 +93709,7 @@ S|Colin from Accounts S03E06|SERIES | PARAMOUNT+
 S|The Traitors Australia [L] S03E07|SERIES | LEGENDADO
 S|Dateline: Secrets Uncovered [L] S17E11|SERIES | LEGENDADO
 S|Kitchen Chaos [L] S01E11|SERIES | LEGENDADO
-S|I Want to Love You Till Your Dying Day [L] S01E08|SERIES | LEGENDADO
+S|I Want to Love You Till Your Dying Day S01E08|SERIES | LANÇAMENTO
 S|Shortland Street [L] S35E83|SERIES | LEGENDADO
 S|Shortland Street [L] S35E82|SERIES | LEGENDADO
 S|Grand Blue Dreaming S03E08|ANIMES | ANIMES
@@ -93051,7 +93781,7 @@ S|Os Vizinhos Green [L] S05E08|SERIES | LEGENDADO
 S|Os Vizinhos Green [L] S05E07|SERIES | LEGENDADO
 S|Os Vizinhos Green [L] S05E05|SERIES | LEGENDADO
 S|Patrulheiros do Alasca [L] S09E09|SERIES | LEGENDADO
-S|A Luz do Futuro [L] S01E08|SERIES | LEGENDADO
+S|A Luz do Futuro S01E08|SERIES | LANÇAMENTO
 S|Drag Race México: Latina Royale [L] S01E12|SERIES | LEGENDADO
 S|Judy Justice [L] S04E77|SERIES | LEGENDADO
 S|Judy Justice [L] S04E76|SERIES | LEGENDADO
@@ -93065,10 +93795,10 @@ S|Por Você S01E03|SERIES | LANÇAMENTO
 S|A Justiceira [L] S01E08|SERIES | LEGENDADO
 S|A Justiceira [L] S01E07|SERIES | LEGENDADO
 S|Anna Pigeon [L] S01E03|SERIES | LEGENDADO
-S|Young Ladies Don't Play Fighting Games [L] S01E08|SERIES | LEGENDADO
+S|Young Ladies Don't Play Fighting Games S01E08|SERIES | LANÇAMENTO
 S|Além da traição S01E06|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E08|ANIMES | ANIMES
-S|Lara [L] S01E08|SERIES | LEGENDADO
+S|Lara S01E08|SERIES | LANÇAMENTO
 S|The World's Strongest Rearguard S01E08|SERIES | LANÇAMENTO
 S|The World's Strongest Rearguard S01E06|SERIES | LANÇAMENTO
 S|The World's Strongest Rearguard S01E05|SERIES | LANÇAMENTO
@@ -93088,7 +93818,7 @@ S|Larry e a Busca da Infelicidade S01E07|SERIES | LANÇAMENTO
 S|Larry e a Busca da Infelicidade S01E04|SERIES | LANÇAMENTO
 S|Larry e a Busca da Infelicidade S01E02|SERIES | LANÇAMENTO
 S|Larry e a Busca da Infelicidade S01E01|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E19|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E19|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E84|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E83|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E82|SERIES | LANÇAMENTO
@@ -93107,7 +93837,7 @@ S|Watson [L] S02E16|SERIES | LEGENDADO
 S|Sereno: O Panda Zen S05E05|ANIMAÇÃO | ANIMAÇÃO
 S|High Value Target: The Hunt for Saddam S01E02|SERIES | LANÇAMENTO
 S|High Value Target: The Hunt for Saddam S01E01|SERIES | LANÇAMENTO
-S|Was I Wrong About Her [L] S01E08|SERIES | LEGENDADO
+S|Was I Wrong About Her S01E08|SERIES | LANÇAMENTO
 S|The Real Murders of Atlanta [L] S04E06|SERIES | LEGENDADO
 S|Decades in Sports [L] S01E04|SERIES | LEGENDADO
 S|Resolve to Solve with Miles O'Brien [L] S01E01|SERIES | LEGENDADO
@@ -93214,7 +93944,7 @@ S|Inapropriados Para O Trabalho S01E04|SERIES | LANÇAMENTO
 S|Inapropriados Para O Trabalho S01E03|SERIES | LANÇAMENTO
 S|Inapropriados Para O Trabalho S01E02|SERIES | LANÇAMENTO
 S|Inapropriados Para O Trabalho S01E01|SERIES | LANÇAMENTO
-S|Let's go KAIKIGUMI [L] S01E08|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E08|SERIES | LANÇAMENTO
 S|All American S06E15|SERIES | NETFLIX
 S|All American S06E14|SERIES | NETFLIX
 S|All American S06E13|SERIES | NETFLIX
@@ -93356,7 +94086,7 @@ S|A Vida É Drama [L] S01E01|SERIES | LEGENDADO
 S|Treasure & Dirt [L] S01E01|SERIES | LEGENDADO
 S|Popular Serizawa Acts Weird Around Me [L] S01E02|SERIES | LEGENDADO
 S|The Five Star Weekend [L] S01E08|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E06|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E06|SERIES | LANÇAMENTO
 S|A Namorada Genial S01E25|SERIES | LANÇAMENTO
 S|The Borderline [L] S01E06|SERIES | LEGENDADO
 S|The Borderline [L] S01E02|SERIES | LEGENDADO
@@ -93364,11 +94094,11 @@ S|The Borderline [L] S01E01|SERIES | LEGENDADO
 S|THE GHOST IN THE SHELL S01E07|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E07|ANIMES | ANIMES
 S|Lucky S01E07|SERIES | LANÇAMENTO
-S|Let's go KAIKIGUMI [L] S01E07|SERIES | LEGENDADO
-S|Lara [L] S01E07|SERIES | LEGENDADO
-S|Lara [L] S01E06|SERIES | LEGENDADO
-S|Lara [L] S01E05|SERIES | LEGENDADO
-S|Lara [L] S01E04|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E07|SERIES | LANÇAMENTO
+S|Lara S01E07|SERIES | LANÇAMENTO
+S|Lara S01E06|SERIES | LANÇAMENTO
+S|Lara S01E05|SERIES | LANÇAMENTO
+S|Lara S01E04|SERIES | LANÇAMENTO
 S|You're Killing Me [L] S01E06|SERIES | LEGENDADO
 S|You're Killing Me [L] S01E04|SERIES | LEGENDADO
 S|You're Killing Me [L] S01E02|SERIES | LEGENDADO
@@ -93381,7 +94111,7 @@ S|The Prosecutor's Proposal [L] S01E10|SERIES | LEGENDADO
 S|The Prosecutor's Proposal [L] S01E09|SERIES | LEGENDADO
 S|The Prosecutor's Proposal [L] S01E02|SERIES | LEGENDADO
 S|The Prosecutor's Proposal [L] S01E01|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E17|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E17|SERIES | LANÇAMENTO
 S|Saga of Tanya the Evil S02E07|ANIMES | ANIMES
 S|Quem Ama Cuida S01E77|SERIES | LANÇAMENTO
 S|A Nobreza do Amor (2026) S01E123|SERIES | LANÇAMENTO
@@ -93425,7 +94155,7 @@ S|A Batalha dos 100 Cozinheiros S01E01|SERIES | LANÇAMENTO
 S|Echoes of a Thousand Moons [L] S01E24|SERIES | LEGENDADO
 S|Echoes of a Thousand Moons [L] S01E20|SERIES | LEGENDADO
 S|The World's Strongest Rearguard S01E07|SERIES | LANÇAMENTO
-S|Smoking Behind the Supermarket with You [L] S01E04|SERIES | LEGENDADO
+S|Smoking Behind the Supermarket with You S01E04|SERIES | LANÇAMENTO
 S|Video Girl Ai [L] S01E07|SERIES | LEGENDADO
 S|Video Girl Ai [L] S01E01|SERIES | LEGENDADO
 S|Te vejo no trabalho! S01E11|SERIES | LANÇAMENTO
@@ -93509,14 +94239,14 @@ S|Cult Hunter [L] S01E02|SERIES | LEGENDADO
 S|Cult Hunter [L] S01E01|SERIES | LEGENDADO
 S|Echoes of a Thousand Moons [L] S01E23|SERIES | LEGENDADO
 S|Echoes of a Thousand Moons [L] S01E22|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E07|SERIES | LEGENDADO
+S|Iron Wok Jan S01E07|SERIES | LANÇAMENTO
 S|LIAR GAME S01E20|SERIES | LANÇAMENTO
 S|The Apartment Job S01E02|SERIES | LANÇAMENTO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E08|SERIES | LEGENDADO
 S|Doce Vingança S01E01|SERIES | LANÇAMENTO
-S|Smoking Behind the Supermarket with You [L] S01E06|SERIES | LEGENDADO
-S|Smoking Behind the Supermarket with You [L] S01E05|SERIES | LEGENDADO
-S|Smoking Behind the Supermarket with You [L] S01E03|SERIES | LEGENDADO
+S|Smoking Behind the Supermarket with You S01E06|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E05|SERIES | LANÇAMENTO
+S|Smoking Behind the Supermarket with You S01E03|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E78|SERIES | LANÇAMENTO
 S|Best Medicine [L] S01E10|SERIES | LEGENDADO
 S|Elsbeth [L] S03E20|SERIES | LEGENDADO
@@ -93535,7 +94265,7 @@ S|The Edge of Horizon [L] S01E05|SERIES | LEGENDADO
 S|Jogada de Risco S01E08|SERIES | LANÇAMENTO
 S|Jogada de Risco S01E07|SERIES | LANÇAMENTO
 S|Skeleton Knight in Another World [L] S02E07|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E07|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E07|SERIES | LANÇAMENTO
 S|Justiça S02E28|SERIES | GLOBOPLAY
 S|Justiça S02E27|SERIES | GLOBOPLAY
 S|Justiça S02E26|SERIES | GLOBOPLAY
@@ -93644,7 +94374,7 @@ S|Stuart Não Consegue Salvar o Universo S01E04|SERIES | LANÇAMENTO
 S|Lucky S01E06|SERIES | LANÇAMENTO
 S|Doce Vingança S01E07|SERIES | LANÇAMENTO
 S|Os Westies: Donos do Oeste S01E04|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E16|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E16|SERIES | LANÇAMENTO
 S|The Villager of Level 999 [L] S01E08|SERIES | LEGENDADO
 S|Saga of Tanya the Evil S02E06|ANIMES | ANIMES
 S|Quem Ama Cuida S01E75|SERIES | LANÇAMENTO
@@ -93773,7 +94503,7 @@ S|THE GHOST IN THE SHELL S01E05|SERIES | LANÇAMENTO
 S|Assustadoramente Apaixonados S01E08|SERIES | LANÇAMENTO
 S|Assustadoramente Apaixonados S01E07|SERIES | LANÇAMENTO
 S|My Storm [L] S01E05|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E07|SERIES | LEGENDADO
+S|The Oblivious Saint Can't Contain Her Power S01E07|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E35|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E20|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E13|SERIES | LANÇAMENTO
@@ -94013,8 +94743,8 @@ S|IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas [L] S01E05|SERIES | LEGEND
 S|IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas [L] S01E04|SERIES | LEGENDADO
 S|Skeleton Knight in Another World [L] S02E06|SERIES | LEGENDADO
 S|LIAR GAME S01E19|SERIES | LANÇAMENTO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E06|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E15|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E06|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E15|SERIES | LANÇAMENTO
 S|The Villager of Level 999 [L] S01E05|SERIES | LEGENDADO
 S|A Casa do Dragao S03E08|SERIES | HBO MAX
 S|A Nobreza do Amor (2026) S01E115|SERIES | LANÇAMENTO
@@ -94103,13 +94833,13 @@ S|Nove Místicos [L] S01E20|SERIES | LEGENDADO
 S|Nove Místicos [L] S01E19|SERIES | LEGENDADO
 S|Nove Místicos [L] S01E18|SERIES | LEGENDADO
 S|Nove Místicos [L] S01E17|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E05|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E02|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E05|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E02|SERIES | LANÇAMENTO
 S|A Batalha dos 100 Cozinheiros S01E03|SERIES | LANÇAMENTO
 S|But Showers Me with Adoration [L] S01E06|SERIES | LEGENDADO
 S|But Showers Me with Adoration [L] S01E05|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E06|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E05|SERIES | LEGENDADO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E06|SERIES | LANÇAMENTO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E05|SERIES | LANÇAMENTO
 S|Hanaori-san Still Wants to Fight in the Next Life S01E05|SERIES | LANÇAMENTO
 S|Daemons do Reino das Sombras [L] S01E18|SERIES | LEGENDADO
 S|The Apartment Job S01E10|SERIES | LANÇAMENTO
@@ -94124,9 +94854,9 @@ S|The Confession Tapes S02E01|SERIES | NETFLIX
 S|Anna Pigeon [L] S01E01|SERIES | LEGENDADO
 S|A Arca [L] S03E02|SERIES | LEGENDADO
 S|The Borderline [L] S01E04|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E06|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E06|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E05|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E06|SERIES | LANÇAMENTO
+S|Grow Up Show S01E06|SERIES | LANÇAMENTO
+S|Grow Up Show S01E05|SERIES | LANÇAMENTO
 S|Operação: Lioness S03E02|SERIES | NETFLIX
 S|Bake Off Brasil: Mão na Massa S12E01|SERIES | HBO MAX
 S|Bleach [L] S17E43|SERIES | LEGENDADO
@@ -94401,7 +95131,7 @@ S|My Classmate From Far Far Away S01E28|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E25|DORAMAS | DORAMAS
 S|My Storm [L] S01E02|SERIES | LEGENDADO
 S|Hanaori-san Still Wants to Fight in the Next Life S01E02|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E14|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E14|SERIES | LANÇAMENTO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E07|SERIES | LEGENDADO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E06|SERIES | LEGENDADO
 S|Boston Blue S01E15|SERIES | VARIADOS
@@ -94780,8 +95510,8 @@ S|Jogada de Risco S01E05|SERIES | LANÇAMENTO
 S|My Classmate From Far Far Away S01E27|DORAMAS | DORAMAS
 S|My Storm [L] S01E04|SERIES | LEGENDADO
 S|My Storm [L] S01E03|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E06|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E04|SERIES | LEGENDADO
+S|The Oblivious Saint Can't Contain Her Power S01E06|SERIES | LANÇAMENTO
+S|The Oblivious Saint Can't Contain Her Power S01E04|SERIES | LANÇAMENTO
 S|Red River S01E05|SERIES | LANÇAMENTO
 S|Red River S01E03|SERIES | LANÇAMENTO
 S|The Villager of Level 999 [L] S01E07|SERIES | LEGENDADO
@@ -95468,9 +96198,9 @@ S|Babylon Berlin [L] S01E04|SERIES | LEGENDADO
 S|Babylon Berlin [L] S01E03|SERIES | LEGENDADO
 S|Babylon Berlin [L] S01E02|SERIES | LEGENDADO
 S|Babylon Berlin [L] S01E01|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E04|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E03|SERIES | LEGENDADO
-S|Though I Am an Inept Villainess [L] S01E01|SERIES | LEGENDADO
+S|Though I Am an Inept Villainess S01E04|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E03|SERIES | LANÇAMENTO
+S|Though I Am an Inept Villainess S01E01|SERIES | LANÇAMENTO
 S|BEAT RUNNERS [L] S01E08|SERIES | LEGENDADO
 S|BEAT RUNNERS [L] S01E07|SERIES | LEGENDADO
 S|Tempero do Amor [L] S01E03|SERIES | LEGENDADO
@@ -95524,7 +96254,7 @@ S|Quem Matou Otto Mueller? [L] S01E04|SERIES | LEGENDADO
 S|Quem Matou Otto Mueller? [L] S01E03|SERIES | LEGENDADO
 S|Quem Matou Otto Mueller? [L] S01E02|SERIES | LEGENDADO
 S|Quem Matou Otto Mueller? [L] S01E01|SERIES | LEGENDADO
-S|Young Ladies Don't Play Fighting Games [L] S01E02|SERIES | LEGENDADO
+S|Young Ladies Don't Play Fighting Games S01E02|SERIES | LANÇAMENTO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E08|SERIES | LEGENDADO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E07|SERIES | LEGENDADO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E06|SERIES | LEGENDADO
@@ -95533,7 +96263,7 @@ S|Ninguém Vai Sentir Nossa Falta [L] S01E04|SERIES | LEGENDADO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E03|SERIES | LEGENDADO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E02|SERIES | LEGENDADO
 S|Ninguém Vai Sentir Nossa Falta [L] S01E01|SERIES | LEGENDADO
-S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School [L] S01E02|SERIES | LEGENDADO
+S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School S01E02|SERIES | LANÇAMENTO
 S|Titio Avô S01E27|ANIMAÇÃO | ANIMAÇÃO
 S|Titio Avô S01E26|ANIMAÇÃO | ANIMAÇÃO
 S|Titio Avô S01E25|ANIMAÇÃO | ANIMAÇÃO
@@ -95794,9 +96524,9 @@ S|Jogada de Risco S01E03|SERIES | LANÇAMENTO
 S|A Dog and a Plane [L] S01E10|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E05|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E02|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E05|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E05|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E04|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E05|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E05|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E04|SERIES | LANÇAMENTO
 S|Pandora: Além do Paraíso [L] S02E12|SERIES | LEGENDADO
 S|Pandora: Além do Paraíso [L] S02E11|SERIES | LEGENDADO
 S|Pandora: Além do Paraíso [L] S02E10|SERIES | LEGENDADO
@@ -95837,7 +96567,7 @@ S|Casa do Patrão S01E43|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E42|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E41|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E05|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E05|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E05|SERIES | LANÇAMENTO
 S|Daemons do Reino das Sombras [L] S01E17|SERIES | LEGENDADO
 S|Daemons do Reino das Sombras [L] S01E15|SERIES | LEGENDADO
 S|Daemons do Reino das Sombras [L] S01E12|SERIES | LEGENDADO
@@ -95855,8 +96585,8 @@ S|Akane-banashi S01E02|SERIES | LANÇAMENTO
 S|Akane-banashi S01E01|SERIES | LANÇAMENTO
 S|Larry e a Busca da Infelicidade S01E06|SERIES | LANÇAMENTO
 S|Larry e a Busca da Infelicidade S01E05|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E13|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E12|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E13|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E12|SERIES | LANÇAMENTO
 S|That Time I Got Reincarnated as a Slime [L] S04E16|SERIES | LEGENDADO
 S|BLACK TORCH S01E05|SERIES | LANÇAMENTO
 S|BLACK TORCH S01E03|SERIES | LANÇAMENTO
@@ -96058,10 +96788,10 @@ S|Kenzo Kitakata: SUIKODEN [L] S01E02|SERIES | LEGENDADO
 S|Lucky S01E04|SERIES | LANÇAMENTO
 S|GTO [L] S01E02|SERIES | LEGENDADO
 S|You and I Are Polar Opposites [L] S02E01|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E04|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E04|SERIES | LANÇAMENTO
 S|LIAR GAME S01E17|SERIES | LANÇAMENTO
 S|Welcome to Demon School! Iruma-kun S04E16|ANIMES | ANIMES
-S|Love Unseen Beneath the Clear Night Sky [L] S01E04|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E04|SERIES | LANÇAMENTO
 S|The Apartment Job S01E04|SERIES | LANÇAMENTO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E05|SERIES | LEGENDADO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E02|SERIES | LEGENDADO
@@ -96078,7 +96808,7 @@ S|NEEDY GIRL OVERDOSE S01E19|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E18|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E13|SERIES | LANÇAMENTO
 S|NEEDY GIRL OVERDOSE S01E12|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E11|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E11|SERIES | LANÇAMENTO
 S|Bittersweet Love [L] S01E08|SERIES | LEGENDADO
 S|Bittersweet Love [L] S01E06|SERIES | LEGENDADO
 S|IC- Investigação Criminal S01E18|SERIES | LANÇAMENTO
@@ -96274,7 +97004,7 @@ S|Aeroporto: Estados Unidos S04E03|SERIES | VARIADOS
 S|Aeroporto: Estados Unidos S04E02|SERIES | VARIADOS
 S|Aeroporto: Estados Unidos S04E01|SERIES | VARIADOS
 S|IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas [L] S01E01|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E04|SERIES | LEGENDADO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E04|SERIES | LANÇAMENTO
 S|Hanaori-san Still Wants to Fight in the Next Life S01E03|SERIES | LANÇAMENTO
 S|Deep In [L] S01E08|SERIES | LEGENDADO
 S|Bittersweet Love [L] S01E05|SERIES | LEGENDADO
@@ -96454,7 +97184,7 @@ S|Jogada de Risco S01E02|SERIES | LANÇAMENTO
 S|Jogada de Risco S01E01|SERIES | LANÇAMENTO
 S|Class Crush Crisis [L] S01E01|SERIES | LEGENDADO
 S|Then Die! [L] S01E04|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E10|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E10|SERIES | LANÇAMENTO
 S|Deep In [L] S01E10|SERIES | LEGENDADO
 S|Bittersweet Love [L] S01E07|SERIES | LEGENDADO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E05|SERIES | LEGENDADO
@@ -96756,10 +97486,10 @@ S|Gaddar: Sem Piedade S01E03|NOVELAS | TURCAS
 S|Gaddar: Sem Piedade S01E02|NOVELAS | TURCAS
 S|Gaddar: Sem Piedade S01E01|NOVELAS | TURCAS
 S|You and I Are Polar Opposites [L] S02E03|SERIES | LEGENDADO
-S|Let's go KAIKIGUMI [L] S01E03|SERIES | LEGENDADO
-S|Iron Wok Jan [L] S01E03|SERIES | LEGENDADO
-S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E03|SERIES | LEGENDADO
-S|Lara [L] S01E03|SERIES | LEGENDADO
+S|Let's go KAIKIGUMI S01E03|SERIES | LANÇAMENTO
+S|Iron Wok Jan S01E03|SERIES | LANÇAMENTO
+S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance S01E03|SERIES | LANÇAMENTO
+S|Lara S01E03|SERIES | LANÇAMENTO
 S|The World's Strongest Rearguard S01E03|SERIES | LANÇAMENTO
 S|My Classmate From Far Far Away S01E30|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E29|DORAMAS | DORAMAS
@@ -96771,7 +97501,7 @@ S|My Classmate From Far Far Away S01E17|DORAMAS | DORAMAS
 S|Skeleton Knight in Another World [L] S02E03|SERIES | LEGENDADO
 S|LIAR GAME S01E16|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E03|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E03|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E03|SERIES | LANÇAMENTO
 S|A Chave para o Coração da Fênix S01E16|SERIES | LANÇAMENTO
 S|A Chave para o Coração da Fênix S01E15|SERIES | LANÇAMENTO
 S|Top Coppers S01E13|SERIES | VARIADOS
@@ -96800,7 +97530,7 @@ S|A Turma do Charlie Brown e Snoopy S02E04|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S02E03|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S02E02|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S02E01|ANIMAÇÃO | ANIMAÇÃO
-S|Coroado em Cem Dias [L] S01E09|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E09|SERIES | LANÇAMENTO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E04|SERIES | LEGENDADO
 S|Love for You [L] S01E26|SERIES | LEGENDADO
 S|Love for You [L] S01E25|SERIES | LEGENDADO
@@ -96916,8 +97646,8 @@ S|O Falcão do Golfe S01E04|SERIES | LANÇAMENTO
 S|O Falcão do Golfe S01E03|SERIES | LANÇAMENTO
 S|O Falcão do Golfe S01E02|SERIES | LANÇAMENTO
 S|O Falcão do Golfe S01E01|SERIES | LANÇAMENTO
-S|Grow Up Show [L] S01E03|SERIES | LEGENDADO
-S|Grow Up Show [L] S01E02|SERIES | LEGENDADO
+S|Grow Up Show S01E03|SERIES | LANÇAMENTO
+S|Grow Up Show S01E02|SERIES | LANÇAMENTO
 S|Segunda Guerra Mundial - Com Tom Hanks [L] S01E09|SERIES | LEGENDADO
 S|You're Killing Me [L] S01E03|SERIES | LEGENDADO
 S|O Senhor das Moscas S01E04|SERIES | LANÇAMENTO
@@ -97004,10 +97734,10 @@ S|Casa do Patrão S01E70|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E68|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E67|SERIES | LANÇAMENTO
 S|A Chave para o Coração da Fênix S01E18|SERIES | LANÇAMENTO
-S|Coroado em Cem Dias [L] S01E08|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E08|SERIES | LANÇAMENTO
 S|A Winter Sun Wakes the Wind in Spring Hills' Dream [L] S01E09|SERIES | LEGENDADO
 S|BLACK TORCH S01E02|SERIES | LANÇAMENTO
-S|Smoking Behind the Supermarket with You [L] S01E02|SERIES | LEGENDADO
+S|Smoking Behind the Supermarket with You S01E02|SERIES | LANÇAMENTO
 S|Flores do Poder [L] S01E17|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E16|SERIES | LEGENDADO
 S|The Villager of Level 999 [L] S01E04|SERIES | LEGENDADO
@@ -97100,7 +97830,7 @@ S|Parceiras no Crime S01E01|SERIES | LANÇAMENTO
 S|A Mulher do Banker [L] S01E03|SERIES | LEGENDADO
 S|A Mulher do Banker [L] S01E02|SERIES | LEGENDADO
 S|A Mulher do Banker [L] S01E01|SERIES | LEGENDADO
-S|Jaadugar: A Witch in Mongolia [L] S01E03|SERIES | LEGENDADO
+S|Jaadugar: A Witch in Mongolia S01E03|SERIES | LANÇAMENTO
 S|My Storm [L] S01E01|SERIES | LEGENDADO
 S|Aula de Assassinato [L] S01E03|SERIES | LEGENDADO
 S|Aula de Assassinato [L] S01E02|SERIES | LEGENDADO
@@ -97208,7 +97938,7 @@ S|Rüzgarlı Tepe [L] S01E04|SERIES | LEGENDADO
 S|Rüzgarlı Tepe [L] S01E03|SERIES | LEGENDADO
 S|Rüzgarlı Tepe [L] S01E02|SERIES | LEGENDADO
 S|Rüzgarlı Tepe [L] S01E01|SERIES | LEGENDADO
-S|The Oblivious Saint Can't Contain Her Power [L] S01E03|SERIES | LEGENDADO
+S|The Oblivious Saint Can't Contain Her Power S01E03|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E74|SERIES | LANÇAMENTO
 S|Prazer Máximo Garantido S01E09|SERIES | LANÇAMENTO
 S|Prazer Máximo Garantido S01E08|SERIES | LANÇAMENTO
@@ -97432,8 +98162,8 @@ S|O Verão de S01E03|SERIES | LANÇAMENTO
 S|O Verão de S01E02|SERIES | LANÇAMENTO
 S|O Verão de S01E01|SERIES | LANÇAMENTO
 S|Skeleton Knight in Another World [L] S02E02|SERIES | LEGENDADO
-S|Recommendations from Iwamoto-Senpai [L] S01E02|SERIES | LEGENDADO
-S|The Cat and the Dragon [L] S01E03|SERIES | LEGENDADO
+S|Recommendations from Iwamoto-Senpai S01E02|SERIES | LANÇAMENTO
+S|The Cat and the Dragon S01E03|SERIES | LANÇAMENTO
 S|LIAR GAME S01E15|SERIES | LANÇAMENTO
 S|Welcome to Demon School! Iruma-kun S04E15|ANIMES | ANIMES
 S|Hanaori-san Still Wants to Fight in the Next Life S01E01|SERIES | LANÇAMENTO
@@ -97479,7 +98209,7 @@ S|Leve-me para Onde as Nuvens Nascem S01E03|SERIES | LANÇAMENTO
 S|Leve-me para Onde as Nuvens Nascem S01E02|SERIES | LANÇAMENTO
 S|Leve-me para Onde as Nuvens Nascem S01E01|SERIES | LANÇAMENTO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E02|SERIES | LEGENDADO
-S|Love Unseen Beneath the Clear Night Sky [L] S01E02|SERIES | LEGENDADO
+S|Love Unseen Beneath the Clear Night Sky S01E02|SERIES | LANÇAMENTO
 S|Daemons do Reino das Sombras [L] S01E14|SERIES | LEGENDADO
 S|Agents of the Four Seasons: Dance of Spring [L] S01E14|SERIES | LEGENDADO
 S|Agents of the Four Seasons: Dance of Spring [L] S01E13|SERIES | LEGENDADO
@@ -97583,13 +98313,13 @@ S|A Turma do Charlie Brown e Snoopy S01E04|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S01E03|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S01E02|ANIMAÇÃO | ANIMAÇÃO
 S|A Turma do Charlie Brown e Snoopy S01E01|ANIMAÇÃO | ANIMAÇÃO
-S|Coroado em Cem Dias [L] S01E06|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E05|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E02|SERIES | LEGENDADO
-S|Coroado em Cem Dias [L] S01E01|SERIES | LEGENDADO
+S|Coroado em Cem Dias S01E06|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E05|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E02|SERIES | LANÇAMENTO
+S|Coroado em Cem Dias S01E01|SERIES | LANÇAMENTO
 S|Please Excuse My Younger Brothers S01E02|SERIES | LANÇAMENTO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E02|SERIES | LEGENDADO
-S|The Frontier Lord Begins with Zero Subjects [L] S01E01|SERIES | LEGENDADO
+S|The Frontier Lord Begins with Zero Subjects S01E02|SERIES | LANÇAMENTO
+S|The Frontier Lord Begins with Zero Subjects S01E01|SERIES | LANÇAMENTO
 S|The Drops of God S01E14|SERIES | LANÇAMENTO
 S|Deep In [L] S01E06|SERIES | LEGENDADO
 S|Bittersweet Love [L] S01E04|SERIES | LEGENDADO
@@ -97598,7 +98328,7 @@ S|Bittersweet Love [L] S01E02|SERIES | LEGENDADO
 S|Bittersweet Love [L] S01E01|SERIES | LEGENDADO
 S|A Winter Sun Wakes the Wind in Spring Hills' Dream [L] S01E08|SERIES | LEGENDADO
 S|That Time I Got Reincarnated as a Slime [L] S04E14|SERIES | LEGENDADO
-S|I Became a Legend After My 10 Year-Long Last Stand [L] S01E02|SERIES | LEGENDADO
+S|I Became a Legend After My 10 Year-Long Last Stand S01E02|SERIES | LANÇAMENTO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E03|SERIES | LEGENDADO
 S|Vamos Terminar Nossa Amizade Agora [L] S01E02|SERIES | LEGENDADO
 S|BLACK TORCH S01E01|SERIES | LANÇAMENTO
@@ -97765,13 +98495,13 @@ S|Tintin S03E10|ANIMAÇÃO | ANIMAÇÃO
 S|Tintin S03E09|ANIMAÇÃO | ANIMAÇÃO
 S|Tintin S03E08|ANIMAÇÃO | ANIMAÇÃO
 S|Tintin S03E07|ANIMAÇÃO | ANIMAÇÃO
-S|Chainsmoker Cat [L] S01E02|SERIES | LEGENDADO
-S|Chainsmoker Cat [L] S01E01|SERIES | LEGENDADO
+S|Chainsmoker Cat S01E02|SERIES | LANÇAMENTO
+S|Chainsmoker Cat S01E01|SERIES | LANÇAMENTO
 S|The Exiled Heavy Knight Knows How to Game the System S01E02|SERIES | LANÇAMENTO
 S|O Paraíso das Plus Size: Abusos e Mentiras [L] S01E03|SERIES | LEGENDADO
 S|O Paraíso das Plus Size: Abusos e Mentiras [L] S01E02|SERIES | LEGENDADO
 S|O Paraíso das Plus Size: Abusos e Mentiras [L] S01E01|SERIES | LEGENDADO
-S|Smoking Behind the Supermarket with You [L] S01E01|SERIES | LEGENDADO
+S|Smoking Behind the Supermarket with You S01E01|SERIES | LANÇAMENTO
 S|Os Pioneiros S01E08|SERIES | VARIADOS
 S|Os Pioneiros S01E07|SERIES | VARIADOS
 S|Os Pioneiros S01E06|SERIES | VARIADOS
@@ -97784,14 +98514,14 @@ S|Bungo Stray Dogs WAN! [L] S02E02|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E01|SERIES | LEGENDADO
 S|Dara-san of the Reiwa Era [L] S01E02|SERIES | LEGENDADO
 S|Dara-san of the Reiwa Era [L] S01E01|SERIES | LEGENDADO
-S|Mebius Dust [L] S01E01|SERIES | LEGENDADO
+S|Mebius Dust S01E01|SERIES | LANÇAMENTO
 S|Flores do Poder [L] S01E04|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E03|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E02|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E01|SERIES | LEGENDADO
-S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E03|SERIES | LEGENDADO
-S|KAIJU GIRL CARAMELISE [L] S01E02|SERIES | LEGENDADO
-S|KAIJU GIRL CARAMELISE [L] S01E01|SERIES | LEGENDADO
+S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage S01E03|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E02|SERIES | LANÇAMENTO
+S|KAIJU GIRL CARAMELISE S01E01|SERIES | LANÇAMENTO
 S|Grantchester [L] S11E04|SERIES | LEGENDADO
 S|Grantchester [L] S11E03|SERIES | LEGENDADO
 S|A Fragância Eterna [L] S01E20|SERIES | LEGENDADO

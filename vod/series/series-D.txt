@@ -17,6 +17,26 @@ Debris|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342974|https://image
 Defiance|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342975|https://image.tmdb.org/t/p/w500/vrqlmKhqUpVA22apv5rMZ5pqo7P.png
 Devs|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342976|https://image.tmdb.org/t/p/w500/7ME3wcj4qOgXvv1Q7AxztaJTQfr.png
 Desventuras em Serie (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863872.mp4|https://image.tmdb.org/t/p/w500//uwyMKPAG56T8SkiwMrmkkB6Gqmc.jpg
+Dr. Stone S04E37|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432629.mp4|https://image.tmdb.org/t/p/w300/fczNt8dQSThm9yCalMDV7Nwc3mG.jpg
+Dr. Stone S04E36|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432628.mp4|https://image.tmdb.org/t/p/w300/naIL06ri39kGGTlru5YZmvrk9uN.jpg
+Dr. Stone S04E35|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432627.mp4|https://image.tmdb.org/t/p/w300/l3ZUyE6Fc9koO6AnTiX50qYNYM4.jpg
+Digimon Beatbreak S01E37|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432175.mp4|https://image.tmdb.org/t/p/w300/rSQyQ66AvNZUDDPCOoJey81QE4p.jpg
+Digimon Beatbreak S01E36|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432174.mp4|https://image.tmdb.org/t/p/w300/fKGPifUUyf5jpYuxxkK5gJW3VNB.jpg
+Digimon Beatbreak S01E35|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432173.mp4|https://image.tmdb.org/t/p/w300/g4zLi9UJFgByNA24LfR75VmnFuG.jpg
+Digimon Beatbreak S01E34|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432172.mp4|https://image.tmdb.org/t/p/w300/nC46RjN5Sfj8wCFESyNPfwxEnFf.jpg
+Digimon Beatbreak S01E33|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432171.mp4|https://image.tmdb.org/t/p/w300/3bSzwhSfM3ixhHF32pbI9Vx5uGn.jpg
+Digimon Beatbreak S01E32|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432170.mp4|https://image.tmdb.org/t/p/w300/1k6oG6HMbqCjEnwndnf92WsJqJI.jpg
+Desmascarando um Monstro: Aileen Wuornos S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432095.mp4|https://image.tmdb.org/t/p/w300/vSB3tH0R7s48sa9tGnXTnUkgUaJ.jpg
+Desmascarando um Monstro: Aileen Wuornos S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432094.mp4|https://image.tmdb.org/t/p/w300/47rUHKiqy22z5MCf6VfdCp7UqA1.jpg
+Daemons do Reino das Sombras S01E24|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432010.mp4|https://image.tmdb.org/t/p/w300/3BtE9tMJM9iThpIKwjsg3gY38c1.jpg
+Daemons do Reino das Sombras S01E23|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432009.mp4|https://image.tmdb.org/t/p/w300/84dleY13oDnnuSH88wtvdH1jCzT.jpg
+Daemons do Reino das Sombras S01E20|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432008.mp4|https://image.tmdb.org/t/p/w300/foBPlsM3DqIDmNE9e2btj0QWnPJ.jpg
+Daemons do Reino das Sombras S01E19|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432007.mp4|https://image.tmdb.org/t/p/w300/9SFp0fS6vX1YGsyIjRYUyQMbEZY.jpg
+Daemons do Reino das Sombras S01E18|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432006.mp4|https://image.tmdb.org/t/p/w300/qR7ZgiwykVNMQ2tx31Gm0BW8a4A.jpg
+Daemons do Reino das Sombras S01E17|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432005.mp4|https://image.tmdb.org/t/p/w300/8M1Eq9fpev0DKK8x2S4Bnv5uR6P.jpg
+Daemons do Reino das Sombras S01E16|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432004.mp4|https://image.tmdb.org/t/p/w300/5xOxAsvwpOX3UPWH7kwmgEobVmh.jpg
+Daemons do Reino das Sombras S01E15|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432003.mp4|https://image.tmdb.org/t/p/w300/9jrdG4GClY4apYJV1vt3W4Vgjnp.jpg
+Daemons do Reino das Sombras S01E13|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432002.mp4|https://image.tmdb.org/t/p/w300/luEK2WUJ12SWy34FoU4uiH5O9x4.jpg
 Dexter Ressurreicao S02E09|SERIES | PARAMOUNT+|http://zzzip.lat:80/series/65689527/29278256/2431911.mp4|https://image.tmdb.org/t/p/w500//wG6GBTreXHoBhxsFY4vVSQtYey5.jpg
 Desmascarando um Monstro: Aileen Wuornos S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2431728.mp4|https://image.tmdb.org/t/p/w300/xkZ33T8MkTYGQ2PfJKbAyQhnv9o.jpg
 Dragon Ball Super: Beerus S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2431704.mp4|https://image.tmdb.org/t/p/w300/5ac8s2LOFuThOyMqG8NOKOwyywY.jpg

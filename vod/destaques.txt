@@ -1,8 +1,17 @@
+F|Não Existem Anjos Negros (2026)|LANÇAMENTO
+F|Sobrevivênc.IA (2026)|LANÇAMENTO
+F|Pecados (2026)|LANÇAMENTO
+F|O menino (2026)|LANÇAMENTO
+F|México (1986)|LANÇAMENTO
+F|Digger (2026)|LANÇAMENTO
+F|Jogos Vorazes: Amanhecer na Colheita (2026)|LANÇAMENTO
+F|Os Portões (2026)|LANÇAMENTO
+F|The Hot Seat (2026)|VARIADOS
 F|Sing: Holiday Dance-Off (2026)|LANÇAMENTO
 F|Consequências Paralelas (2026)|LANÇAMENTO
 F|Ebenezer e os Fantasmas do Natal (2026)|LANÇAMENTO
 F|O Anjo da Liberdade (2026)|LANÇAMENTO
-F|A Magia do Natal (2026)|VARIADOS
+F|A Magia do Natal (2026)|LANÇAMENTO
 F|Wedlock (1918)|DRAMA
 F|Retorno (2023)|DOCUMENTÁRIO
 F|The Vigilante (2023)|THRILLER
@@ -39,12 +48,3 @@ F|O Que Pode O Corpo? (2024)|DOCUMENTÁRIO
 F|Dolores Duran: O Coração da Noite (2023)|DOCUMENTÁRIO
 F|Nas Mãos de Deus (2024)|FAMÍLIA
 F|Jair Rodrigues - Deixa Que Digam (2023)|DOCUMENTÁRIO
-F|Marcha das Onças (2026)|LANÇAMENTO
-F|Untold: A Virada dos Giants (2026)|LANÇAMENTO
-F|Segure Minha Mão (2024)|ROMANCE
-F|Uma Peça Pra Lá de Divertida (2014)|COMÉDIA
-F|Pirinha (2024)|DRAMA
-F|Tornado de Fogo (2023)|AÇÃO
-F|Morre (2024)|TERROR
-F|Palhaço Assassino (2025)|TERROR
-F|A Galerista (2026)|LANÇAMENTO

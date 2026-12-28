@@ -1,6 +1,23 @@
 WARNER CHANNEL SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438243|https://img.onetv.plus/icones_channels/Warner_HD.png
 WARNER CHANNEL HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438241|https://img.onetv.plus/icones_channels/Warner_HD.png
 WARNER CHANNEL FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438239|https://img.onetv.plus/icones_channels/Warner_HD.png
+When You Can Warble? S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432559.mp4|https://image.tmdb.org/t/p/w300/lMLOY7PK2iaSg0fCbfzKRuuRS9n.jpg
+When You Can Warble? S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432558.mp4|https://image.tmdb.org/t/p/w300/nOUTQbFdg42vbUTlrJ1L0An9Syp.jpg
+When You Can Warble? S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432557.mp4|https://image.tmdb.org/t/p/w300/ujL9WwYZjNZR7KFauiO8r1IBJEy.jpg
+When You Can Warble? S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432556.mp4|https://image.tmdb.org/t/p/w300/yrp2KdHzZc0U719jDgiGdbJnsUb.jpg
+When You Can Warble? S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432555.mp4|https://image.tmdb.org/t/p/w300/eg0HTJPc4x3yxTJ4qdDBWuZhTE8.jpg
+Was I Wrong About Her S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432329.mp4|https://image.tmdb.org/t/p/w300/vTkuLee2HhpTonr1OagO6Wnd1VS.jpg
+Was I Wrong About Her S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432328.mp4|https://image.tmdb.org/t/p/w300/neplCRItC6WZGMo5g3FeAaZpQ3T.jpg
+Was I Wrong About Her S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432327.mp4|https://image.tmdb.org/t/p/w300/dGbC7Na0dcrRSQoUvBUhZbsstGu.jpg
+Was I Wrong About Her S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432326.mp4|https://image.tmdb.org/t/p/w300/2x6an4rqUwCQ1OEJvR5wMHYbQDy.jpg
+Was I Wrong About Her S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432325.mp4|https://image.tmdb.org/t/p/w300/kSWa2eTcx0mjU5iNWijHsL4Ntk3.jpg
+Was I Wrong About Her S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432324.mp4|https://image.tmdb.org/t/p/w300/kgVK05oDSbtLZN0eBjklrWENOCu.jpg
+Was I Wrong About Her S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432323.mp4|https://image.tmdb.org/t/p/w300/xwI3mqFtTRBeyzuBYJi2Plz2JUA.jpg
+Was I Wrong About Her S01E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432322.mp4|https://image.tmdb.org/t/p/w300/rr96qpumot11oSIngkLwgFmeVQZ.jpg
+Was I Wrong About Her S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432321.mp4|https://image.tmdb.org/t/p/w300/4iDK2WBOftbhKqjQ1bGb7gIusXM.jpg
+Was I Wrong About Her S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432320.mp4|https://image.tmdb.org/t/p/w300/45VMWEw5YpAF1prXFNFQrcTuXZs.jpg
+Was I Wrong About Her S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432319.mp4|https://image.tmdb.org/t/p/w300/cwdAHlTyqNTClxFPvnu0DG4xpv4.jpg
+Was I Wrong About Her S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2432318.mp4|https://image.tmdb.org/t/p/w300/viUUyyGeTq06gVQNBG3iylWd7up.jpg
 What If S02E09|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431228.mp4|https://image.tmdb.org/t/p/w500//p7U2tqTfoKDFBzLwJS522Thz8O.jpg
 What If S01E09|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431227.mp4|https://image.tmdb.org/t/p/w500//p7U2tqTfoKDFBzLwJS522Thz8O.jpg
 What If S03E08|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2431226.mp4|https://image.tmdb.org/t/p/w500//p7U2tqTfoKDFBzLwJS522Thz8O.jpg
@@ -276,14 +293,14 @@ Wonka: O Bilhete Dourado S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/
 Wonka: O Bilhete Dourado S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2371329.mp4|https://image.tmdb.org/t/p/w300/2jmyp4ZvBie0haN0XWdZGYiqxiJ.jpg
 Wonka: O Bilhete Dourado S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2371328.mp4|https://image.tmdb.org/t/p/w300/3etWLiS7atHUhqMglQQqpah3Y0G.jpg
 Wonka: O Bilhete Dourado S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2371326.mp4|https://image.tmdb.org/t/p/w300/qYoIyvMz4X9gsRwvmBcCuFO1zUv.jpg
-Was I Wrong About Her [L] S01E09|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370978.mp4|https://image.tmdb.org/t/p/w300/2x6an4rqUwCQ1OEJvR5wMHYbQDy.jpg
-Was I Wrong About Her [L] S01E07|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370976.mp4|https://image.tmdb.org/t/p/w300/kgVK05oDSbtLZN0eBjklrWENOCu.jpg
-Was I Wrong About Her [L] S01E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370975.mp4|https://image.tmdb.org/t/p/w300/xwI3mqFtTRBeyzuBYJi2Plz2JUA.jpg
-Was I Wrong About Her [L] S01E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370974.mp4|https://image.tmdb.org/t/p/w300/rr96qpumot11oSIngkLwgFmeVQZ.jpg
-Was I Wrong About Her [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370973.mp4|https://image.tmdb.org/t/p/w300/4iDK2WBOftbhKqjQ1bGb7gIusXM.jpg
-Was I Wrong About Her [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370971.mp4|https://image.tmdb.org/t/p/w300/45VMWEw5YpAF1prXFNFQrcTuXZs.jpg
-Was I Wrong About Her [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370970.mp4|https://image.tmdb.org/t/p/w300/cwdAHlTyqNTClxFPvnu0DG4xpv4.jpg
-Was I Wrong About Her [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2370969.mp4|https://image.tmdb.org/t/p/w300/viUUyyGeTq06gVQNBG3iylWd7up.jpg
+Was I Wrong About Her S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370978.mp4|https://image.tmdb.org/t/p/w300/2x6an4rqUwCQ1OEJvR5wMHYbQDy.jpg
+Was I Wrong About Her S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370976.mp4|https://image.tmdb.org/t/p/w300/kgVK05oDSbtLZN0eBjklrWENOCu.jpg
+Was I Wrong About Her S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370975.mp4|https://image.tmdb.org/t/p/w300/xwI3mqFtTRBeyzuBYJi2Plz2JUA.jpg
+Was I Wrong About Her S01E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370974.mp4|https://image.tmdb.org/t/p/w300/rr96qpumot11oSIngkLwgFmeVQZ.jpg
+Was I Wrong About Her S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370973.mp4|https://image.tmdb.org/t/p/w300/4iDK2WBOftbhKqjQ1bGb7gIusXM.jpg
+Was I Wrong About Her S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370971.mp4|https://image.tmdb.org/t/p/w300/45VMWEw5YpAF1prXFNFQrcTuXZs.jpg
+Was I Wrong About Her S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370970.mp4|https://image.tmdb.org/t/p/w300/cwdAHlTyqNTClxFPvnu0DG4xpv4.jpg
+Was I Wrong About Her S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2370969.mp4|https://image.tmdb.org/t/p/w300/viUUyyGeTq06gVQNBG3iylWd7up.jpg
 Welcome to Demon School! Iruma-kun S04E24|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2370795.mp4|https://image.tmdb.org/t/p/w300/j6yuw6ID9FjvBMwzc9WLSfwrITm.jpg
 Welcome to Demon School! Iruma-kun S04E23|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2370794.mp4|https://image.tmdb.org/t/p/w300/wQiozp7RYpvNDstHZSaArv8Ln5w.jpg
 Welcome to Demon School! Iruma-kun S04E21|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2370793.mp4|https://image.tmdb.org/t/p/w300/sPfGZlI9nQ6J9vTQjPanpwAm9xb.jpg
@@ -370,9 +387,9 @@ Warrior S01E04|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/23
 Warrior S01E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2367700.mp4|https://image.tmdb.org/t/p/w300/uC7atSU2znb08Yo6QBHMHQEtOTf.jpg
 Warrior S01E02|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2367699.mp4|https://image.tmdb.org/t/p/w300/ac4UomT9sDWFPAYIIMuLBd2dHd5.jpg
 Warrior S01E01|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2367698.mp4|https://image.tmdb.org/t/p/w300/8DbVOFbjMJ9x2Gm1laoqSJ8Bgyb.jpg
-Was I Wrong About Her [L] S01E12|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2367305.mp4|https://image.tmdb.org/t/p/w300/vTkuLee2HhpTonr1OagO6Wnd1VS.jpg
+Was I Wrong About Her S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2367305.mp4|https://image.tmdb.org/t/p/w300/vTkuLee2HhpTonr1OagO6Wnd1VS.jpg
 Warrior S02E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2366850.mp4|https://image.tmdb.org/t/p/w300/igyqhIasYURdR0Vf0Ou9DOCBSmR.jpg
-Was I Wrong About Her [L] S01E11|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2366803.mp4|https://image.tmdb.org/t/p/w300/neplCRItC6WZGMo5g3FeAaZpQ3T.jpg
+Was I Wrong About Her S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2366803.mp4|https://image.tmdb.org/t/p/w300/neplCRItC6WZGMo5g3FeAaZpQ3T.jpg
 Warrior S03E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2366054.mp4|https://image.tmdb.org/t/p/w300/3RQUR5uZS4qJwz1rgIgBpKmo07U.jpg
 Warrior S03E02|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2366053.mp4|https://image.tmdb.org/t/p/w300/qPjMeYgnKh4M3HVZfoCRRbF3byV.jpg
 Warrior S03E01|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2366052.mp4|https://image.tmdb.org/t/p/w300/rVJGAWZZCpESqvT04ynzcLciU8b.jpg
@@ -407,7 +424,7 @@ Wistoria Wand and Sword S02E09|ANIMES | ANIMES|http://zzzip.lat:80/series/656895
 Wistoria Wand and Sword S02E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2360599.mp4|https://image.tmdb.org/t/p/w300/k7pERtJLcU3ifLx8y7dOYYht97Q.jpg
 Wistoria Wand and Sword S02E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2360598.mp4|https://image.tmdb.org/t/p/w300/7eLtJWYOstQcZOXKWySGRTlhSl4.jpg
 Watson [L] S02E16|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348923.mp4|https://image.tmdb.org/t/p/w300/7ixI3NsxM8LWztK4QkDMUUb60Gw.jpg
-Was I Wrong About Her [L] S01E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2348861.mp4|https://image.tmdb.org/t/p/w300/kSWa2eTcx0mjU5iNWijHsL4Ntk3.jpg
+Was I Wrong About Her S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2348861.mp4|https://image.tmdb.org/t/p/w300/kSWa2eTcx0mjU5iNWijHsL4Ntk3.jpg
 Watson [L] S02E15|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343705.mp4|https://image.tmdb.org/t/p/w300/acxN5aqeCgIad0ow41dhrpDnvJ1.jpg
 Watson [L] S02E14|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343704.mp4|https://image.tmdb.org/t/p/w300/uPyFkLmKwVE6inYw7wGo7DhGJv1.jpg
 Watson [L] S02E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/2343703.mp4|https://image.tmdb.org/t/p/w300/yLGZl0IxnagngrQyStEr7S8f7vc.jpg
