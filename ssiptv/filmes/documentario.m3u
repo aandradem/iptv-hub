@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Retorno (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8yMcmQ920AYD310t1Oqf44Qlxd4.jpg" group-title="DOCUMENTÁRIO",Retorno (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431700.mp4
 #EXTINF:-1 tvg-name="A Última Vanguarda (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3vofEQv7u52WWLXcAUtOxiUzy8l.jpg" group-title="DOCUMENTÁRIO",A Última Vanguarda (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2431606.mp4
 #EXTINF:-1 tvg-name="O Gráfico Amador (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rnSCHg7Z7jqphS5Y3BRBIHa9KTT.jpg" group-title="DOCUMENTÁRIO",O Gráfico Amador (2024)
@@ -7,14 +9,16 @@ http://zzzip.lat:80/movie/65689527/29278256/2431605.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2431603.mp4
 #EXTINF:-1 tvg-name="O Que Pode O Corpo? (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dhzXTPgBuLPGLkifsRxPIFKQcoQ.jpg" group-title="DOCUMENTÁRIO",O Que Pode O Corpo? (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2431601.mp4
+#EXTINF:-1 tvg-name="Dolores Duran: O Coração da Noite (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4OPMWm4qVnAhfUKENngxe8cudxM.jpg" group-title="DOCUMENTÁRIO",Dolores Duran: O Coração da Noite (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431600.mp4
+#EXTINF:-1 tvg-name="Jair Rodrigues - Deixa Que Digam (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//Ay38DAnwjUzSbK3TI3SXpSCTJb.jpg" group-title="DOCUMENTÁRIO",Jair Rodrigues - Deixa Que Digam (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431030.mp4
 #EXTINF:-1 tvg-name="25 (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//d0v6PnoZgSIsk5jQVrwge7C7iMC.jpg" group-title="DOCUMENTÁRIO",25 (1977)
 http://zzzip.lat:80/movie/65689527/29278256/2424762.mp4
 #EXTINF:-1 tvg-name="In the Dirt (1972)" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="DOCUMENTÁRIO",In the Dirt (1972)
 http://zzzip.lat:80/movie/65689527/29278256/2424705.mp4
 #EXTINF:-1 tvg-name="Mexico (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//uNZuAxLNUDNSdCzt4OdF4mhGVRr.jpg" group-title="DOCUMENTÁRIO",Mexico (1996)
 http://zzzip.lat:80/movie/65689527/29278256/2419354.mp4
-#EXTINF:-1 tvg-name="Bruce Lee: A Jornada de um Guerreiro (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//oSJhm6X4FOAmBSEfTe2OvqGuBN0.jpg" group-title="DOCUMENTÁRIO",Bruce Lee: A Jornada de um Guerreiro (2000)
-http://zzzip.lat:80/movie/65689527/29278256/2417893.mp4
 #EXTINF:-1 tvg-name="11/9 (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//k4Cs8h56Q1zpvWQMNSCi67uAqEe.jpg" group-title="DOCUMENTÁRIO",11/9 (2002)
 http://zzzip.lat:80/movie/65689527/29278256/2416838.mp4
 #EXTINF:-1 tvg-name="38 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//rQTocFcQKqnhspsqbVAdDZ8ISKV.jpg" group-title="DOCUMENTÁRIO",38 (2006)
@@ -79,8 +83,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2399190.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2399185.mp4
 #EXTINF:-1 tvg-name="O Conto de Silyan (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//x1rnRmWnLqBaFUODmNToGLlQQn7.jpg" group-title="DOCUMENTÁRIO",O Conto de Silyan (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2398085.mp4
-#EXTINF:-1 tvg-name="Contos de Nazaré (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5acoOfBMKwLOoWIC75sdD5fegT1.jpg" group-title="DOCUMENTÁRIO",Contos de Nazaré (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2397831.mp4
 #EXTINF:-1 tvg-name="Sequestro (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//uYDQQg15CBtEvjiqhAfktXrfcFN.jpg" group-title="DOCUMENTÁRIO",Sequestro (2009)
 http://zzzip.lat:80/movie/65689527/29278256/2394178.mp4
 #EXTINF:-1 tvg-name="Nossa Escola de Samba (1965) (1965)" tvg-logo="https://image.tmdb.org/t/p/w500//kv9HjSXN5aUdPV8veb8Q0E6C1pJ.jpg" group-title="DOCUMENTÁRIO",Nossa Escola de Samba (1965) (1965)
@@ -1211,8 +1213,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1866577.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866570.mp4
 #EXTINF:-1 tvg-name="Carta Para Além dos Muros (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//aQakkvHa2BFChEvPHzm9iPvvyHC.jpg" group-title="DOCUMENTÁRIO",Carta Para Além dos Muros (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1866567.mp4
-#EXTINF:-1 tvg-name="Mato Seco em Chamas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//c6SjVRKBe0IjMzVduyL035oyGPJ.jpg" group-title="DOCUMENTÁRIO",Mato Seco em Chamas (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1866564.mp4
 #EXTINF:-1 tvg-name="Crip Camp: Revolução pela Inclusão (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//iALSypN3MhC6kBVwc9VpuJUlm1j.jpg" group-title="DOCUMENTÁRIO",Crip Camp: Revolução pela Inclusão (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1866560.mp4
 #EXTINF:-1 tvg-name="O Amigo do Rei (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//54dQOF5XIS6ZXzx9WUtPYziqmNc.jpg" group-title="DOCUMENTÁRIO",O Amigo do Rei (2019)
@@ -2125,8 +2125,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1865024.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865021.mp4
 #EXTINF:-1 tvg-name="O Fio da Memória (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//idCtyezIN8SrOnVa8IdZg31f21q.jpg" group-title="DOCUMENTÁRIO",O Fio da Memória (1991)
 http://zzzip.lat:80/movie/65689527/29278256/1865017.mp4
-#EXTINF:-1 tvg-name="O Mistério da Família Carman (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//n7yDizjHIL5Eokyyy4pfLyNBgHY.jpg" group-title="DOCUMENTÁRIO",O Mistério da Família Carman (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1865014.mp4
 #EXTINF:-1 tvg-name="Senna 30 Anos (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//sxry8EmajERFtsikKFbrezRepEZ.jpg" group-title="DOCUMENTÁRIO",Senna 30 Anos (2024) (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1865011.mp4
 #EXTINF:-1 tvg-name="Florida Shark Blood in the Water (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//40HH9nmPRkyWjWaoHgSZQNN6pFe.jpg" group-title="DOCUMENTÁRIO",Florida Shark Blood in the Water (2023)
@@ -2253,8 +2251,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1864785.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864782.mp4
 #EXTINF:-1 tvg-name="Em Nome da Razão (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//j1H1kBjV7akTbQxtK5wTsZiiPuV.jpg" group-title="DOCUMENTÁRIO",Em Nome da Razão (1979)
 http://zzzip.lat:80/movie/65689527/29278256/1864779.mp4
-#EXTINF:-1 tvg-name="O Menino da Internet: A História de Aaron Swartz (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//72rf6z3E8gpbdXbAdIy7uWYdo8Z.jpg" group-title="DOCUMENTÁRIO",O Menino da Internet: A História de Aaron Swartz (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1864777.mp4
 #EXTINF:-1 tvg-name="Amazônia - O Despertar da Florestania (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//oGPNoTBCpkcMLD8JZkn8kFyhYX6.jpg" group-title="DOCUMENTÁRIO",Amazônia - O Despertar da Florestania (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1864771.mp4
 #EXTINF:-1 tvg-name="Narciso Em Férias (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//108ynF1kuaKJSXrv1ni9WvQUeJg.jpg" group-title="DOCUMENTÁRIO",Narciso Em Férias (2020)
@@ -2561,8 +2557,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1864180.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864177.mp4
 #EXTINF:-1 tvg-name="O Desmonte do Monte (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//kYt45V9W9tUUyWNdQUOyoX7p2Gb.jpg" group-title="DOCUMENTÁRIO",O Desmonte do Monte (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1864173.mp4
-#EXTINF:-1 tvg-name="Caçando Assassinos: Morte na Montanha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//c0JpWqxEoeaQdD0n2Bqn5EvhAhA.jpg" group-title="DOCUMENTÁRIO",Caçando Assassinos: Morte na Montanha (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1864172.mp4
 #EXTINF:-1 tvg-name="Olhar Instigado (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//bgNnCZj6TdujoYPjufLus2dHFkh.jpg" group-title="DOCUMENTÁRIO",Olhar Instigado (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1864169.mp4
 #EXTINF:-1 tvg-name="O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lAmAyvrKvfkbDonZC758HwKVXIu.jpg" group-title="DOCUMENTÁRIO",O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)

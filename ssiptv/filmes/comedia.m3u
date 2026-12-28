@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Uma Peça Pra Lá de Divertida (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//oLwsCudpKpEVRJhqyupBy92Xvcl.jpg" group-title="COMÉDIA",Uma Peça Pra Lá de Divertida (2014)
+http://zzzip.lat:80/movie/65689527/29278256/2429287.mp4
+#EXTINF:-1 tvg-name="Valentina Versus (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zna1tWYWUf7jIzojY8aQO7GWUgI.jpg" group-title="COMÉDIA",Valentina Versus (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2426620.mp4
 #EXTINF:-1 tvg-name="Noites de Amor, Dias de Confusão (1968)" tvg-logo="https://image.tmdb.org/t/p/w500//wccUNceVo65LmtDaIXqXhKNghM.jpg" group-title="COMÉDIA",Noites de Amor, Dias de Confusão (1968)
 http://zzzip.lat:80/movie/65689527/29278256/2424822.mp4
 #EXTINF:-1 tvg-name="Uma Voz nas Sombras (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//gYoVx2m8NP2hTWnEpwNeROIWrQ4.jpg" group-title="COMÉDIA",Uma Voz nas Sombras (1963)
@@ -7,8 +11,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2424812.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424809.mp4
 #EXTINF:-1 tvg-name="O Candidato (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//7g0WEMac9iKlhjmVEslIX8sIxCF.jpg" group-title="COMÉDIA",O Candidato (1972)
 http://zzzip.lat:80/movie/65689527/29278256/2424804.mp4
-#EXTINF:-1 tvg-name="O Grande Assalto (1976)" tvg-logo="https://image.tmdb.org/t/p/w500//9n0F4swweH369HTI0etLc6fAuyi.jpg" group-title="COMÉDIA",O Grande Assalto (1976)
-http://zzzip.lat:80/movie/65689527/29278256/2424795.mp4
 #EXTINF:-1 tvg-name="O Jovem Frankenstein (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//3BvvVKPg9yucChlSvQtJxAbLmj9.jpg" group-title="COMÉDIA",O Jovem Frankenstein (1974)
 http://zzzip.lat:80/movie/65689527/29278256/2424778.mp4
 #EXTINF:-1 tvg-name="Uma Loura Por Um Milhão (1966)" tvg-logo="https://image.tmdb.org/t/p/w500//tGZc0sRoXgGzRDhHaCRmqxNSKVZ.jpg" group-title="COMÉDIA",Uma Loura Por Um Milhão (1966)
@@ -25,8 +27,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2421571.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2421566.mp4
 #EXTINF:-1 tvg-name="Tudo por uma Herança (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//nREZhCfkUgl6XqMZAvd6DCbVj2c.jpg" group-title="COMÉDIA",Tudo por uma Herança (1983)
 http://zzzip.lat:80/movie/65689527/29278256/2421561.mp4
-#EXTINF:-1 tvg-name="A Casa do Espanto (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//jhfbMS620H29FK0miTk8TCgMK9w.jpg" group-title="COMÉDIA",A Casa do Espanto (1985)
-http://zzzip.lat:80/movie/65689527/29278256/2421559.mp4
 #EXTINF:-1 tvg-name="Clube dos Pilantras 2 (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//iHvCXCjiLN6bLf39CnKdDzGbku2.jpg" group-title="COMÉDIA",Clube dos Pilantras 2 (1988)
 http://zzzip.lat:80/movie/65689527/29278256/2420846.mp4
 #EXTINF:-1 tvg-name="Uma Alucinante Viagem (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//jk0qx7XyFYKK1flXbxO1N3z6zAd.jpg" group-title="COMÉDIA",Uma Alucinante Viagem (1988)
@@ -41,14 +41,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2420824.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2420821.mp4
 #EXTINF:-1 tvg-name="Almôndegas 4 (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//8dcYDKcf8PJLqjzKBEthrzFYk8s.jpg" group-title="COMÉDIA",Almôndegas 4 (1992)
 http://zzzip.lat:80/movie/65689527/29278256/2420195.mp4
-#EXTINF:-1 tvg-name="Era Uma Vez na China 2 (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//jvrQXnpgSpKXQ3fkz5p6RV8jZJa.jpg" group-title="COMÉDIA",Era Uma Vez na China 2 (1992)
-http://zzzip.lat:80/movie/65689527/29278256/2420190.mp4
 #EXTINF:-1 tvg-name="A Vingança dos Nerds 4: Os Nerds Também Amam (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//9JLkd95T4E7lNWsrQt8a3YZYgPi.jpg" group-title="COMÉDIA",A Vingança dos Nerds 4: Os Nerds Também Amam (1994)
 http://zzzip.lat:80/movie/65689527/29278256/2420164.mp4
+#EXTINF:-1 tvg-name="Os Quase Heróis (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//kwZoIxl1RlsM0utYGt04CM20Kk9.jpg" group-title="COMÉDIA",Os Quase Heróis (1998)
+http://zzzip.lat:80/movie/65689527/29278256/2418482.mp4
 #EXTINF:-1 tvg-name="Bruno (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//6gj9iMwlKZh3C4Q21q1qNu8idVE.jpg" group-title="COMÉDIA",Bruno (2000)
 http://zzzip.lat:80/movie/65689527/29278256/2417891.mp4
-#EXTINF:-1 tvg-name="Adaptação. (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//ffEmHQAiD0m5dEQ6rlsuA9vlllW.jpg" group-title="COMÉDIA",Adaptação. (2002)
-http://zzzip.lat:80/movie/65689527/29278256/2416841.mp4
 #EXTINF:-1 tvg-name="Our Time Is Up (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//epfcXjjB0HZeLRvnUjuoFtNKaLZ.jpg" group-title="COMÉDIA",Our Time Is Up (2004)
 http://zzzip.lat:80/movie/65689527/29278256/2415220.mp4
 #EXTINF:-1 tvg-name="Chick Flick (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zqBx3vOcFuNn4lgwuW5d4vcO5O7.jpg" group-title="COMÉDIA",Chick Flick (2023)
@@ -63,12 +61,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2404811.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2404803.mp4
 #EXTINF:-1 tvg-name="Kardeşim Benim 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//58VhE6SG6mVX6IrTu75FsKG9RLz.jpg" group-title="COMÉDIA",Kardeşim Benim 2 (2017)
 http://zzzip.lat:80/movie/65689527/29278256/2404802.mp4
-#EXTINF:-1 tvg-name="Pig (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//eaFLlAArUshFY88QQ6A8B4mTBMs.jpg" group-title="COMÉDIA",Pig (2019)
-http://zzzip.lat:80/movie/65689527/29278256/2402463.mp4
 #EXTINF:-1 tvg-name="Rebecca (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//pZq1ztKXhKr7oyFmeGBXwUwIuyz.jpg" group-title="COMÉDIA",Rebecca (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2401562.mp4
-#EXTINF:-1 tvg-name="Biz Böyleyiz (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//m270dUDEoLA4YDqVOVERE9RfDUp.jpg" group-title="COMÉDIA",Biz Böyleyiz (2020)
-http://zzzip.lat:80/movie/65689527/29278256/2401554.mp4
 #EXTINF:-1 tvg-name="The Mimic (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//mdIMHZbi8M2nBb6e5tx5uGYD1zN.jpg" group-title="COMÉDIA",The Mimic (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2399745.mp4
 #EXTINF:-1 tvg-name="Rumspringa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//k91yX9uXYIDvQr9pP3M5lz6ePtk.jpg" group-title="COMÉDIA",Rumspringa (2021)
@@ -79,10 +73,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2399199.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2399197.mp4
 #EXTINF:-1 tvg-name="Pronto, Falei! (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kWzBnmzfjbfYytlL6mjOf9kakBX.jpg" group-title="COMÉDIA",Pronto, Falei! (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2399188.mp4
-#EXTINF:-1 tvg-name="Um Coração Separado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uH9TWsDi3gC4W3qcaSBqge0jmP0.jpg" group-title="COMÉDIA",Um Coração Separado (2021)
-http://zzzip.lat:80/movie/65689527/29278256/2399187.mp4
-#EXTINF:-1 tvg-name="Suando Frio (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//fgPC0xS3o6J5eWFwetssfSD2SEK.jpg" group-title="COMÉDIA",Suando Frio (1999)
-http://zzzip.lat:80/movie/65689527/29278256/2394181.mp4
 #EXTINF:-1 tvg-name="Bob Roberts (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//j4PokuSIrmbN5oCR54D8kiI0U6a.jpg" group-title="COMÉDIA",Bob Roberts (1992)
 http://zzzip.lat:80/movie/65689527/29278256/2394168.mp4
 #EXTINF:-1 tvg-name="Em Busca De Um Milagre (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//AuWiRwRPtYGnFtlunsWYpMxUNfq.jpg" group-title="COMÉDIA",Em Busca De Um Milagre (2005)
@@ -519,26 +509,18 @@ http://zzzip.lat:80/movie/65689527/29278256/2053218.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053217.mp4
 #EXTINF:-1 tvg-name="Um Talento Extraordinário (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//4kk6a0V4MXEopPQ8hmNWF2TzYTB.jpg" group-title="COMÉDIA",Um Talento Extraordinário (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2052652.mp4
-#EXTINF:-1 tvg-name="Gotcha  Uma Arma do Barulho (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg" group-title="COMÉDIA",Gotcha  Uma Arma do Barulho (1985)
-http://zzzip.lat:80/movie/65689527/29278256/1872531.mp4
-#EXTINF:-1 tvg-name="Anjos Da Lei 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//x6WSL1FmxCswB08Vkz19yoXs56l.jpg" group-title="COMÉDIA",Anjos Da Lei 2 (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1858287.mp4
-#EXTINF:-1 tvg-name="Cidade Perdida (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//d7UDN9MneeJjtmIadewpxdt9IJM.jpg" group-title="COMÉDIA",Cidade Perdida (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1825085.mp4
-#EXTINF:-1 tvg-name="Amor e Amizade (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//gWjynopzYsgIjToGdOccG0HAqdv.jpg" group-title="COMÉDIA",Amor e Amizade (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1819851.mp4
-#EXTINF:-1 tvg-name="Coracoes Apaixonados (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//qIDayrHsVptwU8nHpWef0h2MKn7.jpg" group-title="COMÉDIA",Coracoes Apaixonados (1998)
-http://zzzip.lat:80/movie/65689527/29278256/1819848.mp4
-#EXTINF:-1 tvg-name="A Mãe da Noiva (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//6gnzZDWfxizydSnjjRX36pW88nw.jpg" group-title="COMÉDIA",A Mãe da Noiva (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1818159.mp4
+#EXTINF:-1 tvg-name="Ao Seu Lado (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//9HR7iZCITdWa46bZsgsEtW0L642.jpg" group-title="COMÉDIA",Ao Seu Lado (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1819056.mp4
+#EXTINF:-1 tvg-name="Desafios do Amor (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//knQyFEmvpdte7zHoYYQb1RH0ypn.jpg" group-title="COMÉDIA",Desafios do Amor (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1818359.mp4
+#EXTINF:-1 tvg-name="Viva a Vida (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fIjIEZ8ug2pLGbV2JiKytZyj2NG.jpg" group-title="COMÉDIA",Viva a Vida (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1818084.mp4
 #EXTINF:-1 tvg-name="Melhor e Impossivel (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//yth2a1cCkccfzf8cXRhdcUJuApu.jpg" group-title="COMÉDIA",Melhor e Impossivel (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1817723.mp4
-#EXTINF:-1 tvg-name="Um Presente da Tiffany (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//aIKbRDYydwXCvSWFDGu9ZooH27m.jpg" group-title="COMÉDIA",Um Presente da Tiffany (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1817399.mp4
-#EXTINF:-1 tvg-name="O Sol de Amalfi (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//6XmVuAanq5ZxYSz1WlWT9nnRLQI.jpg" group-title="COMÉDIA",O Sol de Amalfi (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1817190.mp4
-#EXTINF:-1 tvg-name="Natal com Você (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rU2sCry1YzuBoeMj06eWqTfponC.jpg" group-title="COMÉDIA",Natal com Você (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1816633.mp4
+#EXTINF:-1 tvg-name="Las Leyes de la Termodinamica (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//6Y2v1K21tL13hDS4PGovQ8t1ngS.jpg" group-title="COMÉDIA",Las Leyes de la Termodinamica (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1817452.mp4
+#EXTINF:-1 tvg-name="Par Perfeito (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//thJQ8l4G7SipYicKtK8zinuyxQO.jpg" group-title="COMÉDIA",Par Perfeito (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1816911.mp4
 #EXTINF:-1 tvg-name="Crianças de Valor (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//9lDxqIY0yUcaxpivbd5LY9p2Ho3.jpg" group-title="COMÉDIA",Crianças de Valor (1979)
 http://zzzip.lat:80/movie/65689527/29278256/1812841.mp4
 #EXTINF:-1 tvg-name="North Hollywood (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5P4I4mDbwV9sFXqf32n70SdFiPl.jpg" group-title="COMÉDIA",North Hollywood (2021)
@@ -559,6 +541,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1812041.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811995.mp4
 #EXTINF:-1 tvg-name="Chacrinha: O Velho Guerreiro (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ho8t3hb7K5PUFRKzgsB9hPPueuW.jpg" group-title="COMÉDIA",Chacrinha: O Velho Guerreiro (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1811989.mp4
+#EXTINF:-1 tvg-name="Tudo é Possível (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//fi3CpngKPgTXLfW6XgvXLuTNslk.jpg" group-title="COMÉDIA",Tudo é Possível (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1811935.mp4
 #EXTINF:-1 tvg-name="Guerra Entre Herdeiros (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mQQvSozFKxJZmWrmnnrE5LV8CKG.jpg" group-title="COMÉDIA",Guerra Entre Herdeiros (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1811932.mp4
 #EXTINF:-1 tvg-name="Vivendo no Limite (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//pAAbMaiVGl6E08NqgoEQxyB7h9M.jpg" group-title="COMÉDIA",Vivendo no Limite (2019)
@@ -823,8 +807,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1811363.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811360.mp4
 #EXTINF:-1 tvg-name="O S Rejeitados Operacao Submarino (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lDFDWmxEYD3LQF6dnSGclp3buy9.jpg" group-title="COMÉDIA",O S Rejeitados Operacao Submarino (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1811355.mp4
-#EXTINF:-1 tvg-name="Golpe Parisiense (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//xofLK5N15pMfyoWKUZrPG5yPuEl.jpg" group-title="COMÉDIA",Golpe Parisiense (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1811352.mp4
 #EXTINF:-1 tvg-name="Magal e os Formigas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//hl4k1IUSX3kD7lZ7thu6zx1acHs.jpg" group-title="COMÉDIA",Magal e os Formigas (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1811349.mp4
 #EXTINF:-1 tvg-name="O Terror das Mulheres (1961)" tvg-logo="https://image.tmdb.org/t/p/w500//kFU19za8iQxCjmbcsSJAMLaRG0J.jpg" group-title="COMÉDIA",O Terror das Mulheres (1961)
@@ -871,8 +853,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1811287.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811284.mp4
 #EXTINF:-1 tvg-name="Antes de Partir (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//ftlqKPFP9b5qeDo1Nj6YLpbP3mi.jpg" group-title="COMÉDIA",Antes de Partir (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1811282.mp4
-#EXTINF:-1 tvg-name="Pai Nosso (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//VK9pTUt29zQf0DwmLO93T2XHt7.jpg" group-title="COMÉDIA",Pai Nosso (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1811279.mp4
 #EXTINF:-1 tvg-name="Bruno (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//7zUza6xWhAUxml8VfQMcamNwkKF.jpg" group-title="COMÉDIA",Bruno (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1811276.mp4
 #EXTINF:-1 tvg-name="Hotel Bitcoin (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//yGZfoYDHOIJbK9IQtXTlnshtuP6.jpg" group-title="COMÉDIA",Hotel Bitcoin (2024)
@@ -967,8 +947,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1811142.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811139.mp4
 #EXTINF:-1 tvg-name="220 Volts: Especial de Fim de Ano (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lC3EJ5CiLtNa8NH3Ti21hzH5Zd2.jpg" group-title="COMÉDIA",220 Volts: Especial de Fim de Ano (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1811136.mp4
-#EXTINF:-1 tvg-name="Scrapper (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//boBSBZJyCDYfKL2GPH7kSzSH9xA.jpg" group-title="COMÉDIA",Scrapper (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1811133.mp4
 #EXTINF:-1 tvg-name="Lady Ballers (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kN7M57SiaF57XJPHTVeXpkgj1Ez.jpg" group-title="COMÉDIA",Lady Ballers (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1811130.mp4
 #EXTINF:-1 tvg-name="Nao Espere Muito do Fim do Mundo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8LkcStlXCdPZmnXLG0aSI6084yt.jpg" group-title="COMÉDIA",Nao Espere Muito do Fim do Mundo (2023)
@@ -1497,8 +1475,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1810352.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1810351.mp4
 #EXTINF:-1 tvg-name="O Terminal (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//2CZBOYsm1cqAKMM68qGwOPCt3EF.jpg" group-title="COMÉDIA",O Terminal (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1810349.mp4
-#EXTINF:-1 tvg-name="Praca Publica (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//xoOCw0fhOrZINnot9jHEonHYQch.jpg" group-title="COMÉDIA",Praca Publica (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1810346.mp4
 #EXTINF:-1 tvg-name="Lutando Pela Familia (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8w8LcQAG2Yo8EQUjNyNPiBZ442B.jpg" group-title="COMÉDIA",Lutando Pela Familia (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1810343.mp4
 #EXTINF:-1 tvg-name="Palm Beach (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//g210Wx9Imdg4jpgPJgr2Rov30pe.jpg" group-title="COMÉDIA",Palm Beach (2019)
@@ -1533,8 +1509,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1810299.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1810297.mp4
 #EXTINF:-1 tvg-name="Um Dia Cinco Estrelas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//fbG5hNO9CsKcmIRzPyw8aN592MJ.jpg" group-title="COMÉDIA",Um Dia Cinco Estrelas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1810294.mp4
-#EXTINF:-1 tvg-name="4 Latas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg" group-title="COMÉDIA",4 Latas (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4
 #EXTINF:-1 tvg-name="Convidados de Honra (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1milojBmhr6hyClGYZUxX2H2GJp.jpg" group-title="COMÉDIA",Convidados de Honra (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1810288.mp4
 #EXTINF:-1 tvg-name="Segredos de uma Novela (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//o8nqC9ypXJtaRDnK1ocWsA2pWqU.jpg" group-title="COMÉDIA",Segredos de uma Novela (1991)
@@ -1601,8 +1575,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1810198.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1810195.mp4
 #EXTINF:-1 tvg-name="Recreo (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fa1KZ0SHtGgk1Fm5cfHJsMUIshE.jpg" group-title="COMÉDIA",Recreo (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1810192.mp4
-#EXTINF:-1 tvg-name="Break O Poder da Danca (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ssQOcjvd0jR3uKRlNUISTdvkyCU.jpg" group-title="COMÉDIA",Break O Poder da Danca (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1810189.mp4
 #EXTINF:-1 tvg-name="Lar Ideal (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//yDFbx0YFKPR30AZAXWqSnoPJNMt.jpg" group-title="COMÉDIA",Lar Ideal (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1810183.mp4
 #EXTINF:-1 tvg-name="Paddleton (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//gtssTSvNgY8132hPRtp1DbciYJ6.jpg" group-title="COMÉDIA",Paddleton (2019)
@@ -1689,8 +1661,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1810058.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1810056.mp4
 #EXTINF:-1 tvg-name="A Vida é Bela (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//mdqU2CHabmbdkWKs1IvCfksbtNM.jpg" group-title="COMÉDIA",A Vida é Bela (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1810053.mp4
-#EXTINF:-1 tvg-name="Upstarts (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//pBt3CbqUra6Z6wBUBhAF908FSMu.jpg" group-title="COMÉDIA",Upstarts (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1810050.mp4
 #EXTINF:-1 tvg-name="Os Normais 2 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//5nLdwZTklH9aFYpPw819MPZ5M49.jpg" group-title="COMÉDIA",Os Normais 2 (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1810047.mp4
 #EXTINF:-1 tvg-name="Minha Vida Dava um Filme (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//ib7KRQYXbWa8s0MMRJzMFtEF50M.jpg" group-title="COMÉDIA",Minha Vida Dava um Filme (2012)
@@ -1743,8 +1713,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1809981.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1809978.mp4
 #EXTINF:-1 tvg-name="Nadando Com Homens (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//hgvWauLn7gh8OfkCpaxeanhERVY.jpg" group-title="COMÉDIA",Nadando Com Homens (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1809975.mp4
-#EXTINF:-1 tvg-name="Hooking Up (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gEj0FAcl1eCho9nigWyCAc92cgi.jpg" group-title="COMÉDIA",Hooking Up (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1809972.mp4
 #EXTINF:-1 tvg-name="American Pie: O Livro do Amor (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//buYt2qVn4oDczxtqS6HLQYrbHOY.jpg" group-title="COMÉDIA",American Pie: O Livro do Amor (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1809969.mp4
 #EXTINF:-1 tvg-name="Loucas Pra Casar (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//a85dJjBuHVmWTByJYml525i5U4l.jpg" group-title="COMÉDIA",Loucas Pra Casar (2015)
@@ -2339,8 +2307,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1809056.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1809053.mp4
 #EXTINF:-1 tvg-name="Mulheres de Verdade Têm Curvas (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//ziemD3ATULYKt399FkO1ZhAwrOH.jpg" group-title="COMÉDIA",Mulheres de Verdade Têm Curvas (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1809047.mp4
-#EXTINF:-1 tvg-name="Hannah e Suas Irmãs (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//546N4k22NkOnMvVI1OzRBTBQVoT.jpg" group-title="COMÉDIA",Hannah e Suas Irmãs (1986)
-http://zzzip.lat:80/movie/65689527/29278256/1809044.mp4
 #EXTINF:-1 tvg-name="Solteira Quase Surtando (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//qSXDbGozN7XJXYx5gM6JyKcaYYG.jpg" group-title="COMÉDIA",Solteira Quase Surtando (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1809041.mp4
 #EXTINF:-1 tvg-name="Curvas Perigosas (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//cIyKTvp8TNvZMq0eB8ynrdT3YuE.jpg" group-title="COMÉDIA",Curvas Perigosas (1988)
@@ -2375,8 +2341,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1809001.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808998.mp4
 #EXTINF:-1 tvg-name="She Ball (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//2O1H4G3lYcvir2tiIstOcBwUvHh.jpg" group-title="COMÉDIA",She Ball (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1808995.mp4
-#EXTINF:-1 tvg-name="Matinee: Uma Sessão Muito Louca (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//rtMi9orJUG35XAabk5VHWfZR8bF.jpg" group-title="COMÉDIA",Matinee: Uma Sessão Muito Louca (1993)
-http://zzzip.lat:80/movie/65689527/29278256/1808992.mp4
 #EXTINF:-1 tvg-name="Tres Herois Idiotas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//aXWQmXeTze5KrfncOV7cXjxGmoq.jpg" group-title="COMÉDIA",Tres Herois Idiotas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1808989.mp4
 #EXTINF:-1 tvg-name="As Apimentadas Entrar para Ganhar (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//fKHL9e91CDrlhRO8nYOx1Xxm4To.jpg" group-title="COMÉDIA",As Apimentadas Entrar para Ganhar (2007)
@@ -2645,8 +2609,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1808590.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808587.mp4
 #EXTINF:-1 tvg-name="O Candidato Honesto 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//nies8ZuM673DAtSufh4Ww3dJJyd.jpg" group-title="COMÉDIA",O Candidato Honesto 2 (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1808584.mp4
-#EXTINF:-1 tvg-name="Os Banshees de Inisherin (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rakuuNLbDX0OdQ9QQjnVH6YwVzt.jpg" group-title="COMÉDIA",Os Banshees de Inisherin (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1808581.mp4
 #EXTINF:-1 tvg-name="Lembranças de Hollywood (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//CAux1LNEt39W1hccUJNqhMdkjK.jpg" group-title="COMÉDIA",Lembranças de Hollywood (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1808578.mp4
 #EXTINF:-1 tvg-name="Quem Você Levaria Para Uma Ilha Deserta (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//f4mNHOpEbx68j0yaNdme6b07WPC.jpg" group-title="COMÉDIA",Quem Você Levaria Para Uma Ilha Deserta (2019)
@@ -2753,8 +2715,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1808416.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808413.mp4
 #EXTINF:-1 tvg-name="Atleta de 69 Anos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//lYrNXmpi414f6qrEC3pgi3cv8Nb.jpg" group-title="COMÉDIA",Atleta de 69 Anos (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1808410.mp4
-#EXTINF:-1 tvg-name="Do Not Disturb (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg" group-title="COMÉDIA",Do Not Disturb (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4
 #EXTINF:-1 tvg-name="Um Estrangeiro no Ninho (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//194Oy4Ia62mvIc9cA7R7VAWag40.jpg" group-title="COMÉDIA",Um Estrangeiro no Ninho (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1808399.mp4
 #EXTINF:-1 tvg-name="Aonde Quer Que Você Vá (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hCmFl8gJLF0lyMxXl7miCtUu22T.jpg" group-title="COMÉDIA",Aonde Quer Que Você Vá (2019)
@@ -2963,8 +2923,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1808105.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808102.mp4
 #EXTINF:-1 tvg-name="Morte de um Operador de TeleMarketing (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//2IE7rltYzVJrV2Mdsgg9nDeHlWo.jpg" group-title="COMÉDIA",Morte de um Operador de TeleMarketing (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1808099.mp4
-#EXTINF:-1 tvg-name="O Verão da Minha Vida (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7Qp5Vmql5usbMbsf1QnUuSGB1fx.jpg" group-title="COMÉDIA",O Verão da Minha Vida (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1808096.mp4
 #EXTINF:-1 tvg-name="Receita Secreta (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//in6m3RclMoyeXwTnZDxyQkUkcHK.jpg" group-title="COMÉDIA",Receita Secreta (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1808091.mp4
 #EXTINF:-1 tvg-name="O Incrível Mágico Burt Wonderstone (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//s9YtHivf0wdl8UgifsgecuV7oPZ.jpg" group-title="COMÉDIA",O Incrível Mágico Burt Wonderstone (2013)
@@ -2993,8 +2951,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1808059.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808056.mp4
 #EXTINF:-1 tvg-name="A Pequena Suíça (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qHb8aBC93OD8ZklARiiLlFl7dp1.jpg" group-title="COMÉDIA",A Pequena Suíça (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1808053.mp4
-#EXTINF:-1 tvg-name="Mais Uma Chance (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ljym9jQlw1HypwZxlfsjuWcjQV8.jpg" group-title="COMÉDIA",Mais Uma Chance (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1808050.mp4
 #EXTINF:-1 tvg-name="De Perto Ela Não é Normal (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//x385ldrHXkuGyxXd8xJjTRCAkTt.jpg" group-title="COMÉDIA",De Perto Ela Não é Normal (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1808047.mp4
 #EXTINF:-1 tvg-name="Golden Arm (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//92r1HtUfFgRbMwoUQA0YhvAOYpl.jpg" group-title="COMÉDIA",Golden Arm (2021)
@@ -3159,8 +3115,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1807782.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1807779.mp4
 #EXTINF:-1 tvg-name="Viver Duas Vezes (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wNEiyhz0dQum37K0NyWf3a1ZDKr.jpg" group-title="COMÉDIA",Viver Duas Vezes (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1807776.mp4
-#EXTINF:-1 tvg-name="Adeus, Lênin! (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//cp4391ubGqGkWLK3h2r8lMNCOHH.jpg" group-title="COMÉDIA",Adeus, Lênin! (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1807773.mp4
 #EXTINF:-1 tvg-name="BDE [Dublagem Nao Oficial] (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tJso5lzMmDF5TI8BJZYQnOUh91o.jpg" group-title="COMÉDIA",BDE [Dublagem Nao Oficial] (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1807770.mp4
 #EXTINF:-1 tvg-name="Irresistible (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gv258c25YeGVLFC3cFH5kVYJGMa.jpg" group-title="COMÉDIA",Irresistible (2020)
@@ -3349,6 +3303,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1807442.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1807439.mp4
 #EXTINF:-1 tvg-name="Suncoast (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//nmPLUp5lVMiGomkN3db1WPeNrz3.jpg" group-title="COMÉDIA",Suncoast (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1807437.mp4
+#EXTINF:-1 tvg-name="Certas Pessoas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5bqL6FnUHcTubXrABqtogTppj10.jpg" group-title="COMÉDIA",Certas Pessoas (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1807434.mp4
 #EXTINF:-1 tvg-name="O Pior Vizinho do Mundo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jN1IEK3G75XsyLJoxFpxX0x5VB9.jpg" group-title="COMÉDIA",O Pior Vizinho do Mundo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1807431.mp4
 #EXTINF:-1 tvg-name="Carnaval (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ze1Sdb7WB64TBJhPqg8sJtwQtes.jpg" group-title="COMÉDIA",Carnaval (2021)
