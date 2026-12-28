@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:47:11.440096+00:00",
+  "updated_at": "2026-12-28T04:13:24.291393+00:00",
   "modo_ultimo": "aovivo",
   "aovivo_count": 1304,
   "aovivo_sha256": "64f418bf947e0db0",
@@ -9,7 +9,7 @@
   "series_count": 300198,
   "completa_sha256": "09c2f6a95547083f",
   "pages_manifest": {
-    "versao": "20261227214703",
+    "versao": "20261228041313",
     "streams_grupos": 37,
     "filmes_grupos": 23,
     "series_grupos": 21

@@ -1,22 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Os Rebeldes (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//uWyUs3OWSBRahksgwcIWmp4Yp9k.jpg" group-title="CRIME",Os Rebeldes (2020)
+http://zzzip.lat:80/movie/65689527/29278256/2431691.mp4
+#EXTINF:-1 tvg-name="Artes Marciais em Ação (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9N0wRpjRsKZBZuBHaTPwIRyIvgQ.jpg" group-title="CRIME",Artes Marciais em Ação (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2431687.mp4
 #EXTINF:-1 tvg-name="Inside Job (1946)" tvg-logo="https://image.tmdb.org/t/p/w500//bCW8OKost3dMWS1tmET6GjAlqHJ.jpg" group-title="CRIME",Inside Job (1946)
 http://zzzip.lat:80/movie/65689527/29278256/2425854.mp4
+#EXTINF:-1 tvg-name="E Não Sobrou Nenhum (1965)" tvg-logo="https://image.tmdb.org/t/p/w500//iFBY02sqbyNHEtfRpHAKi5m9KDZ.jpg" group-title="CRIME",E Não Sobrou Nenhum (1965)
+http://zzzip.lat:80/movie/65689527/29278256/2424839.mp4
+#EXTINF:-1 tvg-name="Noite do Terror (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//ym0QcbrKNujzDyAU1IHGYUdRWub.jpg" group-title="CRIME",Noite do Terror (1974)
+http://zzzip.lat:80/movie/65689527/29278256/2424835.mp4
 #EXTINF:-1 tvg-name="A Pantera Cor-de-Rosa (1963)" tvg-logo="https://image.tmdb.org/t/p/w500//azIoCxiH9wIPCCGnqaDW8DJwCLl.jpg" group-title="CRIME",A Pantera Cor-de-Rosa (1963)
 http://zzzip.lat:80/movie/65689527/29278256/2424825.mp4
-#EXTINF:-1 tvg-name="Operação Yakuza (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//AgD8nbLXo6YpBxv71A2vdJHs03D.jpg" group-title="CRIME",Operação Yakuza (1974)
-http://zzzip.lat:80/movie/65689527/29278256/2424815.mp4
+#EXTINF:-1 tvg-name="Receita: Violência (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//4SWxSm9jW14J4GMdOOsuEj617P.jpg" group-title="CRIME",Receita: Violência (1972)
+http://zzzip.lat:80/movie/65689527/29278256/2424820.mp4
 #EXTINF:-1 tvg-name="Cidade Violenta (1970)" tvg-logo="https://image.tmdb.org/t/p/w500//xzDXeaIUP8uEddDJXprUUpWojkL.jpg" group-title="CRIME",Cidade Violenta (1970)
 http://zzzip.lat:80/movie/65689527/29278256/2424805.mp4
-#EXTINF:-1 tvg-name="A Gangue dos Dobermans (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//CFUqGWdZIjqSMHpLf0QLUvS3bv.jpg" group-title="CRIME",A Gangue dos Dobermans (1972)
-http://zzzip.lat:80/movie/65689527/29278256/2424792.mp4
 #EXTINF:-1 tvg-name="Matança em São Francisco (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//nwA2I2WZOHLNq4gwfPQ5rgxV8uS.jpg" group-title="CRIME",Matança em São Francisco (1973)
 http://zzzip.lat:80/movie/65689527/29278256/2424779.mp4
 #EXTINF:-1 tvg-name="Nós, Os Canalhas (1975)" tvg-logo="https://image.tmdb.org/t/p/w500//quJFMwJbCIj70DwXOOICIrbVztW.jpg" group-title="CRIME",Nós, Os Canalhas (1975)
 http://zzzip.lat:80/movie/65689527/29278256/2424756.mp4
-#EXTINF:-1 tvg-name="Visitantes na Noite (1970)" tvg-logo="https://image.tmdb.org/t/p/w500//9rbTkc6FWhJS0IrNRPQ2Fcn1x6v.jpg" group-title="CRIME",Visitantes na Noite (1970)
-http://zzzip.lat:80/movie/65689527/29278256/2424749.mp4
-#EXTINF:-1 tvg-name="Cleópatra Jones (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//j13LI9r1Jim2XPvmJUvwGFtD0ag.jpg" group-title="CRIME",Cleópatra Jones (1973)
-http://zzzip.lat:80/movie/65689527/29278256/2424748.mp4
 #EXTINF:-1 tvg-name="Os Sicilianos (1969)" tvg-logo="https://image.tmdb.org/t/p/w500//uVBbDPbm1H4Z9M7uZ976KFaAjDR.jpg" group-title="CRIME",Os Sicilianos (1969)
 http://zzzip.lat:80/movie/65689527/29278256/2424733.mp4
 #EXTINF:-1 tvg-name="A História do FBI (1959)" tvg-logo="https://image.tmdb.org/t/p/w500//sRilzVuu6HuPhi5TFjqGoZfU9lH.jpg" group-title="CRIME",A História do FBI (1959)
@@ -27,8 +29,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2424722.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424712.mp4
 #EXTINF:-1 tvg-name="Desejo Proibido (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//jdQPp5IdxJAL1rLgdPu0RfhyxDV.jpg" group-title="CRIME",Desejo Proibido (1974)
 http://zzzip.lat:80/movie/65689527/29278256/2424704.mp4
-#EXTINF:-1 tvg-name="Código do Silêncio (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//yE1Xh7Q7M6uDrm28ib0MMcuhO4L.jpg" group-title="CRIME",Código do Silêncio (1985)
-http://zzzip.lat:80/movie/65689527/29278256/2421605.mp4
 #EXTINF:-1 tvg-name="Agora Você Não Escapa (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//ec6qP3Mn2u2XUqHnkxoZYbM33iF.jpg" group-title="CRIME",Agora Você Não Escapa (1983)
 http://zzzip.lat:80/movie/65689527/29278256/2421570.mp4
 #EXTINF:-1 tvg-name="Pra Frente, Brasil (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//mrabMJb4AEnJinawd6iM0CMVXvw.jpg" group-title="CRIME",Pra Frente, Brasil (1982)
@@ -39,38 +39,50 @@ http://zzzip.lat:80/movie/65689527/29278256/2420847.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2420207.mp4
 #EXTINF:-1 tvg-name="Dragões em Dose Dupla (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//tm153lMrHy6HykEYwoP0EI3dQ8k.jpg" group-title="CRIME",Dragões em Dose Dupla (1992)
 http://zzzip.lat:80/movie/65689527/29278256/2420191.mp4
+#EXTINF:-1 tvg-name="Uma Cilada Implacável (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//9JGsiUlDcopSuCcd1CCaKSyQaeB.jpg" group-title="CRIME",Uma Cilada Implacável (1994)
+http://zzzip.lat:80/movie/65689527/29278256/2420187.mp4
 #EXTINF:-1 tvg-name="O Comprador de Armas (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//gA2yS8xCoLwTFg1u3J5JxEfujP8.jpg" group-title="CRIME",O Comprador de Armas (1990)
 http://zzzip.lat:80/movie/65689527/29278256/2420186.mp4
-#EXTINF:-1 tvg-name="Payback (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//zUP4zb2XeGOEE6TKJjLMsq8lYBq.jpg" group-title="CRIME",Payback (1991)
-http://zzzip.lat:80/movie/65689527/29278256/2420184.mp4
 #EXTINF:-1 tvg-name="Os Imorais (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//zMpGfkiDIdg5bB7WGcAT3Fdrfpt.jpg" group-title="CRIME",Os Imorais (1990)
 http://zzzip.lat:80/movie/65689527/29278256/2420179.mp4
 #EXTINF:-1 tvg-name="Morte por Encomenda (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//ewofUEqU3Gpr7WSgSz3TEVPIfBg.jpg" group-title="CRIME",Morte por Encomenda (1993)
 http://zzzip.lat:80/movie/65689527/29278256/2420176.mp4
+#EXTINF:-1 tvg-name="O Justiceiro (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//dVySxFxeaUvT6COQ4Rx7znwh9C4.jpg" group-title="CRIME",O Justiceiro (1995)
+http://zzzip.lat:80/movie/65689527/29278256/2419359.mp4
 #EXTINF:-1 tvg-name="Vinterviken (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//iTwr3rGDNmQIqsAqx16vXi7YQ82.jpg" group-title="CRIME",Vinterviken (1996)
 http://zzzip.lat:80/movie/65689527/29278256/2419342.mp4
 #EXTINF:-1 tvg-name="Generation X-tinct (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//cWfUCJBnXcVulXQEXHGh3GllKT.jpg" group-title="CRIME",Generation X-tinct (1997)
 http://zzzip.lat:80/movie/65689527/29278256/2419339.mp4
+#EXTINF:-1 tvg-name="Adaptação. (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//ffEmHQAiD0m5dEQ6rlsuA9vlllW.jpg" group-title="CRIME",Adaptação. (2002)
+http://zzzip.lat:80/movie/65689527/29278256/2416841.mp4
 #EXTINF:-1 tvg-name="Cidade Fantasma (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//1nZbFdgEjJELfbZeXWLjXx5evHa.jpg" group-title="CRIME",Cidade Fantasma (2002)
 http://zzzip.lat:80/movie/65689527/29278256/2416840.mp4
-#EXTINF:-1 tvg-name="Vigaristas (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//iDvdwmT1zJoCcReG9ncWscVJq1b.jpg" group-title="CRIME",Vigaristas (2008)
-http://zzzip.lat:80/movie/65689527/29278256/2414426.mp4
+#EXTINF:-1 tvg-name="21 (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//wZ0l6or5juuVWqDkLEgaghs4f9l.jpg" group-title="CRIME",21 (2003)
+http://zzzip.lat:80/movie/65689527/29278256/2416097.mp4
 #EXTINF:-1 tvg-name="Ataque Terrorista (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//sf3mAhPe2FOCfbVaLH7tV8v2Qtq.jpg" group-title="CRIME",Ataque Terrorista (2007)
 http://zzzip.lat:80/movie/65689527/29278256/2414425.mp4
-#EXTINF:-1 tvg-name="Cidade do Crime (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//dQ7Fr2amTUigFLH55eTRlzVJL9y.jpg" group-title="CRIME",Cidade do Crime (2009)
-http://zzzip.lat:80/movie/65689527/29278256/2413662.mp4
+#EXTINF:-1 tvg-name="Joe + Belle (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//3T4pTaIskR2gznweqNtXMy13S76.jpg" group-title="CRIME",Joe + Belle (2011)
+http://zzzip.lat:80/movie/65689527/29278256/2412881.mp4
 #EXTINF:-1 tvg-name="Na Mira dos Assassinos (2011)" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="CRIME",Na Mira dos Assassinos (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2412878.mp4
 #EXTINF:-1 tvg-name="O Resgate (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//nJMru27zbwolphYGEvzqYkMmm0e.jpg" group-title="CRIME",O Resgate (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2412105.mp4
-#EXTINF:-1 tvg-name="Quatro Homens e um Destino (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//7FJg0lEtMlpEXkjymbVVvvWjwEk.jpg" group-title="CRIME",Quatro Homens e um Destino (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2408793.mp4
 #EXTINF:-1 tvg-name="No Limite (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//tueGNLDooiyuxKwlemXz2sQJ4Wz.jpg" group-title="CRIME",No Limite (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2406413.mp4
+#EXTINF:-1 tvg-name="Silk Road (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//jvYxruj7g2nUGiCiAKFqOvlXp44.jpg" group-title="CRIME",Silk Road (2017)
+http://zzzip.lat:80/movie/65689527/29278256/2405609.mp4
+#EXTINF:-1 tvg-name="Druker (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2Ko4vSYNyb8ewE6NnR2VaBUHT0M.jpg" group-title="CRIME",Druker (2019)
+http://zzzip.lat:80/movie/65689527/29278256/2403256.mp4
 #EXTINF:-1 tvg-name="Ruido (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//eH3qxIF1tBqDCWwnLKShcGQR1Ch.jpg" group-title="CRIME",Ruido (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2399186.mp4
+#EXTINF:-1 tvg-name="Perdoe-me, Pai (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vaLFUD54PGHt83RtgrbrcSB9ZO0.jpg" group-title="CRIME",Perdoe-me, Pai (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2398342.mp4
+#EXTINF:-1 tvg-name="Fogo Contra Fogo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//kziBJGQFo9f0Vkj9s37qI0G9I0I.jpg" group-title="CRIME",Fogo Contra Fogo (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2394187.mp4
 #EXTINF:-1 tvg-name="O Pastor (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//q16Hoe5oqE9rRxakSzNikqFvy3P.jpg" group-title="CRIME",O Pastor (2008)
 http://zzzip.lat:80/movie/65689527/29278256/2394179.mp4
+#EXTINF:-1 tvg-name="Operação Kickbox 3 - Sem Retorno (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//kUZ2Hbj2Gjpou5uQVzgqh2ELZiK.jpg" group-title="CRIME",Operação Kickbox 3 - Sem Retorno (1995)
+http://zzzip.lat:80/movie/65689527/29278256/2394175.mp4
 #EXTINF:-1 tvg-name="Atraídos Pelo Crime (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//9ZyJJpMsc3bF8gduDaxo0zo1gwK.jpg" group-title="CRIME",Atraídos Pelo Crime (2010)
 http://zzzip.lat:80/movie/65689527/29278256/2394171.mp4
 #EXTINF:-1 tvg-name="A Fronteira (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//5WAdcyfJf5t8HVkp8zvcYllqErO.jpg" group-title="CRIME",A Fronteira (1980)
@@ -79,6 +91,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2394164.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393795.mp4
 #EXTINF:-1 tvg-name="Eu Não Posso Esperar (2018) (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//qeKTSC4bPeZ5YBgwq1pSBFGlypD.jpg" group-title="CRIME",Eu Não Posso Esperar (2018) (2018)
 http://zzzip.lat:80/movie/65689527/29278256/2393790.mp4
+#EXTINF:-1 tvg-name="Dirty: O Poder da Corrupção (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//SmbCDYvQEJTWaGcwCUOxHAph39.jpg" group-title="CRIME",Dirty: O Poder da Corrupção (2005)
+http://zzzip.lat:80/movie/65689527/29278256/2393758.mp4
 #EXTINF:-1 tvg-name="Amor e Balas (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//zdKxBSl1BEjHTRa8ERLXnZLr8oU.jpg" group-title="CRIME",Amor e Balas (1979)
 http://zzzip.lat:80/movie/65689527/29278256/2393755.mp4
 #EXTINF:-1 tvg-name="Reno 911!: Miami – O Filme (2007) (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//4NRgbgdv893aZyI9QDD6LxsgGO5.jpg" group-title="CRIME",Reno 911!: Miami – O Filme (2007) (2007)
@@ -177,6 +191,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387033.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387018.mp4
 #EXTINF:-1 tvg-name="Sequestro (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//nePQSG95aMm5WN2t3nEd5PzPPu1.jpg" group-title="CRIME",Sequestro (1971)
 http://zzzip.lat:80/movie/65689527/29278256/2387013.mp4
+#EXTINF:-1 tvg-name="Sindrome de Estocolmo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//qjjBoBPUQgw7MhbCefyObLa8yTG.jpg" group-title="CRIME",Sindrome de Estocolmo (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2386996.mp4
 #EXTINF:-1 tvg-name="Máscara da Traição (1969) (1969)" tvg-logo="https://image.tmdb.org/t/p/w500//63YdCgcnA9eBCDnTTLYL9jzANN3.jpg" group-title="CRIME",Máscara da Traição (1969) (1969)
 http://zzzip.lat:80/movie/65689527/29278256/2386937.mp4
 #EXTINF:-1 tvg-name="Os Delinquentes (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8vLS0j9zVdiWzblbbcbyh6ARSjh.jpg" group-title="CRIME",Os Delinquentes (2023) (2023)
@@ -189,8 +205,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2386724.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386694.mp4
 #EXTINF:-1 tvg-name="Supremacy (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//5Ux7I4w0nkGy9KFrtaHAK2QZQyb.jpg" group-title="CRIME",Supremacy (2014) (2014)
 http://zzzip.lat:80/movie/65689527/29278256/2386686.mp4
-#EXTINF:-1 tvg-name="Dinheiro em Jogo (2016) (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//aKhM5vVQfawKqKtPZK4FZDCK7N3.jpg" group-title="CRIME",Dinheiro em Jogo (2016) (2016)
-http://zzzip.lat:80/movie/65689527/29278256/2386599.mp4
 #EXTINF:-1 tvg-name="Paraíso Distante (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//izvxj6xDq4Skz2OODy4J0361J1s.jpg" group-title="CRIME",Paraíso Distante (2024) (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2386593.mp4
 #EXTINF:-1 tvg-name="Territorio Hostil (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//A3jjECLQCFdg6yCnots7iKsk9Fu.jpg" group-title="CRIME",Territorio Hostil (2025) (2025)
@@ -313,6 +327,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2053336.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053335.mp4
 #EXTINF:-1 tvg-name="Receba! (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//yuR7tWr2eUXm3n87AXhhRKAZbAy.jpg" group-title="CRIME",Receba! (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2053334.mp4
+#EXTINF:-1 tvg-name="O Contador 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//qWCgzVymNRJo2RyukwDaDA0eK1c.jpg" group-title="CRIME",O Contador 2 (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1883605.mp4
 #EXTINF:-1 tvg-name="Sombras da Lei (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//1IX99qxe9oPtxFARF1peZyrThU6.jpg" group-title="CRIME",Sombras da Lei (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1880372.mp4
 #EXTINF:-1 tvg-name="Fora de Controle (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//m2F9t9R4p1GzHWuV3hoL3PmB1cE.jpg" group-title="CRIME",Fora de Controle (2024)
@@ -321,6 +337,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1880370.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880365.mp4
 #EXTINF:-1 tvg-name="Museu (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//cBRngK1TUMiMb7qDPs96dvnZa5L.jpg" group-title="CRIME",Museu (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1880358.mp4
+#EXTINF:-1 tvg-name="Seguranca Nacional (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//fohCWvMtnmp1EoEgS9N4eC0DYPE.jpg" group-title="CRIME",Seguranca Nacional (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1880355.mp4
 #EXTINF:-1 tvg-name="Roubo Cibernetico Bilhoes em Bitcoins (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//bU3Ff7vCK8kLTjt3Z9Yx2wf0aLa.jpg" group-title="CRIME",Roubo Cibernetico Bilhoes em Bitcoins (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1880352.mp4
 #EXTINF:-1 tvg-name="As Confissoes De Felix Krull Cavalheiro de Industria (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//inIWJnx0vuJCiXBt4DxnbgSBwQ.jpg" group-title="CRIME",As Confissoes De Felix Krull Cavalheiro de Industria (2021)
@@ -483,6 +501,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1880038.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880035.mp4
 #EXTINF:-1 tvg-name="The Innocent (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yKJrsWzHupuJ7Yvc0cekkW21rg4.jpg" group-title="CRIME",The Innocent (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1880031.mp4
+#EXTINF:-1 tvg-name="Mass Jathara (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//qvSyQdI2Mlpa5X7dRDBmIi30oHT.jpg" group-title="CRIME",Mass Jathara (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1880028.mp4
 #EXTINF:-1 tvg-name="Trainspotting 2 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//xlbpCwa9OXXIiNgXcwuompHFIk9.jpg" group-title="CRIME",Trainspotting 2 (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1880024.mp4
 #EXTINF:-1 tvg-name="Bones e os Anjos das Trevas (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//yhsjNbLqwflPBVnmhagxiDGBKBj.jpg" group-title="CRIME",Bones e os Anjos das Trevas (2001)
@@ -593,12 +613,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1879782.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879775.mp4
 #EXTINF:-1 tvg-name="Cartas na Mesa (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//sM2TTWoOY6wt5wJ9qOytqiPqxOz.jpg" group-title="CRIME",Cartas na Mesa (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1879761.mp4
-#EXTINF:-1 tvg-name="2 Coelhos (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//iVX3VNB4Zi0kS1Zw24BKQhiuBtl.jpg" group-title="CRIME",2 Coelhos (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1879758.mp4
 #EXTINF:-1 tvg-name="jigra (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mhnT27mgtiMNowOhAlMWSqBoSyb.jpg" group-title="CRIME",jigra (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1879754.mp4
 #EXTINF:-1 tvg-name="Intervenção (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//h7BAdxykcXu702wpmKTYSnnr670.jpg" group-title="CRIME",Intervenção (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1879747.mp4
+#EXTINF:-1 tvg-name="Mudanca No Jogo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//gnKvZTFp2JuYjL48UHAWQ68lTyu.jpg" group-title="CRIME",Mudanca No Jogo (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1879744.mp4
 #EXTINF:-1 tvg-name="Dora e Gabriel (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//nfy3ZYbIboTD10YyHDEykL3tmY9.jpg" group-title="CRIME",Dora e Gabriel (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1879741.mp4
 #EXTINF:-1 tvg-name="Sleepers A Vinganca Adormecida (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//toI7kuNshshr7po1zTLKjBwMyxP.jpg" group-title="CRIME",Sleepers A Vinganca Adormecida (1996)
@@ -635,6 +655,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1879671.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879664.mp4
 #EXTINF:-1 tvg-name="Gangues De Londres (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//c9bHFSNe5ph0rztKbNdNuZUitv5.jpg" group-title="CRIME",Gangues De Londres (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879661.mp4
+#EXTINF:-1 tvg-name="The Last Days of American Crime (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ygCQnDEqUEIamBpdQdDYnFfxvgM.jpg" group-title="CRIME",The Last Days of American Crime (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1879657.mp4
 #EXTINF:-1 tvg-name="Sobre Sonhos e Liberdade (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//xSnM4ahmz692msbMTBsfBWHvR3M.jpg" group-title="CRIME",Sobre Sonhos e Liberdade (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1879654.mp4
 #EXTINF:-1 tvg-name="Quebrando a Banca (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//8h6De5GXn6z66chQsGcztR84AR5.jpg" group-title="CRIME",Quebrando a Banca (2008)
@@ -657,8 +679,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1879619.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879615.mp4
 #EXTINF:-1 tvg-name="Caçada Humana (1966)" tvg-logo="https://image.tmdb.org/t/p/w500//lpX8szjdzaXqxKBiV8xfRVNzSiu.jpg" group-title="CRIME",Caçada Humana (1966)
 http://zzzip.lat:80/movie/65689527/29278256/1879612.mp4
-#EXTINF:-1 tvg-name="Taxi (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//eLDoNLJHZPcavTT1vJqZoGydoWB.jpg" group-title="CRIME",Taxi (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1879605.mp4
 #EXTINF:-1 tvg-name="Arizona Nunca Mais (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//b0YuT50odGkaIH4TozEiQ53x5E1.jpg" group-title="CRIME",Arizona Nunca Mais (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1879602.mp4
 #EXTINF:-1 tvg-name="Um Crime Perfeito (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//ApRA7voSckh664rEiPhmHAYpZ3r.jpg" group-title="CRIME",Um Crime Perfeito (1998)
@@ -769,14 +789,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1879383.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879379.mp4
 #EXTINF:-1 tvg-name="Os Segredos da Cosa Nostra (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//nYJCNk31L6WWpFcVEFdHTl31Zjg.jpg" group-title="CRIME",Os Segredos da Cosa Nostra (1972)
 http://zzzip.lat:80/movie/65689527/29278256/1879376.mp4
-#EXTINF:-1 tvg-name="Quem com Ferro Fere (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qRIA3Pug05jrfFZ7CvuiS7U7hx.jpg" group-title="CRIME",Quem com Ferro Fere (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1879372.mp4
 #EXTINF:-1 tvg-name="Grande Sertão (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ps1SI5yGewDlSBANLW5kzAqwQfT.jpg" group-title="CRIME",Grande Sertão (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1879369.mp4
 #EXTINF:-1 tvg-name="Eu Sou a Fúria (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//aivG9fJXA4P7vg5BKCxR9Vy74GD.jpg" group-title="CRIME",Eu Sou a Fúria (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1879365.mp4
-#EXTINF:-1 tvg-name="Alpha Dog (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//vrCj0VSitXPFwfeZMJgGdPJBGPg.jpg" group-title="CRIME",Alpha Dog (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1879362.mp4
 #EXTINF:-1 tvg-name="Sedutora e Diabólica (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//fDTVI7HFrCfTk8Kzps2YpNeFCG5.jpg" group-title="CRIME",Sedutora e Diabólica (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1879358.mp4
 #EXTINF:-1 tvg-name="Um Drink no Inferno 2: Texas Sangrento (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//mqNwRG6UtCpESP6wnr1OUUyo9hR.jpg" group-title="CRIME",Um Drink no Inferno 2: Texas Sangrento (1999)
@@ -801,8 +817,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1879323.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879316.mp4
 #EXTINF:-1 tvg-name="Polar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2btxGF270fxOeNJInRNnFtZGkAA.jpg" group-title="CRIME",Polar (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879309.mp4
-#EXTINF:-1 tvg-name="Small Engine Repair (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//8xYm5fZXT0DNuGRUHdkQJ1puNYH.jpg" group-title="CRIME",Small Engine Repair (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1879303.mp4
 #EXTINF:-1 tvg-name="Rei do Rio (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//mQVHj3oBNbRbc7yXXrCrT7WsILg.jpg" group-title="CRIME",Rei do Rio (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1879299.mp4
 #EXTINF:-1 tvg-name="Réquiem para um Sonho (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//1XoWfP4l4X7sQMH8dhVQOWc91Pd.jpg" group-title="CRIME",Réquiem para um Sonho (2000)
@@ -863,8 +877,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1879157.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879155.mp4
 #EXTINF:-1 tvg-name="Sindrome de Estocolmo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//sAza32YpJacc2J0cqIlvz6zswTM.jpg" group-title="CRIME",Sindrome de Estocolmo (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879154.mp4
-#EXTINF:-1 tvg-name="O Vingador (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//eNCtX8fnHq17lkHG3ZVqVMtTtQT.jpg" group-title="CRIME",O Vingador (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1879150.mp4
 #EXTINF:-1 tvg-name="White Boy Rick (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//33Gm5AZsg8e7sDvk71oePbE6lhk.jpg" group-title="CRIME",White Boy Rick (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1879144.mp4
 #EXTINF:-1 tvg-name="Mafia (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//gGgirOcInrfjWgemKMjvZc3fGtU.jpg" group-title="CRIME",Mafia (1998)
@@ -913,8 +925,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1879057.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879053.mp4
 #EXTINF:-1 tvg-name="Hannibal (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//v5wAZwRqpGWmyAaaJ8BBHYuNXnj.jpg" group-title="CRIME",Hannibal (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1879050.mp4
-#EXTINF:-1 tvg-name="Alvo Triplo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//kWRI8Ew9RyJweGJycUfnaO6RtVY.jpg" group-title="CRIME",Alvo Triplo (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1879047.mp4
 #EXTINF:-1 tvg-name="Tres Anuncios Para um Crime (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//vkmSz7x18uaNqzWVp2UeYOgsSSA.jpg" group-title="CRIME",Tres Anuncios Para um Crime (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1879043.mp4
 #EXTINF:-1 tvg-name="Kalifornia Uma Viagem ao Inferno (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//hWbxFBJHRAG4UutpBKFG2WPYyR2.jpg" group-title="CRIME",Kalifornia Uma Viagem ao Inferno (1993)
@@ -923,6 +933,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1879040.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879026.mp4
 #EXTINF:-1 tvg-name="Mercenário (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//ncDYds2Z9jYtIywZhMBilA8pC5H.jpg" group-title="CRIME",Mercenário (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1879022.mp4
+#EXTINF:-1 tvg-name="Carga Preciosa (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2g2aMEBadb125q1jdhnTZRoCiZy.jpg" group-title="CRIME",Carga Preciosa (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1879019.mp4
 #EXTINF:-1 tvg-name="Carga Mortal (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//cjxMMKnuULfVyQ5EE0PbBYiMtuB.jpg" group-title="CRIME",Carga Mortal (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1879015.mp4
 #EXTINF:-1 tvg-name="Assassino Em Série (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//oxdJN7RzbBQrZeJFyUgqsQeazLs.jpg" group-title="CRIME",Assassino Em Série (2017)
@@ -945,8 +957,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878990.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878987.mp4
 #EXTINF:-1 tvg-name="Familia do Bagulho (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//d3JidSElLNqkJdddZmGdwPr9DCg.jpg" group-title="CRIME",Familia do Bagulho (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1878983.mp4
-#EXTINF:-1 tvg-name="Rosario Tijeras (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//sxaKqNtcFi9qkWraecFfg50PCZt.jpg" group-title="CRIME",Rosario Tijeras (2005)
-http://zzzip.lat:80/movie/65689527/29278256/1878980.mp4
 #EXTINF:-1 tvg-name="O Preco da Liberdade (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//wgSJ8m9ZymDOVXkQLwHCe2aRaJa.jpg" group-title="CRIME",O Preco da Liberdade (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1878978.mp4
 #EXTINF:-1 tvg-name="Diario de Um Adolescente (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//mdQoyPS3QICr3texSpvNqkdmqD.jpg" group-title="CRIME",Diario de Um Adolescente (1995)
@@ -957,6 +967,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1878972.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878968.mp4
 #EXTINF:-1 tvg-name="Garotas Sem Rumo (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//oHbfRDd2oOUWCYi7hglIti0a6Ve.jpg" group-title="CRIME",Garotas Sem Rumo (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1878962.mp4
+#EXTINF:-1 tvg-name="Ja Nao me Sinto em Casa Nesse Mundo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//a7RLIppO4PJhUQn2897GyHecdWj.jpg" group-title="CRIME",Ja Nao me Sinto em Casa Nesse Mundo (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1878958.mp4
 #EXTINF:-1 tvg-name="Silk Road Mercado Clandestino (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9kE67ohQbiisTOf5jmDvRAzqXF2.jpg" group-title="CRIME",Silk Road Mercado Clandestino (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878955.mp4
 #EXTINF:-1 tvg-name="Meio-Irmãos (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//27PaaXyZ87pl3xOhGTCei6gzjIe.jpg" group-title="CRIME",Meio-Irmãos (2015)
@@ -1001,8 +1013,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878857.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878853.mp4
 #EXTINF:-1 tvg-name="Queen e Slim (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//qfIJOmsiBcum6EGosiy5gTF6ihk.jpg" group-title="CRIME",Queen e Slim (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1878849.mp4
-#EXTINF:-1 tvg-name="Mulheres Rebeldes (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//txwuFj1sco2iiHFcSqSn3sYQdQv.jpg" group-title="CRIME",Mulheres Rebeldes (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1878846.mp4
 #EXTINF:-1 tvg-name="Don Oscar (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//2N8JbnOYUKGMEMghqNydGYfbrX0.jpg" group-title="CRIME",Don Oscar (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1878843.mp4
 #EXTINF:-1 tvg-name="Mea Culpa (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//roxD9VCTTXYfPjVj9HiSC5IMtc7.jpg" group-title="CRIME",Mea Culpa (2024)
@@ -1023,8 +1033,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878811.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878808.mp4
 #EXTINF:-1 tvg-name="O Preço do Prazer (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uvnvE2lwwcFH4Smc4ilz194EdoD.jpg" group-title="CRIME",O Preço do Prazer (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878804.mp4
-#EXTINF:-1 tvg-name="Sem Rastros (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//iPhFQbVoCpJorKooYVAUHzKr3Os.jpg" group-title="CRIME",Sem Rastros (2020) (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1878797.mp4
 #EXTINF:-1 tvg-name="Operação Feliz Natal: O Golpe dos Duendes (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//e4ovmSAP2hTG1uARTxIYKi1qlbs.jpg" group-title="CRIME",Operação Feliz Natal: O Golpe dos Duendes (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878795.mp4
 #EXTINF:-1 tvg-name="Suriname (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//mAUc29CvwbDHOcyLJI4Bpai1jvG.jpg" group-title="CRIME",Suriname (2020)
@@ -1121,6 +1129,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1878608.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878604.mp4
 #EXTINF:-1 tvg-name="Laços do Crime (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//mOlGmvhAyBhHXEk3qUonUdiJJWb.jpg" group-title="CRIME",Laços do Crime (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878601.mp4
+#EXTINF:-1 tvg-name="Desvio de Conduta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//1dJuX3YlWxfK54r6GbTaxoEwgGA.jpg" group-title="CRIME",Desvio de Conduta (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1878597.mp4
 #EXTINF:-1 tvg-name="O Roubo do Século (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//8uAwFcUqBpxe4hMCnFwhHCOk3Qt.jpg" group-title="CRIME",O Roubo do Século (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1878594.mp4
 #EXTINF:-1 tvg-name="Desaparecidos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//gqwqOjKfx8wpNv3Hy3OyT1FNITo.jpg" group-title="CRIME",Desaparecidos (2022)
@@ -1203,14 +1213,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1878413.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878406.mp4
 #EXTINF:-1 tvg-name="A Oportunidade quase Perfeita (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lh5P7CbEW9jST998llS9SLZHU6a.jpg" group-title="CRIME",A Oportunidade quase Perfeita (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878403.mp4
-#EXTINF:-1 tvg-name="Zona de Confronto (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//m9acLluSUQRFriTHA6V6CNvXouL.jpg" group-title="CRIME",Zona de Confronto (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1878400.mp4
 #EXTINF:-1 tvg-name="Abismos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//AjsvStrb4nN0e1pQHXIl8qm3aar.jpg" group-title="CRIME",Abismos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1878396.mp4
 #EXTINF:-1 tvg-name="Memórias de um Assassino (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//at0y2qjWdxUzIGTjN6Juqx8zcYU.jpg" group-title="CRIME",Memórias de um Assassino (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1878389.mp4
 #EXTINF:-1 tvg-name="Jogo Sujo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2fXF4GY6eoyjRLjtreVJGajT9WV.jpg" group-title="CRIME",Jogo Sujo (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1878382.mp4
+#EXTINF:-1 tvg-name="Ladrões (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//l1ezVQbjxqnoTPMOLLKQmdTNen1.jpg" group-title="CRIME",Ladrões (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1878379.mp4
 #EXTINF:-1 tvg-name="Fogo vs Fogo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//nXqzmtYY4JrQKEvJ0rw04O1Cakq.jpg" group-title="CRIME",Fogo vs Fogo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1878375.mp4
 #EXTINF:-1 tvg-name="O Demônio do Alasca (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2b8tnSruPQnzEJSSsI0lEsY84KJ.jpg" group-title="CRIME",O Demônio do Alasca (2025)
@@ -1263,8 +1273,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878276.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878269.mp4
 #EXTINF:-1 tvg-name="O Assasssino Happy Face A Mente de um Monstro (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//880MwOHnNMGPOKS9uyWvVH1FwGN.jpg" group-title="CRIME",O Assasssino Happy Face A Mente de um Monstro (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878262.mp4
-#EXTINF:-1 tvg-name="Assassinos de Aluguel (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//4TdsXzigS6xYYO9Qn8oOQrZqX1M.jpg" group-title="CRIME",Assassinos de Aluguel (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1878258.mp4
 #EXTINF:-1 tvg-name="Last Testament (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//hv5Jxsq3otX1kGp0T7ASOPTk9rQ.jpg" group-title="CRIME",Last Testament (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878255.mp4
 #EXTINF:-1 tvg-name="La Daronne (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//5dw64zsThWgA9PRqjDnpqKYZIaT.jpg" group-title="CRIME",La Daronne (2020)
@@ -1349,6 +1357,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1878067.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878064.mp4
 #EXTINF:-1 tvg-name="Autopsia de um crime -2008 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//ph6DHrAxbB1znMm53BrKKzwiQf9.jpg" group-title="CRIME",Autopsia de um crime -2008 (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1878060.mp4
+#EXTINF:-1 tvg-name="15 Assassinatos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//8PsACyms49Y5CNoEm5EaXNhLpAi.jpg" group-title="CRIME",15 Assassinatos (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1878057.mp4
 #EXTINF:-1 tvg-name="A Tortura do Silêncio (1953)" tvg-logo="https://image.tmdb.org/t/p/w500//bHdjpaH9zf6QphLuKad9HxmXTjv.jpg" group-title="CRIME",A Tortura do Silêncio (1953)
 http://zzzip.lat:80/movie/65689527/29278256/1878049.mp4
 #EXTINF:-1 tvg-name="How to Blow Up a Pipeline (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5HJF47ywTuxxouVdAHAZ7iPzB4T.jpg" group-title="CRIME",How to Blow Up a Pipeline (2023)
@@ -1383,8 +1393,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878000.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877993.mp4
 #EXTINF:-1 tvg-name="O Justiceiro 2 - Em Zona de Guerra (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//2KL3iyDWRnrtHQTAg25YCXAcUxT.jpg" group-title="CRIME",O Justiceiro 2 - Em Zona de Guerra (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1877986.mp4
-#EXTINF:-1 tvg-name="Crime Story (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nGGXXnR0CP2VqHsqSxFlsYdSTq4.jpg" group-title="CRIME",Crime Story (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1877983.mp4
 #EXTINF:-1 tvg-name="Procura se Susan Desesperadamente (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//zCYwnbvtuR8wJt6MejUvolSuCow.jpg" group-title="CRIME",Procura se Susan Desesperadamente (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1877979.mp4
 #EXTINF:-1 tvg-name="Monster - Desejo Assassino (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//fSt2mEzmVFEnjI0qpcWvLCc8oKL.jpg" group-title="CRIME",Monster - Desejo Assassino (2003)
@@ -1425,8 +1433,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1877902.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877899.mp4
 #EXTINF:-1 tvg-name="Jogo Sujo (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//uB1w3pk4WZl0fP59G4dapBLUJ4U.jpg" group-title="CRIME",Jogo Sujo (1973)
 http://zzzip.lat:80/movie/65689527/29278256/1877895.mp4
-#EXTINF:-1 tvg-name="Departamento Q: Sem Limites (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//m0lWjjzPxW06SQlmeUOiCzfpXm6.jpg" group-title="CRIME",Departamento Q: Sem Limites (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1877888.mp4
 #EXTINF:-1 tvg-name="Dinheiro e Ma Companhia (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//372j3Rk55RN78YFxXkL4tklxw7Y.jpg" group-title="CRIME",Dinheiro e Ma Companhia (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1877885.mp4
 #EXTINF:-1 tvg-name="Offshoot (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1p8u4bFAySJB5T5QYUSbaDY4tle.jpg" group-title="CRIME",Offshoot (2023)
@@ -1485,12 +1491,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1877780.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877776.mp4
 #EXTINF:-1 tvg-name="As Verdades (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//of9YFiZW10xZ6sxeImLl1r7M9XQ.jpg" group-title="CRIME",As Verdades (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1877773.mp4
-#EXTINF:-1 tvg-name="Kick-Ass: Quebrando Tudo (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//Lw92onUVD9eg04JltAas5KWkSy.jpg" group-title="CRIME",Kick-Ass: Quebrando Tudo (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1877769.mp4
 #EXTINF:-1 tvg-name="A Casa do Medo (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fV5kUiiazJ90KmPYcXyc6tyknku.jpg" group-title="CRIME",A Casa do Medo (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1877766.mp4
-#EXTINF:-1 tvg-name="Vamos Nessa! (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//6U4dxq43R5fJWygG2fGwwmBdFPO.jpg" group-title="CRIME",Vamos Nessa! (1999)
-http://zzzip.lat:80/movie/65689527/29278256/1877759.mp4
 #EXTINF:-1 tvg-name="Jogos Mortais III (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//3fMIrolHD0IX1Sjej7Y7fLmyAbb.jpg" group-title="CRIME",Jogos Mortais III (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1877752.mp4
 #EXTINF:-1 tvg-name="Sede Assassina (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kVGrAqS2C0tEWyuZ7kf7sFLA3CQ.jpg" group-title="CRIME",Sede Assassina (2023)
@@ -1695,6 +1697,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1877310.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877306.mp4
 #EXTINF:-1 tvg-name="Um Golpe Quase Perfeito (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//xBdm86GDUNwhzQoar11Od4TSBMd.jpg" group-title="CRIME",Um Golpe Quase Perfeito (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1877303.mp4
+#EXTINF:-1 tvg-name="Jogos Mortais IV (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//6NAPeqZTgeTDW1CaDac7CDisMMt.jpg" group-title="CRIME",Jogos Mortais IV (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1877299.mp4
 #EXTINF:-1 tvg-name="Loucademia de Policia 2 - A Primeira Missao (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//jCLtgtj4Vr28ODC4Fr0H06HBDt9.jpg" group-title="CRIME",Loucademia de Policia 2 - A Primeira Missao (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1877298.mp4
 #EXTINF:-1 tvg-name="Vizinhança do Barulho (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//dipKX3GZj0vear7UNbldc7jgskE.jpg" group-title="CRIME",Vizinhança do Barulho (1996)
@@ -1783,6 +1787,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1877097.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877095.mp4
 #EXTINF:-1 tvg-name="Vida Bandida (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//qq24pMp4IPa2n4fR6CATtGLrXPE.jpg" group-title="CRIME",Vida Bandida (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1877086.mp4
+#EXTINF:-1 tvg-name="Redenção (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//2Fksv8RJwVMoCsVcNxnElbVIKbS.jpg" group-title="CRIME",Redenção (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1877083.mp4
 #EXTINF:-1 tvg-name="Jogando Sujo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//kNO7C2848Jn0QQYlhgWprVm4K0H.jpg" group-title="CRIME",Jogando Sujo (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1877081.mp4
 #EXTINF:-1 tvg-name="Emily the Criminal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jc00UmxmsMmQB04VNBm1L4e57Rn.jpg" group-title="CRIME",Emily the Criminal (2022)
@@ -1799,8 +1805,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1877054.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877051.mp4
 #EXTINF:-1 tvg-name="Ninguém Brinca com Jesus Quintana (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8DzBggJ7xQKQjadsBgjEosLZ2Dw.jpg" group-title="CRIME",Ninguém Brinca com Jesus Quintana (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1877048.mp4
-#EXTINF:-1 tvg-name="O Profissional (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//lNyuX5XibtzRImuhACGy42jHXIs.jpg" group-title="CRIME",O Profissional (1994)
-http://zzzip.lat:80/movie/65689527/29278256/1877045.mp4
 #EXTINF:-1 tvg-name="Taxi Driver: Motorista de Táxi (1976)" tvg-logo="https://image.tmdb.org/t/p/w500//hvJvOYRrF9xxvNzg2Jd9PYWu7c3.jpg" group-title="CRIME",Taxi Driver: Motorista de Táxi (1976)
 http://zzzip.lat:80/movie/65689527/29278256/1877038.mp4
 #EXTINF:-1 tvg-name="Thomas Crown - A Arte do Crime (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//fCKJcTV1oeMxenBJ3hfXJfDeCCL.jpg" group-title="CRIME",Thomas Crown - A Arte do Crime (1999)
@@ -1827,8 +1831,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1877002.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876998.mp4
 #EXTINF:-1 tvg-name="O Dono da Noite (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//9vOyeRXNIxosjL3lxWUAVmKmvBE.jpg" group-title="CRIME",O Dono da Noite (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1876997.mp4
-#EXTINF:-1 tvg-name="Colateral (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//xJ6dDSQYDZeEGgSu2b0NMif3UMX.jpg" group-title="CRIME",Colateral (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1876994.mp4
 #EXTINF:-1 tvg-name="O Poderoso Chefão: Parte III (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//sLvNxyDfM9cHS3jwG0rEa7eR4lh.jpg" group-title="CRIME",O Poderoso Chefão: Parte III (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1876987.mp4
 #EXTINF:-1 tvg-name="Hooligans (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//wApIXC3QUZpdoSLelSFXWjwH4Ap.jpg" group-title="CRIME",Hooligans (2005)
@@ -1877,8 +1879,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1876896.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1876890.mp4
 #EXTINF:-1 tvg-name="Garotas em Fuga (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//kWJXbCDnbZ3dptB1jibZBraqmRL.jpg" group-title="CRIME",Garotas em Fuga (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1876888.mp4
-#EXTINF:-1 tvg-name="Bandido (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//y1EnJdRe9qm3VFEbDXc6PotfDhz.jpg" group-title="CRIME",Bandido (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1876885.mp4
 #EXTINF:-1 tvg-name="Acompanhante Fatal (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6tNDjOip1gN40WgrAf7S7KMIOh1.jpg" group-title="CRIME",Acompanhante Fatal (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1876875.mp4
 #EXTINF:-1 tvg-name="Chacina de Sangue (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zncEK9BEHLceTB9Uwyo1Az4ZEtC.jpg" group-title="CRIME",Chacina de Sangue (2024)
@@ -1961,6 +1961,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1874128.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874125.mp4
 #EXTINF:-1 tvg-name="Jogos Letais (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//ndfJ6JElIfXn3lCByLHkS359Lhw.jpg" group-title="CRIME",Jogos Letais (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1874113.mp4
+#EXTINF:-1 tvg-name="O Protetor (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//7OFa5cqzrleJjswuHZXCqyovTS3.jpg" group-title="CRIME",O Protetor (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1874110.mp4
 #EXTINF:-1 tvg-name="Culpa (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//wYDk06rt8WAKnhBZX30LVFTh6A3.jpg" group-title="CRIME",Culpa (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1874096.mp4
 #EXTINF:-1 tvg-name="72 Horas (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//nToxNOxfRZONNTSoKHIVWWqRNTR.jpg" group-title="CRIME",72 Horas (2010)
@@ -1985,22 +1987,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1873949.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873912.mp4
 #EXTINF:-1 tvg-name="Rogue o Assassino (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//uD82pHlfi7qhNh1DFCTueMeXifP.jpg" group-title="CRIME",Rogue o Assassino (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1873891.mp4
-#EXTINF:-1 tvg-name="London Fields Romance Fatal (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//sIFV49O9veCtKLzutwfpzBRB2k9.jpg" group-title="CRIME",London Fields Romance Fatal (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1873888.mp4
 #EXTINF:-1 tvg-name="Código de Conduta (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//o6QL0gaDeFub0sbG7sUwmfCCFux.jpg" group-title="CRIME",Código de Conduta (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1873881.mp4
 #EXTINF:-1 tvg-name="Poder e Corrupcao (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//jg1w7AVT0RtsGWn9uvETVefy50H.jpg" group-title="CRIME",Poder e Corrupcao (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1873874.mp4
 #EXTINF:-1 tvg-name="Perigo Para a Sociedade (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//mofzjMxGa7N8iI1w3BX3vDMQroL.jpg" group-title="CRIME",Perigo Para a Sociedade (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1873869.mp4
-#EXTINF:-1 tvg-name="O Plano Perfeito 2 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mQg74asUFsfANQwlSKzxSg2YrZJ.jpg" group-title="CRIME",O Plano Perfeito 2 (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1873862.mp4
 #EXTINF:-1 tvg-name="O Assassinato de Nicole Brown Simpson (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//sUOvmVshnmz13Qa0uWvkAeYnejp.jpg" group-title="CRIME",O Assassinato de Nicole Brown Simpson (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873852.mp4
 #EXTINF:-1 tvg-name="Doze Homens e Outro Segredo (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//jLt2z5Zg3lDHuWU0NabkLDSvfDy.jpg" group-title="CRIME",Doze Homens e Outro Segredo (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1873812.mp4
 #EXTINF:-1 tvg-name="Um Álibi Perfeito (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//xz2GPDlXuVfH8FgL81dqSSsSF0Q.jpg" group-title="CRIME",Um Álibi Perfeito (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1873809.mp4
+#EXTINF:-1 tvg-name="Chamada de Emergência (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//nEbXurcoi0u1bp1ZgR4PfXuBpPL.jpg" group-title="CRIME",Chamada de Emergência (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1873805.mp4
 #EXTINF:-1 tvg-name="Legado de Violência (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rzkmHg8rBSdRuXDPSHhHvkEvKCD.jpg" group-title="CRIME",Legado de Violência (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1873747.mp4
 #EXTINF:-1 tvg-name="À Procura (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//zUDIzM0mGXmvPtTCT8IGjKb7xh9.jpg" group-title="CRIME",À Procura (2014)
@@ -2043,14 +2043,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1873466.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873451.mp4
 #EXTINF:-1 tvg-name="Nem um Passo em Falso (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//s3gOA4HILFPzjbRuj7HOC55qKDI.jpg" group-title="CRIME",Nem um Passo em Falso (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873444.mp4
+#EXTINF:-1 tvg-name="Sem Perdão (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//pxsM4bO0947S9o0s9YGPtc4cRVl.jpg" group-title="CRIME",Sem Perdão (2017) (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1873443.mp4
 #EXTINF:-1 tvg-name="Por Um Triz (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//c4FI4ROtSovWoz17RJZvJUrEDaU.jpg" group-title="CRIME",Por Um Triz (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1873439.mp4
+#EXTINF:-1 tvg-name="O Braço Direito (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//rfz55desDS1XAQVw9Jan42XyL0Q.jpg" group-title="CRIME",O Braço Direito (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1873432.mp4
 #EXTINF:-1 tvg-name="Phoenix: A Última Cartada (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//tkppRmx4iBvAeKlopfNTO8hnKxK.jpg" group-title="CRIME",Phoenix: A Última Cartada (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1873421.mp4
 #EXTINF:-1 tvg-name="Traffic: Ninguém Sai Limpo (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//fkk54pyjkeQJB03wBybpisG1RCB.jpg" group-title="CRIME",Traffic: Ninguém Sai Limpo (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1873355.mp4
-#EXTINF:-1 tvg-name="Uma Noite Violenta em New York (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//6pPCAe99rExWGnSE9mLNwAgVH7q.jpg" group-title="CRIME",Uma Noite Violenta em New York (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1873338.mp4
 #EXTINF:-1 tvg-name="Sangue no Gelo (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//r4vU0m1u0qA13w80SCz18XPQIhW.jpg" group-title="CRIME",Sangue no Gelo (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1873303.mp4
 #EXTINF:-1 tvg-name="Instinto Secreto (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//uwgrln1BB1KZqvktSO6HtpW62Qk.jpg" group-title="CRIME",Instinto Secreto (2007)
@@ -2115,14 +2117,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1871407.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871397.mp4
 #EXTINF:-1 tvg-name="Assassinato de Elite (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//wmFJKTkwNBEcz5R099ELCVLfFKb.jpg" group-title="CRIME",Assassinato de Elite (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871394.mp4
+#EXTINF:-1 tvg-name="Coringa (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//miFPa7bgu2wEcJYLjB4hrg2PG4E.jpg" group-title="CRIME",Coringa (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1871380.mp4
 #EXTINF:-1 tvg-name="A Ordem (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//r6ldDGMzdWErm3auCuKSmsXL125.jpg" group-title="CRIME",A Ordem (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871299.mp4
 #EXTINF:-1 tvg-name="Roubo pelos Ares (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//9wbjshzUHdfFhvdqHoNraGXhpLY.jpg" group-title="CRIME",Roubo pelos Ares (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871296.mp4
 #EXTINF:-1 tvg-name="Squad 36 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//f90q0CUFsWwOyZ1mamcmkhPY6q9.jpg" group-title="CRIME",Squad 36 (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1871292.mp4
-#EXTINF:-1 tvg-name="Cacador de Assassinos (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//sg9lS8hb7JHjv24LDLyPjYLZ3Ab.jpg" group-title="CRIME",Cacador de Assassinos (1986)
-http://zzzip.lat:80/movie/65689527/29278256/1870658.mp4
 #EXTINF:-1 tvg-name="A Morte Pede Carona (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//u45gV8LrTrpv0dnv1KhuPtnx5Io.jpg" group-title="CRIME",A Morte Pede Carona (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1870509.mp4
 #EXTINF:-1 tvg-name="Dragao Vermelho (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//rGkQ90ZA8OZHrlRdkljvPtMjRaK.jpg" group-title="CRIME",Dragao Vermelho (2002)
@@ -2165,6 +2167,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1866957.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1866706.mp4
 #EXTINF:-1 tvg-name="Doleira: A História de Nelma Kodama (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zOMu5Q3jYO2v1C8MULsSmhwNzrI.jpg" group-title="CRIME",Doleira: A História de Nelma Kodama (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1866574.mp4
+#EXTINF:-1 tvg-name="Mato Seco em Chamas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//c6SjVRKBe0IjMzVduyL035oyGPJ.jpg" group-title="CRIME",Mato Seco em Chamas (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1866564.mp4
 #EXTINF:-1 tvg-name="A Vítima Invisível: O Caso Eliza Samudio (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fT1RYNqASGR4QEi5mJNbFz754d3.jpg" group-title="CRIME",A Vítima Invisível: O Caso Eliza Samudio (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1866446.mp4
 #EXTINF:-1 tvg-name="Por Que Você Me Matou? (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//u2eBUmtBLTzb0M2BDxuNqB9trlz.jpg" group-title="CRIME",Por Que Você Me Matou? (2021)
@@ -2203,6 +2207,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1865187.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1865126.mp4
 #EXTINF:-1 tvg-name="Ônibus 174 (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//3AYrrZ03Rmp3XxAD2xYZEeSDdBc.jpg" group-title="CRIME",Ônibus 174 (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1865060.mp4
+#EXTINF:-1 tvg-name="O Mistério da Família Carman (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//n7yDizjHIL5Eokyyy4pfLyNBgHY.jpg" group-title="CRIME",O Mistério da Família Carman (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1865014.mp4
 #EXTINF:-1 tvg-name="Ted Bundy: A Mente de um Monstro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4QFgFamzr6OwXtEAT3ZYEMowAd5.jpg" group-title="CRIME",Ted Bundy: A Mente de um Monstro (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1864956.mp4
 #EXTINF:-1 tvg-name="Caso Eloá: Refém ao Vivo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//hNrOFXsrKpJXUKyEF9dX926wiCe.jpg" group-title="CRIME",Caso Eloá: Refém ao Vivo (2025)
@@ -2211,6 +2217,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1864895.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864885.mp4
 #EXTINF:-1 tvg-name="Terror Extremo na Casa Mal Assombrada (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5qXF43ZW6liSInXRXDdNpnxphAb.jpg" group-title="CRIME",Terror Extremo na Casa Mal Assombrada (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1864852.mp4
+#EXTINF:-1 tvg-name="O Menino da Internet: A História de Aaron Swartz (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//72rf6z3E8gpbdXbAdIy7uWYdo8Z.jpg" group-title="CRIME",O Menino da Internet: A História de Aaron Swartz (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1864777.mp4
 #EXTINF:-1 tvg-name="Cyber Hell  Exposing an Internet Horror (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//iWI05wWFZvPKCgEqXihjUQLar7r.jpg" group-title="CRIME",Cyber Hell  Exposing an Internet Horror (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1864764.mp4
 #EXTINF:-1 tvg-name="O Mochileiro Kai: Herói ou Assassino? (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7XoC4db23nIaMFtDvn2VKWbDTr9.jpg" group-title="CRIME",O Mochileiro Kai: Herói ou Assassino? (2023)
@@ -2253,6 +2261,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1864305.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864302.mp4
 #EXTINF:-1 tvg-name="Caçando Assassinos: Justiça Feita (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//gUf67vDDHAaSgyRSDkRx4GJ8NuO.jpg" group-title="CRIME",Caçando Assassinos: Justiça Feita (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1864258.mp4
+#EXTINF:-1 tvg-name="Caçando Assassinos: Morte na Montanha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//c0JpWqxEoeaQdD0n2Bqn5EvhAhA.jpg" group-title="CRIME",Caçando Assassinos: Morte na Montanha (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1864172.mp4
 #EXTINF:-1 tvg-name="O Golpista do Tinder (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//45hoa0hHxq97PLnwaXEDphZzX69.jpg" group-title="CRIME",O Golpista do Tinder (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1864148.mp4
 #EXTINF:-1 tvg-name="The Slow Hustle: Corrupção e Morte na Polícia de Baltimore (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//wvxt5PKAArMgcRTzxcoUnuiM6Kz.jpg" group-title="CRIME",The Slow Hustle: Corrupção e Morte na Polícia de Baltimore (2021)
@@ -2291,8 +2301,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1860487.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860469.mp4
 #EXTINF:-1 tvg-name="Os Fora da Lei (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//sCjLpFUP21rPZY2hjbTwCHDDvPb.jpg" group-title="CRIME",Os Fora da Lei (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1860426.mp4
-#EXTINF:-1 tvg-name="Nunca Morra Sozinho (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//oSWAVKMj9KDCowQpK5cYIR17T7Q.jpg" group-title="CRIME",Nunca Morra Sozinho (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1860355.mp4
+#EXTINF:-1 tvg-name="Alemão (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//h21n3HgNnqtRyujwiFcdDnJUDP8.jpg" group-title="CRIME",Alemão (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1860401.mp4
+#EXTINF:-1 tvg-name="A Negociação (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//t7URDjNfRJWtbybUro9G2MUVp6Z.jpg" group-title="CRIME",A Negociação (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1860397.mp4
+#EXTINF:-1 tvg-name="O Estrangeiro (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//c0k6pnGCNPJHmTHyRzY6tbgVZvl.jpg" group-title="CRIME",O Estrangeiro (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1860346.mp4
 #EXTINF:-1 tvg-name="Mr. Nice Guy: Bom de Briga (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//lRCQ9zm7SDQc1zWCjurmeWLNuEn.jpg" group-title="CRIME",Mr. Nice Guy: Bom de Briga (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1860336.mp4
 #EXTINF:-1 tvg-name="Sem Dor, Sem Ganho (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//tGGDTWp6eF9evpK1FlZYhCYdTEK.jpg" group-title="CRIME",Sem Dor, Sem Ganho (2013)
@@ -2301,10 +2315,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1860328.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860325.mp4
 #EXTINF:-1 tvg-name="Paradise Beach (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//h0q0ATqmFWmh5MpIOvE2ZBc321n.jpg" group-title="CRIME",Paradise Beach (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1860319.mp4
+#EXTINF:-1 tvg-name="Velozes & Furiosos 8 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1wcMoiMZ2VxrrWswuarI7g9m9nN.jpg" group-title="CRIME",Velozes & Furiosos 8 (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1860317.mp4
 #EXTINF:-1 tvg-name="Rede de Corrupcao (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//dJKpxGaEH8Xf2buOHFn34MeZrSX.jpg" group-title="CRIME",Rede de Corrupcao (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1860306.mp4
-#EXTINF:-1 tvg-name="Até a Morte (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//mORyudXAaAlCWBkC8fSUScb7azZ.jpg" group-title="CRIME",Até a Morte (2007)
-http://zzzip.lat:80/movie/65689527/29278256/1860299.mp4
 #EXTINF:-1 tvg-name="Maquina Mortifera 3 (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//fkEX64OnvSNP2HnESRjPuuUsi2F.jpg" group-title="CRIME",Maquina Mortifera 3 (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1860292.mp4
 #EXTINF:-1 tvg-name="Ninja (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//tKjH1IQVeUmHOlxZinQdjFHkFVG.jpg" group-title="CRIME",Ninja (2009)
@@ -2315,8 +2329,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1860228.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860178.mp4
 #EXTINF:-1 tvg-name="Mandando Bala (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//51C6obcHBjFF6ISmxnIavI4DZaT.jpg" group-title="CRIME",Mandando Bala (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1860165.mp4
-#EXTINF:-1 tvg-name="Perigo por Encomenda (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//4KkgllUS2b1CWQygaOTsbPt0IGK.jpg" group-title="CRIME",Perigo por Encomenda (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1860143.mp4
 #EXTINF:-1 tvg-name="Ajuste de Contas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//azlbmSi6K8pVY2jGZmfCZxxlSQb.jpg" group-title="CRIME",Ajuste de Contas (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1860140.mp4
 #EXTINF:-1 tvg-name="Ameaça Virtual (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//9PXyfcJe53A9qFkcj5dkTJwIWoS.jpg" group-title="CRIME",Ameaça Virtual (2001)
@@ -2333,8 +2345,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1860060.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860004.mp4
 #EXTINF:-1 tvg-name="Maquina Mortifera (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//sagFSgq5RPU9glBgOEN42AyFnIC.jpg" group-title="CRIME",Maquina Mortifera (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1859989.mp4
-#EXTINF:-1 tvg-name="Twist (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//tw7lgyrQpEVXuwjsx94brDSRIFZ.jpg" group-title="CRIME",Twist (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1859986.mp4
 #EXTINF:-1 tvg-name="Poder Absoluto (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//qxh8ri5txxJLi6Izw6430sa3DYf.jpg" group-title="CRIME",Poder Absoluto (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1859979.mp4
 #EXTINF:-1 tvg-name="Ruas Em Guerra (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//jk5DpTJeksKfS6NN5xK4iNGCCvN.jpg" group-title="CRIME",Ruas Em Guerra (2019)
@@ -2365,10 +2375,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1859819.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859807.mp4
 #EXTINF:-1 tvg-name="Carga Explosiva O Legado (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//iti0ub1R6JBCfwJarLktNL47HC.jpg" group-title="CRIME",Carga Explosiva O Legado (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1859801.mp4
+#EXTINF:-1 tvg-name="Um Tira da Pesada 2 (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//6GNeRazaEV0TrfnIgaMOrLYrjfx.jpg" group-title="CRIME",Um Tira da Pesada 2 (1987)
+http://zzzip.lat:80/movie/65689527/29278256/1859788.mp4
 #EXTINF:-1 tvg-name="Caçada Brutal (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//klEP85yIRJmZo85jVg2ntb5KVB5.jpg" group-title="CRIME",Caçada Brutal (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859785.mp4
 #EXTINF:-1 tvg-name="Alemão 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dg28tcd1gU9YtEjlrWh22RbeQJx.jpg" group-title="CRIME",Alemão 2 (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859778.mp4
+#EXTINF:-1 tvg-name="De Volta ao Crime (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jbwGX0S31kJ0y42SojjoD2pN6D7.jpg" group-title="CRIME",De Volta ao Crime (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1859761.mp4
 #EXTINF:-1 tvg-name="Na Toca do Tigre (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//heqehuEfbg2283Z9hFmsVuv3UE3.jpg" group-title="CRIME",Na Toca do Tigre (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1859751.mp4
 #EXTINF:-1 tvg-name="Treinamento Brutal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//t90jGam5utnYNrIG9AEgO2UhMh1.jpg" group-title="CRIME",Treinamento Brutal (2022)
@@ -2403,14 +2417,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1859440.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859433.mp4
 #EXTINF:-1 tvg-name="O Corruptor (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//m02qOBHBu0JEVh9oDkWBw0qIxTe.jpg" group-title="CRIME",O Corruptor (1999)
 http://zzzip.lat:80/movie/65689527/29278256/1859277.mp4
-#EXTINF:-1 tvg-name="Mantis (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//8Jqrvmq1dwfJtOfUOt8ByinEPts.jpg" group-title="CRIME",Mantis (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1859273.mp4
 #EXTINF:-1 tvg-name="Exército de Ladrões: Invasão da Europa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lxPZYziABs5MUmyV6tUOO5mTK2z.jpg" group-title="CRIME",Exército de Ladrões: Invasão da Europa (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859263.mp4
 #EXTINF:-1 tvg-name="A Vilã (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//sU2fQEZ6paXXxJ4CKiUa0hbOIx0.jpg" group-title="CRIME",A Vilã (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859250.mp4
-#EXTINF:-1 tvg-name="Jacob Tyler (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//siHAzsSr7tbvEy0w6jyx6dAgOao.jpg" group-title="CRIME",Jacob Tyler (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1859233.mp4
 #EXTINF:-1 tvg-name="O Troco (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//m50snGbX9dzc4csq4xtuCa4C8To.jpg" group-title="CRIME",O Troco (1999)
 http://zzzip.lat:80/movie/65689527/29278256/1859213.mp4
 #EXTINF:-1 tvg-name="A Casa da Armadilha (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ctU9S47MoJDN9CB7SCaitcfyyIu.jpg" group-title="CRIME",A Casa da Armadilha (2025)
@@ -2431,8 +2441,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859030.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859021.mp4
 #EXTINF:-1 tvg-name="Jawan (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg" group-title="CRIME",Jawan (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859011.mp4
-#EXTINF:-1 tvg-name="Sentinelle  Desafinando em Dobro (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wrFg0Q1kqfOhxlRvb8Dle7WF58F.jpg" group-title="CRIME",Sentinelle  Desafinando em Dobro (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1859009.mp4
 #EXTINF:-1 tvg-name="Cidade Virtual (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//v2TRu7tQ8LKHOwfusckYjHvXiya.jpg" group-title="CRIME",Cidade Virtual (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859006.mp4
 #EXTINF:-1 tvg-name="Daphne e Velma (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//zG2DHbo2GNxSmcFWqGkAPgS6hC8.jpg" group-title="CRIME",Daphne e Velma (2018)
@@ -2455,6 +2463,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858817.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858780.mp4
 #EXTINF:-1 tvg-name="Keanu: Cadê Meu Gato?! (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//zIWQUKDs6l80WVxQY43hmk2XIW.jpg" group-title="CRIME",Keanu: Cadê Meu Gato?! (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1858778.mp4
+#EXTINF:-1 tvg-name="Feito na América (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//dVT4QjAxdNnGW4ChUiokO0u2oW7.jpg" group-title="CRIME",Feito na América (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1858759.mp4
 #EXTINF:-1 tvg-name="O Doutrinador (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//cIUAbeNEWwvAAd1MycySQciRQjN.jpg" group-title="CRIME",O Doutrinador (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1858752.mp4
 #EXTINF:-1 tvg-name="iNumber Number: O Ouro de Joanesburgo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//lfsbL4QcmMKJvdVYE36tPRmoaiv.jpg" group-title="CRIME",iNumber Number: O Ouro de Joanesburgo (2023)
@@ -2465,8 +2475,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1858637.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858620.mp4
 #EXTINF:-1 tvg-name="Morte no Lago (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//dpu0RDT7mvSknpWzUfO7FDWZuli.jpg" group-title="CRIME",Morte no Lago (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1858600.mp4
-#EXTINF:-1 tvg-name="Segurança em Risco (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//crGliGBsymh6qQTM876pSyKsoZs.jpg" group-title="CRIME",Segurança em Risco (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1858571.mp4
 #EXTINF:-1 tvg-name="Estrada do Crime (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//getO89cEumcc5Yl4ttJ0A40HqAi.jpg" group-title="CRIME",Estrada do Crime (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1858569.mp4
 #EXTINF:-1 tvg-name="Códigos Ocultos (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//o4AB50JHI2S0wd0wlZgP9pdkvb6.jpg" group-title="CRIME",Códigos Ocultos (2019)
@@ -2543,6 +2551,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1857956.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857950.mp4
 #EXTINF:-1 tvg-name="Harry Brown (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//lk9qVzvPHuL2vX9ixNut9n0KfYD.jpg" group-title="CRIME",Harry Brown (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1857940.mp4
+#EXTINF:-1 tvg-name="Medidas Desesperadas (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//163cQ4PMn4LLpCBDKLqJFhZimOt.jpg" group-title="CRIME",Medidas Desesperadas (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1857933.mp4
 #EXTINF:-1 tvg-name="Fúria Sobre Rodas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kDyCVJHZvHWTr0YFWxYROEZkf8t.jpg" group-title="CRIME",Fúria Sobre Rodas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1857901.mp4
 #EXTINF:-1 tvg-name="Código Alarum (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//3wguDZosR8jc4mDG1jXfQKIPMXz.jpg" group-title="CRIME",Código Alarum (2025)
@@ -2553,7 +2563,5 @@ http://zzzip.lat:80/movie/65689527/29278256/1857776.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857772.mp4
 #EXTINF:-1 tvg-name="Um Tira da Pesada 4: Axel Foley (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//49zBBS5eSCqTj6r0T9kPoijib7E.jpg" group-title="CRIME",Um Tira da Pesada 4: Axel Foley (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1857746.mp4
-#EXTINF:-1 tvg-name="Onda de Choque (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//xMNDf5zbvBUhLoOgpsHumj4s52v.jpg" group-title="CRIME",Onda de Choque (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1826799.mp4
 #EXTINF:-1 tvg-name="Coringa: Delírio a Dois (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//jNttwl5CYgnxNwQ8157BxyYJqu2.jpg" group-title="CRIME",Coringa: Delírio a Dois (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1811894.mp4

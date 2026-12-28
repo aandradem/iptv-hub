@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Wedlock (1918)" tvg-logo="https://image.tmdb.org/t/p/w500//iSk0XAfcqOoqEGEsv5YdIlkp1AH.jpg" group-title="DRAMA",Wedlock (1918)
+http://zzzip.lat:80/movie/65689527/29278256/2431701.mp4
 #EXTINF:-1 tvg-name="Vidas Trocadas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gz2o5YfOHEAAZ2iOW4Gfnxw62HT.jpg" group-title="DRAMA",Vidas Trocadas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2431604.mp4
 #EXTINF:-1 tvg-name="Pirinha (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//aIyH3ChXmofnPZroeo7oKngHm7y.jpg" group-title="DRAMA",Pirinha (2024)
@@ -109,18 +111,16 @@ http://zzzip.lat:80/movie/65689527/29278256/2408780.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2407544.mp4
 #EXTINF:-1 tvg-name="Uma Mulher Fatal (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//qPbam0EVTpDti3syMyoSvg5xOdZ.jpg" group-title="DRAMA",Uma Mulher Fatal (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2406416.mp4
-#EXTINF:-1 tvg-name="Kötü Çocuk (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1v7pUkiUFLuvTHEiAWuS6BjHCQw.jpg" group-title="DRAMA",Kötü Çocuk (2017)
-http://zzzip.lat:80/movie/65689527/29278256/2405603.mp4
 #EXTINF:-1 tvg-name="24 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//nKzmeKmZWIoSPbwxocStemcTgwL.jpg" group-title="DRAMA",24 (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2405597.mp4
-#EXTINF:-1 tvg-name="Druker (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2Ko4vSYNyb8ewE6NnR2VaBUHT0M.jpg" group-title="DRAMA",Druker (2019)
-http://zzzip.lat:80/movie/65689527/29278256/2403256.mp4
 #EXTINF:-1 tvg-name="The Wedding Singer's Daughter (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//hb1JbvE1IFrdyJw6OwFN9CG4Nna.jpg" group-title="DRAMA",The Wedding Singer's Daughter (2018)
 http://zzzip.lat:80/movie/65689527/29278256/2403251.mp4
 #EXTINF:-1 tvg-name="La Siberia (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hIxsV3pDlwhakEqISGi7uaNH9oS.jpg" group-title="DRAMA",La Siberia (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2402462.mp4
 #EXTINF:-1 tvg-name="Refugio (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//zHJHQKBCqAHaLCmIuvSWEWzMEd7.jpg" group-title="DRAMA",Refugio (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2401563.mp4
+#EXTINF:-1 tvg-name="Biz Böyleyiz (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//m270dUDEoLA4YDqVOVERE9RfDUp.jpg" group-title="DRAMA",Biz Böyleyiz (2020)
+http://zzzip.lat:80/movie/65689527/29278256/2401554.mp4
 #EXTINF:-1 tvg-name="A Lista dos Desejos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6xIRChyyXjnrlxop3FU6gtpOmTE.jpg" group-title="DRAMA",A Lista dos Desejos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2400671.mp4
 #EXTINF:-1 tvg-name="Crisis (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fnHeARJNmknkNMRc4oCKFk8D3RH.jpg" group-title="DRAMA",Crisis (2020)
@@ -141,8 +141,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2398335.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2394185.mp4
 #EXTINF:-1 tvg-name="Twist (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//uKdyuEhoDWXJcseUXvDdLP9FttO.jpg" group-title="DRAMA",Twist (2003)
 http://zzzip.lat:80/movie/65689527/29278256/2394180.mp4
-#EXTINF:-1 tvg-name="10 Minutos Para Morrer (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//ykeDbePv1xtyyWsE6PhmunvDTKw.jpg" group-title="DRAMA",10 Minutos Para Morrer (1983)
-http://zzzip.lat:80/movie/65689527/29278256/2394165.mp4
 #EXTINF:-1 tvg-name="Familia (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//e44swaaIFaYXegjP3N8LDskopJU.jpg" group-title="DRAMA",Familia (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2393787.mp4
 #EXTINF:-1 tvg-name="Está Tudo Bem (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//inXPm6lN6VPJrkyOksygWJahSqL.jpg" group-title="DRAMA",Está Tudo Bem (2024)
@@ -159,8 +157,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2393768.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393764.mp4
 #EXTINF:-1 tvg-name="A Hora da Estrela (1986) (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//zhQ0qZZN5Y8pbA38g0crOMJC5cF.jpg" group-title="DRAMA",A Hora da Estrela (1986) (1986)
 http://zzzip.lat:80/movie/65689527/29278256/2393759.mp4
-#EXTINF:-1 tvg-name="Dirty: O Poder da Corrupção (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//SmbCDYvQEJTWaGcwCUOxHAph39.jpg" group-title="DRAMA",Dirty: O Poder da Corrupção (2005)
-http://zzzip.lat:80/movie/65689527/29278256/2393758.mp4
 #EXTINF:-1 tvg-name="37 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//im8VaD4tu7lChxF9tUOG1H9sFzp.jpg" group-title="DRAMA",37 (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2393754.mp4
 #EXTINF:-1 tvg-name="A Escolha de Amanda (2021) (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//mojsnlsjaxsBAElNsFBFw7ev247.jpg" group-title="DRAMA",A Escolha de Amanda (2021) (2021)
@@ -3589,7 +3585,37 @@ http://zzzip.lat:80/movie/65689527/29278256/1811739.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1811736.mp4
 #EXTINF:-1 tvg-name="Jogada Decisiva (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//8F6ez4TOfbsMZ8vmgYl11XCsA3y.jpg" group-title="DRAMA",Jogada Decisiva (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1811733.mp4
+#EXTINF:-1 tvg-name="Golpe Parisiense (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//xofLK5N15pMfyoWKUZrPG5yPuEl.jpg" group-title="DRAMA",Golpe Parisiense (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1811352.mp4
+#EXTINF:-1 tvg-name="Pai Nosso (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//VK9pTUt29zQf0DwmLO93T2XHt7.jpg" group-title="DRAMA",Pai Nosso (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1811279.mp4
+#EXTINF:-1 tvg-name="Scrapper (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//boBSBZJyCDYfKL2GPH7kSzSH9xA.jpg" group-title="DRAMA",Scrapper (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1811133.mp4
+#EXTINF:-1 tvg-name="Praca Publica (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//xoOCw0fhOrZINnot9jHEonHYQch.jpg" group-title="DRAMA",Praca Publica (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1810346.mp4
+#EXTINF:-1 tvg-name="4 Latas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg" group-title="DRAMA",4 Latas (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4
+#EXTINF:-1 tvg-name="Break O Poder da Danca (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ssQOcjvd0jR3uKRlNUISTdvkyCU.jpg" group-title="DRAMA",Break O Poder da Danca (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1810189.mp4
+#EXTINF:-1 tvg-name="Upstarts (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//pBt3CbqUra6Z6wBUBhAF908FSMu.jpg" group-title="DRAMA",Upstarts (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1810050.mp4
+#EXTINF:-1 tvg-name="Hooking Up (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gEj0FAcl1eCho9nigWyCAc92cgi.jpg" group-title="DRAMA",Hooking Up (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1809972.mp4
+#EXTINF:-1 tvg-name="Hannah e Suas Irmãs (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//546N4k22NkOnMvVI1OzRBTBQVoT.jpg" group-title="DRAMA",Hannah e Suas Irmãs (1986)
+http://zzzip.lat:80/movie/65689527/29278256/1809044.mp4
+#EXTINF:-1 tvg-name="Matinee: Uma Sessão Muito Louca (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//rtMi9orJUG35XAabk5VHWfZR8bF.jpg" group-title="DRAMA",Matinee: Uma Sessão Muito Louca (1993)
+http://zzzip.lat:80/movie/65689527/29278256/1808992.mp4
+#EXTINF:-1 tvg-name="Os Banshees de Inisherin (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rakuuNLbDX0OdQ9QQjnVH6YwVzt.jpg" group-title="DRAMA",Os Banshees de Inisherin (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1808581.mp4
+#EXTINF:-1 tvg-name="Do Not Disturb (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg" group-title="DRAMA",Do Not Disturb (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4
 #EXTINF:-1 tvg-name="Downhill (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ruLqLb2bfWKykckxVlVZayuBOgW.jpg" group-title="DRAMA",Downhill (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1808148.mp4
+#EXTINF:-1 tvg-name="O Verão da Minha Vida (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7Qp5Vmql5usbMbsf1QnUuSGB1fx.jpg" group-title="DRAMA",O Verão da Minha Vida (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1808096.mp4
+#EXTINF:-1 tvg-name="Mais Uma Chance (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ljym9jQlw1HypwZxlfsjuWcjQV8.jpg" group-title="DRAMA",Mais Uma Chance (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1808050.mp4
 #EXTINF:-1 tvg-name="Quando Você Menos Espera (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//6UjLFBx5t7DDLsZMZRPiOwz8oNq.jpg" group-title="DRAMA",Quando Você Menos Espera (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1807949.mp4
+#EXTINF:-1 tvg-name="Adeus, Lênin! (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//cp4391ubGqGkWLK3h2r8lMNCOHH.jpg" group-title="DRAMA",Adeus, Lênin! (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1807773.mp4

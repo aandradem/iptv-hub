@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Um de Nós Morrerá (1958)" tvg-logo="https://image.tmdb.org/t/p/w500//7VyMilfEFlOtm7RSZDjR1hM5TDm.jpg" group-title="FAROESTE",Um de Nós Morrerá (1958)
+http://zzzip.lat:80/movie/65689527/29278256/2431698.mp4
+#EXTINF:-1 tvg-name="Pistoleiro Sem Destino (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//qE1fgjbtQinQXvSA2ADnOj5SRdl.jpg" group-title="FAROESTE",Pistoleiro Sem Destino (1971)
+http://zzzip.lat:80/movie/65689527/29278256/2431697.mp4
+#EXTINF:-1 tvg-name="Mais Forte que a Vingança (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//fANj1S3UmBB51wnKxYRKtw8LMBn.jpg" group-title="FAROESTE",Mais Forte que a Vingança (1972)
+http://zzzip.lat:80/movie/65689527/29278256/2431696.mp4
 #EXTINF:-1 tvg-name="A Audácia é a Minha Lei (1955)" tvg-logo="https://image.tmdb.org/t/p/w500//mRE9mahZWZVK3ELcLwXse0PE3wl.jpg" group-title="FAROESTE",A Audácia é a Minha Lei (1955)
 http://zzzip.lat:80/movie/65689527/29278256/2425865.mp4
 #EXTINF:-1 tvg-name="A Borda da Morte (1956)" tvg-logo="https://image.tmdb.org/t/p/w500//zLmmAfWiCf4XSov9YYtzEsuh95W.jpg" group-title="FAROESTE",A Borda da Morte (1956)
@@ -9,14 +15,22 @@ http://zzzip.lat:80/movie/65689527/29278256/2425861.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2425860.mp4
 #EXTINF:-1 tvg-name="Obrigado a Matar (1955)" tvg-logo="https://image.tmdb.org/t/p/w500//1fatP9UP4MqTjOh0TXrrUJ58zg3.jpg" group-title="FAROESTE",Obrigado a Matar (1955)
 http://zzzip.lat:80/movie/65689527/29278256/2425855.mp4
+#EXTINF:-1 tvg-name="O Rei da Polícia Montada (1940)" tvg-logo="https://image.tmdb.org/t/p/w500//7bpHjz8GlyCgnywgq5kY2UY508y.jpg" group-title="FAROESTE",O Rei da Polícia Montada (1940)
+http://zzzip.lat:80/movie/65689527/29278256/2425853.mp4
+#EXTINF:-1 tvg-name="Três Homens Maus (1926)" tvg-logo="https://image.tmdb.org/t/p/w500//4x1vv1O0QMgE2sSbtSbrV68Zscr.jpg" group-title="FAROESTE",Três Homens Maus (1926)
+http://zzzip.lat:80/movie/65689527/29278256/2425849.mp4
 #EXTINF:-1 tvg-name="Missão Bem Cumprida (1936)" tvg-logo="https://image.tmdb.org/t/p/w500//buylRMZGhJnK1ZzI1gnKUQJL0Go.jpg" group-title="FAROESTE",Missão Bem Cumprida (1936)
 http://zzzip.lat:80/movie/65689527/29278256/2425846.mp4
 #EXTINF:-1 tvg-name="Drango (1957)" tvg-logo="https://image.tmdb.org/t/p/w500//k1QykStgJZSfxOsVWG1aXyN6uUR.jpg" group-title="FAROESTE",Drango (1957)
 http://zzzip.lat:80/movie/65689527/29278256/2425841.mp4
 #EXTINF:-1 tvg-name="O Machado Sangrento (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//ZRDhKRnXskZdsfoJTYXIbGChR8.jpg" group-title="FAROESTE",O Machado Sangrento (1954)
 http://zzzip.lat:80/movie/65689527/29278256/2425836.mp4
+#EXTINF:-1 tvg-name="Três Horas Para Matar (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//3kmLDghG1KKtN9waX73PfEPhY1u.jpg" group-title="FAROESTE",Três Horas Para Matar (1954)
+http://zzzip.lat:80/movie/65689527/29278256/2425832.mp4
 #EXTINF:-1 tvg-name="Chicote da Vingança (1953)" tvg-logo="https://image.tmdb.org/t/p/w500//tdvrICQFuaaYNfeQ2BU2sLKqTO.jpg" group-title="FAROESTE",Chicote da Vingança (1953)
 http://zzzip.lat:80/movie/65689527/29278256/2425823.mp4
+#EXTINF:-1 tvg-name="A Odisseia do Oeste (1956)" tvg-logo="https://image.tmdb.org/t/p/w500//oSGHzJ28UMZulHVQkHnaDSMLvOm.jpg" group-title="FAROESTE",A Odisseia do Oeste (1956)
+http://zzzip.lat:80/movie/65689527/29278256/2425822.mp4
 #EXTINF:-1 tvg-name="Fúria Abrasadora (1947)" tvg-logo="https://image.tmdb.org/t/p/w500//8NWwT1YhZKcSDben3OZiEbAlaRY.jpg" group-title="FAROESTE",Fúria Abrasadora (1947)
 http://zzzip.lat:80/movie/65689527/29278256/2425820.mp4
 #EXTINF:-1 tvg-name="Serras Sangrentas (1950)" tvg-logo="https://image.tmdb.org/t/p/w500//akxybiTgk4qH5Ccp8l5PxxAQdaq.jpg" group-title="FAROESTE",Serras Sangrentas (1950)
@@ -25,6 +39,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2425817.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2425816.mp4
 #EXTINF:-1 tvg-name="Bandidos Encobertos (1938)" tvg-logo="https://image.tmdb.org/t/p/w500//xoDYdJvGrCRb4bsopErqNPFAKnT.jpg" group-title="FAROESTE",Bandidos Encobertos (1938)
 http://zzzip.lat:80/movie/65689527/29278256/2425813.mp4
+#EXTINF:-1 tvg-name="Terras do Norte (1952)" tvg-logo="https://image.tmdb.org/t/p/w500//lObNNhouQ3gJQu6gDlE3RuneEbr.jpg" group-title="FAROESTE",Terras do Norte (1952)
+http://zzzip.lat:80/movie/65689527/29278256/2425810.mp4
 #EXTINF:-1 tvg-name="Onde Impera a Traição (1952)" tvg-logo="https://image.tmdb.org/t/p/w500//2Qj29Mz2SehlVJxlmz9yLvktH8i.jpg" group-title="FAROESTE",Onde Impera a Traição (1952)
 http://zzzip.lat:80/movie/65689527/29278256/2425809.mp4
 #EXTINF:-1 tvg-name="7 Homens Sem Destino (1956)" tvg-logo="https://image.tmdb.org/t/p/w500//1RMUXKkFimEWfGSenop5Gd7Buo4.jpg" group-title="FAROESTE",7 Homens Sem Destino (1956)
@@ -49,8 +65,14 @@ http://zzzip.lat:80/movie/65689527/29278256/2424819.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424813.mp4
 #EXTINF:-1 tvg-name="Os Comancheros (1961)" tvg-logo="https://image.tmdb.org/t/p/w500//awFLQbAuddc9atznFrdFZTeuhRA.jpg" group-title="FAROESTE",Os Comancheros (1961)
 http://zzzip.lat:80/movie/65689527/29278256/2424810.mp4
+#EXTINF:-1 tvg-name="Chumbo Quente (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//cLH1wHLIXI8ejirfE31HGaFhmX4.jpg" group-title="FAROESTE",Chumbo Quente (1972)
+http://zzzip.lat:80/movie/65689527/29278256/2424800.mp4
+#EXTINF:-1 tvg-name="O Grande Assalto (1976)" tvg-logo="https://image.tmdb.org/t/p/w500//9n0F4swweH369HTI0etLc6fAuyi.jpg" group-title="FAROESTE",O Grande Assalto (1976)
+http://zzzip.lat:80/movie/65689527/29278256/2424795.mp4
 #EXTINF:-1 tvg-name="Um Homem Chamado Cavalo (1970)" tvg-logo="https://image.tmdb.org/t/p/w500//5TO2o7hp96glEs8wX0yIrt6ZY3G.jpg" group-title="FAROESTE",Um Homem Chamado Cavalo (1970)
 http://zzzip.lat:80/movie/65689527/29278256/2424790.mp4
+#EXTINF:-1 tvg-name="As Armas do Diabo (1964)" tvg-logo="https://image.tmdb.org/t/p/w500//kJ968kyCSeVOSwTNfkXKxZ2aXFY.jpg" group-title="FAROESTE",As Armas do Diabo (1964)
+http://zzzip.lat:80/movie/65689527/29278256/2424785.mp4
 #EXTINF:-1 tvg-name="A Desforra do Estranho (1957)" tvg-logo="https://image.tmdb.org/t/p/w500//k3lNVBQkETQoki9ZKkN4iRL1pwt.jpg" group-title="FAROESTE",A Desforra do Estranho (1957)
 http://zzzip.lat:80/movie/65689527/29278256/2424776.mp4
 #EXTINF:-1 tvg-name="Guerreiro Apache (1957)" tvg-logo="https://image.tmdb.org/t/p/w500//u5CBzLFshP9sdfcBxIHpdJgIlCU.jpg" group-title="FAROESTE",Guerreiro Apache (1957)
@@ -59,6 +81,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2424768.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2424761.mp4
 #EXTINF:-1 tvg-name="7 Pistolas para os MacGregor (1966)" tvg-logo="https://image.tmdb.org/t/p/w500//yYI5wI9p61vrupNNkyXHMCjkDh7.jpg" group-title="FAROESTE",7 Pistolas para os MacGregor (1966)
 http://zzzip.lat:80/movie/65689527/29278256/2424760.mp4
+#EXTINF:-1 tvg-name="Valdez, O Mestiço (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//sFbU6gkpG8XNoTMxAKkZLzFUJMx.jpg" group-title="FAROESTE",Valdez, O Mestiço (1973)
+http://zzzip.lat:80/movie/65689527/29278256/2424747.mp4
 #EXTINF:-1 tvg-name="A Passagem da Noite (1957)" tvg-logo="https://image.tmdb.org/t/p/w500//jb9YcoP4c4kM2n1w37JyYELms2o.jpg" group-title="FAROESTE",A Passagem da Noite (1957)
 http://zzzip.lat:80/movie/65689527/29278256/2424745.mp4
 #EXTINF:-1 tvg-name="Sem Lei e Sem Alma (1957)" tvg-logo="https://image.tmdb.org/t/p/w500//71AQUFbw49ALCNtKZ69flFmbRhF.jpg" group-title="FAROESTE",Sem Lei e Sem Alma (1957)
@@ -87,16 +111,26 @@ http://zzzip.lat:80/movie/65689527/29278256/2424711.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2421613.mp4
 #EXTINF:-1 tvg-name="Annie e os Bandidos (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//vbY56Vl2hoW5N5CuPDuaE8sDwpy.jpg" group-title="FAROESTE",Annie e os Bandidos (1981)
 http://zzzip.lat:80/movie/65689527/29278256/2421576.mp4
+#EXTINF:-1 tvg-name="Tom Horn (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//2psanhsRyBxZOlg9zg9uE54M32w.jpg" group-title="FAROESTE",Tom Horn (1980)
+http://zzzip.lat:80/movie/65689527/29278256/2421557.mp4
+#EXTINF:-1 tvg-name="Billy the Kid: A Lenda (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//4X69ZORXruvF7QgxWawiANXLlQ2.jpg" group-title="FAROESTE",Billy the Kid: A Lenda (1989)
+http://zzzip.lat:80/movie/65689527/29278256/2420841.mp4
 #EXTINF:-1 tvg-name="Fúria Indomável (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//6I94myoMi28trV8lxDq2DWhzLFe.jpg" group-title="FAROESTE",Fúria Indomável (1988)
 http://zzzip.lat:80/movie/65689527/29278256/2420811.mp4
+#EXTINF:-1 tvg-name="O Ninja do Deserto (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//lhTFpwp18qeCktHGhKFfSszkCuL.jpg" group-title="FAROESTE",O Ninja do Deserto (1992)
+http://zzzip.lat:80/movie/65689527/29278256/2420182.mp4
+#EXTINF:-1 tvg-name="Noites de Despertar (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//iDwgbHw48sst8Ix5BOfXXjvIlWq.jpg" group-title="FAROESTE",Noites de Despertar (1992)
+http://zzzip.lat:80/movie/65689527/29278256/2420171.mp4
 #EXTINF:-1 tvg-name="Dois Contra o Oeste (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//xRYheMiWnjdvUFuXmb1IzjbO9kz.jpg" group-title="FAROESTE",Dois Contra o Oeste (1994)
 http://zzzip.lat:80/movie/65689527/29278256/2419364.mp4
-#EXTINF:-1 tvg-name="Era Uma Vez na China e na América (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//6hSNNOwJIYkNXYjn6yhJPCd9oio.jpg" group-title="FAROESTE",Era Uma Vez na China e na América (1997)
-http://zzzip.lat:80/movie/65689527/29278256/2419355.mp4
+#EXTINF:-1 tvg-name="Cherokee Kid: Promessa de Vingança (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//dGjtGuCvB0qMSG37OUey1npx82l.jpg" group-title="FAROESTE",Cherokee Kid: Promessa de Vingança (1996)
+http://zzzip.lat:80/movie/65689527/29278256/2419348.mp4
 #EXTINF:-1 tvg-name="Rose Hill (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//zM8RFyE8WUXlL9lA875OnfkAaX2.jpg" group-title="FAROESTE",Rose Hill (1997)
 http://zzzip.lat:80/movie/65689527/29278256/2419345.mp4
 #EXTINF:-1 tvg-name="O Caminho do Guerreiro (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//gFB9jjKPuGWBUVmIcRHtMQZglin.jpg" group-title="FAROESTE",O Caminho do Guerreiro (2010)
 http://zzzip.lat:80/movie/65689527/29278256/2412875.mp4
+#EXTINF:-1 tvg-name="Os Renegados (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//qgxpjJieJFeB652qBOUrybJRQiZ.jpg" group-title="FAROESTE",Os Renegados (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2411106.mp4
 #EXTINF:-1 tvg-name="Super-Heróis do Oeste (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//di43EvahPBbdTgZrBxx8yZjvFu8.jpg" group-title="FAROESTE",Super-Heróis do Oeste (1995)
 http://zzzip.lat:80/movie/65689527/29278256/2394167.mp4
 #EXTINF:-1 tvg-name="John Escandaloso (1971) (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//4PT6wldzvuQacyqPsybWHTz3nf3.jpg" group-title="FAROESTE",John Escandaloso (1971) (1971)
@@ -313,6 +347,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1891146.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1891143.mp4
 #EXTINF:-1 tvg-name="O Regresso (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//yY9Gy3NBltZWy0rxn9hqfi2Zx8j.jpg" group-title="FAROESTE",O Regresso (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1891140.mp4
+#EXTINF:-1 tvg-name="A Balada de Buster Scruggs (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//nb4crpD43qLIlNj3k5mqC0izPCk.jpg" group-title="FAROESTE",A Balada de Buster Scruggs (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1891136.mp4
 #EXTINF:-1 tvg-name="O Tesouro de Sierra Madre (1948)" tvg-logo="https://image.tmdb.org/t/p/w500//jJtN1SKgAxcPO6ssGadj8zq808G.jpg" group-title="FAROESTE",O Tesouro de Sierra Madre (1948)
 http://zzzip.lat:80/movie/65689527/29278256/1891132.mp4
 #EXTINF:-1 tvg-name="Wyatt Earp (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//51LItgyecu2KMAtIchYogEykCIu.jpg" group-title="FAROESTE",Wyatt Earp (1994)
@@ -501,6 +537,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1890829.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1890826.mp4
 #EXTINF:-1 tvg-name="Inferno no Faroeste (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//wwpD6suBvsqIgSVm7xyqeVQ21LI.jpg" group-title="FAROESTE",Inferno no Faroeste (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1890822.mp4
+#EXTINF:-1 tvg-name="Spirit: O Indomável (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dSFaiG2xgwq2Z0ceUXPyfxnITC8.jpg" group-title="FAROESTE",Spirit: O Indomável (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1890819.mp4
 #EXTINF:-1 tvg-name="O Rapto (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//jwncNJ0j66bqTcFbEKhtRpQ0LlP.jpg" group-title="FAROESTE",O Rapto (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1890810.mp4
 #EXTINF:-1 tvg-name="Ladrões de Ouro (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//waEg4gatXCc1xvFRvkWLLZbxv5L.jpg" group-title="FAROESTE",Ladrões de Ouro (2025)
