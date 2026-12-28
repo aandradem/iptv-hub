@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44571,
+  "total_itens": 44580,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -2105,7 +2105,7 @@
     {
       "chave": "lancamento_d",
       "arquivo": "lancamento_d.json",
-      "quantidade": 57
+      "quantidade": 58
     },
     {
       "chave": "lancamento_e",
@@ -2135,7 +2135,7 @@
     {
       "chave": "lancamento_j",
       "arquivo": "lancamento_j.json",
-      "quantidade": 10
+      "quantidade": 11
     },
     {
       "chave": "lancamento_k",
@@ -2150,22 +2150,22 @@
     {
       "chave": "lancamento_m",
       "arquivo": "lancamento_m.json",
-      "quantidade": 73
+      "quantidade": 74
     },
     {
       "chave": "lancamento_n",
       "arquivo": "lancamento_n.json",
-      "quantidade": 32
+      "quantidade": 33
     },
     {
       "chave": "lancamento_o",
       "arquivo": "lancamento_o.json",
-      "quantidade": 125
+      "quantidade": 127
     },
     {
       "chave": "lancamento_p",
       "arquivo": "lancamento_p.json",
-      "quantidade": 52
+      "quantidade": 53
     },
     {
       "chave": "lancamento_q",
@@ -2180,7 +2180,7 @@
     {
       "chave": "lancamento_s",
       "arquivo": "lancamento_s.json",
-      "quantidade": 62
+      "quantidade": 63
     },
     {
       "chave": "lancamento_t",
@@ -3090,7 +3090,7 @@
     {
       "chave": "variados_t",
       "arquivo": "variados_t.json",
-      "quantidade": 12
+      "quantidade": 13
     },
     {
       "chave": "variados_u",
