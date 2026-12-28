@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 300055,
+  "total_itens": 300057,
   "particoes": [
     {
       "chave": "24h-series_a",
@@ -1880,7 +1880,7 @@
     {
       "chave": "series-lancamento_h",
       "arquivo": "series-lancamento_h.json",
-      "quantidade": 198
+      "quantidade": 200
     },
     {
       "chave": "series-lancamento_i",

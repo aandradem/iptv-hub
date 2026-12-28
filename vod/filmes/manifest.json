@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44544,
+  "total_itens": 44550,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -2110,7 +2110,7 @@
     {
       "chave": "lancamento_e",
       "arquivo": "lancamento_e.json",
-      "quantidade": 46
+      "quantidade": 48
     },
     {
       "chave": "lancamento_f",
@@ -2130,7 +2130,7 @@
     {
       "chave": "lancamento_i",
       "arquivo": "lancamento_i.json",
-      "quantidade": 21
+      "quantidade": 22
     },
     {
       "chave": "lancamento_j",
@@ -2150,7 +2150,7 @@
     {
       "chave": "lancamento_m",
       "arquivo": "lancamento_m.json",
-      "quantidade": 72
+      "quantidade": 73
     },
     {
       "chave": "lancamento_n",
@@ -2180,12 +2180,12 @@
     {
       "chave": "lancamento_s",
       "arquivo": "lancamento_s.json",
-      "quantidade": 60
+      "quantidade": 61
     },
     {
       "chave": "lancamento_t",
       "arquivo": "lancamento_t.json",
-      "quantidade": 53
+      "quantidade": 54
     },
     {
       "chave": "lancamento_u",
