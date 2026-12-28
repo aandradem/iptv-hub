@@ -9,7 +9,7 @@
 22 (2000)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2417901.mp4|https://image.tmdb.org/t/p/w500//AnblzAH3bcexvBfb20I5oUrI85w.jpg
 2 Perdidos numa Noite Suja (2002)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2416839.mp4|https://image.tmdb.org/t/p/w500//6PmAC1S2bG4YW9A7SF0CQd4KfZ3.jpg
 11/9 (2002)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2416838.mp4|https://image.tmdb.org/t/p/w500//k4Cs8h56Q1zpvWQMNSCi67uAqEe.jpg
-21 (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2416097.mp4|https://image.tmdb.org/t/p/w500//wZ0l6or5juuVWqDkLEgaghs4f9l.jpg
+21 (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2416097.mp4|https://image.tmdb.org/t/p/w500//wZ0l6or5juuVWqDkLEgaghs4f9l.jpg
 02 (2006)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2415217.mp4|https://image.tmdb.org/t/p/w500//ajq1v9WGh53YMIF3hRKgEdfYIjz.jpg
 38 (2006)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2415216.mp4|https://image.tmdb.org/t/p/w500//rQTocFcQKqnhspsqbVAdDZ8ISKV.jpg
 12 (2007)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2414424.mp4|https://image.tmdb.org/t/p/w500//xIWq2DZedeY4I9lNpeEQ66qInIP.jpg
@@ -23,7 +23,7 @@
 18 (2018)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2403252.mp4|https://image.tmdb.org/t/p/w500//m9pKorM8eJuK6dBfveQ44eyGPvY.jpg
 35 (2020)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2401558.mp4|https://image.tmdb.org/t/p/w500//w9R7ufFF09uoc6X5U4Ug4emh3ft.jpg
 26 (2021)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2399195.mp4|https://image.tmdb.org/t/p/w500//9gscXVxAn9OO0xamtSQShAz7G6F.jpg
-10 Minutos Para Morrer (1983)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2394165.mp4|https://image.tmdb.org/t/p/w500//ykeDbePv1xtyyWsE6PhmunvDTKw.jpg
+10 Minutos Para Morrer (1983)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2394165.mp4|https://image.tmdb.org/t/p/w500//ykeDbePv1xtyyWsE6PhmunvDTKw.jpg
 31 (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2393756.mp4|https://image.tmdb.org/t/p/w500//4lp3O1sSHT8l75dE4dbv2qxYEBK.jpg
 37 (2016)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2393754.mp4|https://image.tmdb.org/t/p/w500//im8VaD4tu7lChxF9tUOG1H9sFzp.jpg
 11/09: Os Quatro Voos Fatais (2021) (2021)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2393730.mp4|https://image.tmdb.org/t/p/w500//n9UnhTs0pvnut86nbuk8qfkWHqR.jpg
@@ -10566,7 +10566,7 @@
 2047: Visões da Morte (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882295.mp4|https://image.tmdb.org/t/p/w500//gP2pdqtmZH5PYSP862FauVfXqE8.jpg
 2035: Dimensão Proibida (2013)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882233.mp4|https://image.tmdb.org/t/p/w500//6sMswNlvoCXK0wX14NRzSFRRIFs.jpg
 4:44 - O Fim do Mundo (2012)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881486.mp4|https://image.tmdb.org/t/p/w500//6ufmCGHgs0XaEavfAPHwiNcnxrq.jpg
-007 Contra o Foguete da Morte (1979)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1881300.mp4|https://image.tmdb.org/t/p/w500//qLWSt8edXmWG55I16DJt5VtXsR3.jpg
+007 Contra o Foguete da Morte (1979)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881300.mp4|https://image.tmdb.org/t/p/w500//qLWSt8edXmWG55I16DJt5VtXsR3.jpg
 (Re)Nascer (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881213.mp4|https://image.tmdb.org/t/p/w500//qjjwYBk21klwdD86bxPro54qqaC.jpg
 2:22 - Encontro Marcado (2017)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881136.mp4|https://image.tmdb.org/t/p/w500//48ZnyZi3KGrn1YOOco7xKWa57Vb.jpg
 57 Segundos (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881124.mp4|https://image.tmdb.org/t/p/w500//kRLNtJ0dWUHhNt20NijeWhnLJ5E.jpg
@@ -10576,7 +10576,7 @@
 65: Ameaça Pré-Histórica (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1880471.mp4|https://image.tmdb.org/t/p/w500//uwAUZ2yD6mgQl2lhuEkRDpl5lmR.jpg
 12 Rounds 3 - Cacada Mortal (2015)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880073.mp4|https://image.tmdb.org/t/p/w500//ztuunn8RppaemRgEFxF50ogEAIE.jpg
 100 Days to Live (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879958.mp4|https://image.tmdb.org/t/p/w500//eB6nWq0dd3VGtJVKeFdYMfZ3alb.jpg
-2 Coelhos (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879758.mp4|https://image.tmdb.org/t/p/w500//iVX3VNB4Zi0kS1Zw24BKQhiuBtl.jpg
+2 Coelhos (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879758.mp4|https://image.tmdb.org/t/p/w500//iVX3VNB4Zi0kS1Zw24BKQhiuBtl.jpg
 7 Dias em Entebbe (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879734.mp4|https://image.tmdb.org/t/p/w500//idhwFpYjSRuEK5fYpsIJFgqkMRD.jpg
 60 Segundos (2000)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879727.mp4|https://image.tmdb.org/t/p/w500//8TZwcOERoTh4gDCEu2MKLoYI7lx.jpg
 15 Minutos (2001)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879112.mp4|https://image.tmdb.org/t/p/w500//7NpTxlHcMz5dV9LEBrCcDTegruq.jpg
@@ -10585,7 +10585,7 @@
 5lbs of Pressure (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878541.mp4|https://image.tmdb.org/t/p/w500//ctmyqZcsM6jAR4DLWqAf4L2RUxb.jpg
 8 Mulheres e 1 Segredo (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878493.mp4|https://image.tmdb.org/t/p/w500//mymTjvZeg9hkSSofg78nH0GOtLS.jpg
 9mm: O Preço da Vingança (2006)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878413.mp4|https://image.tmdb.org/t/p/w500//pwHdqu9pWoy4bOTicuiF3PGJlIh.jpg
-15 Assassinatos (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878057.mp4|https://image.tmdb.org/t/p/w500//8PsACyms49Y5CNoEm5EaXNhLpAi.jpg
+15 Assassinatos (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878057.mp4|https://image.tmdb.org/t/p/w500//8PsACyms49Y5CNoEm5EaXNhLpAi.jpg
 12 Hour Shift (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878035.mp4|https://image.tmdb.org/t/p/w500//bJrs8WFzXOu7DOqvtzOvgb4KMyz.jpg
 1922 (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878025.mp4|https://image.tmdb.org/t/p/w500//q4FQOiSRhTLWulHl5Vpg37FMArH.jpg
 999 (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877944.mp4|https://image.tmdb.org/t/p/w500//c3gJcrN4aQ4EQzjID5Hs8dk4Ux3.jpg
@@ -10614,7 +10614,7 @@
 13 O Jogador (2010)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873639.mp4|https://image.tmdb.org/t/p/w500//2sn3dMJYxhxCJ6cMCXAtBUjAeg1.jpg
 4x4 (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873571.mp4|https://image.tmdb.org/t/p/w500//gMJwGghKysgj6qgcLAWJFhDjFBs.jpg
 211 - O Grande Assalto (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873523.mp4|https://image.tmdb.org/t/p/w500//igeyazOK26e0RSG0uiOYiDWHi1.jpg
-[REC] 4 Apocalipse (2014)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873503.mp4|https://image.tmdb.org/t/p/w500//uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg
+[REC] 4 Apocalipse (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873503.mp4|https://image.tmdb.org/t/p/w500//uUGdIdCl8Fy4TRcXLizRCDPQJ5R.jpg
 (In) Seguros (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873272.mp4|https://image.tmdb.org/t/p/w500//geqLzzDs1w08qojyFOD8eqlXFwz.jpg
 90 Minutos (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873220.mp4|https://image.tmdb.org/t/p/w500//sKAj8jKy3C32KUS6VOGBmpeThGE.jpg
 15 Câmeras (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872980.mp4|https://image.tmdb.org/t/p/w500//muQrASlFPg4Hx0BEDwXjUsBMSHM.jpg
@@ -10628,7 +10628,7 @@
 1BR O Apartamento (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871002.mp4|https://image.tmdb.org/t/p/w500//aiYLasUoJXqOgJ9pnahDMELC9wf.jpg
 1962 Halloween Massacre (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870766.mp4|https://image.tmdb.org/t/p/w500//t2gpwYUF5xZUOiJKKg23ydpmjKk.jpg
 465 (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870705.mp4|https://image.tmdb.org/t/p/w500//2B4GoIF8NUvebiw4YWv8ZgROLtu.jpg
-[REC] 2 Posuidos (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869938.mp4|https://image.tmdb.org/t/p/w500//83A9LTmRsqmWEfhquZ3cAGoxATp.jpg
+[REC] 2 Posuidos (2009)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869938.mp4|https://image.tmdb.org/t/p/w500//83A9LTmRsqmWEfhquZ3cAGoxATp.jpg
 100 Coisas para Fazer Antes de Virar Zumbi (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869247.mp4|https://image.tmdb.org/t/p/w500//lwyleO7PqNNkX66stvANWP01p9I.jpg
 #AMFAD: All My Friends Are Dead (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869033.mp4|https://image.tmdb.org/t/p/w500//7QyJll2kuqlQgvT2Z08iYmeUKe1.jpg
 13 Fantasmas (2001)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868707.mp4|https://image.tmdb.org/t/p/w500//rVcigGnXNtYQoBAhTWGAS9o03jc.jpg
@@ -10844,7 +10844,7 @@
 100% Lobo (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822937.mp4|https://image.tmdb.org/t/p/w500//n1oFUoYmj4JuJl5T417VQnZNCgB.jpg
 9: A Salvação (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822757.mp4|https://image.tmdb.org/t/p/w500//6fe0PbMkDSaGEM6kj5RM5ToMuAL.jpg
 44 Minutos  O Tiroteio de North Hollywood (2003)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822304.mp4|https://image.tmdb.org/t/p/w500//zcL30rZ71NfoCQtTwPlJiLI40qr.jpg
-12 Vésperas de Natal (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1821342.mp4|https://image.tmdb.org/t/p/w500//a4H5tXCqSs40GLjpmIxJn42Gwcb.jpg
+12 Vésperas de Natal (2022)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1821342.mp4|https://image.tmdb.org/t/p/w500//a4H5tXCqSs40GLjpmIxJn42Gwcb.jpg
 14 Cartas de Amor (2022)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1821263.mp4|https://image.tmdb.org/t/p/w500//6JnnqQJdCoysMCumqfVKDQ0G7Yj.jpg
 24 Horas para o Natal (2018)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1821000.mp4|https://image.tmdb.org/t/p/w500//qtwhbcbG9N7yR9Wq5e0UZVAJqUy.jpg
 #Natal (2022)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1820708.mp4|https://image.tmdb.org/t/p/w500//l0lH0hvU0XcPfhyRKydGjRKmXtf.jpg
@@ -10898,7 +10898,7 @@
 2 Mais 2 (2012)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810517.mp4|https://image.tmdb.org/t/p/w500//jxgabcAaSJfTrZodVDBPDKmU3Ei.jpg
 10 Anos de Pura Amizade (2012)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810413.mp4|https://image.tmdb.org/t/p/w500//mxHwFDH0HlAZjVAnX0gd619Bahk.jpg
 50% (2011)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810369.mp4|https://image.tmdb.org/t/p/w500//8kTpREFwHiBZx9dIzBKVAveZa5h.jpg
-4 Latas (2019)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4|https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg
+4 Latas (2019)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4|https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg
 20 Anos Mais Jovem (2013)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810120.mp4|https://image.tmdb.org/t/p/w500//p76zH1ie5ts1F5ePlMAw4zwuQoy.jpg
 2 Minutos de Fama (2020)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1809987.mp4|https://image.tmdb.org/t/p/w500//sz8JL8RF7DPmwSwMWs4Pw0taaDu.jpg
 50 Km Por Hora (2024)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1809744.mp4|https://image.tmdb.org/t/p/w500//kor8kbvxCausosbGENtUUV5N4SG.jpg

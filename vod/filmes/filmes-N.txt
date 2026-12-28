@@ -5,15 +5,15 @@ Núpcias Reais (1951)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/242585
 Natal Branco (1954)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2425850.mp4|https://image.tmdb.org/t/p/w500//A5kBQsHKbIptxJyELEpHQJROCRj.jpg
 Ninotchka (1939)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2425814.mp4|https://image.tmdb.org/t/p/w500//v4MkgNqZyodYwBDNbZ64MF9tVEL.jpg
 Nasce um Monstro (1974)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2424836.mp4|https://image.tmdb.org/t/p/w500//jRxJV0N5nox3IVwkculuytkzSjt.jpg
-Noite do Terror (1974)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2424835.mp4|https://image.tmdb.org/t/p/w500//ym0QcbrKNujzDyAU1IHGYUdRWub.jpg
-No Umbral da China (1957)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2424788.mp4|https://image.tmdb.org/t/p/w500//pVc5V8iljUjrODwzfBlvWXJ3XzP.jpg
+Noite do Terror (1974)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2424835.mp4|https://image.tmdb.org/t/p/w500//ym0QcbrKNujzDyAU1IHGYUdRWub.jpg
+No Umbral da China (1957)|GUERRA|http://zzzip.lat:80/movie/65689527/29278256/2424788.mp4|https://image.tmdb.org/t/p/w500//pVc5V8iljUjrODwzfBlvWXJ3XzP.jpg
 Nos (1971)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2424740.mp4|https://image.tmdb.org/t/p/w500//laKKA7DIsNp58XmyN6JjqBTy1HO.jpg
 No matarás (1975)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2424739.mp4|https://image.tmdb.org/t/p/w500//qiyWq7dcMcXq42ODc89MPx7yGOH.jpg
 Nem Toda História De Amor Acaba Em Morte (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2421698.mp4|https://image.tmdb.org/t/p/w500//Ach9bQcB1KUrpyTSMiMHpD9s8XF.jpg
 Na Escola da Vida (1983)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2421601.mp4|https://image.tmdb.org/t/p/w500//jV9Zg3DCWltwxRuOktMoXm4gx2q.jpg
 Ninja Negro (1987)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2420820.mp4|https://image.tmdb.org/t/p/w500//5jI566mcs4iCYvbBXhJgGZatZGG.jpg
 Nova York - Uma Cidade em Delírio (1988)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2420813.mp4|https://image.tmdb.org/t/p/w500//pimtITTxB2cJftgRhso2Xm195Co.jpg
-Noites de Despertar (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2420171.mp4|https://image.tmdb.org/t/p/w500//iDwgbHw48sst8Ix5BOfXXjvIlWq.jpg
+Noites de Despertar (1992)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2420171.mp4|https://image.tmdb.org/t/p/w500//iDwgbHw48sst8Ix5BOfXXjvIlWq.jpg
 Nascido para Vencer (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419659.mp4|https://image.tmdb.org/t/p/w500//bupsYspTxUsOZmwhDLXnFkhFCQP.jpg
 No Coração de Nashville (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419633.mp4|https://image.tmdb.org/t/p/w500//rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg
 Na Mira dos Assassinos (2011)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2412878.mp4|https://image.tmdb.org/t/p/w500/
@@ -90,11 +90,11 @@ Nahir – Entre a Paixão e as Grades 4K (2024)|FILMES 4K|http://zzzip.lat:80/mo
 Nahir – Entre a Paixão e as Grades [L] (2024)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2384990.mp4|https://image.tmdb.org/t/p/w500//de3tITG54cJPd6dDBW2i4N4WjYf.jpg
 NARUTO -ナルト- THE CROSS ROADS (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2384389.mp4|https://image.tmdb.org/t/p/w500//gKAMgd2DXDlBrpTlvKqRSk15Api.jpg
 Nanatsu no Taizai: Fúria de Edimburgo – Parte 1 (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2384341.mp4|https://image.tmdb.org/t/p/w500//9ItKNuIxKfLJkz1n7kf6yOARUbK.jpg
-Napoleon - As Aventuras de um Cãozinho Valente (1995)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2382316.mp4|https://image.tmdb.org/t/p/w500//c3wcjhGgC9usb8MhrKNeVjIr1Lz.jpg
+Napoleon - As Aventuras de um Cãozinho Valente (1995)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2382316.mp4|https://image.tmdb.org/t/p/w500//c3wcjhGgC9usb8MhrKNeVjIr1Lz.jpg
 Naruto Shippuden O Filme: Caminho do Ninja (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2381219.mp4|https://image.tmdb.org/t/p/w500//hyv75xNqvpPqoIBQFyBCoLOJmvh.jpg
 Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2381132.mp4|https://image.tmdb.org/t/p/w500//7TQFZZQhai2MY0FoWsWAMMtYANb.jpg
 Naruto: Guardiões do Reino da Lua Crescente (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2381131.mp4|https://image.tmdb.org/t/p/w500//2wwVFqDULo63dxQGp4jOKzClIGt.jpg
-Naruto: A Lenda da Pedra de Gelel (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2381130.mp4|https://image.tmdb.org/t/p/w500//sEFGtnyVYQwFY4FmJ9snCRGTtqp.jpg
+Naruto: A Lenda da Pedra de Gelel (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2381130.mp4|https://image.tmdb.org/t/p/w500//sEFGtnyVYQwFY4FmJ9snCRGTtqp.jpg
 Natal em El Camino (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2381102.mp4|https://image.tmdb.org/t/p/w500//5AYGWvLF2chYCz0eM8f6YaLhBjB.jpg
 Nicole Doshi POV Fuck Pussy Creampie Mick Blue Nicole Doshi [XXX]|ADULTOS | EM ALTA|http://zzzip.lat:80/movie/65689527/29278256/2370273.mp4|https://i.imgur.com/PbZS1ej.png
 Ninja Wars BlackFox vs Shoguns Ninja (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2368268.mp4|https://image.tmdb.org/t/p/w500/vCtU1m0x2GXIXzxGMLbvj6WZVW8.jpg
@@ -348,7 +348,7 @@ Night s End (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870804.mp
 Nao Estamos Sos (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870686.mp4|https://image.tmdb.org/t/p/w500//id4ZgR4m3wE8eQUFJexuJ6tvDvI.jpg
 Não Sai (2008)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870460.mp4|https://image.tmdb.org/t/p/w500//zYCcLSmjwgada8AYznA0QILWUyk.jpg
 Na Escuridao (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870137.mp4|https://image.tmdb.org/t/p/w500//lHZRR5IqlU47HwEdujoxYifjIdm.jpg
-Ninguém Sobrevive (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869882.mp4|https://image.tmdb.org/t/p/w500//b6ntb1V78jIfbiInJR1Zrblfo0k.jpg
+Ninguém Sobrevive (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869882.mp4|https://image.tmdb.org/t/p/w500//b6ntb1V78jIfbiInJR1Zrblfo0k.jpg
 Não Descanse em Paz (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869710.mp4|https://image.tmdb.org/t/p/w500//jx2zZmnofr8i1Tz9jA8rngpsfz4.jpg
 Night of the Living Deb (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869626.mp4|https://image.tmdb.org/t/p/w500//4zYHMNeK9gqr4x7GiY5YpjDEeG.jpg
 Nefasto (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869562.mp4|https://image.tmdb.org/t/p/w500//xwjWUAajQJPj5aik1tounPguZbz.jpg
@@ -407,7 +407,7 @@ Nice View (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863880.mp
 No Balanco do Amor 2 (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863720.mp4|https://image.tmdb.org/t/p/w500//nk3Qx0wxVMVQJgwSuewefEmSRzq.jpg
 Nadando pelo Ouro (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863611.mp4|https://image.tmdb.org/t/p/w500//yJ8SCGtFRjHxfTesnKOyulXb68a.jpg
 Nada Mais a Perder (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863546.mp4|https://image.tmdb.org/t/p/w500//hVo7gSTaHevkR3TpXXzKJ6TYdWN.jpg
-Nancy Drew e o Mistério de Hollywood (2007)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863299.mp4|https://image.tmdb.org/t/p/w500//shYrJwp5hWHQjzmIX2U47H9nt8K.jpg
+Nancy Drew e o Mistério de Hollywood (2007)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863299.mp4|https://image.tmdb.org/t/p/w500//shYrJwp5hWHQjzmIX2U47H9nt8K.jpg
 Nós Somos os Campeões 3 (1996)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863271.mp4|https://image.tmdb.org/t/p/w500//7o4BTRgXWRL56QtnqAlBj6uwsXs.jpg
 No Mundo da Lua (1991)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863028.mp4|https://image.tmdb.org/t/p/w500//xK2q7K4WrAXsPL2oGjYMMiKdNJy.jpg
 Neve pra Cachorro (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863024.mp4|https://image.tmdb.org/t/p/w500//5fotEfHCJnIj6SE4ybg493A9mkJ.jpg
@@ -431,7 +431,7 @@ No Olho Do Tornado (2014)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/186
 Na Teia da Conspiração (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860531.mp4|https://image.tmdb.org/t/p/w500//pjuhUetFtUh8xUgHED4hKGUBHz6.jpg
 Na Escuridão do Oceano (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860473.mp4|https://image.tmdb.org/t/p/w500//2zQqUoQPauW5iOgX0CkDvDWDc9W.jpg
 Na Ponta da Bala (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860455.mp4|https://image.tmdb.org/t/p/w500//tPL0QsYAa00BzeNkJz2TGwElEug.jpg
-Nunca Morra Sozinho (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860355.mp4|https://image.tmdb.org/t/p/w500//oSWAVKMj9KDCowQpK5cYIR17T7Q.jpg
+Nunca Morra Sozinho (2004)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860355.mp4|https://image.tmdb.org/t/p/w500//oSWAVKMj9KDCowQpK5cYIR17T7Q.jpg
 Nos Calcanhares da Máfia (1984)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860314.mp4|https://image.tmdb.org/t/p/w500//acHWKICofdm9zeo6B1QS8YPB6vG.jpg
 Ninja (2009)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860241.mp4|https://image.tmdb.org/t/p/w500//tKjH1IQVeUmHOlxZinQdjFHkFVG.jpg
 Nocaute (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860221.mp4|https://image.tmdb.org/t/p/w500//ukZDWdH61QfkjIkroONXFUPm005.jpg
@@ -457,7 +457,7 @@ Novocaine: À Prova de Dor (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/2927
 Nice Girls (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857797.mp4|https://image.tmdb.org/t/p/w500//zdoqqR2OtQ0b1gnFQkGIsY5rDuF.jpg
 Nanatsu no Taizai - Os Sete Pecados Capitais Amaldicoado pela Luz (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857694.mp4|https://image.tmdb.org/t/p/w500//eavLreQ7EX4vdcSzePPab6vfh06.jpg
 Nanatsu no Taizai 1 - Os Sete Pecados Capitais: Prisioneiros do Ceu (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857567.mp4|https://image.tmdb.org/t/p/w500//l42wEOuy387TOUaCV3KEjP9jaBr.jpg
-Naruto Shippuden: O Filme (2007)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857378.mp4|https://image.tmdb.org/t/p/w500//x2CL0VzHq8DwD1UDG9Jck7VZH1L.jpg
+Naruto Shippuden: O Filme (2007)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857378.mp4|https://image.tmdb.org/t/p/w500//x2CL0VzHq8DwD1UDG9Jck7VZH1L.jpg
 Nao Tenha Medo do Escuro (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857319.mp4|https://image.tmdb.org/t/p/w500//c7uCVXn8DSGYUapLDlYuBLlGs7S.jpg
 Nova Ordem Espacial (2021)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1856933.mp4|https://image.tmdb.org/t/p/w500//f32ne52ClTPFL9Ew2aPUhKoVn9e.jpg
 Natal Shrektacular do Burro (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1856624.mp4|https://image.tmdb.org/t/p/w500//rNMPAu1s4P8PRymJRnVdn4G2rin.jpg
@@ -472,11 +472,11 @@ Ne Zha (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855874.mp4
 Noel Frankenstein (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855816.mp4|https://image.tmdb.org/t/p/w500//rbc7kf3AlRG5bYcVmupyzla3JMg.jpg
 Naruto Shippuden 2: Lacos (2008)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855789.mp4|https://image.tmdb.org/t/p/w500//mVxwJGCJmbeL9d6C85IhNbAq4TT.jpg
 Ninja 3: A Dominação (1984)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855589.mp4|https://image.tmdb.org/t/p/w500//scAdRGhBGrHYdDwC8cjsSsul18e.jpg
-Nina: A Heroína dos Sete Mares (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855486.mp4|https://image.tmdb.org/t/p/w500//hCRZCkQScaK0cg2tfgqNZKYgff4.jpg
+Nina: A Heroína dos Sete Mares (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855486.mp4|https://image.tmdb.org/t/p/w500//hCRZCkQScaK0cg2tfgqNZKYgff4.jpg
 Nocebo (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855425.mp4|https://image.tmdb.org/t/p/w500//3FPnDTlX0LsaU4VD5mc82BMbchA.jpg
 No Limite da Realidade (1983)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855099.mp4|https://image.tmdb.org/t/p/w500//9SbVGUGx4jnJoZAVgiRCJRdBD6e.jpg
 Não Abra Jamais (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855081.mp4|https://image.tmdb.org/t/p/w500//jjAi6q7ROlXoZEgITpyHAjyGIWX.jpg
-Nanny McPhee: A Babá Encantada (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855077.mp4|https://image.tmdb.org/t/p/w500//eUMsZbnhquxIpr7lV5w78P2P7CH.jpg
+Nanny McPhee: A Babá Encantada (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855077.mp4|https://image.tmdb.org/t/p/w500//eUMsZbnhquxIpr7lV5w78P2P7CH.jpg
 Noite Infeliz (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854948.mp4|https://image.tmdb.org/t/p/w500//oWcCHLTTsEcWB5iZzunnbGi7ruh.jpg
 No Amor e Na Música 4K (2025)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/1854814.mp4|https://image.tmdb.org/t/p/w500//6MDU49O7iRuxrgx2u1DJSHEc3NH.jpg
 Não! Não Olhe! 4K [Hybrid] (2022)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/1854708.mp4|https://image.tmdb.org/t/p/w500//eyOw2kAOad2MNVsjMFmfzavB51h.jpg
@@ -762,7 +762,7 @@ Nas Areias de Ibiza [L] (2023)|LEGENDADO|http://zzzip.lat:80/movie/65689527/2927
 Não Desligue [L] (2016)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1828535.mp4|https://image.tmdb.org/t/p/w500//zj6dotjlBg7Rw9DdYx8RzqDIaTR.jpg
 Na Sua Casa ou na Minha? [L] (2023)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1828430.mp4|https://image.tmdb.org/t/p/w500//m7OCBWL0CngPMwe4b0iEsGxrlYg.jpg
 Noite Infeliz [L] (2022)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1828035.mp4|https://image.tmdb.org/t/p/w500//oWcCHLTTsEcWB5iZzunnbGi7ruh.jpg
-Naruto 1 - O Filme: O Confronto Ninja no Pais da Neve (2004)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827654.mp4|https://image.tmdb.org/t/p/w500//cNG8IwOovhq8n9iBMOcxT2c2gc9.jpg
+Naruto 1 - O Filme: O Confronto Ninja no Pais da Neve (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827654.mp4|https://image.tmdb.org/t/p/w500//cNG8IwOovhq8n9iBMOcxT2c2gc9.jpg
 Naruto Shippuden 4: A Torre Perdida (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827555.mp4|https://image.tmdb.org/t/p/w500//4IEBeghOA0tBE5gBiqoBU1ZlHUY.jpg
 Nausicaä do Vale do Vento (1984)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827536.mp4|https://image.tmdb.org/t/p/w500//UkCcG94fX1fKIu6DWzwEfpbxL9.jpg
 No Limite do Perigo (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827402.mp4|https://image.tmdb.org/t/p/w500//zDIf8Dna6tMobLb1bSBsrPAK8LP.jpg
@@ -782,10 +782,10 @@ New Initial D O Filme Parte 1 O Despertar (2014)|ANIMAÇÃO|http://zzzip.lat:80/
 NARUTO to BORUTO The Live (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824040.mp4|https://image.tmdb.org/t/p/w500//8OkxtHotJnegiBbWQSz8fD60NEc.jpg
 Next Gen (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823854.mp4|https://image.tmdb.org/t/p/w500//hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg
 Nimona (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823775.mp4|https://image.tmdb.org/t/p/w500//fGqIp79R1osAZJ5fFc4P6wJ2q68.jpg
-Ni no Kuni (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823514.mp4|https://image.tmdb.org/t/p/w500//k3k0DNqis7s18vEOtSwagJIkDXP.jpg
+Ni no Kuni (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823514.mp4|https://image.tmdb.org/t/p/w500//k3k0DNqis7s18vEOtSwagJIkDXP.jpg
 Nicky e o Feitico do Dragao (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823466.mp4|https://image.tmdb.org/t/p/w500//8BMipaETpMxHUCnyvbpAgrtC0jJ.jpg
 Norm e os Invenciveis (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823451.mp4|https://image.tmdb.org/t/p/w500//2PUZIS8mzAY6DxoXIIzCvQyDf93.jpg
-Norm e os Invencíveis - Uma Aventura nas Férias (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823346.mp4|https://image.tmdb.org/t/p/w500//ohWU8bPbAK5WEAboIabivld9Hyw.jpg
+Norm e os Invencíveis - Uma Aventura nas Férias (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823346.mp4|https://image.tmdb.org/t/p/w500//ohWU8bPbAK5WEAboIabivld9Hyw.jpg
 Naruto Shippuden 5: A Prisao de Sangue (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823320.mp4|https://image.tmdb.org/t/p/w500//gTQjUgNPv8uJATb8PNZNowxfehF.jpg
 Ne Zha 2: O Renascer da Alma (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823206.mp4|https://image.tmdb.org/t/p/w500//rZvTm1Yg1HUfpC1Z20E0211kXqI.jpg
 Nível Hard (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823190.mp4|https://image.tmdb.org/t/p/w500//lwDNwvzXkPslQTRRCEoPNnNo76T.jpg
@@ -889,7 +889,7 @@ Nos Vemos Em Vênus (2023)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1
 Nosso Verão (2020)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816803.mp4|https://image.tmdb.org/t/p/w500//sfyR96wldVf2lxBzgSJagxXHBFA.jpg
 Noivo à Indiana (2025)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816724.mp4|https://image.tmdb.org/t/p/w500//6Rf1E6xrK76Kym1FSu3YeIxX07U.jpg
 No Seu Natal ou no Meu (2022)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816685.mp4|https://image.tmdb.org/t/p/w500//A806wuTGJECDh9krhQAhnieQcLr.jpg
-Natal com Você (2022)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1816633.mp4|https://image.tmdb.org/t/p/w500//rU2sCry1YzuBoeMj06eWqTfponC.jpg
+Natal com Você (2022)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816633.mp4|https://image.tmdb.org/t/p/w500//rU2sCry1YzuBoeMj06eWqTfponC.jpg
 Ninguém Ama Ninguém Por Mais de Dois Anos (2015)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816615.mp4|https://image.tmdb.org/t/p/w500//aPkpQo594Aw4FC0RD5qKdYxR2qd.jpg
 Noiva Nervosa (1977)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816519.mp4|https://image.tmdb.org/t/p/w500//u6N75JTpwdBJeQwCkNz9E05Yuj0.jpg
 Nada é Impossível (2022)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/1816470.mp4|https://image.tmdb.org/t/p/w500//fGwAcHTqCT54aqcNxW64lCGhQ10.jpg

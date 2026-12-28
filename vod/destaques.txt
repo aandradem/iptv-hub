@@ -1,3 +1,30 @@
+F|Sing: Holiday Dance-Off (2026)|LANÇAMENTO
+F|Consequências Paralelas (2026)|LANÇAMENTO
+F|Ebenezer e os Fantasmas do Natal (2026)|LANÇAMENTO
+F|O Anjo da Liberdade (2026)|LANÇAMENTO
+F|A Magia do Natal (2026)|VARIADOS
+F|Wedlock (1918)|DRAMA
+F|Retorno (2023)|DOCUMENTÁRIO
+F|The Vigilante (2023)|THRILLER
+F|Um de Nós Morrerá (1958)|FAROESTE
+F|Pistoleiro Sem Destino (1971)|FAROESTE
+F|Mais Forte que a Vingança (1972)|FAROESTE
+F|Inferno na torre (1974)|AÇÃO
+F|A Última Esperança da Terra (1971)|FICÇÃO CIENTÍFICA
+F|A Primeira Cobaia (2022)|TERROR
+F|Amor à Primeira Mentira (2023)|CINEMA TV
+F|Os Rebeldes (2020)|CRIME
+F|Projeto de Morte (2021)|THRILLER
+F|I Thought My Husband's Wife Was Dead (2024)|CINEMA TV
+F|O Descendente (2025)|FICÇÃO CIENTÍFICA
+F|Artes Marciais em Ação (2024)|CRIME
+F|Living with My Mother's Killer (2024)|CINEMA TV
+F|Escrito e Dirigido por Quentin Tarantino (2026)|LANÇAMENTO
+F|Incompletos (2026)|LANÇAMENTO
+F|Missão Cruzada 2 (2026)|LANÇAMENTO
+F|Escorpião (2026)|LANÇAMENTO
+F|The Trust (2026)|LANÇAMENTO
+F|Sr. Plankton (2026)|LANÇAMENTO
 F|Fé em Cena (2026)|LANÇAMENTO
 F|Enclausurada (2026)|LANÇAMENTO
 F|As Novas Desventuras de Cliff Booth (2026)|LANÇAMENTO
@@ -9,42 +36,15 @@ F|Vidas Trocadas (2023)|DRAMA
 F|Dois Sertões (2023)|DOCUMENTÁRIO
 F|Recife Assombrado 2 - A Maldição De Branca Dias (2025)|TERROR
 F|O Que Pode O Corpo? (2024)|DOCUMENTÁRIO
-F|Dolores Duran: O Coração da Noite (2023)|MÚSICA
+F|Dolores Duran: O Coração da Noite (2023)|DOCUMENTÁRIO
 F|Nas Mãos de Deus (2024)|FAMÍLIA
-F|Jair Rodrigues - Deixa Que Digam (2023)|MÚSICA
+F|Jair Rodrigues - Deixa Que Digam (2023)|DOCUMENTÁRIO
 F|Marcha das Onças (2026)|LANÇAMENTO
 F|Untold: A Virada dos Giants (2026)|LANÇAMENTO
 F|Segure Minha Mão (2024)|ROMANCE
-F|Uma Peça Pra Lá de Divertida (2014)|FAMÍLIA
+F|Uma Peça Pra Lá de Divertida (2014)|COMÉDIA
 F|Pirinha (2024)|DRAMA
 F|Tornado de Fogo (2023)|AÇÃO
 F|Morre (2024)|TERROR
 F|Palhaço Assassino (2025)|TERROR
 F|A Galerista (2026)|LANÇAMENTO
-F|Ponto Sem Retorno (2026)|LANÇAMENTO
-F|Viva Marilia (2026)|LANÇAMENTO
-F|Zona Zero (2026)|LANÇAMENTO
-F|Quem Matou a Viuva do Banqueiro (2026)|LANÇAMENTO
-F|Gonzaguinha Da Maior Liberdade (2026)|LANÇAMENTO
-F|A 14 Emenda (2026)|LANÇAMENTO
-F|Romance de Outro Mundo (2026)|LANÇAMENTO
-F|Cara de Barro (2026)|LANÇAMENTO
-F|O Diario de um Banana no Natal Apertem os Cintos (2026)|LANÇAMENTO
-F|A Garota no Porao (2026)|LANÇAMENTO
-F|A Magia do Natal (2026)|LANÇAMENTO
-F|A Plantacao (2026)|LANÇAMENTO
-F|Jao Memorias Postumas (2026)|LANÇAMENTO
-F|Marcos Outro Mundo E Possivel (2026)|LANÇAMENTO
-F|Minha Namorada Feminista e Doida (2026)|LANÇAMENTO
-F|Forjado na Guerra (2026)|LANÇAMENTO
-F|Sacrificio (2026)|LANÇAMENTO
-F|Secrets (2026)|LANÇAMENTO
-F|Um Sonho de Ferias (2026)|LANÇAMENTO
-F|A Divina Comedia Inferno (2026)|LANÇAMENTO
-F|Como Roubar um Banco (2026)|LANÇAMENTO
-F|I Want Your Sex (2026)|LANÇAMENTO
-F|Permafrost (2026)|LANÇAMENTO
-F|Transacao Perigosa 3 (2026)|LANÇAMENTO
-F|Bolao da Firma (2026)|LANÇAMENTO
-F|A Minha Historia Ja Fala Por Mim (2026)|LANÇAMENTO
-F|Jean Michel Basquiat (2026)|LANÇAMENTO

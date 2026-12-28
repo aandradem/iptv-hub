@@ -1,3 +1,30 @@
+F|Sing: Holiday Dance-Off (2026)|LANÇAMENTO
+F|Consequências Paralelas (2026)|LANÇAMENTO
+F|Ebenezer e os Fantasmas do Natal (2026)|LANÇAMENTO
+F|O Anjo da Liberdade (2026)|LANÇAMENTO
+F|A Magia do Natal (2026)|VARIADOS
+F|Wedlock (1918)|DRAMA
+F|Retorno (2023)|DOCUMENTÁRIO
+F|The Vigilante (2023)|THRILLER
+F|Um de Nós Morrerá (1958)|FAROESTE
+F|Pistoleiro Sem Destino (1971)|FAROESTE
+F|Mais Forte que a Vingança (1972)|FAROESTE
+F|Inferno na torre (1974)|AÇÃO
+F|A Última Esperança da Terra (1971)|FICÇÃO CIENTÍFICA
+F|A Primeira Cobaia (2022)|TERROR
+F|Amor à Primeira Mentira (2023)|CINEMA TV
+F|Os Rebeldes (2020)|CRIME
+F|Projeto de Morte (2021)|THRILLER
+F|I Thought My Husband's Wife Was Dead (2024)|CINEMA TV
+F|O Descendente (2025)|FICÇÃO CIENTÍFICA
+F|Artes Marciais em Ação (2024)|CRIME
+F|Living with My Mother's Killer (2024)|CINEMA TV
+F|Escrito e Dirigido por Quentin Tarantino (2026)|LANÇAMENTO
+F|Incompletos (2026)|LANÇAMENTO
+F|Missão Cruzada 2 (2026)|LANÇAMENTO
+F|Escorpião (2026)|LANÇAMENTO
+F|The Trust (2026)|LANÇAMENTO
+F|Sr. Plankton (2026)|LANÇAMENTO
 F|Fé em Cena (2026)|LANÇAMENTO
 F|Enclausurada (2026)|LANÇAMENTO
 F|As Novas Desventuras de Cliff Booth (2026)|LANÇAMENTO
@@ -9,13 +36,13 @@ F|Vidas Trocadas (2023)|DRAMA
 F|Dois Sertões (2023)|DOCUMENTÁRIO
 F|Recife Assombrado 2 - A Maldição De Branca Dias (2025)|TERROR
 F|O Que Pode O Corpo? (2024)|DOCUMENTÁRIO
-F|Dolores Duran: O Coração da Noite (2023)|MÚSICA
+F|Dolores Duran: O Coração da Noite (2023)|DOCUMENTÁRIO
 F|Nas Mãos de Deus (2024)|FAMÍLIA
-F|Jair Rodrigues - Deixa Que Digam (2023)|MÚSICA
+F|Jair Rodrigues - Deixa Que Digam (2023)|DOCUMENTÁRIO
 F|Marcha das Onças (2026)|LANÇAMENTO
 F|Untold: A Virada dos Giants (2026)|LANÇAMENTO
 F|Segure Minha Mão (2024)|ROMANCE
-F|Uma Peça Pra Lá de Divertida (2014)|FAMÍLIA
+F|Uma Peça Pra Lá de Divertida (2014)|COMÉDIA
 F|Pirinha (2024)|DRAMA
 F|Tornado de Fogo (2023)|AÇÃO
 F|Morre (2024)|TERROR
@@ -85,7 +112,7 @@ F|Coleção de histórias - 0|VARIADOS
 F|Na Mão do Palhaço (2024)|AÇÃO
 F|Mãe dos Apóstolos (2020)|DRAMA
 F|Quem é Reinaldo? (2023)|DRAMA
-F|Valentina Versus (2023)|AÇÃO
+F|Valentina Versus (2023)|COMÉDIA
 F|Jasmim (2021)|DRAMA
 F|Ruidos - 0|THRILLER
 F|Assimilate - 0|TERROR
@@ -107,16 +134,16 @@ F|Macbeth: Reinado de Sangue (1948)|DRAMA
 F|Ratos do Deserto (1953)|GUERRA
 F|Obrigado a Matar (1955)|FAROESTE
 F|Inside Job (1946)|CRIME
-F|O Rei da Polícia Montada (1940)|AVENTURA
+F|O Rei da Polícia Montada (1940)|FAROESTE
 F|Núpcias Reais (1951)|MÚSICA
 F|O Monstro do Ártico (1951)|FICÇÃO CIENTÍFICA
 F|Natal Branco (1954)|MÚSICA
-F|Três Homens Maus (1926)|ROMANCE
+F|Três Homens Maus (1926)|FAROESTE
 F|Sob as Ondas (1955)|GUERRA
 F|O Conde de Monte Cristo (1934)|AVENTURA
 F|Missão Bem Cumprida (1936)|FAROESTE
 F|Um Punhado de Bravos (1945)|GUERRA
-F|Passagem Para Marselha (1944)|AVENTURA
+F|Passagem Para Marselha (1944)|GUERRA
 F|A Maldição do Sangue de Pantera (1944)|FANTASIA
 F|A Mão que Nos Guia (1945)|GUERRA
 F|Drango (1957)|FAROESTE
@@ -128,7 +155,7 @@ F|O Machado Sangrento (1954)|FAROESTE
 F|Os Sobreviventes (1955)|GUERRA
 F|Mares da China (1935)|AVENTURA
 F|Alguém Deixou Este Mundo (1950)|MISTÉRIO
-F|Três Horas Para Matar (1954)|MISTÉRIO
+F|Três Horas Para Matar (1954)|FAROESTE
 F|Anna Karenina (1948)|ROMANCE
 F|O Falcão Dourado (1952)|AVENTURA
 F|As Vinhas da Ira (1940)|DRAMA
@@ -138,19 +165,19 @@ F|A Queridinha da Família (1934)|FAMÍLIA
 F|Romance dos Sete Mares (1944)|GUERRA
 F|O Gavião e a Flecha (1950)|HISTÓRIA
 F|Chicote da Vingança (1953)|FAROESTE
-F|A Odisseia do Oeste (1956)|AVENTURA
+F|A Odisseia do Oeste (1956)|FAROESTE
 F|O Príncipe e o Mendigo (1937)|FAMÍLIA
 F|Fúria Abrasadora (1947)|FAROESTE
 F|Lábios Que Escravizam (1949)|THRILLER
 F|Trágico Amanhecer (1950)|DRAMA
 F|Serras Sangrentas (1950)|FAROESTE
 F|Rio de Sangue (1954)|FAROESTE
-F|A Batalha do Rio da Prata (1956)|HISTÓRIA
+F|A Batalha do Rio da Prata (1956)|GUERRA
 F|Ninotchka (1939)|ROMANCE
 F|Bandidos Encobertos (1938)|FAROESTE
 F|Guadalcanal Diary (1943)|GUERRA
-F|O Fim ou o Princípio (1947)|HISTÓRIA
-F|Terras do Norte (1952)|AVENTURA
+F|O Fim ou o Princípio (1947)|GUERRA
+F|Terras do Norte (1952)|FAROESTE
 F|Onde Impera a Traição (1952)|FAROESTE
 F|7 Homens Sem Destino (1956)|FAROESTE
 F|A Carga da Brigada Ligeira (1936)|GUERRA
@@ -184,12 +211,12 @@ F|O Jogo da Guerra (1966)|GUERRA
 F|O Exército das Sombras (1969)|THRILLER
 F|A Montanha Sagrada (1973)|DRAMA
 F|O Canhoneiro do Yang-Tsé (1966)|GUERRA
-F|A Casa dos Sete Gaviões (1959)|AVENTURA
-F|E Não Sobrou Nenhum (1965)|MISTÉRIO
+F|A Casa dos Sete Gaviões (1959)|MISTÉRIO
+F|E Não Sobrou Nenhum (1965)|CRIME
 F|Robin e Marian (1976)|AVENTURA
 F|A Invasão Secreta (1964)|GUERRA
 F|Nasce um Monstro (1974)|TERROR
-F|Noite do Terror (1974)|MISTÉRIO
+F|Noite do Terror (1974)|CRIME
 F|Dois Perdidos Numa Noite Suja (1970)|DRAMA
 F|THX 1138 (1971)|FICÇÃO CIENTÍFICA
 F|Adorável Avarento (1970)|FAMÍLIA
@@ -197,19 +224,19 @@ F|O Marido Virgem (1974)|VARIADOS
 F|O Mordomo e a Dama (1957)|AVENTURA
 F|À Procura de Mr. Goodbar (1977)|DRAMA
 F|Os Primeiros Homens na Lua (1964)|AVENTURA
-F|A Maldição de Frankenstein (1957)|FICÇÃO CIENTÍFICA
+F|A Maldição de Frankenstein (1957)|TERROR
 F|Revolta em Boot Hill (1958)|FAROESTE
 F|A Pantera Cor-de-Rosa (1963)|CRIME
 F|O Homem Que Não Vendeu Sua Alma (1966)|HISTÓRIA
 F|O Guarda Costas (1978)|AÇÃO
 F|Dias de Confusão (1968)|COMÉDIA
 F|Grite Outra Vez (1970)|FICÇÃO CIENTÍFICA
-F|Receita: Violência (1972)|MISTÉRIO
+F|Receita: Violência (1972)|CRIME
 F|Renegado Impiedoso (1972)|FAROESTE
 F|O Segredo do Porão (2023)|MISTÉRIO
 F|Quando os Homens São Maus (1978)|CINEMA TV
 F|Animal Interior (2025)|FICÇÃO CIENTÍFICA
-F|Operação Yakuza (1974)|CRIME
+F|Operação Yakuza (1974)|THRILLER
 F|Mulher Maravilha (1974)|CINEMA TV
 F|Mustang (1975)|FAROESTE
 F|Uma Voz nas Sombras (1963)|COMÉDIA
@@ -222,24 +249,24 @@ F|O Passageiro da Chuva (1970)|MISTÉRIO
 F|Cidade Violenta (1970)|CRIME
 F|O Candidato (1972)|COMÉDIA
 F|Anjo Loiro (1973)|DRAMA
-F|Lawrence da Arábia (1962)|HISTÓRIA
+F|Lawrence da Arábia (1962)|GUERRA
 F|Cleópatra Jones e o Cassino de Ouro (1975)|AVENTURA
-F|Chumbo Quente (1972)|CINEMA TV
+F|Chumbo Quente (1972)|FAROESTE
 F|A Seta de Ouro (1962)|FANTASIA
 F|O Desafio (1965)|DRAMA
 F|O Carro: A Máquina do Diabo (1977)|FANTASIA
-F|Fuga Audaciosa (1975)|THRILLER
-F|O Grande Assalto (1976)|COMÉDIA
+F|Fuga Audaciosa (1975)|AVENTURA
+F|O Grande Assalto (1976)|FAROESTE
 F|Os Conquistadores (1958)|HISTÓRIA
 F|O Estranho Mundo de Zé do Caixão (1968)|TERROR
-F|A Gangue dos Dobermans (1972)|CRIME
+F|A Gangue dos Dobermans (1972)|AÇÃO
 F|Raízes do Céu (1958)|AVENTURA
 F|Um Homem Chamado Cavalo (1970)|FAROESTE
 F|Coma (1978)|MISTÉRIO
-F|No Umbral da China (1957)|AÇÃO
+F|No Umbral da China (1957)|GUERRA
 F|Espera Angustiosa (1957)|ROMANCE
 F|Torpedo! (1958)|GUERRA
-F|As Armas do Diabo (1964)|ROMANCE
+F|As Armas do Diabo (1964)|FAROESTE
 F|A Última Sessão de Cinema (1971)|ROMANCE
 F|O Dia Em Que A Terra Incendiou (1961)|FICÇÃO CIENTÍFICA
 F|Jack - O Matador de Gigantes (1962)|FAMÍLIA
@@ -274,10 +301,10 @@ F|A Maldição da Mosca (1965)|FICÇÃO CIENTÍFICA
 F|Os Amotinados do Presídio (1969)|THRILLER
 F|O Pássaro Azul (1976)|FAMÍLIA
 F|A Volta do Monstro (1978)|FICÇÃO CIENTÍFICA
-F|Almas Mortas (1964)|THRILLER
-F|Visitantes na Noite (1970)|CRIME
-F|Cleópatra Jones (1973)|CRIME
-F|O Mestiço (1973)|AVENTURA
+F|Almas Mortas (1964)|TERROR
+F|Visitantes na Noite (1970)|THRILLER
+F|Cleópatra Jones (1973)|THRILLER
+F|O Mestiço (1973)|FAROESTE
 F|Amorzinho... Deixa (1975)|COMÉDIA
 F|A Passagem da Noite (1957)|FAROESTE
 F|O Expresso do Horror (1972)|TERROR
@@ -289,7 +316,7 @@ F|No matarás (1975)|DRAMA
 F|Sem Lei e Sem Alma (1957)|FAROESTE
 F|Sangue em Suas Mãos (1957)|FAROESTE
 F|A Faca na Água (1962)|THRILLER
-F|O Amante da Guerra (1962)|AVENTURA
+F|O Amante da Guerra (1962)|GUERRA
 F|Os Deuses Malditos (1969)|HISTÓRIA
 F|Os Sicilianos (1969)|CRIME
 F|O Pistoleiro Esquecido (1969)|FAROESTE
@@ -310,8 +337,8 @@ F|Johnny vai à Guerra (1971)|GUERRA
 F|Matando Sem Compaixão (1974)|FAROESTE
 F|A Caçada (1967)|FAROESTE
 F|Esquadrão Mosquito (1969)|GUERRA
-F|Zardoz (1974)|FICÇÃO CIENTÍFICA
-F|Cão do Diabo (1978)|TERROR
+F|Zardoz (1974)|FANTASIA
+F|Cão do Diabo (1978)|CINEMA TV
 F|A Sangue Frio (1967)|CRIME
 F|Mais Morto Que Vivo (1969)|FAROESTE
 F|Glória e Derrota (1971)|CINEMA TV
@@ -337,9 +364,9 @@ F|Survival Run (1980)|VARIADOS
 F|Vingança Forçada (1982)|AVENTURA
 F|A Companhia dos Lobos (1984)|FANTASIA
 F|Cujo (1983)|TERROR
-F|Mercenários das Galáxias (1980)|FICÇÃO CIENTÍFICA
-F|Os Guerreiros do Bronx (1982)|FICÇÃO CIENTÍFICA
-F|Código do Silêncio (1985)|CRIME
+F|Mercenários das Galáxias (1980)|AVENTURA
+F|Os Guerreiros do Bronx (1982)|THRILLER
+F|Código do Silêncio (1985)|AÇÃO
 F|A Criatura (1985)|FICÇÃO CIENTÍFICA
 F|Missão Beverly Hills (1985)|CINEMA TV
 F|Pesadelo no Vale da Morte (1982)|TERROR
@@ -355,7 +382,7 @@ F|Loucuras em Plena Madrugada (1980)|FAMÍLIA
 F|Fúria de Vingança (1982)|AÇÃO
 F|Clube dos Pilantras (1980)|COMÉDIA
 F|Esquizofrenia (1980)|MISTÉRIO
-F|O Monstro do Pântano (1982)|TERROR
+F|O Monstro do Pântano (1982)|FICÇÃO CIENTÍFICA
 F|Drogas Nunca Mais (1985)|CINEMA TV
 F|Desta Vez Te Agarro (1980)|AÇÃO
 F|Fuga para a Vitória (1981)|GUERRA
@@ -363,19 +390,19 @@ F|Caçador do Espaço: Aventura na Zona Proibida (1983)|FICÇÃO CIENTÍFICA
 F|The Blue Lightning (1986)|CINEMA TV
 F|La Luna (1979)|DRAMA
 F|Missão Saturno 3 (1980)|FICÇÃO CIENTÍFICA
-F|O Primeiro Assalto de Trem (1978)|THRILLER
+F|O Primeiro Assalto de Trem (1978)|AVENTURA
 F|Dramático Reencontro no Poseidon (1979)|AVENTURA
 F|Galáxia do Terror (1981)|FICÇÃO CIENTÍFICA
 F|Terror em Los Angeles (1979)|FICÇÃO CIENTÍFICA
 F|Força Destruidora (1979)|AVENTURA
 F|Annie e os Bandidos (1981)|FAROESTE
 F|Assassinato Num Dia de Sol (1982)|MISTÉRIO
-F|Os Gritos do Silêncio (1984)|HISTÓRIA
+F|Os Gritos do Silêncio (1984)|GUERRA
 F|A História de um Soldado (1984)|MISTÉRIO
 F|Beniker Gang: Os Fugitivos (1984)|DRAMA
 F|Almôndegas 2 (1984)|COMÉDIA
 F|Agora Você Não Escapa (1983)|CRIME
-F|Lobos (1981)|THRILLER
+F|Lobos (1981)|TERROR
 F|Creepshow: Arrepio do Medo (1982)|TERROR
 F|Justiça Selvagem (1984)|AVENTURA
 F|Minha Vida de Cachorro (1985)|COMÉDIA
@@ -385,14 +412,14 @@ F|Vingança Violenta (1981)|AVENTURA
 F|Curral de Mulheres (1982)|AVENTURA
 F|Tudo por uma Herança (1983)|COMÉDIA
 F|Brasil (1982)|CRIME
-F|A Casa do Espanto (1985)|COMÉDIA
-F|A Idade da Terra (1980)|FANTASIA
-F|Tom Horn (1980)|AÇÃO
+F|A Casa do Espanto (1985)|TERROR
+F|A Idade da Terra (1980)|HISTÓRIA
+F|Tom Horn (1980)|FAROESTE
 F|Espelho de Carne (1984)|TERROR
 F|O Alvo de Quatro Estrelas (1978)|AÇÃO
 F|Silkwood - O Retrato de uma Coragem (1983)|DRAMA
 F|The Legend of Alfred Packer (1980)|AVENTURA
-F|Gallipoli (1981)|HISTÓRIA
+F|Gallipoli (1981)|GUERRA
 F|Furyo: Em Nome da Honra (1983)|GUERRA
 F|Síndrome da China (1979)|THRILLER
 F|Do Inferno à Vitória (1979)|GUERRA
@@ -408,9 +435,9 @@ F|A Casa do Espanto 2 (1987)|TERROR
 F|Fúria Cega (1989)|AÇÃO
 F|Assassinato nos Estados Unidos (1987)|AÇÃO
 F|Contato Mortal (1988)|AÇÃO
-F|Billy the Kid: A Lenda (1989)|HISTÓRIA
+F|Billy the Kid: A Lenda (1989)|FAROESTE
 F|Eu Vi o Que Você Fez e Sei Quem Você É (1988)|CINEMA TV
-F|A Volta do Monstro do Pântano (1989)|FICÇÃO CIENTÍFICA
+F|A Volta do Monstro do Pântano (1989)|TERROR
 F|O Garoto Invisível (1988)|FICÇÃO CIENTÍFICA
 F|Mais Forte que o Ódio (1988)|MISTÉRIO
 F|Warlock: O Demônio (1989)|FANTASIA
@@ -446,44 +473,44 @@ F|Armadilhas do Amor (1990)|MISTÉRIO
 F|O Destruidor (1992)|FICÇÃO CIENTÍFICA
 F|Clownhouse - Palhaço Assassino (1990)|TERROR
 F|Minha Mãe é uma Sereia (1990)|ROMANCE
-F|Sem Limite para Vingar (1991)|AÇÃO
+F|Sem Limite para Vingar (1991)|THRILLER
 F|o Mundo a seus Pés (1991)|CRIME
 F|Envolvidos com o Perigo (1993)|THRILLER
 F|Um Misterioso Assassinato em Manhattan (1993)|MISTÉRIO
-F|Cyborg Cop: A Guerra do Narcotráfico (1993)|FICÇÃO CIENTÍFICA
+F|Cyborg Cop: A Guerra do Narcotráfico (1993)|AÇÃO
 F|Um Segredo Mágico (2025)|ANIMAÇÃO
 F|Primavera (2025)|MÚSICA
 F|The Little Prince(ss) (2021)|FAMÍLIA
 F|O Menino e o Panda (2025)|LANÇAMENTO
 F|Luta Pelo Amanhã (2025)|AÇÃO
 F|The Real Me (1991)|AVENTURA
-F|O Quarteto Fantástico (1994)|FICÇÃO CIENTÍFICA
+F|O Quarteto Fantástico (1994)|AVENTURA
 F|A Casa do Espanto 4 - Decisão para a Loucura (1992)|TERROR
 F|Almôndegas 4 (1992)|COMÉDIA
 F|A Tentação (1993)|THRILLER
 F|Fugindo Para Viver (1991)|THRILLER
 F|Um Tira e Meio (1993)|FAMÍLIA
 F|Dragões em Dose Dupla (1992)|CRIME
-F|Era Uma Vez na China 2 (1992)|COMÉDIA
-F|O Fantasma da Máquina (1993)|TERROR
+F|Era Uma Vez na China 2 (1992)|AÇÃO
+F|O Fantasma da Máquina (1993)|FICÇÃO CIENTÍFICA
 F|Os Pássaros 2: O Ataque Final (1994)|CINEMA TV
-F|Uma Cilada Implacável (1994)|AÇÃO
+F|Uma Cilada Implacável (1994)|CRIME
 F|O Comprador de Armas (1990)|CRIME
 F|Matou a Família e Foi ao Cinema (1991)|THRILLER
-F|Payback (1991)|CRIME
+F|Payback (1991)|AÇÃO
 F|Pulso Zero (1992)|CINEMA TV
-F|O Ninja do Deserto (1992)|AÇÃO
+F|O Ninja do Deserto (1992)|FAROESTE
 F|A Cidade da Esperança (1992)|DRAMA
 F|Um Pai Fujão (1993)|FAMÍLIA
 F|Os Imorais (1990)|CRIME
-F|Feitiço Mortal (1991)|MISTÉRIO
-F|Manequim: A Magia do Amor (1991)|FICÇÃO CIENTÍFICA
+F|Feitiço Mortal (1991)|CINEMA TV
+F|Manequim: A Magia do Amor (1991)|FANTASIA
 F|Morte por Encomenda (1993)|CRIME
 F|A Próxima Vítima (1993)|CINEMA TV
 F|Zhang: O Bárbaro (1993)|FANTASIA
 F|O Maníaco de Hollywood (1992)|MISTÉRIO
-F|Meu Amigo Munchie (1992)|FANTASIA
-F|Noites de Despertar (1992)|TERROR
+F|Meu Amigo Munchie (1992)|FAMÍLIA
+F|Noites de Despertar (1992)|FAROESTE
 F|A Criatura do Cemitério (1990)|TERROR
 F|Warlock 2: O Armageddon (1993)|FANTASIA
 F|O Outro (1991)|DRAMA
@@ -548,18 +575,18 @@ F|Coração Guerreiro (1996)|GUERRA
 F|À Queima Roupa 2 (1997)|CINEMA TV
 F|Fast Money (1996)|AVENTURA
 F|06 (1994)|ROMANCE
-F|O Justiceiro (1995)|AÇÃO
-F|Terra E Liberdade (1995)|HISTÓRIA
-F|Top Dog - Uma Dupla Animal (1995)|FAMÍLIA
+F|O Justiceiro (1995)|CRIME
+F|Terra E Liberdade (1995)|GUERRA
+F|Top Dog - Uma Dupla Animal (1995)|AVENTURA
 F|Terminal Force - A Procura do Cristal Sagrado (1995)|FICÇÃO CIENTÍFICA
-F|Era Uma Vez na China e na América (1997)|FAROESTE
+F|Era Uma Vez na China e na América (1997)|AÇÃO
 F|Mexico (1996)|DOCUMENTÁRIO
 F|A Maldição das Bruxas (1996)|TERROR
 F|Milagre na Rua 34 (1994)|FAMÍLIA
 F|Cyborg Cop 2: O Pior Pesadelo (1994)|FICÇÃO CIENTÍFICA
 F|A Demolidora (1995)|FICÇÃO CIENTÍFICA
-F|Os Três Desejos (1995)|FANTASIA
-F|Cherokee Kid: Promessa de Vingança (1996)|CINEMA TV
+F|Os Três Desejos (1995)|FAMÍLIA
+F|Cherokee Kid: Promessa de Vingança (1996)|FAROESTE
 F|Lutar ou Morrer (1994)|AÇÃO
 F|Cyborg Cop 3: Resgate Espetacular (1995)|FICÇÃO CIENTÍFICA
 F|Rose Hill (1997)|FAROESTE
@@ -573,7 +600,7 @@ F|O ARREBATAMENTO (1998)|VARIADOS
 F|Love from Ground Zero (1998)|DRAMA
 F|The Housekeeper (1998)|DRAMA
 F|Savior: A Última Guerra (1998)|HISTÓRIA
-F|Os Quase Heróis (1998)|AVENTURA
+F|Os Quase Heróis (1998)|COMÉDIA
 F|Uma Noite Mágica (1998)|FAMÍLIA
 F|23 (1998)|THRILLER
 F|Furia (1999)|FICÇÃO CIENTÍFICA
@@ -588,18 +615,18 @@ F|Earth Angels (2001)|FANTASIA
 F|Warlock 3: O Fim da Inocência (1999)|FANTASIA
 F|AmnesiA (2001)|MISTÉRIO
 F|Branca de Neve (2000)|FANTASIA
-F|Bruce Lee: A Jornada de um Guerreiro (2000)|DOCUMENTÁRIO
+F|Bruce Lee: A Jornada de um Guerreiro (2000)|AÇÃO
 F|Above Suspicion (2000)|CINEMA TV
 F|Bruno (2000)|COMÉDIA
 F|Beethoven 4 (2001)|FAMÍLIA
 F|Beethoven 3: Uma Família em Apuros (2000)|FAMÍLIA
 F|Os Melhores Anos de Caco (2002)|FAMÍLIA
-F|Adaptação. (2002)|COMÉDIA
+F|Adaptação. (2002)|CRIME
 F|Cidade Fantasma (2002)|CRIME
 F|2 Perdidos numa Noite Suja (2002)|DRAMA
 F|11/9 (2002)|DOCUMENTÁRIO
 F|The Light of the World (2003)|ANIMAÇÃO
-F|21 (2003)|THRILLER
+F|21 (2003)|CRIME
 F|Gol (2004)|DRAMA
 F|Beethoven 5 (2003)|FAMÍLIA
 F|Abominável (2006)|TERROR
@@ -612,19 +639,19 @@ F|O Guardião 2: Retorno às Minas do Rei Salomão (2006)|FANTASIA
 F|O Guardião: Em Busca da Lança Sagrada (2004)|FANTASIA
 F|Kadaver (2007)|TERROR
 F|My Name Is Sarah (2007)|CINEMA TV
-F|Vigaristas (2008)|CRIME
+F|Vigaristas (2008)|THRILLER
 F|Ataque Terrorista (2007)|CRIME
 F|12 (2007)|MISTÉRIO
 F|Por Toda Minha Vida - Mamonas Assassinas (2008)|MÚSICA
 F|16 (2007)|DRAMA
 F|O Guardião 3: A Maldição do Cálice de Judas (2008)|FANTASIA
 F|Rede de Intrigas (2009)|AÇÃO
-F|Cidade do Crime (2009)|CRIME
+F|Cidade do Crime (2009)|AÇÃO
 F|Aşk Tutulması (2008)|ROMANCE
 F|Garotos Perdidos 3: A Sede (2010)|TERROR
 F|Herois (2010)|AVENTURA
 F|Entre amigos (2010)|ROMANCE
-F|Joe + Belle (2011)|ROMANCE
+F|Joe + Belle (2011)|CRIME
 F|Repórteres de Guerra (2011)|HISTÓRIA
 F|O Solteirão (2010)|ROMANCE
 F|Na Mira dos Assassinos (2011)|CRIME
@@ -646,7 +673,7 @@ F|Lagoa Azul: O Despertar (2012)|CINEMA TV
 F|Até Que a Vida Nos Separe (2012)|CINEMA TV
 F|Paranoia (2012)|THRILLER
 F|Encruzilhada (2012)|VARIADOS
-F|Os Renegados (2012)|AÇÃO
+F|Os Renegados (2012)|FAROESTE
 F|Forces of Nature (2012)|ANIMAÇÃO
 F|No (2012)|HISTÓRIA
 F|Bem-Vindo à Vida (2012)|DRAMA
@@ -663,11 +690,11 @@ F|Noite das Bruxas Macabra (2014)|TERROR
 F|Arcade (2014)|FICÇÃO CIENTÍFICA
 F|Chick Flick (2023)|COMÉDIA
 F|Pink Lady (2024)|DRAMA
-F|Quatro Homens e um Destino (2025)|CRIME
+F|Quatro Homens e um Destino (2025)|AÇÃO
 F|Antes D'eu Era Nós (2025)|MÚSICA
 F|Em Orbita (2023)|VARIADOS
 F|Kocan Kadar Konuş (2015)|ROMANCE
-F|A Carne é Fraca (2025)|ROMANCE
+F|A Carne é Fraca (2025)|TERROR
 F|Vozes do talian (2024)|MÚSICA
 F|Drops From Hell (2024)|TERROR
 F|Suprema (2024)|TERROR
@@ -680,7 +707,7 @@ F|Ferrugem (2015)|DRAMA
 F|Jaco (2015)|MÚSICA
 F|Porque é Novembro (2015)|ROMANCE
 F|Sonsuz Bir Aşk (2015)|COMÉDIA
-F|A Travessia (2015)|AVENTURA
+F|A Travessia (2015)|HISTÓRIA
 F|Jezabel (2024)|TERROR
 F|Eu Vi Azul (2024)|DRAMA
 F|Peter Pan (2015)|FAMÍLIA
@@ -701,20 +728,20 @@ F|Vencendo o Passado (2016)|ROMANCE
 F|No Limite (2016)|CRIME
 F|A Escuridão (2016)|AÇÃO
 F|Matar ou Morrer (2016)|AÇÃO
-F|Silk Road (2017)|ROMANCE
+F|Silk Road (2017)|CRIME
 F|Margaux (2016)|TERROR
 F|À Beira Do Abismo (2017)|COMÉDIA
 F|Latency (2016)|THRILLER
 F|The List (2016)|ROMANCE
 F|Demonios (2017)|THRILLER
-F|Kötü Çocuk (2017)|DRAMA
+F|Kötü Çocuk (2017)|ROMANCE
 F|Deserto em Fogo (2016)|THRILLER
 F|A Escalada (2017)|AVENTURA
 F|Entre a Loucura e a Ficção (2017)|MISTÉRIO
 F|İkimizin Yerine (2016)|ROMANCE
 F|Aşk Uykusu (2017)|ROMANCE
 F|24 (2016)|DRAMA
-F|Trincheira 11 (2017)|TERROR
+F|Trincheira 11 (2017)|GUERRA
 F|Um Presente Inesperado (2022)|CINEMA TV
 F|As Três (2023)|VARIADOS
 F|As Faces de Ali (2023)|COMÉDIA
@@ -733,7 +760,7 @@ F|Em Chamas (2018)|MISTÉRIO
 F|Tripped Up (2018)|VARIADOS
 F|7:07 (2018)|MISTÉRIO
 F|Rüzgar (2018)|FAMÍLIA
-F|Direniş: Karatay (2018)|HISTÓRIA
+F|Direniş: Karatay (2018)|GUERRA
 F|Chao (2018)|ANIMAÇÃO
 F|Hitler vs Picasso: A Obsessão Nazista pela Arte (2018)|DOCUMENTÁRIO
 F|Can Feda (2018)|GUERRA
@@ -746,7 +773,7 @@ F|Operação Resgate – Caverna na Tailândia (2018)|DOCUMENTÁRIO
 F|Desejos Proibidos (2018)|THRILLER
 F|Instinto (2018)|FAMÍLIA
 F|Verão (2003)|MÚSICA
-F|Druker (2019)|DRAMA
+F|Druker (2019)|CRIME
 F|Predadores (2018)|FICÇÃO CIENTÍFICA
 F|Pesadelo (2018)|TERROR
 F|Casa de Praia (2018)|VARIADOS
@@ -767,10 +794,10 @@ F|O Garoto que Desapareceu (2025)|LANÇAMENTO
 F|Mrs. Miracle e a Alegria do Natal (2024)|CINEMA TV
 F|Escola de Papai Noel (2024)|CINEMA TV
 F|Em busca do vôo AF447 (2019)|DOCUMENTÁRIO
-F|Pig (2019)|COMÉDIA
+F|Pig (2019)|TERROR
 F|La Siberia (2019)|DRAMA
 F|Pau pra Toda Obra: Miami (2020)|MÚSICA
-F|Vingança Maligna (2019)|THRILLER
+F|Vingança Maligna (2019)|TERROR
 F|Pacto de Sangue (2019)|TERROR
 F|O Seu Pior Pesadelo (2020)|TERROR
 F|Meu Nome É Patrick Swayze (2019)|DOCUMENTÁRIO
@@ -787,7 +814,7 @@ F|35 (2020)|VARIADOS
 F|Uruguai na Vanguarda (2019)|DOCUMENTÁRIO
 F|Soldado Estrangeiro (2019)|DOCUMENTÁRIO
 F|Tomiris (2019)|GUERRA
-F|Biz Böyleyiz (2020)|COMÉDIA
+F|Biz Böyleyiz (2020)|DRAMA
 F|Don't Go Gentle: A Film About IDLES (2020)|DOCUMENTÁRIO
 F|A Lista dos Desejos (2020)|DRAMA
 F|Brizola (2024)|DOCUMENTÁRIO
@@ -800,12 +827,12 @@ F|Segredos do Putumayo (2020)|DOCUMENTÁRIO
 F|Crisis (2020)|DRAMA
 F|Bad Hair (2020)|TERROR
 F|Separation (2020)|TERROR
-F|TÁR (2020)|TERROR
+F|TÁR (2020)|AVENTURA
 F|Invisíveis (2020)|DOCUMENTÁRIO
 F|Jumbo (2020)|FANTASIA
 F|Conni e o Gato (2020)|ANIMAÇÃO
 F|Pesadelo em Malibu (2021)|MISTÉRIO
-F|Duelo De Dinastias 2 (2020)|ANIMAÇÃO
+F|Duelo De Dinastias 2 (2020)|GUERRA
 F|Zimba (2021)|DOCUMENTÁRIO
 F|Break Even (2020)|AÇÃO
 F|Os Outros (2021)|DRAMA
@@ -816,7 +843,7 @@ F|O Último Guerrilheiro (2021)|GUERRA
 F|Babilonia (2021)|VARIADOS
 F|Deja Vu (2021)|FICÇÃO CIENTÍFICA
 F|Presságio (2021)|VARIADOS
-F|The Clearing (2021)|ANIMAÇÃO
+F|The Clearing (2021)|CINEMA TV
 F|A Matriarca (2021)|COMÉDIA
 F|Retratos de uma Vida: John Lennon (2021)|VARIADOS
 F|Todos a Bordo (2021)|COMÉDIA
@@ -829,7 +856,7 @@ F|Um Bebê Para Chamar de Meu (2023)|DRAMA
 F|Maale: Desejo de Paz (2021)|DOCUMENTÁRIO
 F|O Jantar Está Servido (2021)|DRAMA
 F|Falei! (2021)|COMÉDIA
-F|Um Coração Separado (2021)|COMÉDIA
+F|Um Coração Separado (2021)|ROMANCE
 F|Ruido (2021)|CRIME
 F|O Sentido da Vida (2021)|DOCUMENTÁRIO
 F|Melodia Proibida (2022)|GUERRA
@@ -839,7 +866,7 @@ F|Segurança em Risco (2025)|AÇÃO
 F|Julia (2021)|HISTÓRIA
 F|O Rebelde (Cinema) (2026)|VARIADOS
 F|Valiente: A Tracker Story (2025)|ANIMAÇÃO
-F|Pai (2024)|THRILLER
+F|Pai (2024)|CRIME
 F|Ninguém Vai Te Ouvir Gritar (2025)|TERROR
 F|Vulcão: Fogo debaixo da Terra (2025)|THRILLER
 F|Pequenos Pecados (2025)|ROMANCE
@@ -886,7 +913,7 @@ F|O Destruidor (2025)|AÇÃO
 F|Velha Louca (2025)|THRILLER
 F|Vermin (2025)|TERROR
 F|Drag Queens Contra Zumbis (2025)|LANÇAMENTO
-F|Contos de Nazaré (2025)|DOCUMENTÁRIO
+F|Contos de Nazaré (2025)|CINEMA TV
 F|Honestino (2026)|LANÇAMENTO
 F|Nosso Segredo (2026)|LANÇAMENTO
 F|Madden O Homem e o Jogo (2026)|LANÇAMENTO
@@ -907,19 +934,19 @@ F|A Arte de Ser Heumann (2026)|LANÇAMENTO
 F|Allen (2026)|LANÇAMENTO
 F|Stargate (2026)|LANÇAMENTO
 F|Run (2025)|THRILLER
-F|Fogo Contra Fogo (2012)|AÇÃO
+F|Fogo Contra Fogo (2012)|CRIME
 F|A Joia do Nilo (1985)|AVENTURA
 F|Amor e Vingança (1985)|DRAMA
 F|Policial do Futuro (1990)|FANTASIA
 F|Shootfighter 2 (1996)|AÇÃO
 F|Rota de Fuga (1999)|THRILLER
-F|Suando Frio (1999)|COMÉDIA
+F|Suando Frio (1999)|AÇÃO
 F|Twist (2003)|DRAMA
 F|O Pastor (2008)|CRIME
 F|Sequestro (2009)|DOCUMENTÁRIO
-F|Vingança Sem Limites (2012)|ROMANCE
+F|Vingança Sem Limites (2012)|AÇÃO
 F|TC (2000)|FICÇÃO CIENTÍFICA
-F|Operação Kickbox 3 - Sem Retorno (1995)|AÇÃO
+F|Operação Kickbox 3 - Sem Retorno (1995)|CRIME
 F|Munique (2005)|HISTÓRIA
 F|Balas de Sangue (2006)|AÇÃO
 F|Paintball: Jogue Para Sobreviver (2009)|TERROR
@@ -928,7 +955,7 @@ F|Chen Zhen: A Lenda dos Punhos de Aço (2010)|HISTÓRIA
 F|Bob Roberts (1992)|COMÉDIA
 F|Super-Heróis do Oeste (1995)|FAROESTE
 F|O Último Guerreiro das Estrelas (1984)|FICÇÃO CIENTÍFICA
-F|10 Minutos Para Morrer (1983)|DRAMA
+F|10 Minutos Para Morrer (1983)|THRILLER
 F|A Fronteira (1980)|CRIME
 F|Nossa Escola de Samba (1965) (1965)|DOCUMENTÁRIO
 F|O Policial Desconhecido (1941) (1941)|CRIME
@@ -946,7 +973,7 @@ F|Vida (2017)|FICÇÃO CIENTÍFICA
 F|Choke (2019) (2019)|THRILLER
 F|O Pacote (2013)|ROMANCE
 F|Invasores (2016)|VARIADOS
-F|Aprendendo a Amar (2023)|CINEMA TV
+F|Aprendendo a Amar (2023)|FAMÍLIA
 F|Em Busca De Um Milagre (2005)|COMÉDIA
 F|Está Tudo Bem (2024)|DRAMA
 F|From the River to the Sea - Um Filme Sobre a Guerra em Israel 4K (2024) (2024)|FILMES 4K
@@ -965,7 +992,7 @@ F|Perseguição Explosiva (2018)|AÇÃO
 F|Troiane (2021)|DOCUMENTÁRIO
 F|Horacio (2020)|ANIMAÇÃO
 F|A Hora da Estrela (1986) (1986)|DRAMA
-F|Dirty: O Poder da Corrupção (2005)|DRAMA
+F|Dirty: O Poder da Corrupção (2005)|CRIME
 F|Vingança (2008)|THRILLER
 F|31 (2019)|THRILLER
 F|Amor e Balas (1979)|CRIME
@@ -1101,7 +1128,7 @@ F|A Fúria de Becky 4K (2023) (2023)|FILMES 4K
 F|Esquadrão de Elite (2015)|AÇÃO
 F|CamGirls - 0|DOCUMENTÁRIO
 F|Expedição no Everest (2020) (2020)|DOCUMENTÁRIO
-F|Turma da Mônica em Cine Gibi 3 Planos InfalIveis (2008) (2008)|ANIMAÇÃO
+F|Turma da Mônica em Cine Gibi 3 Planos InfalIveis (2008) (2008)|FAMÍLIA
 F|Chris e Martina: O Último Set 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|A Garota do Livro (2015) (2015)|DRAMA
 F|Partes Ignoradas (2000) (2000)|ROMANCE
@@ -1301,7 +1328,7 @@ F|Amores Urbanos (2016) (2016)|COMÉDIA
 F|Puella Magi Madoka Magica the Movie Part II: Eternal (2012)|ANIMAÇÃO
 F|Jornada Pela Justiça (2010)|CINEMA TV
 F|A Guerra dos Botões (1962) (1962)|FAMÍLIA
-F|Kung Fury (CURTA) (2015)|FANTASIA
+F|Kung Fury (CURTA) (2015)|FICÇÃO CIENTÍFICA
 F|Boulevard 4K [HDR] (2026)|LANÇAMENTO
 F|Mahalia - 0|VARIADOS
 F|O Coiote (2013)|AÇÃO
@@ -1536,7 +1563,7 @@ F|Hamlet (1996)|DRAMA
 F|Dossiê Fauci 4K (2026) (2026)|LANÇAMENTO
 F|The Adults (2010)|DOCUMENTÁRIO
 F|O Salário do Medo (1953) (1953)|AVENTURA
-F|Amigos para Sempre (2019) (2019)|FAMÍLIA
+F|Amigos para Sempre (2019) (2019)|AVENTURA
 F|Um Dia e Meio 4K [DV][HDR] (2023) (2023)|FILMES 4K
 F|A Cidadela dos Robinsons (1940)|AVENTURA
 F|A Triste Figura (2018) (2018)|TERROR
@@ -1554,7 +1581,7 @@ F|CTRL (2018)|FICÇÃO CIENTÍFICA
 F|Mistérios De Lisboa (2010)|DRAMA
 F|A Última Jornada (2017)|GUERRA
 F|Travessia Brasil-Haiti (2019) (2019)|DOCUMENTÁRIO
-F|Zoando na TV (1999) (1999)|FAMÍLIA
+F|Zoando na TV (1999) (1999)|FANTASIA
 F|Jimmy Bolha (2001) (2001)|AVENTURA
 F|Rapsódia Para o Homem Negro (2015) (2015)|THRILLER
 F|O Defensor - Protegendo o Inimigo (2004) (2004)|AVENTURA
@@ -1573,8 +1600,8 @@ F|Desastre Total: A Seita da American Apparel 4K [DV][HDR] (2025) (2025)|FILMES 
 F|Trustor: Por Dentro do Escândalo Financeiro 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Jinxed (2013) (2013)|CINEMA TV
 F|The Beads [L] (2024)|LEGENDADO
-F|Hulk vs. Wolverine (2009) (2009)|ANIMAÇÃO
-F|Batman vs. Drácula (2005) (2005)|ANIMAÇÃO
+F|Hulk vs. Wolverine (2009) (2009)|FANTASIA
+F|Batman vs. Drácula (2005) (2005)|FANTASIA
 F|Alma de Caçador 4K [DV][HDR] (2024) (2024)|FILMES 4K
 F|Don Quijote cabalga de nuevo (1973) (1973)|COMÉDIA
 F|Helen (2020) (2020)|DRAMA
@@ -1758,7 +1785,7 @@ F|Todos A Bordo - 0|VARIADOS
 F|A Grande Luta (2021)|DRAMA
 F|Kentucky em Chamas (2019) (2019)|THRILLER
 F|Poder do Amor (1995)|COMÉDIA
-F|O Mágico Inesquecível (1978) (1978)|FANTASIA
+F|O Mágico Inesquecível (1978) (1978)|FAMÍLIA
 F|Meu Lugar no Mundo (2022) (2022)|DRAMA
 F|Silvio (2021)|DRAMA
 F|Our Holiday Story (2024) (2024)|CINEMA TV
@@ -1815,13 +1842,13 @@ F|Euller Miller - Entre Dois Mundos (2018) (2018)|DOCUMENTÁRIO
 F|Em Busca de Lélia (2017) (2017)|DOCUMENTÁRIO
 F|Fátima (2017) (2018)|DRAMA
 F|Glória (1980)|CRIME
-F|Dora: Diga Hello para a Aventura (2023) (2023)|FAMÍLIA
+F|Dora: Diga Hello para a Aventura (2023) (2023)|ANIMAÇÃO
 F|Ponto de Colisão (2009) (2009)|THRILLER
 F|The Fires (2025) (2025)|DOCUMENTÁRIO
 F|Morte no Funeral (2007)|COMÉDIA
 F|Do Outro Lado Da Linha (2024)|VARIADOS
 F|Guia de Viagem para o Amor 4K [DV][HDR] (2023) (2023)|FILMES 4K
-F|Alaska (1996)|FAMÍLIA
+F|Alaska (1996)|AVENTURA
 F|O Porteiro Do Dia (2016) (2016)|ROMANCE
 F|Um Quixote Sem Mancha (1969) (1969)|COMÉDIA
 F|Os Caca Fantasmas (1988)|FAMÍLIA
@@ -2175,7 +2202,7 @@ F|A Captura 4K [DV][HDR] (2026) (2026)|FILMES 4K
 F|O Romance de um Trapaceiro (1936) (1936)|CRIME
 F|Pose (2019)|VARIADOS
 F|Amores e Jogos de Verão (2025) (2025)|COMÉDIA
-F|Blackout (2008)|TERROR
+F|Blackout (2008)|THRILLER
 F|tick… BOOM! (2009)|DRAMA
 F|Sequestro (1971)|CRIME
 F|60 Minutos para Morrer (2017)|TERROR
@@ -2192,7 +2219,7 @@ F|Sonhos e Desejos (2006) (2006)|DRAMA
 F|Winter Thaw (2016) (2016)|FANTASIA
 F|Correndo Por um Sonho (2019)|DRAMA
 F|A Mulher Que Inventou o Amor (1980) (1980)|ROMANCE
-F|Sindrome de Estocolmo (2012)|THRILLER
+F|Sindrome de Estocolmo (2012)|CRIME
 F|Só por Uma Noite 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Corrida Contra o Tempo 4K [HDR] (2026) (2026)|LANÇAMENTO
 F|Se Arrependimento Matasse (2019) (2019)|DRAMA
@@ -2356,7 +2383,7 @@ F|Unabomber 4K [DV][HDR] (2026)|LANÇAMENTO
 F|O Bolo do Presidente 4K (2026) (2026)|FILMES 4K
 F|O Último Tiro Certo 4K (2026) (2026)|LANÇAMENTO
 F|Cartas de Redenção 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
-F|Psycho-Pass: Pecadores do Sistema Caso 3 - No Reino Além é ____ (2019) (2019)|ANIMAÇÃO
+F|Psycho-Pass: Pecadores do Sistema Caso 3 - No Reino Além é ____ (2019) (2019)|FICÇÃO CIENTÍFICA
 F|Mother Mary 4K (2026)|FILMES 4K
 F|Descendentes: País das Maravilhas Malvado 4K [DV][HDR] (2026) (2026)|FILMES 4K
 F|Bandido 4K (2025)|FILMES 4K
@@ -2580,8 +2607,8 @@ F|Em Meus Sonhos (2015) (2015)|CINEMA TV
 F|Sua Culpa: Londres 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Diário Íntimo (1992) (1992)|CINEMA TV
 F|Shimmer Lake (2017) (2017)|MISTÉRIO
-F|Barbie: O Quebra-Nozes (2001) (2001)|ANIMAÇÃO
-F|Dinheiro em Jogo (2016) (2016)|CRIME
+F|Barbie: O Quebra-Nozes (2001) (2001)|FAMÍLIA
+F|Dinheiro em Jogo (2016) (2016)|THRILLER
 F|Identidades em Jogo 4K (2024) (2024)|FILMES 4K
 F|O Corvo 4K (1994) (1994)|FILMES 4K
 F|A Saga de um Herói (1993) (1993)|AVENTURA
@@ -2902,7 +2929,7 @@ F|Gran Turismo – De Jogador a Corredor (2023)|AVENTURA
 F|NARUTO -ナルト- THE CROSS ROADS (2009)|ANIMAÇÃO
 F|Ghost in the Shell - SAC_2045 – Guerra Sustentavel (2021)|ANIMAÇÃO
 F|O Show da Luna – Das Ilhas ao Continente (2019)|ANIMAÇÃO
-F|Scooby-Doo! E a Espad‪a‬ (2021)|FAMÍLIA
+F|Scooby-Doo! E a Espad‪a‬ (2021)|ANIMAÇÃO
 F|Batman:  O Longo Dia das Bruxas – Parte 1 (2021)|ANIMAÇÃO
 F|Liga da Justiça Sombria: Guerra de Apokolip‪s‬ (2020)|ANIMAÇÃO
 F|A Princesa Encantada: Era Uma Vez… (2023)|FAMÍLIA
@@ -2921,7 +2948,7 @@ F|O Jogo de Amor – Odio (2021)|ROMANCE
 F|Hudson – Os Altos e Baixos da Vida (2019)|COMÉDIA
 F|Murder Mouse Parque da Morte (2025) (2025)|LANÇAMENTO
 F|O Novato (2003) (2003)|AÇÃO
-F|Rota Mortal (2024) (2024)|AÇÃO
+F|Rota Mortal (2024) (2024)|TERROR
 F|Falando de Amor (1995) (1995)|ROMANCE
 F|Jeitosinha (2017) (2017)|COMÉDIA
 F|Carmen A Hip Hopera (2001) (2001)|MÚSICA
@@ -2951,7 +2978,7 @@ F|Gajab Raat (2026)|LANÇAMENTO
 F|Contra o Furacao (2026)|LANÇAMENTO
 F|Fragmentada (2023)|LANÇAMENTO
 F|Thomas E Seus Amigos: A Grande Corrida (2016)|MÚSICA
-F|Napoleon - As Aventuras de um Cãozinho Valente (1995)|FAMÍLIA
+F|Napoleon - As Aventuras de um Cãozinho Valente (1995)|AVENTURA
 F|Pippi Meia-longa (1997)|ANIMAÇÃO
 F|A Base - Desafiando o Perigo (1999)|AÇÃO
 F|Escapando do Inferno (2000)|FANTASIA
@@ -2990,7 +3017,7 @@ F|O Garoto-Formiga (2013)|FAMÍLIA
 F|Férias da Família Johnson (2004)|FAMÍLIA
 F|Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)|FANTASIA
 F|Naruto: Guardiões do Reino da Lua Crescente (2006)|ANIMAÇÃO
-F|Naruto: A Lenda da Pedra de Gelel (2005)|FANTASIA
+F|Naruto: A Lenda da Pedra de Gelel (2005)|ANIMAÇÃO
 F|Tudo Pelo Poder (2011)|DRAMA
 F|Outback Rabbis (2019)|VARIADOS
 F|Chair of the Duwamish Tribe (2018)|VARIADOS
@@ -3016,7 +3043,7 @@ F|Annie (2014)|FAMÍLIA
 F|Resgate em Malibu (2019)|FAMÍLIA
 F|My Brother's Keeper (2021)|FAMÍLIA
 F|O Detonador (2006)|AÇÃO
-F|A Garota Final (2015)|AÇÃO
+F|A Garota Final (2015)|THRILLER
 F|Pandora (2016)|AÇÃO
 F|Megiddo (2001)|FANTASIA
 F|Antes Que Eu Vá (2017)|FANTASIA
@@ -14282,7 +14309,7 @@ F|STILLNESS IN WONDERLAND: THE FILM (2016)|MÚSICA
 F|Ontem Havia Coisas Estranhas no Céu (2020)|FICÇÃO CIENTÍFICA
 F|Silvio Santos Vem Aí (2025)|HISTÓRIA
 F|#SalveRosa (2025)|THRILLER
-F|Um Stalker Apaixonado (2025)|THRILLER
+F|Um Stalker Apaixonado (2025)|TERROR
 F|Legítima Defesa (2017)|DOCUMENTÁRIO
 F|As Irmãs Vampiras 3: Viagem para a Transilvânia (2016)|FANTASIA
 F|GWF Women's Wrestling Revolution 5 (2017)|AÇÃO
@@ -14297,7 +14324,7 @@ F|A Conspiracao Condor (2026)|LANÇAMENTO
 F|Matança Necessária (2010)|GUERRA
 F|A Restauração (2024)|THRILLER
 F|Darkgame: O Jogo Da Morte (2024)|TERROR
-F|Iracema (2024)|FANTASIA
+F|Iracema (2024)|FICÇÃO CIENTÍFICA
 F|Crise da Meia Idade (2016)|ROMANCE
 F|Alienígena (2023)|DRAMA
 F|O Grande Hotel (1944)|COMÉDIA
@@ -14396,7 +14423,7 @@ F|Além da Vida (2017)|FANTASIA
 F|Espelhos do Medo 2 (2010)|FANTASIA
 F|Corra que tem Loucos por Aí! (2008)|FANTASIA
 F|Most Dangerous Game (2020)|AVENTURA
-F|Kraken: Terror no Mar (2025)|AVENTURA
+F|Kraken: Terror no Mar (2025)|FICÇÃO CIENTÍFICA
 F|O Agente (2007)|AVENTURA
 F|Oddbods: Festinha Monstruosa (2018)|ANIMAÇÃO
 F|Oddbods: Natal Atrapalhado (2018)|ANIMAÇÃO
@@ -14619,7 +14646,7 @@ F|O Cativeiro (2010)|TERROR
 F|Uma Véspera de Ano Novo Real (2017)|CINEMA TV
 F|A Estação do Terror (2025)|MISTÉRIO
 F|Thomas e Seus Amigos: Aventura de Coragem - O Filme (2014)|ANIMAÇÃO
-F|A Maçã e o Bicho da Maçã (2009)|FAMÍLIA
+F|A Maçã e o Bicho da Maçã (2009)|ANIMAÇÃO
 F|Curse of the Shark - 0 (2026)|LANÇAMENTO
 F|Máfia de Mumbai: Polícia Contra o Crime Organizado (2023)|DOCUMENTÁRIO
 F|American Fighter - QUALIDADE CINEMA (2020)|AÇÃO
@@ -14776,7 +14803,7 @@ F|Jesse James - O Roubo do Trem Negro (2018)|FAROESTE
 F|Sentidos do Amor (2011)|FICÇÃO CIENTÍFICA
 F|Fim da Linha (2016)|AÇÃO
 F|o Mensageiro de Deus (2015)|HISTÓRIA
-F|Sereia Predadora (2016)|THRILLER
+F|Sereia Predadora (2016)|TERROR
 F|Blood Money: Aborto Legalizado (2010)|DOCUMENTÁRIO
 F|Parada Inesperada (2013)|FAMÍLIA
 F|Confronto Final (2014)|AÇÃO
@@ -14797,7 +14824,7 @@ F|Drácula 2 - A Ascensão (2003)|TERROR
 F|2001 Maníacos (2005)|TERROR
 F|Flubber: Uma Invenção Desmiolada (1997)|FAMÍLIA
 F|O Mundo de Sofia (1999)|FAMÍLIA
-F|Os Pequeninos (1997)|FANTASIA
+F|Os Pequeninos (1997)|FAMÍLIA
 F|Tugger: O Jipinho Que Queria Voar (2005)|ANIMAÇÃO
 F|Digimon X-Evolution (2005)|CINEMA TV
 F|Os Animaniacs e a Estrela dos Desejos (1999)|MÚSICA
@@ -15302,7 +15329,7 @@ F|Um Lutador Lendário (2020)|AÇÃO
 F|O Último Voo (2004)|AÇÃO
 F|A Porrada Vai Comer! (2024)|AÇÃO
 F|O Arrebatamento (1998)|FANTASIA
-F|Odisseu e a Ilha da Neblina (2008)|AVENTURA
+F|Odisseu e a Ilha da Neblina (2008)|FANTASIA
 F|A Rosa Púrpura do Cairo (1985)|FANTASIA
 F|O Menino Golfinho (2022)|ANIMAÇÃO
 F|From Time to Time (2009)|FANTASIA
@@ -15437,7 +15464,7 @@ F|Primitivo (2007)|AVENTURA
 F|Tempestade (2022)|AVENTURA
 F|Scarlet (2025)|ANIMAÇÃO
 F|A Place Without Fear (2024)|ANIMAÇÃO
-F|Grand Prix: A Toda Velocidade (2025)|ANIMAÇÃO
+F|Grand Prix: A Toda Velocidade (2025)|AVENTURA
 F|Homem de Ferro: A Batalha Contra Ezekiel Stane (2013)|ANIMAÇÃO
 F|Um Pouco de Caos (2015)|ROMANCE
 F|Quebra de Fidelidade (1997)|ROMANCE
@@ -15583,7 +15610,7 @@ F|Marcados Pelo Sangue (1993)|CRIME
 F|Ninguém é Perfeito (1999)|CRIME
 F|A Última Noite de Bóris Grushenko (1975)|HISTÓRIA
 F|Garota Desconhecida (2023)|THRILLER
-F|Ánimas (2018)|TERROR
+F|Ánimas (2018)|THRILLER
 F|O Homem Mais Procurado (2014)|THRILLER
 F|As Palavras (2012)|THRILLER
 F|Bonitinha mas Ordinária ou Otto Lara Rezende (1981)|THRILLER
@@ -15644,7 +15671,7 @@ F|30 Minutos ou Menos [L] (2011)|LEGENDADO
 F|Constantine: Cidade de Demônios [L] (2018)|LEGENDADO
 F|Guerreiro Americano [L] (1985)|LEGENDADO
 F|30 Minutos ou Menos (2011)|AVENTURA
-F|Maximum Ride: Projeto Angel (2016)|FANTASIA
+F|Maximum Ride: Projeto Angel (2016)|AVENTURA
 F|O Enigma da Pirâmide (1985)|AVENTURA
 F|A Lenda do Dragão Milenar (2011)|ANIMAÇÃO
 F|Uma Segunda Chance (2013)|CINEMA TV
@@ -15723,7 +15750,7 @@ F|Com Amor [L] (2026)|LEGENDADO
 F|Criaturas Extraordinariamente Brilhantes [L] (2026)|LANÇAMENTO
 F|Para o Que Der e Vier [L] (2013)|LEGENDADO
 F|Dead Leaves (2004)|ANIMAÇÃO
-F|Ursinho Pooh: Um Ano Muito Feliz (2002)|ANIMAÇÃO
+F|Ursinho Pooh: Um Ano Muito Feliz (2002)|FAMÍLIA
 F|De Volta ao Meu Coração (2023)|CINEMA TV
 F|Quatro Mães (2025)|COMÉDIA
 F|Amazônia Azul (2024)|DOCUMENTÁRIO
@@ -15803,7 +15830,7 @@ F|John Wick 3 (2019)|AÇÃO
 F|Rambo Ate O Fim (2019)|AÇÃO
 F|Hellboy (2019)|FANTASIA
 F|Shazam! (2019)|FANTASIA
-F|Pokémon: Detetive Pikachu (2019)|FANTASIA
+F|Pokémon: Detetive Pikachu (2019)|AVENTURA
 F|Unplanned [L] (2019)|LEGENDADO
 F|The Peanut Butter Falcon [L] (2019)|LEGENDADO
 F|Undertone [L] (2026)|LANÇAMENTO
@@ -15918,7 +15945,7 @@ F|Historias Assustadoras Para Contar No Escuro (2019)|AVENTURA
 F|O Falcao Manteiga De Amendoim (2019)|AVENTURA
 F|Capitã Marvel (2019)|AVENTURA
 F|X-Men: Fênix Negra (2019)|AVENTURA
-F|Projeto Gemini (2019)|AVENTURA
+F|Projeto Gemini (2019)|FICÇÃO CIENTÍFICA
 F|Anna: O Perigo Tem Nome (2019)|AVENTURA
 F|Dora e a Cidade Perdida (2019)|FAMÍLIA
 F|Wastelander - Guerreiros do Deserto - (2018)|AVENTURA
@@ -16009,7 +16036,7 @@ F|Em Busca do Vale Encantado XIII: A União dos Amigos (2007)|ANIMAÇÃO
 F|Em Busca do Vale Encantado VIII: A Grande Nevasca (2001)|ANIMAÇÃO
 F|Monstros da Califórnia (2023)|LANÇAMENTO
 F|Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)|ANIMAÇÃO
-F|Em Busca do Vale Encantado X: A Grande Migração (2003)|FAMÍLIA
+F|Em Busca do Vale Encantado X: A Grande Migração (2003)|ANIMAÇÃO
 F|A Pequena Amélie (2025)|ANIMAÇÃO
 F|A Filha do Meu Melhor Amigo (2011)|ROMANCE
 F|Como Esquecer (2010)|DRAMA
@@ -16072,7 +16099,7 @@ F|Lobos (2022) (2025)|DOCUMENTÁRIO
 F|Untold O Rei em Xeque (2026) (2026)|DOCUMENTÁRIO
 F|João e Maria (1988) (1988)|FANTASIA
 F|No Mundo da Lua (2015) (2015)|ANIMAÇÃO
-F|Scooby-Doo! Piratas à Bordo (2006) (2006)|FANTASIA
+F|Scooby-Doo! Piratas à Bordo (2006) (2006)|FAMÍLIA
 F|Uma Emboscada para o Rei (2022) (2022)|AÇÃO
 F|Missao Refugio (2026) (2026)|AÇÃO
 F|Cabana da Morte (2017) (2017)|AÇÃO
@@ -16543,11 +16570,11 @@ F|Carvana (2018)|DOCUMENTÁRIO
 F|Avenida Brasília Formosa (2010)|DOCUMENTÁRIO
 F|Minha Filha É Um Quarterback (2008)|FAMÍLIA
 F|Pequenos Grandes Astros 2 (2006)|FAMÍLIA
-F|O Recomeço (2011)|FANTASIA
+F|O Recomeço (2011)|FAMÍLIA
 F|o Assassino (2001)|AÇÃO
 F|Invasão U.S.A. (1985)|AÇÃO
 F|Il legionario (2022)|AÇÃO
-F|Treinada para Matar (2024)|THRILLER
+F|Treinada para Matar (2024)|AÇÃO
 F|Contrato das Sombras (2024)|FANTASIA
 F|Avatar: Fogo e Cinzas [Cinema] - 2025|FANTASIA
 F|Exorcismus: A Possessão [L] (2010)|LEGENDADO
@@ -16860,7 +16887,7 @@ F|Trinity e o Meu Nome (1971)|FAROESTE
 F|Faroeste Caboclo (2013)|FAROESTE
 F|Rapida e Mortal (1995)|FAROESTE
 F|O Regresso (2015)|FAROESTE
-F|A Balada de Buster Scruggs (2018)|MÚSICA
+F|A Balada de Buster Scruggs (2018)|FAROESTE
 F|O Tesouro de Sierra Madre (1948)|FAROESTE
 F|Wyatt Earp (1994)|FAROESTE
 F|Em Busca da Justica (2015)|FAROESTE
@@ -16955,7 +16982,7 @@ F|O Xerife Pistoleiro (2017)|FAROESTE
 F|Os 6 Ridículos (2015)|FAROESTE
 F|Jovens Demais para Morrer (1990)|FAROESTE
 F|Inferno no Faroeste (2013)|FAROESTE
-F|Spirit: O Indomável (2021)|ANIMAÇÃO
+F|Spirit: O Indomável (2021)|FAROESTE
 F|O Rapto (2017)|FAROESTE
 F|Ladrões de Ouro (2025)|FAROESTE
 F|O Fora da Lei (2021)|FAROESTE
@@ -17172,7 +17199,7 @@ F|O Paciente Inglês (1996)|GUERRA
 F|Tróia (2004)|GUERRA
 F|Eterno Amor (2004)|GUERRA
 F|Enigma (2001)|GUERRA
-F|A 2º Guerra Mundial Vista do Espaço (2012)|HISTÓRIA
+F|A 2º Guerra Mundial Vista do Espaço (2012)|GUERRA
 F|Posto de Combate (2020)|GUERRA
 F|Nascido em 4 de Julho (1989)|GUERRA
 F|Os Canhoes de Navarone (1961)|GUERRA
@@ -17625,7 +17652,7 @@ F|Simone e Simaria - Bar das Coleguinhas (2015)|MÚSICA
 F|Roupa Nova: 30 Anos Ao Vivo (2010)|MÚSICA
 F|Barbie Rainhas do Rock (2015)|MÚSICA
 F|Bon Jovi: Live At Madison Square Garden (2009)|MÚSICA
-F|A Galinha Turuleca (2020)|MÚSICA
+F|A Galinha Turuleca (2020)|ANIMAÇÃO
 F|James Brown - Live In Montreux Jazz Festival (1981)|MÚSICA
 F|Na Trilha da Fama (2004)|MÚSICA
 F|Beatles 64 (2024)|MÚSICA
@@ -18464,7 +18491,7 @@ F|Maligno (2021)|MISTÉRIO
 F|Jogos Mortais (2004)|MISTÉRIO
 F|A Noite Das Brincadeiras Mortais - April Fools Day (1986)|MISTÉRIO
 F|Pacto Secreto (2009)|MISTÉRIO
-F|Sem Escalas (2014)|MISTÉRIO
+F|Sem Escalas (2014)|AÇÃO
 F|Cliente Morto Não Paga (1982)|MISTÉRIO
 F|Mau-olhado (2020)|MISTÉRIO
 F|Vem com o Papai (2019)|MISTÉRIO
@@ -19091,7 +19118,7 @@ F|O Pálido Olho Azul (2022)|MISTÉRIO
 F|Mercy: Golpe de Misericórdia (2023)|MISTÉRIO
 F|Batman (2022)|MISTÉRIO
 F|As Cores do Mal: Vermelho (2024)|MISTÉRIO
-F|O Contador 2 (2025)|MISTÉRIO
+F|O Contador 2 (2025)|CRIME
 F|Encontros (2021)|MISTÉRIO
 F|Rua do Medo: Rainha do Baile (2025)|MISTÉRIO
 F|Drop: Ameaça Anônima (2025)|MISTÉRIO
@@ -19171,7 +19198,7 @@ F|A Invasao (2018)|FICÇÃO CIENTÍFICA
 F|Cacada Jurassica (2021)|FICÇÃO CIENTÍFICA
 F|Battle Star Wars (2020)|FICÇÃO CIENTÍFICA
 F|Victor Frankenstein (2015)|FICÇÃO CIENTÍFICA
-F|Cocoon - A Aventura dos Corais Perdidos (1985)|FICÇÃO CIENTÍFICA
+F|Cocoon - A Aventura dos Corais Perdidos (1985)|MISTÉRIO
 F|The Alternate (2021)|FICÇÃO CIENTÍFICA
 F|Codigo Terror (2022)|FICÇÃO CIENTÍFICA
 F|Coherence (2013)|FICÇÃO CIENTÍFICA
@@ -19290,7 +19317,7 @@ F|Drones (2018)|FICÇÃO CIENTÍFICA
 F|O Dia Depois de Amanha (2004)|AVENTURA
 F|Marjorie Prime (2017)|FICÇÃO CIENTÍFICA
 F|O Nevoeiro (2007)|FICÇÃO CIENTÍFICA
-F|Deep (2021)|FICÇÃO CIENTÍFICA
+F|Deep (2021)|MISTÉRIO
 F|Watchmen: O Filme (2009)|FICÇÃO CIENTÍFICA
 F|O Vingador do Futuro (2012)|FICÇÃO CIENTÍFICA
 F|Tubarao Toxico (2017)|FICÇÃO CIENTÍFICA
@@ -19352,7 +19379,7 @@ F|Viagem 2: A Ilha Misteriosa (2012)|AVENTURA
 F|Ex Machina Instinto Artificial (2015)|FICÇÃO CIENTÍFICA
 F|The King of Fighters: A Batalha Final (2009)|FICÇÃO CIENTÍFICA
 F|Aliens: O Resgate (1986)|FICÇÃO CIENTÍFICA
-F|O Incrivel Hulk (2008)|AVENTURA
+F|O Incrivel Hulk (2008)|FICÇÃO CIENTÍFICA
 F|Força Sinistra (1985)|FICÇÃO CIENTÍFICA
 F|A Hospedeira (2013)|AVENTURA
 F|Cubo 2: Hipercubo (2002)|FICÇÃO CIENTÍFICA
@@ -19366,7 +19393,7 @@ F|Transformers: A Vingança dos Derrotados (2009)|AVENTURA
 F|Jogos Vorazes: Em Chamas (2013)|FICÇÃO CIENTÍFICA
 F|Perdidos no Espaço (1998)|AVENTURA
 F|O Grande Truque (2006)|FICÇÃO CIENTÍFICA
-F|Homem-Formiga e a Vespa (2018)|FICÇÃO CIENTÍFICA
+F|Homem-Formiga e a Vespa (2018)|AVENTURA
 F|A Colônia (1997)|FICÇÃO CIENTÍFICA
 F|A Tumba do Diabo (2009)|FICÇÃO CIENTÍFICA
 F|A Outra Face (1997)|FICÇÃO CIENTÍFICA
@@ -19385,7 +19412,7 @@ F|Sinais (2002)|FICÇÃO CIENTÍFICA
 F|Os Vingadores: The Avengers (2012)|FICÇÃO CIENTÍFICA
 F|Star Trek (2009)|AVENTURA
 F|Evolução (2001)|FICÇÃO CIENTÍFICA
-F|Guardiões da Galáxia - Vol. 2 (2017)|AVENTURA
+F|Guardiões da Galáxia - Vol. 2 (2017)|FICÇÃO CIENTÍFICA
 F|A Noite Devorou o Mundo (2018)|FICÇÃO CIENTÍFICA
 F|I Am Mother (2019)|FICÇÃO CIENTÍFICA
 F|Jornada Nas Estrelas 3 (1984)|FICÇÃO CIENTÍFICA
@@ -19447,7 +19474,7 @@ F|Blade: Trinity (2004)|FICÇÃO CIENTÍFICA
 F|Black Noise (2023)|FICÇÃO CIENTÍFICA
 F|Re-Animator: A Hora dos Mortos-Vivos (1985)|FICÇÃO CIENTÍFICA
 F|IO - O Ultimo na Terra (2019)|FICÇÃO CIENTÍFICA
-F|Arquivo X Eu Quero Acreditar (2008)|MISTÉRIO
+F|Arquivo X Eu Quero Acreditar (2008)|FICÇÃO CIENTÍFICA
 F|A Fuga do Planeta dos Macacos (1971)|FICÇÃO CIENTÍFICA
 F|Substitutos (2009)|FICÇÃO CIENTÍFICA
 F|As Strippers Zumbi (2008)|FICÇÃO CIENTÍFICA
@@ -19679,7 +19706,7 @@ F|Alligator O Jacare Gigante (1980)|FICÇÃO CIENTÍFICA
 F|Edifício do Medo (2024)|FICÇÃO CIENTÍFICA
 F|O que se Esconde nas Sombras (2024)|FICÇÃO CIENTÍFICA
 F|Shin Kamen Rider (2023)|FICÇÃO CIENTÍFICA
-F|Something in the Dirt (2022)|FICÇÃO CIENTÍFICA
+F|Something in the Dirt (2022)|MISTÉRIO
 F|Mutacao (1997)|FICÇÃO CIENTÍFICA
 F|Nosso Amigo Extraordinario (2023)|FICÇÃO CIENTÍFICA
 F|Zero Contact (2022)|FICÇÃO CIENTÍFICA
@@ -19692,7 +19719,7 @@ F|Almost Human (2020)|FICÇÃO CIENTÍFICA
 F|Barbosa (1988)|FICÇÃO CIENTÍFICA
 F|Zombio 2: Chimarrão Zombies (2013)|FICÇÃO CIENTÍFICA
 F|ROMI (2023)|FICÇÃO CIENTÍFICA
-F|Sentinel (2024)|FICÇÃO CIENTÍFICA
+F|Sentinel (2024)|AÇÃO
 F|Vírus (2009)|FICÇÃO CIENTÍFICA
 F|A Invasão (2019)|FICÇÃO CIENTÍFICA
 F|De Roger Corman Corrida Mortal|FICÇÃO CIENTÍFICA
@@ -19729,7 +19756,7 @@ F|Levels (2024)|FICÇÃO CIENTÍFICA
 F|Blade Runner|FICÇÃO CIENTÍFICA
 F|Little Fish (2021)|FICÇÃO CIENTÍFICA
 F|The Captives (2024)|FICÇÃO CIENTÍFICA
-F|Go Don't Go (2021)|FICÇÃO CIENTÍFICA
+F|Go Don't Go (2021)|MISTÉRIO
 F|Best Cop Ever (2024)|FICÇÃO CIENTÍFICA
 F|A Cela 2 (2009)|FICÇÃO CIENTÍFICA
 F|Jeruzalem (2016)|FICÇÃO CIENTÍFICA
@@ -19775,7 +19802,7 @@ F|Policial do Futuro (2016)|FICÇÃO CIENTÍFICA
 F|O Sobrevivente (2025)|FICÇÃO CIENTÍFICA
 F|Camisa de Força (2005)|FANTASIA
 F|A Guerra do Amanhã (2021)|AVENTURA
-F|007 Contra o Foguete da Morte (1979)|AVENTURA
+F|007 Contra o Foguete da Morte (1979)|FICÇÃO CIENTÍFICA
 F|De Volta para o Futuro 3 (1990)|FICÇÃO CIENTÍFICA
 F|O Misterio de Block Island (2021)|FICÇÃO CIENTÍFICA
 F|A Experiência III (2005)|FICÇÃO CIENTÍFICA
@@ -19794,7 +19821,7 @@ F|O Juiz (1995) (1995)|FICÇÃO CIENTÍFICA
 F|um Novo Começo (2011)|FICÇÃO CIENTÍFICA
 F|Contágio - Epidemia Mortal (2015)|FICÇÃO CIENTÍFICA
 F|O Exterminador Do Futuro 4 (2009)|FICÇÃO CIENTÍFICA
-F|Mad Max 2 (1981)|FICÇÃO CIENTÍFICA
+F|Mad Max 2 (1981)|AVENTURA
 F|A Rebelião das Máquinas (2020)|FICÇÃO CIENTÍFICA
 F|Darkman: Vingança Sem Rosto (1990)|FICÇÃO CIENTÍFICA
 F|O Sobrevivente (2021)|FICÇÃO CIENTÍFICA
@@ -19890,7 +19917,7 @@ F|Thunderbolts* (2025)|AVENTURA
 F|Lilo & Stitch (2025)|FAMÍLIA
 F|Destruição Final: O Último Refúgio (2020)|FICÇÃO CIENTÍFICA
 F|Os Irmãos Aventura: O Filme (2023)|ANIMAÇÃO
-F|O Monstro da Lagoa Negra (1954)|AVENTURA
+F|O Monstro da Lagoa Negra (1954)|FICÇÃO CIENTÍFICA
 F|Tropas Estelares: Invasores de Marte (2017)|ANIMAÇÃO
 F|O X do Natal (2020)|ANIMAÇÃO
 F|Jurassic Park 2 (1997)|FICÇÃO CIENTÍFICA
@@ -19920,7 +19947,7 @@ F|A Ligacao (2020)|FICÇÃO CIENTÍFICA
 F|Eles Vivem (1988)|FICÇÃO CIENTÍFICA
 F|Transformers: A Era da Extinção (2014)|AVENTURA
 F|Soldado Universal (1992)|FICÇÃO CIENTÍFICA
-F|A Caverna (2018)|FICÇÃO CIENTÍFICA
+F|A Caverna (2018)|AVENTURA
 F|Esquadrão de Elite (2019)|FICÇÃO CIENTÍFICA
 F|O Apocalipse (2014)|FICÇÃO CIENTÍFICA
 F|Batalha dos Drones (2018)|FICÇÃO CIENTÍFICA
@@ -19980,7 +20007,7 @@ F|A Volta dos Mortos Vivos (1985)|FICÇÃO CIENTÍFICA
 F|A Viagem (2012)|FICÇÃO CIENTÍFICA
 F|Um Lugar Silencioso (2018)|FICÇÃO CIENTÍFICA
 F|Viagem Insolita (1987)|FICÇÃO CIENTÍFICA
-F|Além da Escuridão - Star Trek (2013)|AVENTURA
+F|Além da Escuridão - Star Trek (2013)|FICÇÃO CIENTÍFICA
 F|Os 12 Macacos (1995)|FICÇÃO CIENTÍFICA
 F|Abdução (2019)|FICÇÃO CIENTÍFICA
 F|Do Fundo do Mar (1999)|FICÇÃO CIENTÍFICA
@@ -20035,7 +20062,7 @@ F|Criaturas ao Ataque (2020)|FICÇÃO CIENTÍFICA
 F|Capitão América: Admirável Mundo Novo (2025)|FICÇÃO CIENTÍFICA
 F|Acompanhante Perfeita (2025)|FICÇÃO CIENTÍFICA
 F|As Marvels (2023)|AVENTURA
-F|X-Men: Apocalipse (2016)|FICÇÃO CIENTÍFICA
+F|X-Men: Apocalipse (2016)|AVENTURA
 F|Dezesseis Facadas (2023)|FICÇÃO CIENTÍFICA
 F|Piscina Infinita (2023)|FICÇÃO CIENTÍFICA
 F|Adão Negro (2022)|AVENTURA
@@ -20046,7 +20073,7 @@ F|Resident Evil: Bem-Vindo a Raccoon City (2021)|FICÇÃO CIENTÍFICA
 F|Estranhos Visitantes (1989)|FICÇÃO CIENTÍFICA
 F|Fahrenheit 451 (2018)|FICÇÃO CIENTÍFICA
 F|Predador: Assassino de Assassinos (2025)|ANIMAÇÃO
-F|Guardiões da Galáxia: Vol. 3 (2023)|AVENTURA
+F|Guardiões da Galáxia: Vol. 3 (2023)|FICÇÃO CIENTÍFICA
 F|The Electric State (2025)|AVENTURA
 F|Alice (Subservience) (2024)|FICÇÃO CIENTÍFICA
 F|Star Trek: Seção 31 (2025)|AVENTURA
@@ -20062,7 +20089,7 @@ F|Quanto Mais Grana Melhor (1992)|AÇÃO
 F|ESTRADA PARA PERDICAO (2002)|CRIME
 F|D Tox (2002)|TERROR
 F|Museu (2018)|CRIME
-F|Seguranca Nacional (2003)|AÇÃO
+F|Seguranca Nacional (2003)|CRIME
 F|Roubo Cibernetico Bilhoes em Bitcoins (2024)|CRIME
 F|A Arte do Caos (2024)|THRILLER
 F|Ong-Bak: Guerreiro Sagrado (2003)|AÇÃO
@@ -20164,7 +20191,7 @@ F|Gassed Up (2024)|CRIME
 F|Kill the Jockey (2024)|CRIME
 F|Sob o Ceu Aberto (2021)|CRIME
 F|The Innocent (2022)|CRIME
-F|Mass Jathara (2025)|AÇÃO
+F|Mass Jathara (2025)|CRIME
 F|Trainspotting 2 (2017)|CRIME
 F|Bones e os Anjos das Trevas (2001)|CRIME
 F|Caos (2005)|CRIME
@@ -20240,11 +20267,11 @@ F|Asfalto de Sangue (2018)|THRILLER
 F|Jogo Bruto (1986)|AÇÃO
 F|Jack Reacher o Ultimo Tiro (2012)|AÇÃO
 F|Cartas na Mesa (1998)|CRIME
-F|2 Coelhos (2012)|CRIME
+F|2 Coelhos (2012)|AÇÃO
 F|jigra (2024)|CRIME
 F|O Poder e a Lei (2011)|THRILLER
 F|Intervenção (2021)|CRIME
-F|Mudanca No Jogo (2017)|AÇÃO
+F|Mudanca No Jogo (2017)|CRIME
 F|Dora e Gabriel (2020)|CRIME
 F|Sleepers A Vinganca Adormecida (1996)|CRIME
 F|7 Dias em Entebbe (2018)|CRIME
@@ -20268,7 +20295,7 @@ F|Os Bons Companheiros (1990)|CRIME
 F|Bala Perdida (2020)|AÇÃO
 F|Um Morto Muito Louco (1989)|CRIME
 F|Gangues De Londres (2019)|CRIME
-F|The Last Days of American Crime (2020)|AÇÃO
+F|The Last Days of American Crime (2020)|CRIME
 F|Sobre Sonhos e Liberdade (1994)|CRIME
 F|Quebrando a Banca (2008)|CRIME
 F|Em Busca Da Fama (2020)|CRIME
@@ -20283,7 +20310,7 @@ F|A Lavanderia (2019)|CRIME
 F|A Gangue está em Campo (2006)|CRIME
 F|Caçada Humana (1966)|CRIME
 F|Operação França 2 (1975)|AÇÃO
-F|Taxi (2004)|CRIME
+F|Taxi (2004)|THRILLER
 F|Arizona Nunca Mais (1987)|CRIME
 F|Um Drink no Inferno (1996)|AÇÃO
 F|Um Crime Perfeito (1998)|CRIME
@@ -20308,7 +20335,7 @@ F|Carcereiros - O Filme (2019)|CRIME
 F|Betibú (2014)|CRIME
 F|O Melhor Lance (2013)|CRIME
 F|Jogos Mortais V (2008)|THRILLER
-F|Dragon Fight (1989)|THRILLER
+F|Dragon Fight (1989)|AÇÃO
 F|Os Matadores (1997)|CRIME
 F|Minha Noiva é de Matar (2020)|CRIME
 F|Os Suspeitos (1995)|CRIME
@@ -20350,10 +20377,10 @@ F|Striptease (1996)|CRIME
 F|Corra que a Policia Vem Ai 2 (1991)|CRIME
 F|Territorio Restrito (2009)|CRIME
 F|Os Segredos da Cosa Nostra (1972)|CRIME
-F|Quem com Ferro Fere (2019)|CRIME
+F|Quem com Ferro Fere (2019)|THRILLER
 F|Grande Sertão (2024)|CRIME
 F|Eu Sou a Fúria (2016)|CRIME
-F|Alpha Dog (2006)|CRIME
+F|Alpha Dog (2006)|THRILLER
 F|Sedutora e Diabólica (2006)|CRIME
 F|Um Drink no Inferno 2: Texas Sangrento (1999)|CRIME
 F|O Invasor (2001)|CRIME
@@ -20370,7 +20397,7 @@ F|Peçanha Contra o Animal (2021)|CRIME
 F|O Mal Está Lá Fora (2020)|THRILLER
 F|Polar (2019)|CRIME
 F|O Menino Que Matou Meus Pais (2021)|THRILLER
-F|Small Engine Repair (2021)|CRIME
+F|Small Engine Repair (2021)|THRILLER
 F|Rei do Rio (1985)|CRIME
 F|Réquiem para um Sonho (2000)|CRIME
 F|O Plano Perfeito (2006)|CRIME
@@ -20415,7 +20442,7 @@ F|Cidade de Deus (2002)|CRIME
 F|Possuídos (1998)|CRIME
 F|Boca de Ouro (2019)|CRIME
 F|Sindrome de Estocolmo (2019)|CRIME
-F|O Vingador (2003)|CRIME
+F|O Vingador (2003)|AÇÃO
 F|Batman: O Cavaleiro das Trevas Ressurge (2012)|AÇÃO
 F|White Boy Rick (2018)|CRIME
 F|Mafia (1998)|CRIME
@@ -20445,7 +20472,7 @@ F|Fim de Festa (2019)|CRIME
 F|O Odio que Voce Semeia (2018)|CRIME
 F|O Senhor das Armas (2005)|CRIME
 F|Hannibal (2001)|CRIME
-F|Alvo Triplo (2017)|CRIME
+F|Alvo Triplo (2017)|THRILLER
 F|Tres Anuncios Para um Crime (2017)|CRIME
 F|Kalifornia Uma Viagem ao Inferno (1993)|CRIME
 F|Sicario Terra de Ninguem (2015)|AÇÃO
@@ -20453,7 +20480,7 @@ F|Um Homem Misterioso (2010)|THRILLER
 F|Cut Throat City (2020)|AÇÃO
 F|Loucademia de Policia (1984)|CRIME
 F|Mercenário (2017)|CRIME
-F|Carga Preciosa (2016)|AÇÃO
+F|Carga Preciosa (2016)|CRIME
 F|Carga Mortal (2018)|CRIME
 F|Doce Trapaça (2001)|CRIME
 F|O Segredo De Davi (2018)|CRIME
@@ -20464,13 +20491,13 @@ F|Loucademia de Policia 3 - De Volta ao Treinamento (1986)|CRIME
 F|A Menina Que Matou os Pais: A Confissão (2023)|CRIME
 F|Um Ladrão com Estilo (2018)|CRIME
 F|Familia do Bagulho (2013)|CRIME
-F|Rosario Tijeras (2005)|CRIME
+F|Rosario Tijeras (2005)|ROMANCE
 F|O Preco da Liberdade (2016)|CRIME
 F|Diario de Um Adolescente (1995)|CRIME
 F|Crimes de Família (2020)|CRIME
 F|O Homem da Cabeça de Laranja (2017)|CRIME
 F|Garotas Sem Rumo (2005)|CRIME
-F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|THRILLER
+F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|CRIME
 F|Silk Road Mercado Clandestino (2021)|CRIME
 F|Meio-Irmãos (2015)|CRIME
 F|Morrer Mil Vezes (1986)|CRIME
@@ -20501,7 +20528,7 @@ F|O Sequestro (2021)|THRILLER
 F|Inocência (2020)|CRIME
 F|Falsos Milionários (2020)|CRIME
 F|Queen e Slim (2019)|CRIME
-F|Mulheres Rebeldes (2022)|CRIME
+F|Mulheres Rebeldes (2022)|THRILLER
 F|Don Oscar (2020)|CRIME
 F|Mea Culpa (2024)|CRIME
 F|Entre as Sombras (2019)|CRIME
@@ -20515,7 +20542,7 @@ F|Ninguém Precisa Acreditar em Mim (2023)|CRIME
 F|Cop Land (1997)|CRIME
 F|O Preço do Prazer (2021)|CRIME
 F|Operação Pizzagate (2020)|AÇÃO
-F|Sem Rastros (2020) (2020)|CRIME
+F|Sem Rastros (2020) (2020)|TERROR
 F|Operação Feliz Natal: O Golpe dos Duendes (2021)|CRIME
 F|Suriname (2020)|CRIME
 F|Dia das Bruxas (2019)|CRIME
@@ -20575,7 +20602,7 @@ F|Ligação Explosiva (2021)|AÇÃO
 F|Um Golpe de Rei (2018)|CRIME
 F|Crise (2021)|CRIME
 F|Laços do Crime (2021)|CRIME
-F|Desvio de Conduta (2021)|THRILLER
+F|Desvio de Conduta (2021)|CRIME
 F|O Roubo do Século (2020)|CRIME
 F|Desaparecidos (2022)|CRIME
 F|O Entregador (2024)|CRIME
@@ -20630,13 +20657,13 @@ F|9mm: O Preço da Vingança (2006)|CRIME
 F|Sob Suspeita (1987)|THRILLER
 F|O Rei das Fugas (2021)|CRIME
 F|A Oportunidade quase Perfeita (2021)|CRIME
-F|Zona de Confronto (2020)|CRIME
+F|Zona de Confronto (2020)|AÇÃO
 F|Abismos (2020)|CRIME
 F|Dupla em Fúria (2013)|AÇÃO
 F|Memórias de um Assassino (2003)|CRIME
 F|Hackers - Piratas de Computador (1995)|AÇÃO
 F|Jogo Sujo (2025)|CRIME
-F|Ladrões (2025)|THRILLER
+F|Ladrões (2025)|CRIME
 F|Fogo vs Fogo (2022)|CRIME
 F|O Demônio do Alasca (2025)|CRIME
 F|Roubando Mussolini (2022)|AÇÃO
@@ -20672,7 +20699,7 @@ F|American Skin (2019)|CRIME
 F|Chevrolet Azul (2013)|CRIME
 F|O Rei das Armas (2010)|AÇÃO
 F|O Assasssino Happy Face A Mente de um Monstro (2021)|CRIME
-F|Assassinos de Aluguel (2012)|CRIME
+F|Assassinos de Aluguel (2012)|THRILLER
 F|Last Testament (2021)|CRIME
 F|La Daronne (2020)|CRIME
 F|Garotas do ABC (2003)|CRIME
@@ -20728,7 +20755,7 @@ F|Inimigo Íntimo (1997)|CRIME
 F|Vidas Sem Rumo (1983)|CRIME
 F|Castle Falls (2021)|CRIME
 F|Autopsia de um crime -2008 (2008)|CRIME
-F|15 Assassinatos (2020)|THRILLER
+F|15 Assassinatos (2020)|CRIME
 F|Foi Apenas Um Acidente - 2025 (L) (2025)|THRILLER
 F|A Tortura do Silêncio (1953)|CRIME
 F|How to Blow Up a Pipeline (2023)|CRIME
@@ -20749,7 +20776,7 @@ F|The Channel (2023)|AÇÃO
 F|Vovo... Zona (2000)|CRIME
 F|Vinganca Redentora (2004)|THRILLER
 F|O Justiceiro 2 - Em Zona de Guerra (2008)|CRIME
-F|Crime Story (2021)|CRIME
+F|Crime Story (2021)|THRILLER
 F|Procura se Susan Desesperadamente (1985)|CRIME
 F|Monster - Desejo Assassino (2003)|CRIME
 F|Rejeitados pelo Diabo (2005)|CRIME
@@ -20777,7 +20804,7 @@ F|As Cores da Violencia (1988)|CRIME
 F|Assassinato em Primeiro Grau (1995)|CRIME
 F|Jogo Sujo (1973)|CRIME
 F|O Mistério do Quarto Escuro (1935)|TERROR
-F|Departamento Q: Sem Limites (2024)|CRIME
+F|Departamento Q: Sem Limites (2024)|THRILLER
 F|Dinheiro e Ma Companhia (2002)|CRIME
 F|Offshoot (2023)|CRIME
 F|Truque de Mestre (2013)|CRIME
@@ -20810,10 +20837,10 @@ F|Gênios do Crime (2016)|AÇÃO
 F|O Gângster Nômade (2021)|CRIME
 F|Caminhos Perigosos (1973)|CRIME
 F|As Verdades (2022)|CRIME
-F|Kick-Ass: Quebrando Tudo (2010)|CRIME
+F|Kick-Ass: Quebrando Tudo (2010)|AÇÃO
 F|A Casa do Medo (2018)|CRIME
 F|Linha de Ação (2013)|THRILLER
-F|Vamos Nessa! (1999)|CRIME
+F|Vamos Nessa! (1999)|THRILLER
 F|Natal Sob Fogo Cruzado (2020)|THRILLER
 F|Jogos Mortais III (2006)|CRIME
 F|O Sequestro do Ônibus 657 (2015)|AÇÃO
@@ -20953,7 +20980,7 @@ F|Render-se Jamais (1986)|CRIME
 F|Lutador de Rua (2009)|CRIME
 F|Big Stan: Arrebentando na Prisão (2007)|CRIME
 F|Um Golpe Quase Perfeito (2018)|CRIME
-F|Jogos Mortais IV (2007)|THRILLER
+F|Jogos Mortais IV (2007)|CRIME
 F|Loucademia de Policia 2 - A Primeira Missao (1985)|CRIME
 F|Vizinhança do Barulho (1996)|CRIME
 F|Aposta Maxima (2013)|CRIME
@@ -21017,7 +21044,7 @@ F|Carga Explosiva 3 (2008)|CRIME
 F|O Retorno de Johnny English (2011)|AÇÃO
 F|O Ultimo Assalto (2001)|AÇÃO
 F|Vida Bandida (2001)|CRIME
-F|Redenção (2011)|AÇÃO
+F|Redenção (2011)|CRIME
 F|Jogando Sujo (2020)|CRIME
 F|Anjo da Morte (2009)|AÇÃO
 F|Fora dos Muros da Escola II (2023)|AÇÃO
@@ -21029,7 +21056,7 @@ F|Trainspotting: Sem Limites (1996)|CRIME
 F|Army of the Dead: Invasão em Las Vegas (2021)|CRIME
 F|Corra que a Policia Vem Ai 3 (1994)|CRIME
 F|Ninguém Brinca com Jesus Quintana (2019)|CRIME
-F|O Profissional (1994)|CRIME
+F|O Profissional (1994)|AÇÃO
 F|Taxi Driver: Motorista de Táxi (1976)|CRIME
 F|Thomas Crown - A Arte do Crime (1999)|CRIME
 F|O Beijo no Asfalto (1981)|CRIME
@@ -21045,7 +21072,7 @@ F|Paixões Violentas (1984)|CRIME
 F|Negócios de Família (1989)|CRIME
 F|Sublime Amor (1961)|CRIME
 F|O Dono da Noite (1992)|CRIME
-F|Colateral (2004)|CRIME
+F|Colateral (2004)|THRILLER
 F|Desejo de Matar (1974)|AÇÃO
 F|O Poderoso Chefão: Parte III (1990)|CRIME
 F|Hooligans (2005)|CRIME
@@ -21082,7 +21109,7 @@ F|Corra Que a Polícia Vem Aí! (2025)|CRIME
 F|Um Homem Morto Não Pode Viver (2021)|AÇÃO
 F|Aves de Rapina: Arlequina e sua Emancipação Fantabulosa (2020)|CRIME
 F|Garotas em Fuga (2024)|CRIME
-F|Bandido (2022)|CRIME
+F|Bandido (2022)|THRILLER
 F|A Filha do Rei do Pântano (2023)|MISTÉRIO
 F|Rota Sem Saída (2023)|THRILLER
 F|Acompanhante Fatal (2023)|CRIME
@@ -21182,7 +21209,7 @@ F|A Baleia (2013)|HISTÓRIA
 F|O Lago (2023)|HISTÓRIA
 F|Pinball O Homem que Salvou o Jogo (2023)|HISTÓRIA
 F|O Castelo do Lobisomem (2022)|HISTÓRIA
-F|Z: A Cidade Perdida (2017)|AVENTURA
+F|Z: A Cidade Perdida (2017)|HISTÓRIA
 F|Leopoldina  A Imperatriz do Brasil (2023)|HISTÓRIA
 F|Sem correntes sem mestres (2024)|HISTÓRIA
 F|Margrete  Queen of the North (2021)|HISTÓRIA
@@ -21344,7 +21371,7 @@ F|12 Anos De Escravidao (2013)|HISTÓRIA
 F|Desafiando os limites (2005)|HISTÓRIA
 F|Projeto Mercury Os Sete Escolhidos (2020)|HISTÓRIA
 F|Clutch Time [Dublagem Nao Oficial] (2020)|HISTÓRIA
-F|O Sorriso de Mona Lisa (2003)|ROMANCE
+F|O Sorriso de Mona Lisa (2003)|HISTÓRIA
 F|Excellent Cadavers (1999)|HISTÓRIA
 F|Perseguindo Demônios: O Herói de Nuremberg (2018)|HISTÓRIA
 F|Até o Fim (2016)|HISTÓRIA
@@ -21630,7 +21657,7 @@ F|Broad Peak (2022)|HISTÓRIA
 F|Franz Klammer - A Lenda do Esqui (2021)|HISTÓRIA
 F|Hill: Amor Pelo Jogo (2023)|HISTÓRIA
 F|Gölgeler ve Suretler (2010)|HISTÓRIA
-F|Back to Black (2024)|MÚSICA
+F|Back to Black (2024)|HISTÓRIA
 F|Atletas Negros: Uma Luta pela Igualdade (2022)|HISTÓRIA
 F|Joana D'Arc (1948)|HISTÓRIA
 F|Uma História Americana (1990)|HISTÓRIA
@@ -21733,7 +21760,7 @@ F|Soft and Quiet (2022)|THRILLER
 F|A Casa de Vidro 2 (2006)|THRILLER
 F|Armand e os Limites das Familias (2024)|THRILLER
 F|Lado a Lado com um Assassino (2009)|THRILLER
-F|A Desert (2025)|THRILLER
+F|A Desert (2025)|TERROR
 F|Turistas (2006)|THRILLER
 F|Desaparecidas (2021)|THRILLER
 F|The Night They Knocked (2020)|TERROR
@@ -21895,7 +21922,7 @@ F|O Terceiro Olho (2017)|TERROR
 F|The Village in the Woods (2021)|THRILLER
 F|Lilly Lives Alone (2025)|THRILLER
 F|Atividade Paranormal: Toquio (2010)|THRILLER
-F|Terror no Pantano 2 (2010)|TERROR
+F|Terror no Pantano 2 (2010)|THRILLER
 F|Os Miseraveis (2019)|THRILLER
 F|Twas the Night (2021)|THRILLER
 F|Assassino a Preco Fixo (1972)|AÇÃO
@@ -21951,7 +21978,7 @@ F|Aliança Mortal (2013)|AÇÃO
 F|Lar Doce Inferno (2015)|THRILLER
 F|O Preço da Ganância (2017)|THRILLER
 F|Jogos Letais (2011)|CRIME
-F|O Protetor (2014)|THRILLER
+F|O Protetor (2014)|CRIME
 F|Bom Comportamento (2017)|THRILLER
 F|Sob o Domínio do Mal (1962)|THRILLER
 F|Jardim dos Girassóis (2024)|THRILLER
@@ -22019,7 +22046,7 @@ F|O Fantasma da Opera (2004)|THRILLER
 F|Atração Fatal (1987)|THRILLER
 F|Fuga de Alcatraz (1979)|THRILLER
 F|Rogue o Assassino (2007)|CRIME
-F|London Fields Romance Fatal (2018)|CRIME
+F|London Fields Romance Fatal (2018)|THRILLER
 F|Agente 86 (2008)|AÇÃO
 F|Código de Conduta (2009)|CRIME
 F|Luce (2019)|THRILLER
@@ -22027,7 +22054,7 @@ F|Poder e Corrupcao (2019)|CRIME
 F|Bartkowiak (2021)|AÇÃO
 F|Perigo Para a Sociedade (1993)|CRIME
 F|Operacao Sombra Jack Ryan (2014)|THRILLER
-F|O Plano Perfeito 2 (2019)|CRIME
+F|O Plano Perfeito 2 (2019)|AÇÃO
 F|Cartas Para Quem Ficou (2018)|THRILLER
 F|Códigos de Defesa (2013)|AÇÃO
 F|O Assassinato de Nicole Brown Simpson (2020)|CRIME
@@ -22043,7 +22070,7 @@ F|Experimentos Macabros (2020)|THRILLER
 F|Os Estranhos (2008)|TERROR
 F|Doze Homens e Outro Segredo (2004)|CRIME
 F|Um Álibi Perfeito (2014)|CRIME
-F|Chamada de Emergência (2013)|THRILLER
+F|Chamada de Emergência (2013)|CRIME
 F|Instinct (1999)|THRILLER
 F|Cucuy O Bicho-Papao (2018)|TERROR
 F|Sobrenatural (2010)|THRILLER
@@ -22119,7 +22146,7 @@ F|Rebirth (2016)|THRILLER
 F|4x4 (2019)|THRILLER
 F|Era Uma Vez no Mexico (2003)|AÇÃO
 F|Só Deus Perdoa (2013)|CRIME
-F|O Especialista (1994)|AÇÃO
+F|O Especialista (1994)|THRILLER
 F|Um Ato de Coragem (2002)|CRIME
 F|Chamas da Vingança (2004) (2004)|AÇÃO
 F|Perigo Na Montanha (2018)|AÇÃO
@@ -22138,13 +22165,13 @@ F|A Última Coisa que Ele Queria (2020)|THRILLER
 F|Direção Explosiva (2018)|THRILLER
 F|Arizona (2018)|THRILLER
 F|O Herdeiro das Drogas (2019)|CRIME
-F|Pânico na Floresta (2003)|THRILLER
+F|Pânico na Floresta (2003)|TERROR
 F|Cinquenta Tons de Cinza (2015)|THRILLER
-F|[REC] 4 Apocalipse (2014)|TERROR
+F|[REC] 4 Apocalipse (2014)|THRILLER
 F|Carga Bruta (2016)|CRIME
 F|Tudo por Dinheiro (2005)|CRIME
 F|Belem Zona de Conflito (2013)|THRILLER
-F|Olhar de Anjo (2001)|ROMANCE
+F|Olhar de Anjo (2001)|THRILLER
 F|Halloween II: O Pesadelo Continua (1981)|TERROR
 F|A Supremacia Bourne (2004)|AÇÃO
 F|Motel Destino (2024)|THRILLER
@@ -22161,10 +22188,10 @@ F|Uma Noite Para Esquecer (2013)|THRILLER
 F|Livrai-nos do Mal (2014)|CRIME
 F|A Cordilheira (2017)|THRILLER
 F|Nem um Passo em Falso (2021)|CRIME
-F|Sem Perdão (2017) (2017)|THRILLER
+F|Sem Perdão (2017) (2017)|CRIME
 F|Por Um Triz (2003)|CRIME
 F|Jogo Assassino (2019)|THRILLER
-F|O Braço Direito (2020)|THRILLER
+F|O Braço Direito (2020)|CRIME
 F|O Pacto (2018) (2018)|THRILLER
 F|Jogo do Dinheiro (2016)|THRILLER
 F|Não Posso Sem Você (2022)|THRILLER
@@ -22186,18 +22213,18 @@ F|Negra Como a Noite (2021)|TERROR
 F|Voce Deveria Ter Partido (2020)|TERROR
 F|Reféns da Guerra (2021)|THRILLER
 F|Contos Sombrios (2020)|THRILLER
-F|A Maldição de Savannah (2022)|TERROR
+F|A Maldição de Savannah (2022)|THRILLER
 F|Amor de Mãe (2022)|THRILLER
 F|Traffic: Ninguém Sai Limpo (2000)|CRIME
 F|Noite de Jogos (2024)|THRILLER
 F|A Pena Máxima (2022)|THRILLER
 F|Ecos de Um Crime (2022)|THRILLER
 F|Alerta de Emergência (2022)|THRILLER
-F|Uma Noite Violenta em New York (2021)|CRIME
+F|Uma Noite Violenta em New York (2021)|AÇÃO
 F|Invasor (2021)|THRILLER
 F|Calor Mortal (2022)|AÇÃO
 F|Marcas do Passado (2006)|THRILLER
-F|A Comissária da Morte (2019)|TERROR
+F|A Comissária da Morte (2019)|THRILLER
 F|A Patinadora (2022)|THRILLER
 F|A Mulher Mais Bonita de Saigon (2023)|THRILLER
 F|Enjaulado (2021)|TERROR
@@ -22418,7 +22445,7 @@ F|Inferno Carnal (1977)|TERROR
 F|O Afogamento (2016)|THRILLER
 F|Quadrilha de Sádicos 2 (1985)|THRILLER
 F|Trigger Happy (2025)|THRILLER
-F|Model House: A Morte Segue Você (2024)|THRILLER
+F|Model House: A Morte Segue Você (2024)|TERROR
 F|The Reading (2023)|THRILLER
 F|Armadilha (2012)|TERROR
 F|Pizza 3 The Mummy (2023)|TERROR
@@ -22443,7 +22470,7 @@ F|Central Park Dark (2021)|THRILLER
 F|Peter Five Eight (2024)|THRILLER
 F|12 Horas (2012)|THRILLER
 F|Plaza Catedral (2021)|THRILLER
-F|Gotcha  Uma Arma do Barulho (1985)|COMÉDIA
+F|Gotcha  Uma Arma do Barulho (1985)|AÇÃO
 F|Tres Dias e Uma Vida (2019)|CRIME
 F|Conduta de Risco (2007)|CRIME
 F|Leo Doce e Sangrento (2023)|CRIME
@@ -22643,13 +22670,13 @@ F|Perdida no Deserto (2023)|THRILLER
 F|Lobos e Cordeiros (2024)|THRILLER
 F|A Ilha das Sombras (2023)|THRILLER
 F|Evie (2023)|THRILLER
-F|A Maldição dos Minimoys (2022)|THRILLER
+F|A Maldição dos Minimoys (2022)|TERROR
 F|F Marry Kill (2025)|THRILLER
 F|The Group (2022)|THRILLER
 F|Bull: Hora da Vingança (2021)|CRIME
 F|A Aposta (2020)|THRILLER
 F|O Exorcismo (2024)|TERROR
-F|O Bingo Macabro (2021)|TERROR
+F|O Bingo Macabro (2021)|THRILLER
 F|Damien: A Profecia II (1978)|TERROR
 F|Halloween 5 (1989)|THRILLER
 F|A Vingança de Willard (2003)|TERROR
@@ -22691,7 +22718,7 @@ F|Cidade Louca (2016)|THRILLER
 F|Traficantes de Corpos (2021)|CRIME
 F|Melhor Morrer (2021)|TERROR
 F|Você Nunca Esteve Realmente Aqui (2017)|CRIME
-F|O Demônio de Gelo (2021)|TERROR
+F|O Demônio de Gelo (2021)|THRILLER
 F|Trickster: Mundo de Sonhos (2018)|THRILLER
 F|Infância Roubada (2019)|CRIME
 F|Antes da Tempestade (2021)|THRILLER
@@ -22785,7 +22812,7 @@ F|Tentação Perigosa (2023)|THRILLER
 F|Invasores - Nenhum Sistema Está à Salvo (2014)|THRILLER
 F|Crypto: A Aposta Final (2025)|THRILLER
 F|Turno Maldito (2023)|THRILLER
-F|Invasao a Casa Branca (2013)|THRILLER
+F|Invasao a Casa Branca (2013)|AÇÃO
 F|Bem-Vindo ao Crime (2020)|TERROR
 F|Pequena Sibéria (2025)|THRILLER
 F|Um Grito Silencioso (2024)|AÇÃO
@@ -22806,7 +22833,7 @@ F|Assassinato de Elite (2024)|CRIME
 F|Dominique (2024)|AÇÃO
 F|Não Fale o Mal (2024)|TERROR
 F|O Atirador: A Última Batalha (2025)|AÇÃO
-F|Coringa (2019)|THRILLER
+F|Coringa (2019)|CRIME
 F|CTRL (2024)|THRILLER
 F|Destinos à Deriva (2023)|THRILLER
 F|Autoconfiança (2023)|THRILLER
@@ -22816,7 +22843,7 @@ F|Jogo Justo (2023)|THRILLER
 F|Jurado Nº 2 (2024)|THRILLER
 F|Um Motivo para Lutar (2023)|THRILLER
 F|Pearl: Uma História de Origem 'X' (2022)|TERROR
-F|Campo do Medo (2019)|THRILLER
+F|Campo do Medo (2019)|TERROR
 F|Canário Negro (2024)|THRILLER
 F|American Dream - Um Reality Sangrento (2021)|THRILLER
 F|Anônimo 2 (2025)|AÇÃO
@@ -22824,7 +22851,7 @@ F|O Último Respiro (2025)|THRILLER
 F|Não Se Mexa (2024)|TERROR
 F|A Vespa (2024)|THRILLER
 F|Dentro (2023)|THRILLER
-F|Alice (2022)|THRILLER
+F|Alice (2022)|ROMANCE
 F|Notre-Dame: Desastre em Paris (2022)|THRILLER
 F|Código: Imperador (2022)|THRILLER
 F|O Sequestro (2023)|THRILLER
@@ -22996,7 +23023,7 @@ F|Curse of the Seven Seas (2024)|THRILLER
 F|Alem da Escuridao (2012)|THRILLER
 F|Dia dos Namorados Macabro (1981)|TERROR
 F|Deadstream (2022)|TERROR
-F|Aniversario Maldito (2016)|THRILLER
+F|Aniversario Maldito (2016)|TERROR
 F|O Espirito das Trevas (2022)|TERROR
 F|A Mata Negra (2018)|TERROR
 F|1962 Halloween Massacre (2023)|TERROR
@@ -23032,10 +23059,10 @@ F|MadS (2024)|TERROR
 F|Wolf Creek - Viagem ao Inferno (2005)|TERROR
 F|Woman in the Maze (2023)|THRILLER
 F|Halloween - A Lenda De Jack (2018)|TERROR
-F|Cacador de Assassinos (1986)|CRIME
+F|Cacador de Assassinos (1986)|THRILLER
 F|Eye Without a Face (2021)|TERROR
 F|Recife Assombrado (2019)|TERROR
-F|O Fascínio (2020)|THRILLER
+F|O Fascínio (2020)|TERROR
 F|O Massacre da Serra Elétrica (1974)|TERROR
 F|Delivery Macabro (2019)|TERROR
 F|Pegadas na Neve (2020)|TERROR
@@ -23067,7 +23094,7 @@ F|O Segredo De Mary Reilly (1996)|TERROR
 F|Um Lobisomem Americano em Londres (1981)|TERROR
 F|Hospedagem Mortal (2019)|TERROR
 F|A Hora do Espanto (2011)|TERROR
-F|A Hora do Pesadelo 6 (1991)|THRILLER
+F|A Hora do Pesadelo 6 (1991)|TERROR
 F|Dead Trigger Tiroteio Zumbi (2017)|AÇÃO
 F|Como Sobreviver a um Ataque Zumbi (2015)|TERROR
 F|Downhill (2016)|AÇÃO
@@ -23112,14 +23139,14 @@ F|O Albergue (2006)|TERROR
 F|Cabana da Possessão (2019)|TERROR
 F|O Inominável Retorno (1992)|TERROR
 F|Tubarão 2 (1978)|TERROR
-F|Cargo (2017)|THRILLER
+F|Cargo (2017)|TERROR
 F|Dia dos Namorados Macabro (2009)|THRILLER
 F|Influência (2019)|TERROR
 F|Sete Minutos Na Escuridao (2018)|TERROR
 F|Halloween 7 (1998)|THRILLER
 F|Frankenstein: Entre Anjos e Demônios (2014)|TERROR
 F|Sweetheart (2019)|TERROR
-F|O Outro Lado do Lago (2018)|TERROR
+F|O Outro Lado do Lago (2018)|THRILLER
 F|A Noite das Vampiras (2023)|TERROR
 F|O Segredo de Alcatraz (2020)|TERROR
 F|Pedido de Amizade (2016)|TERROR
@@ -23152,12 +23179,12 @@ F|O Anjo Malvado (1993)|THRILLER
 F|American Poltergeist Possuidos (2016)|TERROR
 F|Olhos Famintos 2 (2003)|TERROR
 F|Vampiros X The Bronx (2020)|TERROR
-F|O Chamado do Mal (2018)|THRILLER
+F|O Chamado do Mal (2018)|TERROR
 F|Poltergeist O Fenomeno (2015)|TERROR
 F|H2 Halloween 2 (2009)|TERROR
 F|Sexta-Feira 13 - Parte 3 (1982)|TERROR
 F|Panico na Floresta 2 (2007)|THRILLER
-F|A Profecia (1976)|TERROR
+F|A Profecia (1976)|THRILLER
 F|Ouija: Origem do Mal (2016)|TERROR
 F|Bala de Prata (1985)|TERROR
 F|Principe das Sombras (1987)|TERROR
@@ -23182,12 +23209,12 @@ F|Halloween 6 (1995)|TERROR
 F|Brinquedos Do Terror (2021)|TERROR
 F|A Mulher do Pântano (2011)|TERROR
 F|A Morte Pede Carona (1986)|AÇÃO
-F|Falsidade (2019)|THRILLER
+F|Falsidade (2019)|TERROR
 F|Os Assassinatos de Amityville (2018)|TERROR
 F|Na Escuridao (2009)|TERROR
 F|A Hora do Espanto 2 (2013)|TERROR
 F|O Que Terá Acontecido a Baby Jane? (1962)|TERROR
-F|Perigo Próximo (2017)|THRILLER
+F|Perigo Próximo (2017)|TERROR
 F|Alma Negra (2006)|TERROR
 F|O Filho De Chucky (2004)|TERROR
 F|Vampiras (2012)|TERROR
@@ -23245,7 +23272,7 @@ F|Helldose (2021)|TERROR
 F|O Jogo da Morte (2021)|THRILLER
 F|Aracnofobia (1990)|TERROR
 F|O Dia do Terror (2001)|THRILLER
-F|[REC] 2 Posuidos (2009)|TERROR
+F|[REC] 2 Posuidos (2009)|THRILLER
 F|O Misterio Do Convento 2 Cacadora De Almas (2020)|TERROR
 F|Antologia da Pandemia (2020)|TERROR
 F|Limbo Entre O Ceu E O Inferno (2019)|TERROR
@@ -23264,7 +23291,7 @@ F|Possessao (1981)|TERROR
 F|A Bruma Assassina O Nevoeiro (1980)|TERROR
 F|O Clube dos Canibais (2019)|TERROR
 F|Distúrbio (2018)|TERROR
-F|Ninguém Sobrevive (2013)|THRILLER
+F|Ninguém Sobrevive (2013)|TERROR
 F|A Invocacao (2012)|TERROR
 F|O Nó do Diabo (2018)|TERROR
 F|Amityville Scarecrow (2021)|TERROR
@@ -23353,7 +23380,7 @@ F|O Homem da Cabana (2022)|TERROR
 F|Perigo no Recife (2022)|TERROR
 F|Ursinhos Assassinos (2022)|TERROR
 F|Demônios do Passado (2023)|TERROR
-F|Aileen Wuornos: Mente Assassina (2021)|THRILLER
+F|Aileen Wuornos: Mente Assassina (2021)|TERROR
 F|Visões Mortais (2023)|TERROR
 F|A Maldição de Rose (2020)|TERROR
 F|Oficina do Diabo (2022)|TERROR
@@ -23375,7 +23402,7 @@ F|Phobias (2021)|TERROR
 F|A Cabana Maldita (2018)|TERROR
 F|Um Jogo Entre Amigos (2022)|TERROR
 F|A Maldição de Medeia (2022)|TERROR
-F|Vozes na Escuridão (2020)|TERROR
+F|Vozes na Escuridão (2020)|THRILLER
 F|Garras Vorazes (2023)|THRILLER
 F|A Lenda do Lobo da Montanha (2022)|AÇÃO
 F|Experimento do Medo (2019)|TERROR
@@ -23619,7 +23646,7 @@ F|A Maldição de Sharon Tate (2019)|TERROR
 F|Assassinato no Expresso do Inferno (2018)|TERROR
 F|O Exorcismo de Emily Rose (2005)|CRIME
 F|13 Fantasmas (2001)|TERROR
-F|Bom Menino (2025)|THRILLER
+F|Bom Menino (2025)|TERROR
 F|O Despertar dos Fantasmas (2023)|TERROR
 F|Não Adianta Rezar (2018)|TERROR
 F|Terror a Bordo (1989)|THRILLER
@@ -23675,7 +23702,7 @@ F|O Pranto do Mal (2024)|TERROR
 F|Cíntia - A Criatura (2018)|TERROR
 F|Hotel do Medo (2018)|TERROR
 F|Lá Fora (2024)|THRILLER
-F|Bom Garoto (2022)|THRILLER
+F|Bom Garoto (2022)|TERROR
 F|Contos Macabros 3 (2020)|TERROR
 F|Dia da Mentira (2008)|TERROR
 F|O Beijo do Demônio (2023)|TERROR
@@ -23705,7 +23732,7 @@ F|Nix: A Entidade (2022)|TERROR
 F|O Menino Atrás da Porta (2020)|TERROR
 F|Ilha Fantasma (2021)|TERROR
 F|Oracle (2023)|TERROR
-F|Frank & Penelope (2022)|TERROR
+F|Frank & Penelope (2022)|THRILLER
 F|Nao Converse com Estranhos (2019)|TERROR
 F|O Assassino Mora ao Lado (2022)|THRILLER
 F|Pandemonium: A Capital do Inferno (2023)|TERROR
@@ -23824,7 +23851,7 @@ F|Prédio Vazio (2025)|TERROR
 F|O Caminho dos Mártires (2021)|TERROR
 F|Desumano (2022)|TERROR
 F|Feed: O Terror está Online (2022)|TERROR
-F|Dois (2021)|THRILLER
+F|Dois (2021)|TERROR
 F|Meu Coração Só Irá Bater Se Você Pedir (2020)|TERROR
 F|Herege (2024)|THRILLER
 F|Propriedade (2023)|THRILLER
@@ -23832,7 +23859,7 @@ F|Faça Ela Voltar (2025)|TERROR
 F|Histórias Estranhas (2019)|TERROR
 F|Contos Macabros 2 (2018)|TERROR
 F|Massacre no Texas (2017)|THRILLER
-F|Vingança FM (2019)|TERROR
+F|Vingança FM (2019)|THRILLER
 F|[REC] 3 Genesis (2012)|TERROR
 F|O Exorcista: O Início (2004)|TERROR
 F|A Maldição dos Templários (2019)|TERROR
@@ -23849,7 +23876,7 @@ F|Assim na Terra Como no Inferno (2014)|THRILLER
 F|O Monstro que vive em Mim (2023)|TERROR
 F|Os Espíritos (1996)|TERROR
 F|Pyewacket: Entidade Maligna (2017)|TERROR
-F|Sobrenatural: Capítulo 2 (2013)|THRILLER
+F|Sobrenatural: Capítulo 2 (2013)|TERROR
 F|No Cair da Noite (2003)|TERROR
 F|Honeydew (2021)|TERROR
 F|Triângulo do Medo (2009)|TERROR
@@ -23913,7 +23940,7 @@ F|Volte para Casa (2024)|THRILLER
 F|M3GAN (2022)|FICÇÃO CIENTÍFICA
 F|A Freira (2018)|TERROR
 F|Halloween Kills: O Terror Continua (2021)|THRILLER
-F|Halloween Ends (2022)|TERROR
+F|Halloween Ends (2022)|THRILLER
 F|Obsessao Secreta (2019)|THRILLER
 F|Longlegs - Vínculo Mortal (2024)|CRIME
 F|A Maldição da Fazenda Grady (2020)|TERROR
@@ -24288,7 +24315,7 @@ F|Currais (2019)|DOCUMENTÁRIO
 F|Doleira: A História de Nelma Kodama (2024)|CRIME
 F|O Método de Stutz (2022)|DOCUMENTÁRIO
 F|Carta Para Além dos Muros (2019)|DOCUMENTÁRIO
-F|Mato Seco em Chamas (2023)|DOCUMENTÁRIO
+F|Mato Seco em Chamas (2023)|CRIME
 F|Crip Camp: Revolução pela Inclusão (2020)|DOCUMENTÁRIO
 F|O Amigo do Rei (2019)|DOCUMENTÁRIO
 F|Bello: O Rei do Futevôlei (2022)|DOCUMENTÁRIO
@@ -24771,7 +24798,7 @@ F|Quartos Vazios (2025)|DOCUMENTÁRIO
 F|Paraíso (2024)|DOCUMENTÁRIO
 F|Depois dos Incendios Florestais (2020)|DOCUMENTÁRIO
 F|O Fio da Memória (1991)|DOCUMENTÁRIO
-F|O Mistério da Família Carman (2025)|DOCUMENTÁRIO
+F|O Mistério da Família Carman (2025)|CRIME
 F|Senna 30 Anos (2024) (2024)|DOCUMENTÁRIO
 F|Florida Shark Blood in the Water (2023)|DOCUMENTÁRIO
 F|Idade da Água (2018)|DOCUMENTÁRIO
@@ -24844,7 +24871,7 @@ F|Nem Tudo se Desfaz (2021)|DOCUMENTÁRIO
 F|A Batalha do Passinho - O Filme (2013)|DOCUMENTÁRIO
 F|Olavo Tem Razão - O Filme (2023)|DOCUMENTÁRIO
 F|Em Nome da Razão (1979)|DOCUMENTÁRIO
-F|O Menino da Internet: A História de Aaron Swartz (2014)|DOCUMENTÁRIO
+F|O Menino da Internet: A História de Aaron Swartz (2014)|CRIME
 F|Grand Canyon ao Extremo (2019)|CINEMA TV
 F|Amazônia - O Despertar da Florestania (2018)|DOCUMENTÁRIO
 F|Narciso Em Férias (2020)|DOCUMENTÁRIO
@@ -25038,7 +25065,7 @@ F|Jackass 2 O Filme (2006)|AÇÃO
 F|Brasil 2002: Os Bastidores do Penta (2022)|DOCUMENTÁRIO
 F|Sete Anos em Maio (2019)|DOCUMENTÁRIO
 F|O Desmonte do Monte (2018)|DOCUMENTÁRIO
-F|Caçando Assassinos: Morte na Montanha (2022)|DOCUMENTÁRIO
+F|Caçando Assassinos: Morte na Montanha (2022)|CRIME
 F|Olhar Instigado (2017)|DOCUMENTÁRIO
 F|O Índio Cor de Rosa Contra a Fera Invisível: A Peleja de Noel Nutels (2020)|DOCUMENTÁRIO
 F|Porta Amarela: O Cineclube dos Anos 90 (2023)|DOCUMENTÁRIO
@@ -25097,7 +25124,7 @@ F|Annaatthe (2021)|FAMÍLIA
 F|Pinocchio (2002)|FAMÍLIA
 F|Horse Camp: A Love Tail (2022)|FAMÍLIA
 F|O Carneiro - O Filme: A Fazenda Contra-Ataca (2019)|ANIMAÇÃO
-F|O Voo do Navegador (1986)|FAMÍLIA
+F|O Voo do Navegador (1986)|AVENTURA
 F|Encolhi a Professora (2015)|FANTASIA
 F|Ninguem Segura Esse Bebe (1994)|FAMÍLIA
 F|Tigre (2024)|FAMÍLIA
@@ -25105,11 +25132,11 @@ F|And the Breadwinner Is (2025)|FAMÍLIA
 F|Barbie como Rapunzel (2002)|ANIMAÇÃO
 F|Uma Casa de Pernas Pro Ar (2007)|FAMÍLIA
 F|Todos Por Uma (2021)|FAMÍLIA
-F|Ella Bella Bingo (2020)|FAMÍLIA
+F|Ella Bella Bingo (2020)|ANIMAÇÃO
 F|Dois Pais para Lulu (2023)|FAMÍLIA
 F|Alta Frequencia (2000)|FAMÍLIA
 F|Angeliena (2021)|FAMÍLIA
-F|LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)|ANIMAÇÃO
+F|LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)|FAMÍLIA
 F|Xuxa e o Tesouro da Cidade Perdida (2004)|FAMÍLIA
 F|Barbie Butterfly  A Nova Aventura em Fairytopia (2008)|ANIMAÇÃO
 F|3 Ninjas em Apuros (1995)|FAMÍLIA
@@ -25120,7 +25147,7 @@ F|Minha Familia e o Lobo (2019)|FAMÍLIA
 F|102 Dalmatas (2000)|FAMÍLIA
 F|O Inimigo ao Meu Redor (2019)|FAMÍLIA
 F|Lassie (1994)|FAMÍLIA
-F|LEGO Scooby Doo  Terror com o Cavaleiro Negro (2015)|FAMÍLIA
+F|LEGO Scooby Doo  Terror com o Cavaleiro Negro (2015)|ANIMAÇÃO
 F|Digimon Adventure tri - Capitulo 2 Determinacao (2016)|FICÇÃO CIENTÍFICA
 F|Doutora Brinquedos: Amizade e o melhor remedio (2012)|ANIMAÇÃO
 F|Cacando Fantasmas (2014)|FAMÍLIA
@@ -25128,7 +25155,7 @@ F|Porch Pirates (2024)|FAMÍLIA
 F|O Grande Mentiroso (2002)|AVENTURA
 F|Alvin e os Esquilos (2007)|FAMÍLIA
 F|Postman Pat: The Movie (2014)|FAMÍLIA
-F|O Susto de Shrek (2010)|ANIMAÇÃO
+F|O Susto de Shrek (2010)|FAMÍLIA
 F|Doces ou Travessuras (2018)|FAMÍLIA
 F|Filhos do Paraiso (1997)|FAMÍLIA
 F|Querida Estiquei o Bebe (1992)|FAMÍLIA
@@ -25137,9 +25164,9 @@ F|Nice View (2022)|FAMÍLIA
 F|Lua de Cristal (1990)|FANTASIA
 F|Papai Noel Existe (1984)|FAMÍLIA
 F|Tom e Jerry  Na Ilha do Tesouro (2006)|ANIMAÇÃO
-F|Trolls  Vamos Festejar (2017)|FAMÍLIA
+F|Trolls  Vamos Festejar (2017)|FANTASIA
 F|O Reino Gelado 1 (2012)|FANTASIA
-F|The Adventures of Jurassic Pet 2  The Lost Secret (2023)|FAMÍLIA
+F|The Adventures of Jurassic Pet 2  The Lost Secret (2023)|AVENTURA
 F|Acertando as Contas com Papai (1994)|FAMÍLIA
 F|O Natal de Angela (2017)|ANIMAÇÃO
 F|Barbie em as 12 Princesas Bailarinas (2006)|ANIMAÇÃO
@@ -25157,7 +25184,7 @@ F|Simbad e o Olho do Tigre (1977)|FAMÍLIA
 F|A Pantera Cor-de-Rosa (2006)|FAMÍLIA
 F|O Presente (2007)|FAMÍLIA
 F|Tom e Jerry  O Anel Magico (2002)|FAMÍLIA
-F|Pequenos Espioes 1 (2001)|FICÇÃO CIENTÍFICA
+F|Pequenos Espioes 1 (2001)|FAMÍLIA
 F|Larva: Ilhados - O Filme (2020)|ANIMAÇÃO
 F|os Meus e os Nossos (2005)|FAMÍLIA
 F|Cacadores de Dragoes (2008)|ANIMAÇÃO
@@ -25193,7 +25220,7 @@ F|A Nova Onda do Kronk (2005)|FAMÍLIA
 F|Meu Pequeno Ladrao (1994)|FAMÍLIA
 F|Apenas um Show: O Filme (2015)|AVENTURA
 F|18 Presentes (2020)|FAMÍLIA
-F|Digimon O Filme (2000)|FAMÍLIA
+F|Digimon O Filme (2000)|ANIMAÇÃO
 F|O Anjo da Guarda (1994)|FAMÍLIA
 F|Meu Pe de Laranja Lima (2013)|FAMÍLIA
 F|Lucky Duck (2014)|ANIMAÇÃO
@@ -25222,7 +25249,7 @@ F|Cheque Em Branco (1994)|FAMÍLIA
 F|Beethoven e o Tesouro Secreto (2014)|FAMÍLIA
 F|Meu Amigo Panda (1995)|FAMÍLIA
 F|Madeline (1998)|FAMÍLIA
-F|Os Investigadores e a Maldição da Montanha (2017)|AVENTURA
+F|Os Investigadores e a Maldição da Montanha (2017)|FAMÍLIA
 F|O Pequeno Bulldog (2020)|FAMÍLIA
 F|O Natal Encantado (2019)|FAMÍLIA
 F|Que Família é Essa? (2016)|FAMÍLIA
@@ -25265,7 +25292,7 @@ F|Inspetor Bugiganga (1999)|FAMÍLIA
 F|Manual de Caça a Monstros (2020)|FANTASIA
 F|A Volta do Todo Poderoso (2007)|FAMÍLIA
 F|O Filho do Ace Ventura (2009)|FAMÍLIA
-F|Segurança de Shopping (2009)|AVENTURA
+F|Segurança de Shopping (2009)|FAMÍLIA
 F|Pinóquio (1940) (1940)|FAMÍLIA
 F|Fixies - Amigos Secretos (2017)|ANIMAÇÃO
 F|O Caminho para El Dorado (2000)|ANIMAÇÃO
@@ -25313,7 +25340,7 @@ F|Dr. Dolittle 3 (2006)|FAMÍLIA
 F|A Menina e o Leão (2018)|AVENTURA
 F|Ilha Dos Dinossauros (2014)|FICÇÃO CIENTÍFICA
 F|O Pimentinha (1993)|FAMÍLIA
-F|Nancy Drew e o Mistério de Hollywood (2007)|AVENTURA
+F|Nancy Drew e o Mistério de Hollywood (2007)|FAMÍLIA
 F|Caca Fantasmas Na Trilha Do Gelo (2015)|FANTASIA
 F|Caçadoras de Aventuras (1995)|FAMÍLIA
 F|Licoes Para Toda Vida (2003)|FAMÍLIA
@@ -25329,14 +25356,14 @@ F|Um Amor de Mãe (2018)|FAMÍLIA
 F|As Fantasias De Nicolas (2021)|ANIMAÇÃO
 F|Uma Escola Atrapalhada (1990)|FAMÍLIA
 F|Um Tio Quase Perfeito (2017)|FAMÍLIA
-F|Pequenas Histórias (2007)|FANTASIA
+F|Pequenas Histórias (2007)|FAMÍLIA
 F|Labirinto: A Magia do Tempo (1986)|FANTASIA
 F|Moana Um Mar de Aventuras (2016)|ANIMAÇÃO
 F|o Golfinho (2018)|AVENTURA
 F|O Jardim Secreto (1993)|FANTASIA
 F|O Clube das Babás (1995)|FAMÍLIA
 F|Tempo De Esperanca (2015)|FAMÍLIA
-F|Abracadabra (1993)|FAMÍLIA
+F|Abracadabra (1993)|FANTASIA
 F|Perdido pra Cachorro 2 (2011)|FAMÍLIA
 F|Em Busca do Portal Mágico (2018)|FANTASIA
 F|Alice Atraves do Espelho (2016)|FANTASIA
@@ -25362,8 +25389,8 @@ F|O Zelador Animal (2011)|FAMÍLIA
 F|Imagine Só (2009)|FAMÍLIA
 F|Milagres do Paraiso (2016)|FAMÍLIA
 F|Amor de Aluguel (2003)|FAMÍLIA
-F|Malevola (2014)|FAMÍLIA
-F|Castelo Rá-Tim-Bum: O Filme (1999)|FANTASIA
+F|Malevola (2014)|FANTASIA
+F|Castelo Rá-Tim-Bum: O Filme (1999)|FAMÍLIA
 F|Dummie A Mumia E A Tumba De Achnetut (2017)|FAMÍLIA
 F|A Pata de Um Milhão de Dólares (1971)|FAMÍLIA
 F|Pura Liberdade (1999)|FAMÍLIA
@@ -25404,7 +25431,7 @@ F|A Princesa Prometida (1987)|FAMÍLIA
 F|LEGO Liga da Justica - Combate Cosmico (2016)|ANIMAÇÃO
 F|E.T.: O Extraterrestre (1982)|FANTASIA
 F|Fala Serio Mae (2017)|FAMÍLIA
-F|A Era do Gelo 3 (2009)|AVENTURA
+F|A Era do Gelo 3 (2009)|FAMÍLIA
 F|Epiphany Amor e Perdao (2019)|FAMÍLIA
 F|Popeye (1980)|FAMÍLIA
 F|Zeus & Roxanne (1997)|FAMÍLIA
@@ -25413,7 +25440,7 @@ F|Cada um tem a Gemea que Merece (2011)|FAMÍLIA
 F|Um Anjo em Minha Vida (1996)|FANTASIA
 F|O Rei Leao 2 (1998)|AVENTURA
 F|Um Hóspede do Barulho (1987)|FANTASIA
-F|O Mistério de Robin Hood (1990)|AVENTURA
+F|O Mistério de Robin Hood (1990)|FAMÍLIA
 F|A Incrível História da Pera Gigante (2017)|ANIMAÇÃO
 F|Tom e Huck: Em Busca do Grande Tesouro (1995)|AVENTURA
 F|A Hora da Virada (2005)|FAMÍLIA
@@ -25441,10 +25468,10 @@ F|A aventura de ARI: meu amigo robô (2021)|FAMÍLIA
 F|Eu Acredito (2019)|FAMÍLIA
 F|As Aventuras de uma Super Professora (2018)|FAMÍLIA
 F|A Cabana (2017)|FAMÍLIA
-F|O Grande Dave (2008)|FAMÍLIA
+F|O Grande Dave (2008)|AVENTURA
 F|Tinker Bell 6 (2014)|ANIMAÇÃO
 F|Convencao das Bruxas (1990)|FANTASIA
-F|Emoji O Filme (2017)|ANIMAÇÃO
+F|Emoji O Filme (2017)|FAMÍLIA
 F|Os Três Mosqueteiros Trapalhões (1980)|FAMÍLIA
 F|Uma Prova de Fé 2: Voltando para Casa (2019)|FAMÍLIA
 F|Free Willy - A Grande Fuga (2010)|FAMÍLIA
@@ -25475,8 +25502,8 @@ F|O Mistério do Lago (1996)|FAMÍLIA
 F|A.X.L O Cao Robo (2018)|FAMÍLIA
 F|As Aventuras de Shoom (2020)|FAMÍLIA
 F|Na Rédea Curta (2022)|FAMÍLIA
-F|O Bicho Vai Pegar 1 (2006)|ANIMAÇÃO
-F|Os Heróis Trapalhões: Uma Aventura na Selva (1988)|FAMÍLIA
+F|O Bicho Vai Pegar 1 (2006)|AVENTURA
+F|Os Heróis Trapalhões: Uma Aventura na Selva (1988)|AVENTURA
 F|Turma da Mônica: Laços (2019)|AVENTURA
 F|Jack (1996)|FAMÍLIA
 F|Luccas Neto em: Dia das Crianças (2019)|AVENTURA
@@ -25489,15 +25516,15 @@ F|Heidi (2015)|FAMÍLIA
 F|Enrolados (2010)|ANIMAÇÃO
 F|A Escola da Vida (2017)|FAMÍLIA
 F|Riquinho (1994)|FAMÍLIA
-F|Matilda (1996)|FANTASIA
+F|Matilda (1996)|FAMÍLIA
 F|O Que de Verdade Importa (2017)|FAMÍLIA
 F|Diário de um Banana 2: Rodrick é o Cara (2011)|FAMÍLIA
 F|O Último Desejo de Sardar (2021)|FAMÍLIA
 F|Toy Story - Um Mundo de Aventuras (1995)|ANIMAÇÃO
-F|Free Willy 3 - O Resgate (1997)|FAMÍLIA
+F|Free Willy 3 - O Resgate (1997)|AVENTURA
 F|Perdido pra Cachorro 3 (2012)|FAMÍLIA
 F|A Ultima Musica (2010)|FAMÍLIA
-F|Tudo Bem no Natal Que Vem (2020)|FAMÍLIA
+F|Tudo Bem no Natal Que Vem (2020)|FANTASIA
 F|Meu Amigo Robô (2019)|FICÇÃO CIENTÍFICA
 F|As Aventuras de Paddington 2 (2017)|AVENTURA
 F|Fantasy Football (2022)|FAMÍLIA
@@ -25514,7 +25541,7 @@ F|Natal sem Filtro (2022)|FAMÍLIA
 F|Lucia e o Cristal Mágico (2020)|FAMÍLIA
 F|Sparkle: Um Conto Mágico (2023)|FANTASIA
 F|Beanie (2022)|FAMÍLIA
-F|A Família Noel (2020)|FANTASIA
+F|A Família Noel (2020)|FAMÍLIA
 F|Tocam os Sinos de Natal (2018)|CINEMA TV
 F|A Turma dos Geeks (2020)|FAMÍLIA
 F|Dragging the Classics: The Brady Bunch (2021)|CINEMA TV
@@ -25530,7 +25557,7 @@ F|Um Anjo em Nossas Vidas (2020)|FAMÍLIA
 F|Ivy e Bean Entram na Dança (2022)|FAMÍLIA
 F|Em Guerra com o Vovô (2020)|FAMÍLIA
 F|Hachiko: Para Sempre (2023)|FAMÍLIA
-F|A Jovem Bruxa (2018)|FAMÍLIA
+F|A Jovem Bruxa (2018)|FANTASIA
 F|Marmaduke (2022)|FAMÍLIA
 F|Pesos Pesados (1995)|FAMÍLIA
 F|Leo (2023)|FAMÍLIA
@@ -25548,10 +25575,10 @@ F|Um Mistério de Natal (2022)|FAMÍLIA
 F|Monstro Robô - Meu Melhor Amigo (2018)|FAMÍLIA
 F|Sonic 3: O Filme (2024)|FAMÍLIA
 F|O Menino e o Tigre (2022)|FAMÍLIA
-F|Prancer: Um Conto de Natal (2022)|FANTASIA
+F|Prancer: Um Conto de Natal (2022)|FAMÍLIA
 F|João e Maria - Depois do para Sempre (2021)|FAMÍLIA
 F|A Jornada Mágica de Emily (2020)|FAMÍLIA
-F|Irmã de Neve (2024)|FANTASIA
+F|Irmã de Neve (2024)|AVENTURA
 F|Os Piratas da Rua Debaixo (2020)|AVENTURA
 F|O Futebol ou Eu (2017)|FAMÍLIA
 F|Aya e a Bruxa (2021)|ANIMAÇÃO
@@ -25652,7 +25679,7 @@ F|Rugrats em Paris  O Filme (2000)|FAMÍLIA
 F|Tom e Jerry  A Fantastica Fabrica de Chocolates (2017)|ANIMAÇÃO
 F|Uma Equipe Boa pra Cachorro (2022)|FAMÍLIA
 F|Menino Maluquinho 2 A Aventura (1998)|FAMÍLIA
-F|Virei Um Peixe! (2000)|ANIMAÇÃO
+F|Virei Um Peixe! (2000)|FAMÍLIA
 F|As Cronicas de Spiderwick (2008)|FAMÍLIA
 F|Um Robo em Curto Circuito 2 (1988)|FAMÍLIA
 F|Mary Poppins (1964)|FANTASIA
@@ -25699,12 +25726,12 @@ F|Felpudo - O  Cachorro Promotor (1976)|FANTASIA
 F|O Mistério dos Escavadores (2003)|FAMÍLIA
 F|Gump 2 - Aventura em Dobro (2024)|FAMÍLIA
 F|Natal sem Papai Noel (2025)|FAMÍLIA
-F|A Ultima Cruzada do Fusca (1980)|FANTASIA
+F|A Ultima Cruzada do Fusca (1980)|AVENTURA
 F|O Filho Eterno (2016)|FAMÍLIA
 F|Capitão Cueca - Feliz Mega natal (2020)|ANIMAÇÃO
 F|Nos Seus Sonhos (2025)|ANIMAÇÃO
 F|Jumbo: Um Coração Gigante (2025)|ANIMAÇÃO
-F|A Malandrinha (1991)|FAMÍLIA
+F|A Malandrinha (1991)|ROMANCE
 F|Pee-wee: Meu Filme Circense (1988)|FAMÍLIA
 F|O Computador de Tênis (1969)|FAMÍLIA
 F|Pee-Wee: O Inverno que Mudou Minha Vida (2012)|FAMÍLIA
@@ -25726,7 +25753,7 @@ F|O Jeremias (2016)|FAMÍLIA
 F|Menino Maluquinho: O Filme (1995)|FAMÍLIA
 F|A Busca pelo Ouro de Tom Sawyer [Dublagem Nao Oficial] (2023)|FAMÍLIA
 F|As Aventuras de Peter Pan (1953)|FANTASIA
-F|A Estranha Vida De Timothy Green (2012)|FANTASIA
+F|A Estranha Vida De Timothy Green (2012)|FAMÍLIA
 F|Pets Unidos (2019)|ANIMAÇÃO
 F|Procura-se um dono (2012)|FAMÍLIA
 F|Luccas Neto em: O Mapa do Tesouro 2 (2021)|FAMÍLIA
@@ -25740,7 +25767,7 @@ F|Nada é para Sempre (1992)|FAMÍLIA
 F|Percy Jackson e Ladrao de Raios (2010)|FAMÍLIA
 F|Os Casagrandes: O Filme (2024)|ANIMAÇÃO
 F|Lino Uma Aventura de Sete Vidas (2017)|ANIMAÇÃO
-F|O Cão e a Raposa (1981)|ANIMAÇÃO
+F|O Cão e a Raposa (1981)|FAMÍLIA
 F|As Férias de Mr. Bean (2007)|FAMÍLIA
 F|A Espada Mágica - A Lenda de Camelot (1998)|ANIMAÇÃO
 F|O Imaginário (2023)|ANIMAÇÃO
@@ -25770,7 +25797,7 @@ F|Um Paparazzi Animal (2019)|FAMÍLIA
 F|Entre Pais e Filhos (2024)|FAMÍLIA
 F|Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)|AVENTURA
 F|Franklin! (2024)|ANIMAÇÃO
-F|Os Peludos (2022)|FANTASIA
+F|Os Peludos (2022)|FAMÍLIA
 F|Pinóquio (2022) (2022)|FAMÍLIA
 F|Férias de Verão (2023)|FAMÍLIA
 F|Branca de Neve [Cinema] - 2025|FAMÍLIA
@@ -25793,8 +25820,8 @@ F|101 Dálmatas (1996)|FAMÍLIA
 F|Crescer Não é Brincadeira 2 (2024)|FAMÍLIA
 F|Tú eres mi problema (2021)|FAMÍLIA
 F|Jim Knopf e Lucas: O Maquinista (2018)|AVENTURA
-F|Diário de um Banana (2021)|ANIMAÇÃO
-F|Dakota (2022)|AVENTURA
+F|Diário de um Banana (2021)|FAMÍLIA
+F|Dakota (2022)|FAMÍLIA
 F|American Underdog: A História de Kurt Warner (2021)|FAMÍLIA
 F|O Estranho Caso do Fantasma Claustrofóbico (2023)|FAMÍLIA
 F|Meu Amor Por Grace (2018)|FAMÍLIA
@@ -25813,12 +25840,12 @@ F|A Magia de Sonhar (2022)|FANTASIA
 F|Quando o Coracao Bate Mais Forte 2 (2022)|FAMÍLIA
 F|De Volta para Casa (2020) (2020)|FAMÍLIA
 F|Um Filme Minecraft (2025)|FAMÍLIA
-F|Faça Um Desejo! (2020)|FAMÍLIA
+F|Faça Um Desejo! (2020)|FANTASIA
 F|Copperman - Um Herói Especial (2019)|FAMÍLIA
 F|12 Horas Para o Fim do Mundo (2022)|FAMÍLIA
 F|Noelle (2019)|FANTASIA
 F|Big Trip 2 Special Delivery (2022)|FAMÍLIA
-F|Debaixo do Píer (2023)|FAMÍLIA
+F|Debaixo do Píer (2023)|ANIMAÇÃO
 F|Blueback: Uma Amizade Profunda (2022)|FAMÍLIA
 F|A Lenda da Befana: O Início (2021)|FAMÍLIA
 F|Um Natal Brilhante (2006)|FAMÍLIA
@@ -25838,15 +25865,15 @@ F|Luccas Neto em: Acampamento de Férias 3 (2021)|FAMÍLIA
 F|A Família Addams 2 (1993)|FAMÍLIA
 F|A Guerra dos Botões (2011)|FAMÍLIA
 F|Ali Babá e os Quarenta Ladrões (1972)|FAMÍLIA
-F|A Fada do Dente (2022)|FANTASIA
+F|A Fada do Dente (2022)|ANIMAÇÃO
 F|Rock My Heart (2017)|FAMÍLIA
 F|Blankman: Um Super-Herói Muito Atrapalhado (1994)|AVENTURA
 F|Reuniao De Família Natal Especial (2019)|FAMÍLIA
-F|LEGO NinjaGo O Filme (2017)|AVENTURA
-F|Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)|ANIMAÇÃO
+F|LEGO NinjaGo O Filme (2017)|ANIMAÇÃO
+F|Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)|FAMÍLIA
 F|A Família Buscapé (1993)|FAMÍLIA
 F|Pequeno Milagre (1998)|FAMÍLIA
-F|o Coelho de Brinquedo e a Máquina do Tempo (2006)|ANIMAÇÃO
+F|o Coelho de Brinquedo e a Máquina do Tempo (2006)|FAMÍLIA
 F|Pelotão em Apuros (1995)|AVENTURA
 F|Tres Solteiroes e Uma Pequena Dama (1990)|FAMÍLIA
 F|As Aventuras de Fujiwara Manchester: O Filme (2019)|ANIMAÇÃO
@@ -25864,7 +25891,7 @@ F|Cheios de Graça (2022)|FAMÍLIA
 F|Convencao das Bruxas (2020)|FAMÍLIA
 F|Cinderella (2015)|FANTASIA
 F|Um Novo Conto de Cinderela (2018)|FAMÍLIA
-F|Super Urso: Um Resgate na Cidade Grande (2019)|ANIMAÇÃO
+F|Super Urso: Um Resgate na Cidade Grande (2019)|FAMÍLIA
 F|Dino Trem: Ilha da Aventura (2021)|ANIMAÇÃO
 F|David e os Duendes de Natal (2021)|FAMÍLIA
 F|Natal Outra Vez? (2022)|FAMÍLIA
@@ -25888,14 +25915,14 @@ F|Cuidado com Meu Guarda-Costas (1980)|FAMÍLIA
 F|O Quebra Nozes e os Quatro Reinos (2018)|FAMÍLIA
 F|o Pimentinha Ataca Novamente (1998)|FAMÍLIA
 F|O Retorno de Mary Poppins (2018)|FAMÍLIA
-F|Lego DC Batman Assuntos de Familia (2019)|FAMÍLIA
+F|Lego DC Batman Assuntos de Familia (2019)|ANIMAÇÃO
 F|Marley & Eu 2 Filhote Encrenqueiro (2011)|FAMÍLIA
 F|A.R.C.H.I.E. 2 - Missão Impecável (2018)|FAMÍLIA
 F|Caminhando com Dinossauros (2013)|ANIMAÇÃO
-F|Tom e Jerry em O Quebra-Nozes: O Filme (2007)|ANIMAÇÃO
+F|Tom e Jerry em O Quebra-Nozes: O Filme (2007)|FAMÍLIA
 F|Garfield - O Filme (2004)|FAMÍLIA
 F|As Cronicas de Narnia A Viagem do Peregrino da Alvorada (2010)|AVENTURA
-F|Em Busca do Vale Encantado 2 (1994)|FAMÍLIA
+F|Em Busca do Vale Encantado 2 (1994)|ANIMAÇÃO
 F|Minha Amiga Palma (2021)|FAMÍLIA
 F|Vovó Babá (2020)|FAMÍLIA
 F|Operação Cupido (1998)|FAMÍLIA
@@ -25913,7 +25940,7 @@ F|A Oração Não Falha (2016)|FAMÍLIA
 F|Seguranca de Shopping 2 (2015)|FAMÍLIA
 F|Luta Pela Fé (2019)|FAMÍLIA
 F|Perdido pra Cachorro (2008)|FAMÍLIA
-F|Kikoriki - Agência de Viagens Deja-Vu (2018)|ANIMAÇÃO
+F|Kikoriki - Agência de Viagens Deja-Vu (2018)|FAMÍLIA
 F|Peter Pan 2 - De Volta à Terra do Nunca (2002)|ANIMAÇÃO
 F|As Tartarugas Ninja 2 (1991)|FAMÍLIA
 F|Hora de Recomecar (2018)|FAMÍLIA
@@ -25942,7 +25969,7 @@ F|Hoje Falaremos sobre Aquele Dia (2023)|FAMÍLIA
 F|Perdido na Montanha (2024)|FAMÍLIA
 F|Noite de Sustos (2022)|FANTASIA
 F|Um Gato de Rua Chamado Bob (2016)|FAMÍLIA
-F|Jim Knopf e os 13 Piratas (2020)|FAMÍLIA
+F|Jim Knopf e os 13 Piratas (2020)|AVENTURA
 F|Uma Chance para Recomeçar (2021)|FAMÍLIA
 F|Em Busca do Anel Perdido (2023)|FANTASIA
 F|A Maldição de Bridge Hollow (2022)|FAMÍLIA
@@ -25953,7 +25980,7 @@ F|Pai a Gente Só Tem Um 2: Uma Sogra no Ninho (2020)|FAMÍLIA
 F|Como Cães e Gatos (2001)|FAMÍLIA
 F|Capitã Nova (2021)|FAMÍLIA
 F|Mary para Prefeita (2020)|FAMÍLIA
-F|Charlie Brown (2022)|FAMÍLIA
+F|Charlie Brown (2022)|ANIMAÇÃO
 F|Plano em Família (2023)|FAMÍLIA
 F|Garfield - Fora de Casa (2024)|AVENTURA
 F|Aprendiz de Espiã: Na Cidade Eterna (2024)|FAMÍLIA
@@ -25972,7 +25999,7 @@ F|Meu Amigo Lutcha (2023)|AVENTURA
 F|O Aprendiz do Tigre (2024)|ANIMAÇÃO
 F|A Batalha de Natal (2023)|FANTASIA
 F|O Misterio do Relogio na Parede (2018)|FAMÍLIA
-F|O Coelhinho de Veludo (2023)|FANTASIA
+F|O Coelhinho de Veludo (2023)|ANIMAÇÃO
 F|O Grande Ivan (2020)|FAMÍLIA
 F|O Homem-Cão (2025)|ANIMAÇÃO
 F|Robô Selvagem (2024)|ANIMAÇÃO
@@ -25988,7 +26015,7 @@ F|A Guerra do Hambúrguer 2 (2023)|FAMÍLIA
 F|Inspetor Bugiganga 2 (2003)|FAMÍLIA
 F|A Fita Cassete (2021)|FAMÍLIA
 F|O Lobo E O Leão (2021)|FAMÍLIA
-F|Togo (2019)|FAMÍLIA
+F|Togo (2019)|AVENTURA
 F|Invencível (2025)|FAMÍLIA
 F|Wish: O Poder dos Desejos (2023)|AVENTURA
 F|O Lendário Cão Guerreiro (2022)|FAMÍLIA
@@ -26216,9 +26243,9 @@ F|Tropa de Elite 2: O Inimigo Agora é Outro (2010)|AÇÃO
 F|A Estrada do Medo (1978)|THRILLER
 F|UFC on ESPN 71: Taira vs. Park (2025)|AÇÃO
 F|O Despertar da Lenda (2014)|AÇÃO
-F|Alemão (2014)|AÇÃO
+F|Alemão (2014)|CRIME
 F|Ameaça Subterrânea (1997)|AÇÃO
-F|A Negociação (1998)|AÇÃO
+F|A Negociação (1998)|CRIME
 F|Kung Pow - O Mestre da Kung Fu Sao (2002)|AÇÃO
 F|Lukas (2018)|AÇÃO
 F|Miami Vice (2006)|AÇÃO
@@ -26233,10 +26260,10 @@ F|A Balada do Pistoleiro (1995)|AÇÃO
 F|Terremoto - A Falha de San Andreas (2015)|AÇÃO
 F|Duro na Queda (2020)|AÇÃO
 F|Vencer ou Morrer (1993)|AÇÃO
-F|Nunca Morra Sozinho (2004)|CRIME
+F|Nunca Morra Sozinho (2004)|THRILLER
 F|Olhos de Dragão (2012)|AÇÃO
 F|Corram Que O Agente Voltou (2010)|AÇÃO
-F|O Estrangeiro (2017)|AÇÃO
+F|O Estrangeiro (2017)|CRIME
 F|UFC on ESPN 69: Usman vs. Buckley (2025)|AÇÃO
 F|Dia de Treinamento (2001)|AÇÃO
 F|Mr. Nice Guy: Bom de Briga (1997)|CRIME
@@ -26246,19 +26273,19 @@ F|Sem Ganho (2013)|CRIME
 F|Os Reis da Rua (2008)|CRIME
 F|Os Condenados (2007)|THRILLER
 F|Paradise Beach (2019)|CRIME
-F|Velozes & Furiosos 8 (2017)|AÇÃO
+F|Velozes & Furiosos 8 (2017)|CRIME
 F|Nos Calcanhares da Máfia (1984)|AÇÃO
 F|A Escalada (2002) (2002)|AÇÃO
 F|O Atirador 2 (2002)|AÇÃO
 F|Rede de Corrupcao (2001)|CRIME
 F|Quebrando Regras (2008)|AÇÃO
-F|Até a Morte (2007)|CRIME
+F|Até a Morte (2007)|THRILLER
 F|Zona Desmilitarizada (2018)|AÇÃO
 F|A Vinganca do Dragao (1979)|AÇÃO
 F|Maquina Mortifera 3 (1992)|CRIME
 F|Vizinhos Nada Secretos (2016)|AÇÃO
 F|A Furia do Dragao (1972)|AÇÃO
-F|O Fugitivo (1993)|THRILLER
+F|O Fugitivo (1993)|AÇÃO
 F|AK vs AK (2020)|AÇÃO
 F|Rebeliao (2015)|AÇÃO
 F|Viagem das Loucas (2017)|AÇÃO
@@ -26270,7 +26297,7 @@ F|Anjos da Vida - Mais Bravos que o Mar (2006)|AÇÃO
 F|Lealdade à Prova (2019)|AÇÃO
 F|Uma Onda no Ar (2002)|AÇÃO
 F|Inferno (1999)|AÇÃO
-F|Código de Traição (1999)|THRILLER
+F|Código de Traição (1999)|AÇÃO
 F|Ninja (2009)|CRIME
 F|Top Gun Ases indomaveis (1986)|AÇÃO
 F|Garota da Moto (2021)|AÇÃO
@@ -26301,7 +26328,7 @@ F|Titio Noel (2007)|AÇÃO
 F|O Atirador 3 (2004)|AÇÃO
 F|O Ataque dos Vermes Malditos 2 (1996)|AÇÃO
 F|Reação em Cadeia (2021)|AÇÃO
-F|Perigo por Encomenda (2012)|CRIME
+F|Perigo por Encomenda (2012)|AÇÃO
 F|Ajuste de Contas (2019)|CRIME
 F|Ameaça Virtual (2001)|CRIME
 F|Ip Man O Mestre Do Kung Fu (2019)|AÇÃO
@@ -26353,7 +26380,7 @@ F|Hitman: Agente 47 (2015)|AÇÃO
 F|Velozes e Furiosos (2001)|AÇÃO
 F|Missao Final (2018)|AÇÃO
 F|Maquina Mortifera (1993)|CRIME
-F|Twist (2021)|CRIME
+F|Twist (2021)|AÇÃO
 F|Horas de Desespero (2015)|AÇÃO
 F|Sistema Bruto (2022)|AÇÃO
 F|Poder Absoluto (1997)|CRIME
@@ -26407,7 +26434,7 @@ F|(A) Fronteira (2007)|AÇÃO
 F|Bad Ass 3: Dois Durões em Bayou (2015)|AÇÃO
 F|O Preço de um Resgate (1996)|AÇÃO
 F|Massacre no Bairro Chines (2009)|CRIME
-F|Faça Sua Jogada (2017)|THRILLER
+F|Faça Sua Jogada (2017)|AÇÃO
 F|UFC on ESPN 66: Machado Garry vs. Prates (2025)|AÇÃO
 F|Segurando As Pontas (2008)|AÇÃO
 F|Rápida Vingança (2010)|CRIME
@@ -26417,7 +26444,7 @@ F|Horizonte Profundo (2016)|AÇÃO
 F|Alta Velocidade (2001)|AÇÃO
 F|Colombiana - Em Busca de Vinganca (2011)|THRILLER
 F|Esporte Sangrento (1993)|AÇÃO
-F|Um Tira da Pesada 2 (1987)|AÇÃO
+F|Um Tira da Pesada 2 (1987)|CRIME
 F|Caçada Brutal (2017)|CRIME
 F|Centauro (2022)|THRILLER
 F|Alemão 2 (2022)|CRIME
@@ -26425,7 +26452,7 @@ F|Rumble Through the Dark (2023)|AÇÃO
 F|Confronto no Deserto (2019)|AÇÃO
 F|O Troco (2020)|AÇÃO
 F|YOLO: O Destino de Le Ying (2024)|AÇÃO
-F|De Volta ao Crime (2023)|AÇÃO
+F|De Volta ao Crime (2023)|CRIME
 F|Reféns na Ponte (2024)|AÇÃO
 F|Noite Sangrenta (2023)|AÇÃO
 F|V para Vingança (2022)|TERROR
@@ -26577,7 +26604,7 @@ F|Miss Bala (2019)|AÇÃO
 F|Malditas Aranhas! (2002)|AÇÃO
 F|O Carma De Um Assassino (2018)|AÇÃO
 F|O Corruptor (1999)|CRIME
-F|Mantis (2025)|CRIME
+F|Mantis (2025)|THRILLER
 F|Gatillero (2025)|AÇÃO
 F|Detetive Knight: Independência (2023)|AÇÃO
 F|Exército de Ladrões: Invasão da Europa (2021)|CRIME
@@ -26589,7 +26616,7 @@ F|Hitman O Rei dos Assassinos (1998)|THRILLER
 F|Block Z (2020)|THRILLER
 F|Uma Corrida Pela Vida (2016)|AÇÃO
 F|Predadores (2017)|AÇÃO
-F|Jacob Tyler (2024)|CRIME
+F|Jacob Tyler (2024)|AÇÃO
 F|Dange (2024)|AÇÃO
 F|Terremoto (1974)|AÇÃO
 F|American Ninja 5 - O Pequeno Ninja (1993)|AÇÃO
@@ -26600,7 +26627,7 @@ F|Start Up (2019)|AÇÃO
 F|Sunray Soldado Caido - 2025|AÇÃO
 F|Luta Satanica (2024)|AÇÃO
 F|Banquete no Inferno (2005)|AÇÃO
-F|Marcado Para a Morte (1990)|THRILLER
+F|Marcado Para a Morte (1990)|AÇÃO
 F|The Fable: The Killer Who Doesn't Kil (2021)|AÇÃO
 F|Night Train (2023)|AÇÃO
 F|Levantando Poeira (2018)|AÇÃO
@@ -26609,7 +26636,7 @@ F|A Casa da Armadilha (2025)|CRIME
 F|Transacao Perigosa 2-2025 (2025)|LANÇAMENTO
 F|Mercadores da Morte (1987)|AÇÃO
 F|Gladiadores (2025)|AÇÃO
-F|Hierarquia do Crime (2025)|AÇÃO
+F|Hierarquia do Crime (2025)|THRILLER
 F|Corra (2024)|THRILLER
 F|Corrida Contra o Destino (1971)|AÇÃO
 F|Tudo por Dinheiro (1997)|CRIME
@@ -26658,7 +26685,7 @@ F|Gatao Tal Pai Tal Filho (2024)|CRIME
 F|Busca Explosiva 2 (2009)|AÇÃO
 F|Ninja 2: A Vingança (2013)|THRILLER
 F|Jawan (2023)|CRIME
-F|Sentinelle  Desafinando em Dobro (2023)|CRIME
+F|Sentinelle  Desafinando em Dobro (2023)|AÇÃO
 F|Cidade Virtual (2017)|CRIME
 F|Daphne e Velma (2018)|CRIME
 F|Sob Fogo (2025)|AÇÃO
@@ -26666,9 +26693,9 @@ F|O Despertar de Um Assassino -2022 (2019)|AÇÃO
 F|Detetive Knight 2 Redencao (2022)|THRILLER
 F|Elyas (2024)|AÇÃO
 F|Na Mira dos Mercenários (2023)|AÇÃO
-F|Quando Bangladesh Chorou (2023)|AÇÃO
+F|Quando Bangladesh Chorou (2023)|THRILLER
 F|Night Cops (2023)|AÇÃO
-F|O Reino (2007)|THRILLER
+F|O Reino (2007)|AÇÃO
 F|Batalha Real (2000)|AÇÃO
 F|Risque - 2025 (L) (2025)|CRIME
 F|684: Unidade de Combate (2003)|AÇÃO
@@ -26741,7 +26768,7 @@ F|UFC on ESPN 70: Lewis vs. Teixeira (2025)|AÇÃO
 F|Operação França (1971)|AÇÃO
 F|O Matador (2005)|AÇÃO
 F|Fúria Sobre Rodas (2003) (2003)|AÇÃO
-F|Feito na América (2017)|AÇÃO
+F|Feito na América (2017)|CRIME
 F|O Atirador: Legado (2014)|AÇÃO
 F|O Doutrinador (2018)|CRIME
 F|Cade a Minha Entrega (2009)|AÇÃO
@@ -26758,7 +26785,7 @@ F|Hitman - Assassino 47 (2007)|AÇÃO
 F|O Punho do Condor (2023)|AÇÃO
 F|O Salário do Medo (2024)|AÇÃO
 F|Fuks 2 (2023)|AÇÃO
-F|O Ataque dos Vermes Malditos 7: Ilha dos Shriekers (2020)|TERROR
+F|O Ataque dos Vermes Malditos 7: Ilha dos Shriekers (2020)|AÇÃO
 F|Mar em Chamas (2021)|AÇÃO
 F|Rota 666  A Estrada da Morte (2001)|AÇÃO
 F|Double Crosses [Dublagem Nao Oficial] (1988)|AÇÃO
@@ -26799,7 +26826,7 @@ F|As Ladras (2023)|AÇÃO
 F|Darkland: O Retorno (2023)|AÇÃO
 F|Jagun Jagun: O Guerreiro (2023)|AÇÃO
 F|Lights Out (2024)|AÇÃO
-F|Segurança em Risco (2017)|CRIME
+F|Segurança em Risco (2017)|THRILLER
 F|Estrada do Crime (2018)|CRIME
 F|A Negociadora (2022)|AÇÃO
 F|A Confissão (2005)|AÇÃO
@@ -26892,7 +26919,7 @@ F|Policia Federal a Lei e Para Todos (2017)|AÇÃO
 F|Duro de Matar 5: Um Bom Dia para Morrer (2013)|AÇÃO
 F|A Justiceira (2018)|AÇÃO
 F|Kill Bill: Volume 2 (2004)|AÇÃO
-F|Anjos Da Lei 2 (2014)|COMÉDIA
+F|Anjos Da Lei 2 (2014)|AÇÃO
 F|A Saga do Dragao A Luta Final (1983)|AÇÃO
 F|Verônica (2009)|AÇÃO
 F|Velozes e Mortais (2004)|AÇÃO
@@ -26937,7 +26964,7 @@ F|A Face da Vingança (2023)|AÇÃO
 F|Machete (2010)|AÇÃO
 F|Ascensão do Cisne Negro (2021)|AÇÃO
 F|Ação (2023)|AÇÃO
-F|O Jogo do Assassino (2024)|AÇÃO
+F|O Jogo do Assassino (2024)|THRILLER
 F|Um Paraíso Perigoso (2022)|AÇÃO
 F|O Rei dos Assassinos (2023)|AÇÃO
 F|Belas e Perseguidas (2015)|AÇÃO
@@ -27002,7 +27029,7 @@ F|S.W.A.T.: Operação: Escorpião (2017)|AÇÃO
 F|a Caça Vampiros (1992)|AÇÃO
 F|Harry Brown (2009)|CRIME
 F|Invasao a Londres (2016)|AÇÃO
-F|Medidas Desesperadas (1998)|AÇÃO
+F|Medidas Desesperadas (1998)|CRIME
 F|Encontro Explosivo (2010)|AÇÃO
 F|O Ataque dos Tubarões (2022)|AÇÃO
 F|Rápidos e Perigosos 2 (2016)|AÇÃO
@@ -27062,7 +27089,7 @@ F|Detetive Knight: Vilão (2022)|CRIME
 F|A Terra e o Sangue (2020)|AÇÃO
 F|Exterritorial (2025)|AÇÃO
 F|Trem-Bala (2022)|AÇÃO
-F|Justiça em Família (2021)|THRILLER
+F|Justiça em Família (2021)|AÇÃO
 F|Apocalipse Z - O Princípio do Fim (2024)|TERROR
 F|Pecadores (2025)|AÇÃO
 F|A Sentinela (2021)|AÇÃO
@@ -27114,7 +27141,7 @@ F|Os Vampiros que se Mordam (2010)|FANTASIA
 F|Anjos Rebeldes I (1995)|FANTASIA
 F|Guerreiros de Fogo (1985)|FANTASIA
 F|Mestres do Universo (1987)|FANTASIA
-F|A Bela e a Fera: O Natal Encantado (1997)|ANIMAÇÃO
+F|A Bela e a Fera: O Natal Encantado (1997)|FANTASIA
 F|Asterix e Obelix: Missao Cleopatra (2002)|FAMÍLIA
 F|O Ceu Pode Esperar (2001)|FANTASIA
 F|O Corvo (1994)|FANTASIA
@@ -27132,8 +27159,8 @@ F|Organizacao Monstro (2023)|FANTASIA
 F|Steamboy (2004)|ANIMAÇÃO
 F|Os Cinco Diabos (2022)|FANTASIA
 F|O Mestre dos Desejos 3 -  Alem das portas do inferno (2001)|FANTASIA
-F|Coracao de Dragao 1 (1996)|FANTASIA
-F|Mil Seculos Antes de Cristo (1966)|AVENTURA
+F|Coracao de Dragao 1 (1996)|AVENTURA
+F|Mil Seculos Antes de Cristo (1966)|FANTASIA
 F|Mayday (2021)|FANTASIA
 F|One Piece Filme 10  Strong World (2009)|ANIMAÇÃO
 F|Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)|ANIMAÇÃO
@@ -27150,7 +27177,7 @@ F|Vesper (2022)|AVENTURA
 F|Yu Gi Oh  Vinculos Alem do Tempo (2010)|FANTASIA
 F|Final Fantasy (2001)|ANIMAÇÃO
 F|O Sombra (1994)|FANTASIA
-F|Lanterna Verde Primeiro Voo (2009)|ANIMAÇÃO
+F|Lanterna Verde Primeiro Voo (2009)|FICÇÃO CIENTÍFICA
 F|Gintama 2 - Quebrando as Regras (2018)|FANTASIA
 F|Man vs. Bigfoot (2021)|FANTASIA
 F|Animais anonimos (2021)|FANTASIA
@@ -27161,7 +27188,7 @@ F|Os Quatro 3 - A Batalha Final (2014)|FANTASIA
 F|A Antena (2020)|FANTASIA
 F|Isekai Quartet Movie Another World (2022)|FANTASIA
 F|O Novissimo Testamento (2015)|FANTASIA
-F|Liga da Justica: Sombria (2017)|ANIMAÇÃO
+F|Liga da Justica: Sombria (2017)|FANTASIA
 F|Loucos por Dinheiro (2012)|FANTASIA
 F|Bug Diner (2024)|ANIMAÇÃO
 F|Baahubali 2: A Conclusao (2017)|AVENTURA
@@ -27172,7 +27199,7 @@ F|Futurama O Jogo de Bender (2008)|ANIMAÇÃO
 F|Coracao de Dragao 2 - Um Novo Comeco (2000)|FANTASIA
 F|Coma (2022)|FANTASIA
 F|Bosque Macabro (2014)|FANTASIA
-F|My Next Life as a Villainess All Routes Lead to Doom O Filme (2023)|FANTASIA
+F|My Next Life as a Villainess All Routes Lead to Doom O Filme (2023)|ANIMAÇÃO
 F|Final Fantasy VII: Advent Children Complete (2005)|ANIMAÇÃO
 F|La chimera (2023)|FANTASIA
 F|Tokyo Ghoul S (2019)|FANTASIA
@@ -27181,11 +27208,11 @@ F|The Sweet East (2023)|FANTASIA
 F|eu sou uma zumbi (2012)|ANIMAÇÃO
 F|Demon Slayer Kimetsu no Yaiba Castelo Infinito (2025)|ANIMAÇÃO
 F|Mad Heidi (2022)|AVENTURA
-F|Uma Aventura Lego (2014)|FAMÍLIA
+F|Uma Aventura Lego (2014)|ANIMAÇÃO
 F|O Aviso (2018)|FANTASIA
 F|Starve Acre (2024)|FANTASIA
 F|Legiao (2010)|FANTASIA
-F|Naruto Shippuden: O Filme (2007)|FANTASIA
+F|Naruto Shippuden: O Filme (2007)|ANIMAÇÃO
 F|Coracao de Dragao 4 - A Batalha pelo Coracao de Fogo (2017)|FANTASIA
 F|Dr Dolittle 4 (2008)|FAMÍLIA
 F|Daaaaaali (2024)|FANTASIA
@@ -27228,7 +27255,7 @@ F|Loucuras em Los Angeles (1991)|FANTASIA
 F|Endiabrado (2000)|FANTASIA
 F|Menarca (2020)|FANTASIA
 F|A Espinha do Diabo (2001)|FANTASIA
-F|Darken O Universo Paralelo (2017)|FICÇÃO CIENTÍFICA
+F|Darken O Universo Paralelo (2017)|FANTASIA
 F|Crepusculo 1 (2008)|FANTASIA
 F|O Mestre das Ilusões (1995)|FANTASIA
 F|Deixados para Trás (2000)|FANTASIA
@@ -27237,15 +27264,15 @@ F|Meia Noite em Paris (2011)|FANTASIA
 F|Piratas do Caribe: A Maldição do Pérola Negra (2003)|FANTASIA
 F|Macacos Assassinos (2013)|FICÇÃO CIENTÍFICA
 F|Crepusculo 3 - Eclipse (2010)|FANTASIA
-F|Cronicas De Natal Parte Dois (2020)|FANTASIA
-F|Os Mortos Não Morrem (2019)|FANTASIA
+F|Cronicas De Natal Parte Dois (2020)|FAMÍLIA
+F|Os Mortos Não Morrem (2019)|FICÇÃO CIENTÍFICA
 F|O Último Trem (2008)|FANTASIA
 F|Christabel (2018)|FANTASIA
 F|O Canto da Sereia (1983)|FANTASIA
-F|Reino Escondido (2013)|AVENTURA
+F|Reino Escondido (2013)|FAMÍLIA
 F|Constantine (2005)|FANTASIA
 F|Lendas da Vida (2000)|FANTASIA
-F|Era uma Vez: Anastasia (2020)|FAMÍLIA
+F|Era uma Vez: Anastasia (2020)|AVENTURA
 F|A Vida Secreta de Walter Mitty (2013)|FANTASIA
 F|A Liga Extraordinaria (2003)|FANTASIA
 F|Garota Veneno (2002)|FANTASIA
@@ -27355,12 +27382,12 @@ F|Todo Dia (2018)|FANTASIA
 F|Baahubali: O Início (2015)|AVENTURA
 F|O Mistério da Libélula (2002)|FANTASIA
 F|Ele Nunca Morre (2015)|FANTASIA
-F|O Bom Gigante Amigo (2016)|FAMÍLIA
+F|O Bom Gigante Amigo (2016)|FANTASIA
 F|16 Desejos (2010)|FAMÍLIA
 F|O Silêncio (2019)|FANTASIA
-F|Sereias - Elas Existem (2017)|FAMÍLIA
+F|Sereias - Elas Existem (2017)|FANTASIA
 F|Dracula - A Historia Nunca Contada (2014)|FANTASIA
-F|A Fantastica Fábrica de Chocolate (2005) (2005)|FANTASIA
+F|A Fantastica Fábrica de Chocolate (2005) (2005)|FAMÍLIA
 F|A Montanha Enfeitiçada (1975)|FAMÍLIA
 F|Meu Monstro de Estimação (2007)|FAMÍLIA
 F|Luccas Neto em: O Plano dos Vilões (2022)|FAMÍLIA
@@ -27380,9 +27407,9 @@ F|Especial De Natal Porta Dos Fundos - A Primeira Tentacao De Cristo (2019)|FANT
 F|Encontro com um Anjo (1987)|FANTASIA
 F|Circo dos Horrores - Aprendiz de Vampiro (2009)|FANTASIA
 F|Os Cavaleiros do Zodíaco: A Lenda dos Defensores de Atena (1988)|ANIMAÇÃO
-F|Tom and Jerry: Back to Oz (2016)|ANIMAÇÃO
+F|Tom and Jerry: Back to Oz (2016)|FANTASIA
 F|Pokémon 7: Alma Gêmea (2004)|ANIMAÇÃO
-F|Uma Dobra no Tempo (2018)|AVENTURA
+F|Uma Dobra no Tempo (2018)|FAMÍLIA
 F|A Rainha da Noite (2023)|FANTASIA
 F|Durante a Tormenta (2018)|FANTASIA
 F|A Chave Mágica (1995)|FAMÍLIA
@@ -27391,10 +27418,10 @@ F|A Lua (2012)|FANTASIA
 F|Halloween 2 (2018)|FANTASIA
 F|O Estranho Mundo de Jack (1993)|FANTASIA
 F|The Ash Lad Em Busca do Castelo Dourado (2019)|FANTASIA
-F|A Lenda da Befana (2018)|FAMÍLIA
+F|A Lenda da Befana (2018)|FANTASIA
 F|A Criança Zombie (2019)|FANTASIA
 F|O Guerreiro Silencioso (2009)|FANTASIA
-F|Abigail e a Cidade Proibida (2019)|FANTASIA
+F|Abigail e a Cidade Proibida (2019)|AVENTURA
 F|Anjos da Noite 5 (2016)|FANTASIA
 F|O Sono da Morte (2016)|FANTASIA
 F|Os Aventureiros do Bairro Proibido (1986)|FANTASIA
@@ -27402,14 +27429,14 @@ F|Mad God (2021)|ANIMAÇÃO
 F|Dona Flor e Seus Dois Maridos (1976)|FANTASIA
 F|Loja de Unicornios (2017)|FANTASIA
 F|Dragonball Evolution (2009)|FANTASIA
-F|Virei um Gato (2016)|FAMÍLIA
+F|Virei um Gato (2016)|FANTASIA
 F|Super Monstros - Superamigos para Sempre (2019)|ANIMAÇÃO
 F|Pequenos Grandes Astros (2002)|FANTASIA
 F|Ted 2 (2015)|FANTASIA
 F|Anjos da Noite 1 (2003)|FANTASIA
 F|Possuída (2000)|FANTASIA
 F|Branca de Neve e o Cacador (2012)|AVENTURA
-F|Highlander 2: A Ressurreição (1991)|FICÇÃO CIENTÍFICA
+F|Highlander 2: A Ressurreição (1991)|FANTASIA
 F|Muito Além do Ordinário (2019)|FANTASIA
 F|Deu A Louca Em Hollywood (2007)|FANTASIA
 F|Viagem Sem Destino (2002)|FANTASIA
@@ -27485,9 +27512,9 @@ F|Mulher Gato (2004)|FANTASIA
 F|A Múmia (2017)|FANTASIA
 F|O Primeiro Mentiroso (2009)|FANTASIA
 F|A Senhora do Casarão (2021)|FANTASIA
-F|Scooby-Doo e o Fantasma da Bruxa (1999)|ANIMAÇÃO
+F|Scooby-Doo e o Fantasma da Bruxa (1999)|FAMÍLIA
 F|Maria e João: O Conto das Bruxas (2020)|FANTASIA
-F|Barbie Butterfly e a Princesa Fairy (2013)|FAMÍLIA
+F|Barbie Butterfly e a Princesa Fairy (2013)|ANIMAÇÃO
 F|9 Satra: A Lenda do Muay Thai (2018)|ANIMAÇÃO
 F|Mavka: Aventura na Floresta (2023)|ANIMAÇÃO
 F|O Último Sacrifício (2024)|FANTASIA
@@ -27538,18 +27565,18 @@ F|Big Gold Brick (2022)|FANTASIA
 F|Mortal (2020)|FANTASIA
 F|Vale dos Deuses (2020)|FANTASIA
 F|Lâmina Dos 47 Ronins (2022)|FANTASIA
-F|Feitiçaria (2023)|AVENTURA
+F|Feitiçaria (2023)|FANTASIA
 F|Bela Maldição (2021)|FANTASIA
 F|Peter Pan: Pesadelo na Terra do Nunca (2025)|FANTASIA
-F|The Witcher: Lenda do Lobo (2021)|ANIMAÇÃO
+F|The Witcher: Lenda do Lobo (2021)|FANTASIA
 F|Valente (2012)|ANIMAÇÃO
 F|maboroshi (2023)|ANIMAÇÃO
 F|Uma Jornada Mágica (2019)|FAMÍLIA
 F|Men: Faces do Medo (2022)|FANTASIA
 F|Aníkúlápó (2022)|FANTASIA
-F|O Senhor dos Anéis: O Retorno do Rei (2003)|FANTASIA
+F|O Senhor dos Anéis: O Retorno do Rei (2003)|AVENTURA
 F|A Lenda da Serpente (2019)|ANIMAÇÃO
-F|O Parque dos Sonhos (2019)|ANIMAÇÃO
+F|O Parque dos Sonhos (2019)|FAMÍLIA
 F|O Portal Secreto (2023)|FANTASIA
 F|Death Note O Ultimo Nome (2006)|FANTASIA
 F|A Vingança de Cinderela (2024)|FANTASIA
@@ -27569,9 +27596,9 @@ F|Frangoelho e o Hamster das Trevas (2022)|FANTASIA
 F|Sob a Lua Cheia (2024)|FANTASIA
 F|A Profecia do Mal (2023)|FICÇÃO CIENTÍFICA
 F|Jovens Bruxas: Nova Irmandade (2020)|FANTASIA
-F|Liga da Justica de Zack Snyder [CROP] (2021)|FANTASIA
+F|Liga da Justica de Zack Snyder [CROP] (2021)|AVENTURA
 F|O Mito (2005)|FANTASIA
-F|O Jardim Secreto (2020)|FANTASIA
+F|O Jardim Secreto (2020)|FAMÍLIA
 F|O Mestre das Sombras (2022)|FANTASIA
 F|Nas Trevas (2018)|FANTASIA
 F|Coelhos Assassinos (2024)|FANTASIA
@@ -27579,7 +27606,7 @@ F|Smurfs (2025)|FANTASIA
 F|Deixados para Trás 3 - Mundo em Guerra (2005)|FICÇÃO CIENTÍFICA
 F|A Hora do Pesadelo 7 (1994)|FANTASIA
 F|O Retorno da Múmia (2001)|FANTASIA
-F|Reino de Fogo (2002)|AVENTURA
+F|Reino de Fogo (2002)|FANTASIA
 F|A Lenda dos Cavaleiros da Água (2024)|FANTASIA
 F|O Homem do Norte (2022)|FANTASIA
 F|Pokémon: Zoroark - Mestre das Ilusões (2010)|ANIMAÇÃO
@@ -27599,7 +27626,7 @@ F|Kalki 2898 AD (2024)|FANTASIA
 F|Pixels (2015)|FANTASIA
 F|Formatura Fantasma (2012)|FANTASIA
 F|Sanctorum (2019)|FANTASIA
-F|Clarisse ou Alguma Coisa Sobre Nos Dois (2015)|MISTÉRIO
+F|Clarisse ou Alguma Coisa Sobre Nos Dois (2015)|FANTASIA
 F|Los Inventados (2021)|FANTASIA
 F|A Pele Fria (2017)|FANTASIA
 F|An Urban Allegory -2024 (L) (2024)|FANTASIA
@@ -27609,12 +27636,12 @@ F|Párvulos: Filhos do Apocalipse (2024)|FANTASIA
 F|Ghostland: Terra Sem Lei (2021)|FANTASIA
 F|Lamb (2021)|FANTASIA
 F|O Garoto do Futuro 1 (1985)|FANTASIA
-F|Deu a Louca no Aladin (2015)|FANTASIA
+F|Deu a Louca no Aladin (2015)|AVENTURA
 F|The Mortuary Collection (2020)|FANTASIA
-F|Fuuto PI The Portrait of Kamen Rider Skull (2024)|FANTASIA
+F|Fuuto PI The Portrait of Kamen Rider Skull (2024)|ANIMAÇÃO
 F|O Despertal do Mal (2022)|FANTASIA
 F|A Lenda do Rei Macaco: A Volta do Heroi (2015)|ANIMAÇÃO
-F|A Bruxinha (2002)|FAMÍLIA
+F|A Bruxinha (2002)|AVENTURA
 F|A Mao Assassina (1999)|FANTASIA
 F|Abraham Lincoln Cacador de Vampiros (2012)|FANTASIA
 F|O Invisivel (2007)|FANTASIA
@@ -27626,7 +27653,7 @@ F|Todo Dia Uma Vida (2015)|FANTASIA
 F|Double Dragon (1994)|FANTASIA
 F|Mestres do Yin-Yang: O Sonho da Eternidade (2020)|FANTASIA
 F|Porta do Céu (2012)|FANTASIA
-F|A Ilha da Imaginacao (2008)|FANTASIA
+F|A Ilha da Imaginacao (2008)|FAMÍLIA
 F|Pinoquio (2019)|FANTASIA
 F|La Piedad (2023)|FANTASIA
 F|O Dragão e o Feiticeiro (1981)|FANTASIA
@@ -27661,7 +27688,7 @@ F|Ne Zha (2019)|ANIMAÇÃO
 F|Xanadu (1980)|FANTASIA
 F|Armugan (2020)|FANTASIA
 F|Frankie Freako (2024)|FANTASIA
-F|Colossal (2017)|FANTASIA
+F|Colossal (2017)|FICÇÃO CIENTÍFICA
 F|Paixao Suicida (2007)|FANTASIA
 F|O Primeiro Dia do Resto da Minha Vida (2023)|FANTASIA
 F|O Retrato de Dorian Gray (1945)|FANTASIA
@@ -27691,7 +27718,7 @@ F|O Aprendiz de Feiticeiro (2010)|AVENTURA
 F|A Lenda: Em Busca do Medalhão Sagrado (2024)|FANTASIA
 F|Quando o Céu se Engana (2025)|FANTASIA
 F|Mahavatar Narsimha (2025)|ANIMAÇÃO
-F|Uma Sexta-Feira Mais Louca Ainda (2025)|FANTASIA
+F|Uma Sexta-Feira Mais Louca Ainda (2025)|FAMÍLIA
 F|Vinski - O Herói Invisível (2021)|FAMÍLIA
 F|Meu Amigo Harvey (1950)|FANTASIA
 F|A Mulher Invisivel (2019)|FANTASIA
@@ -27705,7 +27732,7 @@ F|Os Quatro 1 (2012)|FANTASIA
 F|Hellraiser V - Inferno (2000)|FANTASIA
 F|Mais Estranho que a Ficcao (2006)|FANTASIA
 F|A Lenda do Cavaleiro Sem Cabeça (1999)|FANTASIA
-F|Príncipe da Pérsia: As Areias do Tempo (2010)|FANTASIA
+F|Príncipe da Pérsia: As Areias do Tempo (2010)|AVENTURA
 F|A Bela e a Fera (1991) (1991)|FANTASIA
 F|Um Conto do Destino (2014)|FANTASIA
 F|Um Olhar do Paraiso (2009)|FANTASIA
@@ -27720,9 +27747,9 @@ F|Palooza Pura Curticao (2013)|FANTASIA
 F|A Grande Muralha (2016)|FANTASIA
 F|O Dom da Serpente (2020)|FANTASIA
 F|Encontro Marcado (1998)|FANTASIA
-F|Tom E Jerry O Dragao Perdido (2014)|FAMÍLIA
+F|Tom E Jerry O Dragao Perdido (2014)|ANIMAÇÃO
 F|Dragon Ball: A Caminho do Poder (1996)|ANIMAÇÃO
-F|Eragon (2006)|FANTASIA
+F|Eragon (2006)|FAMÍLIA
 F|Amaldiçoado (2013)|FANTASIA
 F|Lucky - Uma Mulher de Sorte (2020)|FANTASIA
 F|Fugindo da Terra do Nunca (2022)|FANTASIA
@@ -27782,7 +27809,7 @@ F|Mulher-Maravilha (1984)|AVENTURA
 F|O Começo do Natal (2019)|FANTASIA
 F|Um Menino Chamado Natal (2021)|FAMÍLIA
 F|Golpes de Vingança (2022)|FANTASIA
-F|Nina: A Heroína dos Sete Mares (2023)|FAMÍLIA
+F|Nina: A Heroína dos Sete Mares (2023)|FANTASIA
 F|Thor: Deus do Trovão (2022)|FANTASIA
 F|Campo dos Sonhos (1989)|FANTASIA
 F|O Mundo de Mia: A Esperança de Centopia (2022)|ANIMAÇÃO
@@ -27820,7 +27847,7 @@ F|Os Novos Vingadores (2018)|FANTASIA
 F|Gremlins 2: A Nova Geração (1990)|FANTASIA
 F|Fullmetal Alchemist: A Alquimia Final (2022)|FANTASIA
 F|Warcraft O Primeiro Encontro de Dois Mundos (2016)|FANTASIA
-F|Tinker Bell 2 (2009)|ANIMAÇÃO
+F|Tinker Bell 2 (2009)|AVENTURA
 F|o Fantasminha Camarada (1995)|FAMÍLIA
 F|O Destino de Jupiter (2015)|FANTASIA
 F|Joao e Maria Cacadores de Bruxas (2013)|FANTASIA
@@ -27863,7 +27890,7 @@ F|Mortal Kombat 1 (1995)|FANTASIA
 F|Melodia do Mal (2023)|FANTASIA
 F|O Portão (1987)|FANTASIA
 F|Mortal Kombat Legends: A Vingança de Scorpion (2020)|ANIMAÇÃO
-F|Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)|FAMÍLIA
+F|Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)|FANTASIA
 F|Kaamelott: Parte 1 (2021)|FANTASIA
 F|Along With the Gods: The Last 49 Days (2018)|FANTASIA
 F|Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 2) (2023)|FANTASIA
@@ -27888,7 +27915,7 @@ F|Stardust - O Mistério da Estrela (2007)|FAMÍLIA
 F|A Princesa e o Dragao (2018)|ANIMAÇÃO
 F|Thor (2011)|FANTASIA
 F|O Elfo Construtor (2023)|FANTASIA
-F|Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|ANIMAÇÃO
+F|Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|FANTASIA
 F|Histórias Que Nossas Babás Não Contavam (1979)|FANTASIA
 F|Questão de Tempo (2013)|FANTASIA
 F|O Mestre dos Desejos 2 - O Mal Nunca Morre (1999)|FANTASIA
@@ -27910,17 +27937,17 @@ F|A Garota da Capa Vermelha (2011)|FANTASIA
 F|Joe e as Baratas (1996)|FANTASIA
 F|Uma Noite no Museu 3 - O Segredo da Tumba (2014)|FAMÍLIA
 F|O Feitico de Aquila (1985)|FANTASIA
-F|Os Smurfs 2 (2013)|ANIMAÇÃO
+F|Os Smurfs 2 (2013)|FAMÍLIA
 F|Seu Passado a Espera (1986)|FANTASIA
 F|Não Abra Jamais (2016)|FANTASIA
-F|Nanny McPhee: A Babá Encantada (2005)|FAMÍLIA
+F|Nanny McPhee: A Babá Encantada (2005)|FANTASIA
 F|Uma Noite Alucinante 3 (1992)|FANTASIA
 F|Lendas da Guerra [Dublagem Nao Oficial] (2020)|FANTASIA
 F|O Rei da Montanha (2017)|FANTASIA
 F|Pokémon 3: O Feitiço dos Unown (2000)|ANIMAÇÃO
 F|Contos do Amanhã (2020)|FANTASIA
 F|Stoyan [Dublagem Nao Oficial] (2022)|FANTASIA
-F|Desculpe te Incomodar (2018)|FANTASIA
+F|Desculpe te Incomodar (2018)|FICÇÃO CIENTÍFICA
 F|Scooby-Doo! e a Maldição do Monstro do Lago (2010)|AVENTURA
 F|Alice no País das Maravilhas (2010)|FANTASIA
 F|Te Amarei Para Sempre (2009)|FANTASIA
@@ -27930,7 +27957,7 @@ F|Freaky: No Corpo de um Assassino (2020)|FANTASIA
 F|A Chefinha (2019)|FANTASIA
 F|A Torre do Inferno (2023)|FANTASIA
 F|Sibéria (2020)|FANTASIA
-F|A Serpente Verde (2021)|ANIMAÇÃO
+F|A Serpente Verde (2021)|AVENTURA
 F|Super Murali (2021)|FANTASIA
 F|Desejo e Obsessão (2020)|FANTASIA
 F|Os Três Desejos da Cinderela (2021)|FANTASIA
@@ -27943,7 +27970,7 @@ F|A Ressurreição da Múmia (2023)|FANTASIA
 F|A Vida Diante de Seus Olhos (2023)|FANTASIA
 F|O Mesmo Dia com Você (2025)|FANTASIA
 F|Jumanji: Próxima Fase (2019)|FANTASIA
-F|Animais Fantásticos e Onde Habitam (2016)|FANTASIA
+F|Animais Fantásticos e Onde Habitam (2016)|AVENTURA
 F|Aquaman 2: O Reino Perdido (2023)|FANTASIA
 F|A Outra Face de Dorian Gray (2023)|FANTASIA
 F|Estranho Caminho (2024)|FANTASIA
@@ -27954,7 +27981,7 @@ F|Os Cavaleiros do Zodíaco - Saint Seiya: O Começo (2023)|FANTASIA
 F|Noite Infeliz (2022)|FANTASIA
 F|O Mapa das Pequenas Coisas Perfeitas (2021)|FANTASIA
 F|Operação Natal (2024)|FANTASIA
-F|Mulan (2020)|FANTASIA
+F|Mulan (2020)|AVENTURA
 F|Animais Fantásticos: Os Crimes de Grindelwald (2018)|FANTASIA
 F|Donzela (2024)|FANTASIA
 F|Pedido Irlandês (2024)|FANTASIA
@@ -27976,9 +28003,9 @@ F|A Origem (2018)|AVENTURA
 F|Perdida (2023)|FANTASIA
 F|Aquaman (2018)|FANTASIA
 F|Doutor Sono (2019)|FANTASIA
-F|A Lenda de Ochi (2025)|FANTASIA
+F|A Lenda de Ochi (2025)|AVENTURA
 F|Aladdin (2019) (2019)|FANTASIA
-F|Harry Potter e a Ordem da Fênix (2007)|AVENTURA
+F|Harry Potter e a Ordem da Fênix (2007)|FANTASIA
 F|A Incrível História de Henry Sugar (2023)|AVENTURA
 F|Evidências do Amor (2024)|FANTASIA
 F|De Repente 70 (2022)|FANTASIA
@@ -37121,7 +37148,7 @@ F|O Escaravelho do Diabo (2016)|AVENTURA
 F|Contra Ataque (2025)|AVENTURA
 F|Jiang Ziya The Legend of Deification (2020)|FANTASIA
 F|Kamen Rider THE WINTER MOVIE Gotchard e Geats Strongest Chemy Great Gotcha Operation (2023)|AVENTURA
-F|Confissoes de Adolescente (2014)|FAMÍLIA
+F|Confissoes de Adolescente (2014)|AVENTURA
 F|Cowboys do Espaco (2000)|AVENTURA
 F|Gisaku A Chave do Tempo (2005)|ANIMAÇÃO
 F|Ato 1: Ovo do Rei Supremo (2012)|ANIMAÇÃO
@@ -37131,13 +37158,13 @@ F|O Golpe De Ouro (2018)|AVENTURA
 F|Xuxa e os Duendes (2001)|FANTASIA
 F|Terra a Deriva 2 (2023)|LANÇAMENTO
 F|A Estrada (2009)|AVENTURA
-F|Batman 4 - Batman & Robin (1997)|AVENTURA
+F|Batman 4 - Batman & Robin (1997)|FICÇÃO CIENTÍFICA
 F|O Comboio do Medo (1977)|AVENTURA
 F|Sou Espiao (2002)|AVENTURA
 F|Road to Damascus (2021)|AVENTURA
 F|Assassinos (1995)|AVENTURA
 F|Daylight (1996)|AVENTURA
-F|Naruto 1 - O Filme: O Confronto Ninja no Pais da Neve (2004)|AVENTURA
+F|Naruto 1 - O Filme: O Confronto Ninja no Pais da Neve (2004)|ANIMAÇÃO
 F|King Kong vs. Godzilla (1962)|AVENTURA
 F|Mundo Duplo (2020)|AVENTURA
 F|Colegas (2013)|AVENTURA
@@ -37167,14 +37194,14 @@ F|O Homem das Cavernas (2018)|ANIMAÇÃO
 F|Khumba (2013)|AVENTURA
 F|De Volta ao Sitio do Picapau Amarelo - 0|FAMÍLIA
 F|Triplo X 2 - Estado de Emergencia (2005)|AVENTURA
-F|Flash Gordon (1980)|AVENTURA
+F|Flash Gordon (1980)|FICÇÃO CIENTÍFICA
 F|Ferias Frustradas (2015)|AVENTURA
 F|Robin Hood: O Principe dos Ladroes (1991)|AVENTURA
 F|Monstros A Maldicao do Dragao (2024)|AVENTURA
 F|Naruto Shippuden 4: A Torre Perdida (2010)|ANIMAÇÃO
 F|O Comandante Panico nas Alturas (2019)|AVENTURA
 F|Krull (1983)|FICÇÃO CIENTÍFICA
-F|O Filho do Batman 2- Batman vs Robin (2015)|AVENTURA
+F|O Filho do Batman 2- Batman vs Robin (2015)|FANTASIA
 F|PomPoko: A Grande Batalha dos Guaxinins (1994)|ANIMAÇÃO
 F|Vigaristas (2008)|AVENTURA
 F|Nausicaä do Vale do Vento (1984)|ANIMAÇÃO
@@ -37184,7 +37211,7 @@ F|Superman 3 (1983)|FICÇÃO CIENTÍFICA
 F|Stargate: A Arca da Verdade (2008)|AVENTURA
 F|Aguia de Aco 4 - O Combate Final (1995)|AVENTURA
 F|A Marca (2004)|AVENTURA
-F|Um Passo para o Futuro (1984)|AVENTURA
+F|Um Passo para o Futuro (1984)|FICÇÃO CIENTÍFICA
 F|Forca G (2009)|FANTASIA
 F|O Ultimo Mestre do Ar (2010)|FANTASIA
 F|O Principe Justiceiro (2023)|FANTASIA
@@ -37199,7 +37226,7 @@ F|Digimon Adventure tri - Capitulo 4 Perda (2017)|FAMÍLIA
 F|Zootopia 2 (2025)|ANIMAÇÃO
 F|A Fuga do Planeta Terra (2013)|ANIMAÇÃO
 F|Survive (2024)|AVENTURA
-F|Skyline - Alem do Horizonte (2017)|AVENTURA
+F|Skyline - Alem do Horizonte (2017)|FICÇÃO CIENTÍFICA
 F|Hero Dog: The Journey Home (2021)|AVENTURA
 F|16 Quadras (2006)|AVENTURA
 F|Amazonia (2013)|FAMÍLIA
@@ -37213,7 +37240,7 @@ F|Manobras Radicais (2003)|AVENTURA
 F|Quarteto Fantastico Primeiros Passos (2025)|AVENTURA
 F|Hercules em Nova York (1970)|FANTASIA
 F|Bill & Ted - Dois Loucos no Tempo (1991)|AVENTURA
-F|Stargate: Continuum (2008)|FICÇÃO CIENTÍFICA
+F|Stargate: Continuum (2008)|AVENTURA
 F|A Ratinha Valente (1982)|ANIMAÇÃO
 F|Jamaica Abaixo de Zero (1993)|AVENTURA
 F|Project Silence (2024)|AVENTURA
@@ -37275,7 +37302,7 @@ F|Tainá 3: A Origem (2011)|FAMÍLIA
 F|A Lenda do Tesouro Perdido (2004)|AVENTURA
 F|Operacao Fronteira (2019)|AVENTURA
 F|Comando Para Matar (1985)|AVENTURA
-F|Okja (2017)|FICÇÃO CIENTÍFICA
+F|Okja (2017)|AVENTURA
 F|Operação Zodíaco (2012)|AVENTURA
 F|A Lagoa Azul (1980)|AVENTURA
 F|Os Mercenarios 2 (2012)|AVENTURA
@@ -37321,7 +37348,7 @@ F|Moscou Contra 007 (1963)|AVENTURA
 F|Abismo do Medo (2005)|AVENTURA
 F|Sex Drive: Rumo ao Sexo (2008)|AVENTURA
 F|Escola de Espiões (2015)|AVENTURA
-F|Homem de Ferro 2 (2010)|FICÇÃO CIENTÍFICA
+F|Homem de Ferro 2 (2010)|AVENTURA
 F|007 - O Amanhã Nunca Morre (1997)|AVENTURA
 F|o Cyborg do Futuro (1995)|AVENTURA
 F|007: Somente Para Seus Olhos (1981)|AVENTURA
@@ -37350,7 +37377,7 @@ F|O Voo da Fênix v2 (2004)|AVENTURA
 F|Destino Especial (2016)|AVENTURA
 F|Invasao Zumbi (2016)|AVENTURA
 F|A Odisseia De Jacques (2016)|AVENTURA
-F|X-Men: O Confronto Final (2006)|FICÇÃO CIENTÍFICA
+F|X-Men: O Confronto Final (2006)|AVENTURA
 F|A Águia da Legião Perdida (2011)|AVENTURA
 F|Os Aeronautas (2019)|AVENTURA
 F|Prisioneiros do Poder (2008)|AVENTURA
@@ -37427,10 +37454,10 @@ F|Tudo Por Uma Esmeralda (1984)|AVENTURA
 F|As Aventuras de Errol Flynn (2018)|AVENTURA
 F|Sahara (2005)|AVENTURA
 F|Jungle - Protegendo a Selva (2019)|AVENTURA
-F|Onda de Choque (2017)|CRIME
+F|Onda de Choque (2017)|AVENTURA
 F|Armageddon (1998)|FICÇÃO CIENTÍFICA
 F|Limite Da Honra (2017)|AVENTURA
-F|Paul: O Alien Fugitivo (2011)|AVENTURA
+F|Paul: O Alien Fugitivo (2011)|FICÇÃO CIENTÍFICA
 F|A Gente Se Ve Ontem (2019)|FICÇÃO CIENTÍFICA
 F|Naufrago (2000)|AVENTURA
 F|Todos a Bordo (1996)|AVENTURA
@@ -37465,10 +37492,10 @@ F|Caçadores De Homens (2017)|AVENTURA
 F|As Tartarugas Ninja: Fora das Sombras (2016)|FICÇÃO CIENTÍFICA
 F|Madagascar 3 (2012)|FAMÍLIA
 F|O Pequeno Orfao (2018)|FAMÍLIA
-F|Doze é Demais 2 (2005)|FAMÍLIA
-F|Star Wars 5 (1980)|AVENTURA
+F|Doze é Demais 2 (2005)|AVENTURA
+F|Star Wars 5 (1980)|FICÇÃO CIENTÍFICA
 F|Guerra dos Mundos (2005)|AVENTURA
-F|Acampamento Intergaláctico (2022)|AVENTURA
+F|Acampamento Intergaláctico (2022)|FICÇÃO CIENTÍFICA
 F|O Duelista (2016)|AVENTURA
 F|Big Bad (2016)|AVENTURA
 F|Hércules (2014)|AVENTURA
@@ -37481,7 +37508,7 @@ F|Abismo do Medo 2 (2009)|AVENTURA
 F|O Homem que Matou Don Quixote (2018)|AVENTURA
 F|Ninja Assassino (2009)|AVENTURA
 F|Jurassic Park (1993)|FICÇÃO CIENTÍFICA
-F|Homem-Aranha 3 (2007)|FICÇÃO CIENTÍFICA
+F|Homem-Aranha 3 (2007)|AVENTURA
 F|Dois na Lona (1968)|AVENTURA
 F|Assalto à 13ª DP (2005)|AVENTURA
 F|Star Wars 2 (2002)|AVENTURA
@@ -37526,15 +37553,15 @@ F|Kickboxer 2 (1991)|AVENTURA
 F|O Ceu Que Nos Protege (1990)|AVENTURA
 F|O Nucleo - Missao ao Centro Da Terra (2003)|AVENTURA
 F|Zerando a Vida (2016)|AVENTURA
-F|Capitão América 2: O Soldado Invernal (2014)|FICÇÃO CIENTÍFICA
+F|Capitão América 2: O Soldado Invernal (2014)|AVENTURA
 F|Desbravadores (2007)|AVENTURA
 F|Ouro e Cobiça (2016)|AVENTURA
 F|Dois Loucos com Sorte (1983)|AVENTURA
 F|Luccas Neto em: O Meu Aniversário (2023)|FAMÍLIA
-F|Ivy e Bean (2022)|FAMÍLIA
+F|Ivy e Bean (2022)|AVENTURA
 F|Zack e Cody: O Filme (2011)|CINEMA TV
 F|Amor à Venda (2021)|AVENTURA
-F|Attack on Titan: O Último Ataque (2024)|ANIMAÇÃO
+F|Attack on Titan: O Último Ataque (2024)|AVENTURA
 F|Mad Max: Estrada da Fúria (2015)|AVENTURA
 F|Capitão (2023)|AVENTURA
 F|Mar em Furia (2000)|AVENTURA
@@ -37564,7 +37591,7 @@ F|Dinheiro Sujo (2002)|AVENTURA
 F|O Projeto Adam (2022)|AVENTURA
 F|Os Reis do Mundo (2022)|AVENTURA
 F|Pocahontas II: Uma Jornada Para o Novo Mundo (1998)|FAMÍLIA
-F|Monster Hunter (2020)|AVENTURA
+F|Monster Hunter (2020)|FANTASIA
 F|Lobisomens (2024)|FANTASIA
 F|Vingança Fatal (2014) (2014)|AVENTURA
 F|Bender: O Golpe Final (2021)|AVENTURA
@@ -37582,7 +37609,7 @@ F|Meu Nome é Vingança (2022)|AVENTURA
 F|Uma e Haggen: Mitos (2024)|AVENTURA
 F|Alerta Vermelho (2019)|AVENTURA
 F|Minhas Férias com Patrick (2020)|AVENTURA
-F|Harold e o Lápis Mágico (2024)|AVENTURA
+F|Harold e o Lápis Mágico (2024)|FANTASIA
 F|Refém Rebelde (2021)|AVENTURA
 F|As Panteras (2019)|AVENTURA
 F|Passageiros da Vida (2014)|AVENTURA
@@ -37649,7 +37676,7 @@ F|Valatty: Jornada de Amor e Amizade (2023)|AVENTURA
 F|A.I.: Inteligencia Artificial (2001)|AVENTURA
 F|Skydog (2020)|AVENTURA
 F|O Segredo dos Diamantes (2014)|AVENTURA
-F|A Terra Que o Tempo Esqueceu (1974)|FICÇÃO CIENTÍFICA
+F|A Terra Que o Tempo Esqueceu (1974)|AVENTURA
 F|Aladin e a Princesa de Bagdá (1945)|FANTASIA
 F|Fuga Para A Liberdade (2016)|AVENTURA
 F|No Reino das Sombras (2025)|FANTASIA
@@ -37668,7 +37695,7 @@ F|A Guerra de Logan: Em Nome da Honra (1998)|CINEMA TV
 F|O Último Golpe (1974)|AVENTURA
 F|A Vingança de Chico Mineiro (1979)|AVENTURA
 F|George o Curioso 3 (2015)|AVENTURA
-F|Fullmetal Alchemist (2017)|FANTASIA
+F|Fullmetal Alchemist (2017)|FICÇÃO CIENTÍFICA
 F|As Aventuras do Ursinho Puff (1977)|ANIMAÇÃO
 F|Mikaela (2025)|AVENTURA
 F|Centuriao (2010)|AVENTURA
@@ -37679,9 +37706,9 @@ F|Crepúsculo de Aço (1987)|AVENTURA
 F|Superman IV: Em Busca da Paz (1987)|AVENTURA
 F|Boa A Cobra Assassina (2006)|AVENTURA
 F|Vida de Cabra (2024)|AVENTURA
-F|Fuga de Los Angeles (1996)|AVENTURA
+F|Fuga de Los Angeles (1996)|FICÇÃO CIENTÍFICA
 F|Robosapien - Meu Melhor Amigo (2013)|FAMÍLIA
-F|Surpresas da Vida (2004)|FAMÍLIA
+F|Surpresas da Vida (2004)|FANTASIA
 F|Lena and Snowball (2021)|FAMÍLIA
 F|13 Dias no Lago da Morte (2024)|LANÇAMENTO
 F|Superman: Sem Limites (2013)|ANIMAÇÃO
@@ -37702,27 +37729,27 @@ F|Project Iceman (2022)|AVENTURA
 F|Power Rangers Super Megaforce A Batalha Lendaria (2015)|FICÇÃO CIENTÍFICA
 F|Eternamente Jovem (1992)|FANTASIA
 F|A princesa e o piloto (2011)|ANIMAÇÃO
-F|Liga da Justica: Deuses e Monstros (2015)|ANIMAÇÃO
+F|Liga da Justica: Deuses e Monstros (2015)|FANTASIA
 F|O Homem com Punhos de Ferro 2 (2015)|AVENTURA
-F|Era Uma Vez Um Conto de Fadas (2022)|FANTASIA
+F|Era Uma Vez Um Conto de Fadas (2022)|FAMÍLIA
 F|Anaconda (2024)|AVENTURA
 F|A Extraordinaria Jornada do Fakir (2018)|AVENTURA
 F|My Hero Academia: Missao Mundial de Herois (2021)|ANIMAÇÃO
-F|Tom e Jerry  O Magico de Oz (2011)|FAMÍLIA
+F|Tom e Jerry  O Magico de Oz (2011)|FANTASIA
 F|O Reino dos Gatos (2002)|FAMÍLIA
 F|Liga da Justica 3: Trono de Atlantis (2015)|ANIMAÇÃO
-F|Voce e o Universo (2025)|FICÇÃO CIENTÍFICA
+F|Voce e o Universo (2025)|AVENTURA
 F|Missão Pet (2025)|ANIMAÇÃO
 F|Max Steel (2016)|AVENTURA
 F|Scooby-Doo! Natal Assombrado (2012)|AVENTURA
-F|Dynasty Warriors (2021)|AVENTURA
+F|Dynasty Warriors (2021)|FANTASIA
 F|Maquina Mortifera (1987)|AVENTURA
 F|Meteor Moon (2020)|AVENTURA
 F|O Troll da Montanha 2 (2025)|FANTASIA
 F|Dick Tracy (1990)|AVENTURA
 F|Milagre na Caverna (2019)|AVENTURA
 F|Um Casal Quase Perfeito 3 (2008)|AVENTURA
-F|A Casa Mágica da Gabby: O Filme (2025)|ANIMAÇÃO
+F|A Casa Mágica da Gabby: O Filme (2025)|AVENTURA
 F|Minúsculos: O Filme (2013)|ANIMAÇÃO
 F|Os Irmãos Grimm (2005)|FANTASIA
 F|Operação Corvo 3: Explode (2014)|AVENTURA
@@ -37732,12 +37759,12 @@ F|O Elo Perdido (1988)|AVENTURA
 F|Hector e a Procura da Felicidade (2014)|AVENTURA
 F|Caçada Sangrenta (2024)|AVENTURA
 F|Superman (2025)|FICÇÃO CIENTÍFICA
-F|Simbad e a Princesa (1958)|AVENTURA
+F|Simbad e a Princesa (1958)|FAMÍLIA
 F|Dragonlance: Dragões do Crepúsculo do Outono (2008)|FANTASIA
 F|As Grandes Aventuras de Pee-wee (1985)|AVENTURA
 F|Yu-Gi-Oh! O Lado Negro das Dimensoes (2016)|ANIMAÇÃO
 F|Highlander 3: O Feiticeiro (1994)|AVENTURA
-F|Os Ratos: Uma História de The Witcher (2025)|AVENTURA
+F|Os Ratos: Uma História de The Witcher (2025)|FANTASIA
 F|Tá Todo Mundo Louco! - Uma Corrida de Milhõe$ (2001)|AVENTURA
 F|Jornada Nas Estrelas 4 (1986)|AVENTURA
 F|Kong A Ilha da Caveira (2017)|FANTASIA
@@ -37785,7 +37812,7 @@ F|De Volta ao Sítio - Uma Nova Aventura (2025)|AVENTURA
 F|Jurassic World (2015)|FICÇÃO CIENTÍFICA
 F|Batalha dos Zumbis (2019)|AVENTURA
 F|Superman: O Retorno (2006)|AVENTURA
-F|Aladdin - O Retorno de Jafar (1994)|AVENTURA
+F|Aladdin - O Retorno de Jafar (1994)|ANIMAÇÃO
 F|O Ataque de Zezé (2005)|AVENTURA
 F|Rocketeer (1991)|FAMÍLIA
 F|Mickey 17 (2025)|AVENTURA
@@ -37806,7 +37833,7 @@ F|Thelma (2024)|AVENTURA
 F|O Jovem Viking (2018)|FAMÍLIA
 F|The Last Stand of Ellen Cole (2024)|AVENTURA
 F|Harry Potter e a Pedra Filosofal (2001)|FANTASIA
-F|O Golfinho 2 (2019)|AVENTURA
+F|O Golfinho 2 (2019)|FAMÍLIA
 F|Tempestade Infinita (2022)|AVENTURA
 F|Instinto Predador (2019)|AVENTURA
 F|Queimando Tudo (1978)|AVENTURA
@@ -37814,7 +37841,7 @@ F|Mentes Sombrias (2018)|AVENTURA
 F|Loucas Aventuras em Punjab (2024)|AVENTURA
 F|Pouso de Emergência (2023)|AVENTURA
 F|Os Perdedores (2010)|AVENTURA
-F|Infinito (2021)|AVENTURA
+F|Infinito (2021)|FICÇÃO CIENTÍFICA
 F|O Garoto de Vidro (2020)|AVENTURA
 F|o Curioso: Aventuras no Mar (2021)|ANIMAÇÃO
 F|Voltando às Pistas (2023)|AVENTURA
@@ -37868,7 +37895,7 @@ F|Risco Total (1993)|AVENTURA
 F|Quatro Amigas e um Jeans Viajante 2 (2008)|AVENTURA
 F|Caninos Brancos 2: A Lenda do Lobo Branco (1994)|FAMÍLIA
 F|Um Garoto no Palácio de Aladdin (1997)|FAMÍLIA
-F|Pokémon o Filme: Preto - Victini e Reshiram (2011)|FANTASIA
+F|Pokémon o Filme: Preto - Victini e Reshiram (2011)|ANIMAÇÃO
 F|O Inferno de Dante (1997)|AVENTURA
 F|O Trapalhão da Floresta (1974)|FAMÍLIA
 F|Copenhagen (2014)|AVENTURA
@@ -37892,7 +37919,7 @@ F|O Guia do Mochileiro das Galáxias (2005)|AVENTURA
 F|Triplo X (2002)|AVENTURA
 F|No Limite (1997)|AVENTURA
 F|RRR Revolta Rebeliao Revolucao (2022)|AVENTURA
-F|As Aristogatas (1970)|FAMÍLIA
+F|As Aristogatas (1970)|ANIMAÇÃO
 F|O Espetacular Homem-Aranha (2012)|AVENTURA
 F|Terror no Rio (2025)|AVENTURA
 F|Shortcut (2020)|FANTASIA
@@ -37918,7 +37945,7 @@ F|As Aventuras de Gulliver (2021)|ANIMAÇÃO
 F|Supervilões (2018)|ANIMAÇÃO
 F|Batman: A Alma do Dragão (2021)|ANIMAÇÃO
 F|Vale das Sombras (2024)|AVENTURA
-F|A Elefanta do Mágico (2023)|ANIMAÇÃO
+F|A Elefanta do Mágico (2023)|AVENTURA
 F|o Unicórnio (1998)|FANTASIA
 F|Luccas Neto Em Perdidos Na Noite De Natal (2018)|FAMÍLIA
 F|De Volta aos Dinossauros (2022)|FAMÍLIA
@@ -37951,8 +37978,8 @@ F|Como Virei Super-Herói (2021)|AVENTURA
 F|Primeiro Impacto (1996)|AVENTURA
 F|A Origem (2010) (2010)|AVENTURA
 F|Independence Day (1996)|AVENTURA
-F|Star Wars: Episódio I - A Ameaça Fantasma (1999)|FICÇÃO CIENTÍFICA
-F|Capitão América: O Primeiro Vingador (2011)|FICÇÃO CIENTÍFICA
+F|Star Wars: Episódio I - A Ameaça Fantasma (1999)|AVENTURA
+F|Capitão América: O Primeiro Vingador (2011)|AVENTURA
 F|Aladim e a Lâmpada Maravilhosa (1973)|AVENTURA
 F|O Incrível Monstro Trapalhão (1980)|FAMÍLIA
 F|DOA: Vivo ou Morto (2006)|AVENTURA
@@ -37970,7 +37997,7 @@ F|Fim do Mundo (2019)|AVENTURA
 F|Jurassic World 2 - Reino Ameacado (2018)|AVENTURA
 F|O Cacador de Encrencas (1993)|AVENTURA
 F|Viagem das Garotas (2017)|AVENTURA
-F|Zoom: Academia de Super-Heróis (2006)|AVENTURA
+F|Zoom: Academia de Super-Heróis (2006)|FAMÍLIA
 F|Belle e Sebastian - Amigos para Sempre (2018)|FAMÍLIA
 F|Uma Estranha de Los Angeles (1988)|FAMÍLIA
 F|Cats e a Gatolândia (2018)|ANIMAÇÃO
@@ -38021,8 +38048,8 @@ F|Harry Potter e a Câmara Secreta (2002)|FANTASIA
 F|Duna (2021)|AVENTURA
 F|Missão: Impossível - Protocolo Fantasma (2011)|AVENTURA
 F|Muleque Té Doido 3: Mais Doido Ainda! (2019)|FICÇÃO CIENTÍFICA
-F|Cidade Perdida (2022)|COMÉDIA
-F|Pantera Negra: Wakanda para Sempre (2022)|FICÇÃO CIENTÍFICA
+F|Cidade Perdida (2022)|AVENTURA
+F|Pantera Negra: Wakanda para Sempre (2022)|AVENTURA
 F|Biônicos (2024)|AVENTURA
 F|Star Wars: A Ascensão Skywalker (2019)|AVENTURA
 F|O Conde de Monte Cristo (2024)|AVENTURA
@@ -38032,22 +38059,22 @@ F|Pimpinero: Sangue e Gasolina (2024)|AVENTURA
 F|A Fera (2022)|AVENTURA
 F|Shang-Chi e a Lenda dos Dez Anéis (2021)|FANTASIA
 F|Constantine: A Casa dos Mistérios (2022)|ANIMAÇÃO
-F|A Garota que Conquistou o Tempo (2006)|ANIMAÇÃO
+F|A Garota que Conquistou o Tempo (2006)|FANTASIA
 F|KIZUMONOGATARI Koyomi Vamp (2024)|ANIMAÇÃO
 F|Godzilla: O Devorador de Planetas (2018)|AVENTURA
 F|Lupin III: O Segredo de Mamo (1978)|ANIMAÇÃO
-F|O Gato de Botas: Os Tres Diabos (2012)|ANIMAÇÃO
-F|Scooby-Doo na Ilha dos Zumbis (1998)|FAMÍLIA
-F|Aladdin e os 40 Ladroes (1996)|FAMÍLIA
+F|O Gato de Botas: Os Tres Diabos (2012)|AVENTURA
+F|Scooby-Doo na Ilha dos Zumbis (1998)|ANIMAÇÃO
+F|Aladdin e os 40 Ladroes (1996)|ANIMAÇÃO
 F|Pe Grande vs. Papai Noel (2019)|FAMÍLIA
 F|Digimon Adventure tri - Capitulo 1 Reuniao (2015)|ANIMAÇÃO
 F|Street Fighter II: O Filme (1994)|ANIMAÇÃO
-F|Sussuros do Coracao (1995)|FAMÍLIA
+F|Sussuros do Coracao (1995)|ANIMAÇÃO
 F|A Turma da Floresta 2 Ao Redor do Mundo (2023)|ANIMAÇÃO
 F|Shopkins - World Vacation (2017)|ANIMAÇÃO
 F|A Cancao do Oceano (2014)|FAMÍLIA
 F|Gat Bull (2019)|FAMÍLIA
-F|Asterix Conquista a America (1994)|AVENTURA
+F|Asterix Conquista a America (1994)|FAMÍLIA
 F|My Old School (2022)|ANIMAÇÃO
 F|StarBeam: Halloween Hero (2020)|ANIMAÇÃO
 F|Pinocchio (2013)|ANIMAÇÃO
@@ -38072,7 +38099,7 @@ F|Bita e os Animais (2014)|ANIMAÇÃO
 F|Marvel Superheroes: Vingadores Reunidos! (2015)|ANIMAÇÃO
 F|O Conto de Natal do Mickey (1983)|ANIMAÇÃO
 F|Bloody Escape (2024)|ANIMAÇÃO
-F|Mundo Proibido (1992)|FANTASIA
+F|Mundo Proibido (1992)|ANIMAÇÃO
 F|From Ground Zero (2025)|ANIMAÇÃO
 F|Asterix e o Dominio dos Deuses (2014)|ANIMAÇÃO
 F|Metropolis (2001)|ANIMAÇÃO
@@ -38081,7 +38108,7 @@ F|Sinbad - A Lenda dos Sete Mares (2003)|ANIMAÇÃO
 F|Grand Theft Hamlet (2024)|ANIMAÇÃO
 F|Tesouros da Disney (1935 a 1951) (2004)|ANIMAÇÃO
 F|Fate strange Fake Whispers of Dawn (2023)|ANIMAÇÃO
-F|Liga da Justica: A Legiao do Mal (2012)|ANIMAÇÃO
+F|Liga da Justica: A Legiao do Mal (2012)|FICÇÃO CIENTÍFICA
 F|Barbie e suas Irmas em uma Aventura de Cavalos (2013)|FAMÍLIA
 F|Blade Runner  Blecaute (2022)|ANIMAÇÃO
 F|Ano Hana: O Filme (2013)|ANIMAÇÃO
@@ -38091,26 +38118,26 @@ F|O Grande Milagre (2011)|ANIMAÇÃO
 F|Soul Land O Mestre da Espada (2025)|ANIMAÇÃO
 F|Os Jogos no Refugio das Fadas (2011)|ANIMAÇÃO
 F|Love Me (2025)|ANIMAÇÃO
-F|The Concierge (2023)|ANIMAÇÃO
+F|The Concierge (2023)|FANTASIA
 F|O Menino e o Mundo (2014)|ANIMAÇÃO
 F|Fatal Fury 2 - O Desafio de Krauser (1993)|ANIMAÇÃO
 F|Blue Lock O Filme Episodio NAGI (2024)|ANIMAÇÃO
 F|Patrulha Canina Resgate de Dino (2020)|ANIMAÇÃO
-F|Ato 2: A Batalha de Doldrey (2012)|ANIMAÇÃO
+F|Ato 2: A Batalha de Doldrey (2012)|AVENTURA
 F|Fullmetal Alchemist o Filme  O Conquistador de Shamballa (2005)|AVENTURA
 F|Mary e Max Uma Amizade Diferente (2009)|ANIMAÇÃO
 F|Guerreiros Magicos-A Lenda das Oito Luas (2023)|ANIMAÇÃO
 F|Bionicle A Lenda Renasce (2009)|ANIMAÇÃO
 F|As Bicicletas de Belleville (2003)|ANIMAÇÃO
 F|Leao de Juda (2011)|ANIMAÇÃO
-F|Toy Story de Terror (2013)|FAMÍLIA
+F|Toy Story de Terror (2013)|ANIMAÇÃO
 F|Superman Contra a Elite (2012)|ANIMAÇÃO
 F|Digimon Adventure: Last Evolution Kizuna (2020)|ANIMAÇÃO
 F|Olaf em uma Nova Aventura Congelante de Frozen (2017)|ANIMAÇÃO
 F|LEGO: As Aventuras de Clutch Powers (2010)|FAMÍLIA
 F|O Peregrino (2019)|ANIMAÇÃO
 F|Mary e a Flor da Feiticeira (2017)|ANIMAÇÃO
-F|LEGO Super Herois DC: O Flash (2018)|ANIMAÇÃO
+F|LEGO Super Herois DC: O Flash (2018)|AVENTURA
 F|Os Viloes da Disney (2002)|FAMÍLIA
 F|Doutor Estranho (2007)|ANIMAÇÃO
 F|Ao no Exorcist: Filme (2012)|FANTASIA
@@ -38145,7 +38172,7 @@ F|Super Monstros Turma Nova (2020)|ANIMAÇÃO
 F|Detetive Conan: O Misterio do Atirador de Elite (2014)|ANIMAÇÃO
 F|New Initial D O Filme Parte 1 O Despertar (2014)|ANIMAÇÃO
 F|Fairy Tail: Dragon Cry (2017)|ANIMAÇÃO
-F|Batman Sem Limites Caos Monstruoso (2015)|FAMÍLIA
+F|Batman Sem Limites Caos Monstruoso (2015)|ANIMAÇÃO
 F|A Dama e o Vagabundo 2: As Aventuras de Banze (2001)|ANIMAÇÃO
 F|Batman: O Misterio da Mulher Morcego (2003)|FANTASIA
 F|Um Monstro em Paris (2011)|FAMÍLIA
@@ -38164,7 +38191,7 @@ F|Hello World (2019)|ANIMAÇÃO
 F|Hunter x Hunter: A Ultima Missao (2013)|FANTASIA
 F|Batman: O Cavaleiro das Trevas Parte 1 (2012)|ANIMAÇÃO
 F|Barbie Aventura nas Estrelas (2016)|ANIMAÇÃO
-F|Tinker Bell 4 (2012)|AVENTURA
+F|Tinker Bell 4 (2012)|ANIMAÇÃO
 F|101 Dalmatas (1961)|ANIMAÇÃO
 F|Planeta 51 (2009)|FAMÍLIA
 F|Monster Hunter: Legends of the Guild (2021)|ANIMAÇÃO
@@ -38180,28 +38207,28 @@ F|Aqui Estamos Nós: notas sobre como viver no planeta Terra (2020)|ANIMAÇÃO
 F|Ta Dando Onda 2 (2017)|ANIMAÇÃO
 F|O Segredo dos Animais (2006)|ANIMAÇÃO
 F|Scooby-Doo! A Máscara do Falcão Azul (2012)|FANTASIA
-F|Arthur e a Guerra dos Dois Mundos (2010)|ANIMAÇÃO
-F|Bons de Bico (2013)|ANIMAÇÃO
-F|Os Croods (2013)|FAMÍLIA
+F|Arthur e a Guerra dos Dois Mundos (2010)|AVENTURA
+F|Bons de Bico (2013)|FAMÍLIA
+F|Os Croods (2013)|FANTASIA
 F|A Casa Monstro (2006)|FAMÍLIA
 F|Carros (2006)|AVENTURA
 F|Melhor e Sem Cortes (1999)|ANIMAÇÃO
 F|Shrek 3 (2007)|ANIMAÇÃO
 F|A Pequena Sereia: A História de Ariel (2008)|FAMÍLIA
 F|Manda Chuva O Filme (2011)|ANIMAÇÃO
-F|Scooby-Doo (2005)|AVENTURA
+F|Scooby-Doo (2005)|ANIMAÇÃO
 F|A Pequena Sereia (1989)|FANTASIA
 F|Barbie Dreamtopia Festival Da Alegria (2018)|FAMÍLIA
 F|Pokémon o Filme: Genesect e a Lenda Revelada (2013)|ANIMAÇÃO
 F|Madagascar 2 (2008)|FAMÍLIA
-F|Octonautas e o Circulo de Fogo (2021)|FAMÍLIA
+F|Octonautas e o Circulo de Fogo (2021)|AVENTURA
 F|Fantástica - Uma Aventura no Mundo Boonie Bears (2017)|ANIMAÇÃO
 F|Minions (2015)|ANIMAÇÃO
 F|As Aventuras de Peabody e Sherman (2014)|ANIMAÇÃO
 F|O Bicho Vai Pegar 4 (2015)|FAMÍLIA
 F|Lucas  Um Intruso no Formigueiro (2006)|ANIMAÇÃO
 F|Marnie E Os Amigos (2019)|FAMÍLIA
-F|Anastasia (1997)|FAMÍLIA
+F|Anastasia (1997)|ANIMAÇÃO
 F|A História de Nessie (2011)|ANIMAÇÃO
 F|Tom e Jerry - Velozes e Ferozes (2005)|ANIMAÇÃO
 F|O Poderoso Chefinho (2017)|FAMÍLIA
@@ -38233,7 +38260,7 @@ F|Bao (2018)|ANIMAÇÃO
 F|A Abelhinha Maya: O Filme (2018)|AVENTURA
 F|O Bicho Vai Pegar 3 (2010)|ANIMAÇÃO
 F|O Menino e o Mestre (2024)|ANIMAÇÃO
-F|As Aventuras de Tadeo (2012)|ANIMAÇÃO
+F|As Aventuras de Tadeo (2012)|AVENTURA
 F|Os Irmãos Willoughby (2020)|FAMÍLIA
 F|Hibike! Euphonium Movie 3: Chikai no Finale (2019)|ANIMAÇÃO
 F|Detona Ralph (2012)|ANIMAÇÃO
@@ -38241,7 +38268,7 @@ F|Pixels (2010)|ANIMAÇÃO
 F|Monster High: Monster Fusion (2014)|ANIMAÇÃO
 F|Pocahontas (1995)|FAMÍLIA
 F|Mulher-Maravilha - Linhagem de Sangue (2019)|ANIMAÇÃO
-F|Os Incríveis (2004)|ANIMAÇÃO
+F|Os Incríveis (2004)|FAMÍLIA
 F|Donkey Xote (2007)|ANIMAÇÃO
 F|Barbie e as Tres Mosqueteiras (2009)|FAMÍLIA
 F|A Abelha Maya: O Filme (2014)|ANIMAÇÃO
@@ -38255,11 +38282,11 @@ F|Vera - Sonhos de Inverno (2019)|FAMÍLIA
 F|O Natal do Ze Coleta (2020)|ANIMAÇÃO
 F|Barbie em A Cancao de Natal (2008)|ANIMAÇÃO
 F|Bleach the Movie Hell Verse (2010)|ANIMAÇÃO
-F|Caninos Brancos (2018)|ANIMAÇÃO
+F|Caninos Brancos (2018)|FAMÍLIA
 F|Scooby-Doo! Gol de Fantasma (2014)|FAMÍLIA
 F|Hop: Rebelde Sem Páscoa (2011)|ANIMAÇÃO
 F|Spycies: Agentes Selvagens (2020)|AVENTURA
-F|Como Treinar o Seu Dragão: Volta Ao Lar (2019)|ANIMAÇÃO
+F|Como Treinar o Seu Dragão: Volta Ao Lar (2019)|FANTASIA
 F|Boruto: Naruto O Filme (2015)|ANIMAÇÃO
 F|Ato 3: A Queda (2013)|ANIMAÇÃO
 F|Pokémon o Filme: Kyurem contra a Espada da Justiça (2012)|FAMÍLIA
@@ -38278,7 +38305,7 @@ F|Dinossauro (2000)|ANIMAÇÃO
 F|Cada um na Sua Casa (2015)|ANIMAÇÃO
 F|Playmobil - O Filme (2019)|ANIMAÇÃO
 F|Pokémon: Lucario e o Mistério de Mew (2005)|ANIMAÇÃO
-F|Soul (2020)|FAMÍLIA
+F|Soul (2020)|ANIMAÇÃO
 F|O Bicho Vai Pegar 2 (2008)|AVENTURA
 F|Kubo e as Cordas Mágicas (2016)|AVENTURA
 F|Angry Birds (2016)|ANIMAÇÃO
@@ -38289,9 +38316,9 @@ F|Mulan 1 (1998)|FAMÍLIA
 F|Scooby-Doo! E o Monstro do México (2003)|ANIMAÇÃO
 F|Tom & Jerry: Terra do Boneco de Neve (2022)|ANIMAÇÃO
 F|Escola de Magia (2020)|FAMÍLIA
-F|O Espanta Tubaroes (2004)|FAMÍLIA
+F|O Espanta Tubaroes (2004)|ANIMAÇÃO
 F|Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)|FAMÍLIA
-F|Tito e os Passaros (2019)|ANIMAÇÃO
+F|Tito e os Passaros (2019)|FAMÍLIA
 F|Bob Esponja - Um Heroi Fora dagua (2015)|ANIMAÇÃO
 F|Oliver e Sua Turma (1988)|ANIMAÇÃO
 F|A Dama e o Vagabundo (1955)|ANIMAÇÃO
@@ -38305,14 +38332,14 @@ F|Elliot: Uma História de Natal (2018)|ANIMAÇÃO
 F|Polly Pocket Aventura Na Baía Mágica (2023)|FAMÍLIA
 F|As Aventuras de Tadeo 2 (2017)|ANIMAÇÃO
 F|Raya e o Último Dragão (2021)|FANTASIA
-F|Batman Vs Duas Caras (2017)|FAMÍLIA
+F|Batman Vs Duas Caras (2017)|ANIMAÇÃO
 F|A Fuga Das Galinhas (2000)|ANIMAÇÃO
 F|A Lenda de Beowulf (2007)|ANIMAÇÃO
 F|A Era do Gelo: O Big Bang (2016)|ANIMAÇÃO
 F|Distante da Árvore (2021)|ANIMAÇÃO
 F|Scooby-Doo! e a Espada do Samurai (2009)|ANIMAÇÃO
-F|O Fusquinha de Polícia (2010)|FAMÍLIA
-F|Procurando Nemo (2003)|ANIMAÇÃO
+F|O Fusquinha de Polícia (2010)|ANIMAÇÃO
+F|Procurando Nemo (2003)|FAMÍLIA
 F|Batman Silencio (2019)|ANIMAÇÃO
 F|Dragon Ball Z: O Ataque do Dragão (1995)|ANIMAÇÃO
 F|Zoom (2015)|ANIMAÇÃO
@@ -38322,13 +38349,13 @@ F|Subsolo (2020)|ANIMAÇÃO
 F|Ratatouille (2007)|ANIMAÇÃO
 F|Os Sem Floresta (2006)|ANIMAÇÃO
 F|Patrulha Canina: Jato ao Resgate (2020)|ANIMAÇÃO
-F|o Filme (2015)|FAMÍLIA
-F|O Bom Dinossauro (2015)|AVENTURA
+F|o Filme (2015)|ANIMAÇÃO
+F|O Bom Dinossauro (2015)|ANIMAÇÃO
 F|Meu Amigo Vampiro (2017)|ANIMAÇÃO
 F|Bombay Rose (2019)|ANIMAÇÃO
 F|Fantasia (1940)|ANIMAÇÃO
 F|Kung Fu Panda 3 (2016)|AVENTURA
-F|As Aventuras de Robinson Crusoé (2016)|FAMÍLIA
+F|As Aventuras de Robinson Crusoé (2016)|ANIMAÇÃO
 F|A Noiva Cadaver (2005)|ANIMAÇÃO
 F|Em Busca do Vale Encantado 3 (1995)|ANIMAÇÃO
 F|Os Pinguins De Madagascar (2014)|ANIMAÇÃO
@@ -38336,17 +38363,17 @@ F|Gantz-O (2016)|FICÇÃO CIENTÍFICA
 F|Batman vs. As Tartarugas Ninjas (2019)|ANIMAÇÃO
 F|Pokémon o Filme: O Poder de Todos (2018)|ANIMAÇÃO
 F|UP Altas Aventuras (2009)|FAMÍLIA
-F|Racetime - Hora da Corrida (2018)|ANIMAÇÃO
+F|Racetime - Hora da Corrida (2018)|AVENTURA
 F|Procurando Dory (2016)|ANIMAÇÃO
 F|Monstros S.A (2001)|ANIMAÇÃO
-F|O Castelo Animado (2004)|ANIMAÇÃO
+F|O Castelo Animado (2004)|FANTASIA
 F|O Expresso Polar (2004)|ANIMAÇÃO
 F|A Árvore dos Desejos (2020)|ANIMAÇÃO
 F|A Era do Gelo 4 (2012)|ANIMAÇÃO
 F|Contos Extraordinarios (2013)|ANIMAÇÃO
 F|Toy Story 4 (2019)|FAMÍLIA
 F|Além da Lenda - O Filme (2022)|ANIMAÇÃO
-F|Perlimps (2023)|FAMÍLIA
+F|Perlimps (2023)|ANIMAÇÃO
 F|Bleach the Movie Fade to Black (2008)|ANIMAÇÃO
 F|Meu Tio José (2021)|ANIMAÇÃO
 F|Din e o Dragão Genial (2021)|FANTASIA
@@ -38377,7 +38404,7 @@ F|Gato Sórdido (2016)|ANIMAÇÃO
 F|As Aventuras De Sammy (2010)|ANIMAÇÃO
 F|NARUTO to BORUTO The Live (2019)|ANIMAÇÃO
 F|A Era do Gelo 2 (2006)|ANIMAÇÃO
-F|Zumbilenio: O Parque dos Monstros (2017)|ANIMAÇÃO
+F|Zumbilenio: O Parque dos Monstros (2017)|FANTASIA
 F|Cãestronautas: Aventura no Paraíso (2020)|ANIMAÇÃO
 F|Toy Story 3 (2010)|ANIMAÇÃO
 F|Uma Aventura Congelante (2013)|ANIMAÇÃO
@@ -38386,7 +38413,7 @@ F|Happy Feet - O Pinguim (2006)|ANIMAÇÃO
 F|Pokémon 4: Viajantes do Tempo (2001)|FAMÍLIA
 F|Cinderela III: Uma Volta no Tempo (2007)|ANIMAÇÃO
 F|Pretty Guardian Sailor Moon Eternal: O Filme (2021)|ANIMAÇÃO
-F|Um Espião Animal (2019)|ANIMAÇÃO
+F|Um Espião Animal (2019)|FAMÍLIA
 F|Pokémon: Mewtwo Contra-Ataca! Evolução (2019)|FAMÍLIA
 F|A Pequena Sereia II - O Retorno Para o Mar (2000)|ANIMAÇÃO
 F|Uma Aventura Lego 2 (2019)|ANIMAÇÃO
@@ -38410,7 +38437,7 @@ F|Shrek 4 (2010)|FANTASIA
 F|A Princesa e o Sapo (2009)|FANTASIA
 F|X-Men Origens: Wolverine (2013)|ANIMAÇÃO
 F|Dragon Ball Z: O Homem Mais Forte do Mundo (1990)|ANIMAÇÃO
-F|Turbo (2013)|ANIMAÇÃO
+F|Turbo (2013)|FAMÍLIA
 F|Dragon Ball Z: A Árvore do Poder (1990)|ANIMAÇÃO
 F|Uma Família Feliz (2017)|ANIMAÇÃO
 F|Até os Ratos Merecem o Céu (2021)|ANIMAÇÃO
@@ -38421,13 +38448,13 @@ F|Por Água Abaixo (2006)|ANIMAÇÃO
 F|O Show da Luna: Bichos na Fazenda (2019)|ANIMAÇÃO
 F|Pokémon o Filme: Branco - Victini e Zekrom (2011)|ANIMAÇÃO
 F|Wolfwalkers (2020)|FANTASIA
-F|Corgi: Top Dog (2019)|ANIMAÇÃO
+F|Corgi: Top Dog (2019)|FAMÍLIA
 F|Shrek 1 (2001)|FANTASIA
 F|Mogli - O Menino Lobo (2016)|ANIMAÇÃO
-F|Festa no Ceu (2014)|ANIMAÇÃO
+F|Festa no Ceu (2014)|FAMÍLIA
 F|Um Panda em Apuros (2019)|FAMÍLIA
-F|Voando Alto (2019)|AVENTURA
-F|O Reino Gelado 2 (2014)|FAMÍLIA
+F|Voando Alto (2019)|ANIMAÇÃO
+F|O Reino Gelado 2 (2014)|FANTASIA
 F|Stitch! O Filme (2003)|FAMÍLIA
 F|Marte Precisa de Mães (2011)|FAMÍLIA
 F|O Que Será de Nozes? (2014)|ANIMAÇÃO
@@ -38439,19 +38466,19 @@ F|A Ilha dos Ilús (2023)|ANIMAÇÃO
 F|Rio 2 (2014)|ANIMAÇÃO
 F|Charlie Brown's All-Stars! (1966)|CINEMA TV
 F|Meu Amigo Ninja (2018)|FANTASIA
-F|Selvagem (2006) (2006)|ANIMAÇÃO
-F|Kayara - A Princesa Inca (2025)|FAMÍLIA
+F|Selvagem (2006) (2006)|FAMÍLIA
+F|Kayara - A Princesa Inca (2025)|ANIMAÇÃO
 F|Charlie Brown (1969)|CINEMA TV
 F|Bem-Vindos ao Clube (2022)|ANIMAÇÃO
 F|Megamente Vs. O Sindicato da Perdição (2024)|ANIMAÇÃO
 F|Mononoke - O Filme: O Fantasma na Chuva (2024)|FANTASIA
-F|Ancien e o Mundo Mágico (2017)|FANTASIA
+F|Ancien e o Mundo Mágico (2017)|FICÇÃO CIENTÍFICA
 F|O Mundo dos Pequeninos (2010)|FAMÍLIA
 F|O Rei Piu-Piu (2022)|ANIMAÇÃO
 F|Sem Norte (2020)|ANIMAÇÃO
 F|Tico e Teco: Defensores da Lei (2022)|AVENTURA
 F|Patrulha Canina: Filhotes Caminhoneiros (2022)|ANIMAÇÃO
-F|O Serviço de Entregas da Kiki (1989)|FAMÍLIA
+F|O Serviço de Entregas da Kiki (1989)|ANIMAÇÃO
 F|Vombate Ao Combate (2020)|FANTASIA
 F|Bobbleheads O Filme (2020)|ANIMAÇÃO
 F|Princesa por Acidente (2021)|AVENTURA
@@ -38470,10 +38497,10 @@ F|Babylon 5: O Caminho (2023)|ANIMAÇÃO
 F|A Missão de Sandy Bochechas (2024)|ANIMAÇÃO
 F|THE FIRST SLAM DUNK (2022)|ANIMAÇÃO
 F|Corrida Maluca (2023)|FAMÍLIA
-F|Scrooge: Um Conto de Natal (2022)|ANIMAÇÃO
+F|Scrooge: Um Conto de Natal (2022)|FAMÍLIA
 F|Uma Aventura Lunática (2021)|ANIMAÇÃO
 F|Legião dos Super-Heróis (2023)|ANIMAÇÃO
-F|O Despertar das Tartarugas Ninja: O Filme (2022)|FICÇÃO CIENTÍFICA
+F|O Despertar das Tartarugas Ninja: O Filme (2022)|ANIMAÇÃO
 F|Tom & Jerry - O Filme (2021)|ANIMAÇÃO
 F|Um Gato de Sorte (2024)|ANIMAÇÃO
 F|As aventuras de stinky dog (2020)|ANIMAÇÃO
@@ -38484,7 +38511,7 @@ F|PAW Patrol: Aqua Pups (2023)|ANIMAÇÃO
 F|Bernardo e Bianca (1977)|FAMÍLIA
 F|Avioes 2 (2014)|ANIMAÇÃO
 F|Meu Amigo Totoro (1988)|FANTASIA
-F|Patrulha Canina: Um Filme Superpoderoso (2023)|AVENTURA
+F|Patrulha Canina: Um Filme Superpoderoso (2023)|ANIMAÇÃO
 F|Dragon Ball Z: A Batalha dos Deuses (2013)|ANIMAÇÃO
 F|Da Colina Kokuriko (2011)|ANIMAÇÃO
 F|Os Simpsons em Plusniversário (2021)|FANTASIA
@@ -38506,26 +38533,26 @@ F|Superman: Entre a Foice e o Martelo (2020)|ANIMAÇÃO
 F|Superman/Shazam!: O Retorno do Adão Negro (2010)|ANIMAÇÃO
 F|Batman e Superman: Batalha dos Super Filhos (2022)|ANIMAÇÃO
 F|A Morte do Superman (2007)|ANIMAÇÃO
-F|Superman: O Homem do Amanhã (2020)|ANIMAÇÃO
-F|LEGO Disney Frozen: Operation Puffins (2025)|FAMÍLIA
+F|Superman: O Homem do Amanhã (2020)|FICÇÃO CIENTÍFICA
+F|LEGO Disney Frozen: Operation Puffins (2025)|ANIMAÇÃO
 F|Scooby-Doo e o Abominável Homem das Neves (2007)|FAMÍLIA
 F|Scooby-Doo! De Volta à Ilha dos Zumbis (2019)|FANTASIA
 F|Um Lobo em Pele de Cordeiro 2 (2019)|ANIMAÇÃO
 F|As Aventuras De Ichabod E Sr. Sapo (1949)|FANTASIA
 F|Dragon Ball Z: O Retorno dos Androides (1992)|ANIMAÇÃO
 F|Aqua Teen Forever: Plantasm (2022)|ANIMAÇÃO
-F|Homem-Aranha: Através do Aranhaverso (2023)|AVENTURA
+F|Homem-Aranha: Através do Aranhaverso (2023)|ANIMAÇÃO
 F|Se Algo Acontecer... Te Amo (2020)|ANIMAÇÃO
 F|Batman: A Máscara do Fantasma (1993)|ANIMAÇÃO
 F|O Conto da Princesa Kaguya (2013)|ANIMAÇÃO
 F|O Grande Mauricinho (2022)|FAMÍLIA
 F|Looney Tunes - O Filme: O Dia Que a Terra Explodiu (2024)|FICÇÃO CIENTÍFICA
-F|As Múmias e o Anel Perdido (2023)|FAMÍLIA
-F|Scooby-Doo! e a Maldição do 13° Fantasma (2019)|AVENTURA
+F|As Múmias e o Anel Perdido (2023)|FANTASIA
+F|Scooby-Doo! e a Maldição do 13° Fantasma (2019)|FAMÍLIA
 F|A Viagem Encantada (2022)|ANIMAÇÃO
 F|Joey e Anna - Mundo de Aventuras (2022)|ANIMAÇÃO
-F|Miraculous: As Aventuras de Ladybug - O Filme (2023)|ANIMAÇÃO
-F|Patrulha Canina: O Filme (2021)|ANIMAÇÃO
+F|Miraculous: As Aventuras de Ladybug - O Filme (2023)|FAMÍLIA
+F|Patrulha Canina: O Filme (2021)|FAMÍLIA
 F|O Dia da Castração (2025)|ANIMAÇÃO
 F|Barbie - O Poder das Sereias (2022)|ANIMAÇÃO
 F|a Rinoceronte (2025)|FAMÍLIA
@@ -38541,29 +38568,29 @@ F|Águia e Jaguar: Os Guerreiros Lendários (2022)|ANIMAÇÃO
 F|Flee: Nenhum Lugar Para Chamar de Lar (2021)|ANIMAÇÃO
 F|Big Família (2020)|ANIMAÇÃO
 F|LEGO Disney Princesa: Aventura no Castelo (2023)|ANIMAÇÃO
-F|Esquadrão Suicida: Acerto de Contas (2018)|ANIMAÇÃO
-F|a Concha de Sapatos (2022)|FAMÍLIA
-F|Super Mario Bros.: O Filme (2023)|AVENTURA
+F|Esquadrão Suicida: Acerto de Contas (2018)|FANTASIA
+F|a Concha de Sapatos (2022)|ANIMAÇÃO
+F|Super Mario Bros.: O Filme (2023)|ANIMAÇÃO
 F|O Senhor dos Anéis: A Guerra dos Rohirrim (2024)|FANTASIA
 F|Boonie Bears - Aventura em Miniatura (2018)|ANIMAÇÃO
 F|Piratas Pirados! (2012)|ANIMAÇÃO
 F|Stuart Little 3 (2005)|FAMÍLIA
 F|My Year of Dicks (2023)|ANIMAÇÃO
-F|Ni no Kuni (2019)|AVENTURA
+F|Ni no Kuni (2019)|FANTASIA
 F|Frankie e os Monstros (2025)|ANIMAÇÃO
 F|Kuramerukagari (2024)|ANIMAÇÃO
-F|SK8 the Infinity EXTRA PART (2025)|AVENTURA
+F|SK8 the Infinity EXTRA PART (2025)|ANIMAÇÃO
 F|Kung Fu Panda 2 (2011)|ANIMAÇÃO
 F|O Pequeno Narigudo (2003)|ANIMAÇÃO
 F|Toku Touken Ranbu Hanamaru Setsugetsuka Yuki no Maki (2022)|ANIMAÇÃO
 F|Hunter x Hunter Fantasma Vermelho (2013)|FANTASIA
 F|A Morte do Superman (2018)|ANIMAÇÃO
-F|Viagem para Agartha (2011)|ANIMAÇÃO
+F|Viagem para Agartha (2011)|FANTASIA
 F|Tom & Jerry: Uma Aventura no Museu (2025)|LANÇAMENTO
 F|Batman Sem Limites: Robos Vs Mutantes (2016)|FICÇÃO CIENTÍFICA
 F|Super Wings: Em Velocidade Máxima (2023)|ANIMAÇÃO
 F|Lego Jurassic World: A Exposicao Secreta (2018)|ANIMAÇÃO
-F|Operacao Presente (2011)|FAMÍLIA
+F|Operacao Presente (2011)|ANIMAÇÃO
 F|O Grilo e a Formiga (2023)|FAMÍLIA
 F|Nicky e o Feitico do Dragao (2016)|ANIMAÇÃO
 F|Futurama  A Besta de Um Bilhao de Traseiros (2008)|ANIMAÇÃO
@@ -38572,7 +38599,7 @@ F|A Princesa Encantada  O Casamento Real (2020)|ANIMAÇÃO
 F|Mune O Guardiao da Lua (2015)|ANIMAÇÃO
 F|Norm e os Invenciveis (2016)|FAMÍLIA
 F|Aconteceu no Natal do Mickey (1999)|ANIMAÇÃO
-F|OFilho de Batman 3 - Sangue Ruim - (2016)|ANIMAÇÃO
+F|OFilho de Batman 3 - Sangue Ruim - (2016)|AVENTURA
 F|Hold Me Tight (2021)|ANIMAÇÃO
 F|Fate/stay night: Heaven's Feel I. Presage Flower (2017)|ANIMAÇÃO
 F|Bita e o Corpo Humano (2016)|ANIMAÇÃO
@@ -38588,8 +38615,8 @@ F|O Senhor dos Milagres (2000)|ANIMAÇÃO
 F|Que a Forca Materna Esteja com Voce (2024)|ANIMAÇÃO
 F|O Bem Aventurado (2018)|ANIMAÇÃO
 F|Toy Story  Esquecidos Pelo Tempo (2014)|FAMÍLIA
-F|James e o Pessego Gigante (1996)|ANIMAÇÃO
-F|O Golfinho - A História de Um Sonhador (2009)|ANIMAÇÃO
+F|James e o Pessego Gigante (1996)|AVENTURA
+F|O Golfinho - A História de Um Sonhador (2009)|FANTASIA
 F|Mosley (2019)|AVENTURA
 F|Eu e Meu Avô Nihonjin (2025)|ANIMAÇÃO
 F|Batman: A Piada Mortal (2016)|ANIMAÇÃO
@@ -38605,9 +38632,9 @@ F|Tom e Jerry - Aventuras em Marte (2005)|FAMÍLIA
 F|He-Man E She-Ra - O Segredo da Espada Magica -1985 (1985)|ANIMAÇÃO
 F|O Natal da Patrulha Canina (2025)|ANIMAÇÃO
 F|Irmaos Urso: A Viagem de Volta Pra Casa (2013)|ANIMAÇÃO
-F|Mirai no Mirai (2018)|FAMÍLIA
+F|Mirai no Mirai (2018)|ANIMAÇÃO
 F|Adult Swims The Elephant - (2025)|ANIMAÇÃO
-F|Norm e os Invencíveis - Uma Aventura nas Férias (2020)|FAMÍLIA
+F|Norm e os Invencíveis - Uma Aventura nas Férias (2020)|ANIMAÇÃO
 F|Masha e o Urso  Vol 1 (2009)|ANIMAÇÃO
 F|Mortadelo e Salaminho: Missao Inacreditavel (2014)|ANIMAÇÃO
 F|I Am What I Am 2 - 2024 (L) (2024)|ANIMAÇÃO
@@ -38625,7 +38652,7 @@ F|O Filho do Batman 1 (2014)|ANIMAÇÃO
 F|Code Geass: Lelouch of the Rebellion - Emperor (2018)|ANIMAÇÃO
 F|Dragon Ball 3 - Uma Grande Aventura Mistica (1988)|ANIMAÇÃO
 F|A Voz do Silencio (2016)|ANIMAÇÃO
-F|Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)|ANIMAÇÃO
+F|Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)|FAMÍLIA
 F|Amigos Alienígenas (2018)|ANIMAÇÃO
 F|Deu a Louca na Chapeuzinho 2 (2011)|ANIMAÇÃO
 F|Charlie Brown (1992)|CINEMA TV
@@ -38644,7 +38671,7 @@ F|Liga da Justica: A Nova Fronteira (2008)|ANIMAÇÃO
 F|Chuunibyou demo Koi ga Shitai!: Take On Me (2018)|ANIMAÇÃO
 F|Em Busca do Vale Encantado 1 (1988)|ANIMAÇÃO
 F|Batman: O Cavaleiro de Gotham (2008)|ANIMAÇÃO
-F|O Rei Macaco (2023)|FAMÍLIA
+F|O Rei Macaco (2023)|ANIMAÇÃO
 F|Spidey e Homem de Ferro Vingadores em Equipe (2025)|ANIMAÇÃO
 F|Frankenweenie (2012)|ANIMAÇÃO
 F|Os Sneetches (2025)|FAMÍLIA
@@ -38681,10 +38708,10 @@ F|Gnomeu e Julieta: O Misterio do Jardim (2018)|FANTASIA
 F|Pokémon o Filme: Hoopa e o Duelo Lendário (2015)|ANIMAÇÃO
 F|Era Uma Vez um Boneco de Neve (2020)|ANIMAÇÃO
 F|Cegonhas A Historia que Nao te Contaram (2016)|ANIMAÇÃO
-F|Barbie e as Agentes Secretas (2016)|ANIMAÇÃO
+F|Barbie e as Agentes Secretas (2016)|FAMÍLIA
 F|Era uma Vez um Estúdio (2023)|FANTASIA
 F|Os Trapalhões no Rabo do Cometa (1986)|ANIMAÇÃO
-F|Deu A Louca Na Cinderela (2007)|AVENTURA
+F|Deu A Louca Na Cinderela (2007)|ANIMAÇÃO
 F|Ranma 1 2 Filme 2  Nihao My Concubine (1992)|ANIMAÇÃO
 F|Atlantis - O Reino Perdido (2001)|AVENTURA
 F|As Quíntuplas: O Filme (2022)|ANIMAÇÃO
@@ -38700,12 +38727,12 @@ F|Violet Evergarden: O Filme (2020)|FANTASIA
 F|O Poderoso Chefinho 2: Negócios da Família (2021)|FAMÍLIA
 F|Porco Rosso: O Último Herói Romântico (1992)|ANIMAÇÃO
 F|Inferno de Dante: Uma Animação Épica (2010)|ANIMAÇÃO
-F|O Cavaleiro do Dragão (2020)|AVENTURA
+F|O Cavaleiro do Dragão (2020)|FANTASIA
 F|Jovens Titãs: O Contrato de Judas (2017)|ANIMAÇÃO
 F|Liga da Justiça: Guerra (2014)|ANIMAÇÃO
 F|Winnie the Pooh: Wonderful Word Adventure (2006)|ANIMAÇÃO
 F|Milagros: Uma Ursa Extraordinária (2023)|ANIMAÇÃO
-F|O Filme: O Tesouro da Lâmpada Perdida (1990)|ANIMAÇÃO
+F|O Filme: O Tesouro da Lâmpada Perdida (1990)|FAMÍLIA
 F|O Jogo de Geri (1997)|FAMÍLIA
 F|Tarzan e Jane (2002)|ANIMAÇÃO
 F|Purl (2019)|ANIMAÇÃO
@@ -38724,7 +38751,7 @@ F|Wheely - Velozes e Divertidos (2018)|ANIMAÇÃO
 F|Gigantes (2024)|ANIMAÇÃO
 F|Futebol em Apuros (2022)|FAMÍLIA
 F|Próxima Parada: Lar Doce Lar (2021)|AVENTURA
-F|Crazy Racing (2021)|ANIMAÇÃO
+F|Crazy Racing (2021)|FAMÍLIA
 F|As Tartarugas Ninjas: Caos Mutante (2023)|ANIMAÇÃO
 F|Primal: Tales of Savagery (2019)|ANIMAÇÃO
 F|Peter Pan: À Procura do Livro do Nunca (2018)|ANIMAÇÃO
@@ -38739,19 +38766,19 @@ F|Curtas dos Minions Volume 1 (2022)|FAMÍLIA
 F|Barbie & Chelsea: O Aniversário Perdido (2021)|FAMÍLIA
 F|Além do Céu (2020)|ANIMAÇÃO
 F|Loud House: Sem Tempo Para Espionar (2024)|ANIMAÇÃO
-F|Demon Slayer - Mugen Train: O Filme (2020)|ANIMAÇÃO
+F|Demon Slayer - Mugen Train: O Filme (2020)|FANTASIA
 F|Os Inseparáveis (2023)|FAMÍLIA
 F|Mundo Estranho (2022)|FAMÍLIA
 F|Uma Noite no Museu: O Retorno de Kahmunrah (2022)|ANIMAÇÃO
 F|Bambi 1 (1942)|FAMÍLIA
 F|Bem-Vindo ao Mundo dos Ogglies (2021)|ANIMAÇÃO
-F|Charlie Brown (1975)|FAMÍLIA
+F|Charlie Brown (1975)|ANIMAÇÃO
 F|Drifting Home (2022)|ANIMAÇÃO
 F|A Pequena Sereia - Um Oceano de Aventuras (2023)|ANIMAÇÃO
 F|Blush (2021)|ANIMAÇÃO
-F|Okko e Os Espíritos (2018)|FANTASIA
+F|Okko e Os Espíritos (2018)|FAMÍLIA
 F|Aviões (2013)|FAMÍLIA
-F|Lava (2014)|ANIMAÇÃO
+F|Lava (2014)|FAMÍLIA
 F|Dragon Ball Super: SUPER HERO (2022)|FICÇÃO CIENTÍFICA
 F|A Era do Gelo: As Aventuras de Buck (2022)|AVENTURA
 F|100% Lobo (2020)|FANTASIA
@@ -38771,17 +38798,17 @@ F|Foodiverso: Uma Galáxia em Perigo (2018)|ANIMAÇÃO
 F|Kaiju No. 8: Missão de Reconhecimento (2025)|ANIMAÇÃO
 F|Batman Ninja vs. Liga da Yakuza (2025)|ANIMAÇÃO
 F|LEGO Disney Princesa: Vilões Unidos (2025)|FANTASIA
-F|a raposa e o cavalo (2022)|ANIMAÇÃO
+F|a raposa e o cavalo (2022)|FAMÍLIA
 F|O Dragão do Meu Pai (2022)|ANIMAÇÃO
 F|Em Busca do Vale Encantado 5 (1997)|ANIMAÇÃO
-F|Abá e Sua Banda (2025)|AVENTURA
+F|Abá e Sua Banda (2025)|ANIMAÇÃO
 F|Superman/Batman: Apocalipse (2010)|ANIMAÇÃO
 F|Exterminador: Cavaleiros e Dragões (2020)|ANIMAÇÃO
 F|Lilo e Stitch (2002)|ANIMAÇÃO
 F|Agência Secreta de Controle de Magias (2021)|ANIMAÇÃO
 F|Wallace & Gromit: A Batalha dos Vegetais (2005)|ANIMAÇÃO
 F|O Cão e a Raposa 2 (2006)|ANIMAÇÃO
-F|Dragões: O Presente do Fúria da Noite (2011)|ANIMAÇÃO
+F|Dragões: O Presente do Fúria da Noite (2011)|AVENTURA
 F|Master Moley em O Convite Real (2020)|ANIMAÇÃO
 F|Poli II - O Fusquinha da Polícia (2013)|FAMÍLIA
 F|Os Smurfs e a Vila Perdida (2017)|ANIMAÇÃO
@@ -38792,13 +38819,13 @@ F|Uma Floresta Muito Louca (2017)|ANIMAÇÃO
 F|Meu Malvado Favorito 3 (2017)|ANIMAÇÃO
 F|Ghost in the Shell: O Homem Risonho (2005)|ANIMAÇÃO
 F|As Aventuras do Coelho Brer (2006)|FAMÍLIA
-F|Divertida Mente (2015)|FAMÍLIA
+F|Divertida Mente (2015)|AVENTURA
 F|Os Jovens Titãs em Ação! e DC Super Hero Girls: Caos no Multiverso (2022)|ANIMAÇÃO
 F|Em Busca do Vale Encantado VII: A Pedra do Fogo Gelado (2000)|ANIMAÇÃO
 F|A Lenda do Pato Sol (2016)|ANIMAÇÃO
 F|Dragon Ball Z: Devolva-me Gohan!! (1989)|ANIMAÇÃO
 F|Pokémon O Filme: Volcanion e a Maravilha Mecânica (2016)|ANIMAÇÃO
-F|Spark Uma Aventura Espacial (2016)|AVENTURA
+F|Spark Uma Aventura Espacial (2016)|ANIMAÇÃO
 F|Eterno 831 (2022)|ANIMAÇÃO
 F|Irmao Urso 2 (2006)|ANIMAÇÃO
 F|O Peixe Grande & Begonia (2016)|AVENTURA
@@ -38806,7 +38833,7 @@ F|Felix E O Tesouro de Morga (2021)|FAMÍLIA
 F|Arthur e a Vingança de Maltazard (2009)|FANTASIA
 F|Contra-Filé (2019)|ANIMAÇÃO
 F|Guaxuma (2019)|ANIMAÇÃO
-F|Pokémon o Filme 2000:  O Poder de Um (1999)|AVENTURA
+F|Pokémon o Filme 2000:  O Poder de Um (1999)|FANTASIA
 F|America: The Motion Picture (2021)|ANIMAÇÃO
 F|Violet Evergarden Gaiden: Eternidade e a Boneca de Automemória (2019)|ANIMAÇÃO
 F|SCOOBY! O Filme (2020)|ANIMAÇÃO
@@ -38815,17 +38842,17 @@ F|Black Clover: A Espada do Rei Mago (2023)|FANTASIA
 F|The Witcher: Sereias das Profundezas (2025)|FANTASIA
 F|Leroy & Stitch (2006)|FAMÍLIA
 F|As Aventuras de Tintim (2011)|ANIMAÇÃO
-F|O Rei dos Reis (2025)|FANTASIA
+F|O Rei dos Reis (2025)|ANIMAÇÃO
 F|9: A Salvação (2009)|ANIMAÇÃO
-F|Pets em Ação! (2024)|ANIMAÇÃO
-F|Missão Antena: Uma Aventura Intergaláctica (2022)|ANIMAÇÃO
+F|Pets em Ação! (2024)|FAMÍLIA
+F|Missão Antena: Uma Aventura Intergaláctica (2022)|AVENTURA
 F|Teen Titans Go! See Space Jam (2021)|FAMÍLIA
 F|Bright: Alma de Samurai (2021)|FANTASIA
 F|Uma Cilada para Roger Rabbit (1988)|FANTASIA
 F|Evangelion: Death (True)² (1998)|ANIMAÇÃO
 F|Lanterna Verde: Cuidado Com Meu Poder (2022)|FANTASIA
 F|Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)|FANTASIA
-F|A Jornada de Vivo (2021)|ANIMAÇÃO
+F|A Jornada de Vivo (2021)|FAMÍLIA
 F|Minha Querida Oni (2024)|FANTASIA
 F|Rock Dog: Uma Batida Animal (2023)|ANIMAÇÃO
 F|Oito Noites de Loucura de Adam Sandler (2002)|ANIMAÇÃO
@@ -38835,15 +38862,15 @@ F|SPY x FAMILY CÓDIGO: Branco (2023)|AVENTURA
 F|Space Jam: Um Novo Legado (2021)|ANIMAÇÃO
 F|Dragon Ball Z: O Retorno de Cooler (1992)|ANIMAÇÃO
 F|Snoopy Apresenta: Um Musical de Verão (2025)|FAMÍLIA
-F|Mulan 2 (2004)|ANIMAÇÃO
+F|Mulan 2 (2004)|FAMÍLIA
 F|No Life: Zero (2017)|ANIMAÇÃO
-F|Tina & Téo - A Pedra Encantada (2019)|FAMÍLIA
+F|Tina & Téo - A Pedra Encantada (2019)|ANIMAÇÃO
 F|Scooby-Doo e a Caçada Virtual (2001)|ANIMAÇÃO
-F|Bolt: Supercão (2008)|ANIMAÇÃO
+F|Bolt: Supercão (2008)|FAMÍLIA
 F|Garotos em Guerra (2015)|ANIMAÇÃO
-F|Ze Colmeia - O Filme (2010)|AVENTURA
+F|Ze Colmeia - O Filme (2010)|FAMÍLIA
 F|Os Smurfs (2011)|ANIMAÇÃO
-F|Dudu e Edu - Namorados a Força (2005)|ANIMAÇÃO
+F|Dudu e Edu - Namorados a Força (2005)|FAMÍLIA
 F|As Tartarugas Ninja: O Retorno (2007)|ANIMAÇÃO
 F|Orion e o Escuro (2024)|ANIMAÇÃO
 F|Mononoke - O Filme: Capítulo 2 - As Cinzas da Ira (2025)|ANIMAÇÃO
@@ -38859,17 +38886,17 @@ F|A Melhor Escolha (2014)|ANIMAÇÃO
 F|O Touro Ferdinando (1938)|ANIMAÇÃO
 F|Shaun the Sheep: The Flight Before Christmas (2021)|ANIMAÇÃO
 F|Dragon Ball Z: Uma Nova Fusão (1995)|ANIMAÇÃO
-F|Universidade Monstros (2013)|FAMÍLIA
+F|Universidade Monstros (2013)|ANIMAÇÃO
 F|Carros 3 (2017)|ANIMAÇÃO
 F|Coisas de Pássaros (2000)|ANIMAÇÃO
 F|Pokémon 6: Jirachi - Realizador de Desejos (2003)|FAMÍLIA
 F|Batman Ninja (2018)|ANIMAÇÃO
 F|Epa! Cadê o Noé? (2015)|ANIMAÇÃO
-F|BoBoiBoy Movie 2 (2019)|ANIMAÇÃO
+F|BoBoiBoy Movie 2 (2019)|AVENTURA
 F|Bio-Broly (1994)|ANIMAÇÃO
 F|Bee Movie: A História de uma Abelha (2007)|ANIMAÇÃO
 F|Os Cavaleiros do Zodíaco: A Lenda do Santuário (2014)|ANIMAÇÃO
-F|Lupin III: O Primeiro (2019)|AVENTURA
+F|Lupin III: O Primeiro (2019)|ANIMAÇÃO
 F|Meu Malvado Favorito 2 (2013)|ANIMAÇÃO
 F|My Hero Academia: 2 Heróis - O Filme (2018)|ANIMAÇÃO
 F|Ta Chovendo Hamburguer 2 (2013)|ANIMAÇÃO
@@ -38882,13 +38909,13 @@ F|É Doce! (2019)|FAMÍLIA
 F|New Gods Nezha Reborn (2021)|FANTASIA
 F|Cinderela e o Principe Secreto (2018)|AVENTURA
 F|Barbie: Skipper e a Grande Aventura de Babás (2023)|ANIMAÇÃO
-F|Hotel Transilvânia: Transformonstrão (2022)|ANIMAÇÃO
+F|Hotel Transilvânia: Transformonstrão (2022)|FAMÍLIA
 F|Flummels: Extintos! (2021)|ANIMAÇÃO
 F|Jujutsu Kaisen 0: O Filme (2021)|ANIMAÇÃO
 F|o Filme: Segredos da Selva (2020)|ANIMAÇÃO
-F|LEGO Marvel Vingadores: Missão Demolição (2024)|ANIMAÇÃO
+F|LEGO Marvel Vingadores: Missão Demolição (2024)|FICÇÃO CIENTÍFICA
 F|Batman: Morte em Família (2020)|ANIMAÇÃO
-F|Daisy Quokka: O Animal Mais Feroz Do Mundo (2021)|FAMÍLIA
+F|Daisy Quokka: O Animal Mais Feroz Do Mundo (2021)|ANIMAÇÃO
 F|Batman: Contra o Capuz Vermelho (2010)|ANIMAÇÃO
 F|Mortal Kombat Legends: Cage Bom de Luta (2023)|ANIMAÇÃO
 F|Tensei shitara Slime Datta Ken Movie: Guren no Kizuna-hen (2022)|ANIMAÇÃO
@@ -38896,13 +38923,13 @@ F|Sapatinho Vermelho e Os Sete Anoes (2019)|ANIMAÇÃO
 F|Gato de Botas 2: O Último Pedido (2022)|ANIMAÇÃO
 F|Cão-Estrela E Turbo-Gato (2019)|ANIMAÇÃO
 F|As Meninas Superpoderosas: O Filme (2002)|FAMÍLIA
-F|Patrulha Canina: Air Rescue (2025)|FAMÍLIA
+F|Patrulha Canina: Air Rescue (2025)|ANIMAÇÃO
 F|Charlie Brown (2011)|FAMÍLIA
 F|StarBeam - Aventura de Ano-Novo (2021)|FICÇÃO CIENTÍFICA
 F|Liga da Justiça: Crise nas Infinitas Terras - Parte Três (2024)|ANIMAÇÃO
 F|Liga da Justiça: Crise nas Infinitas Terras - Parte 2 (2024)|ANIMAÇÃO
 F|Bob Esponja: O Incrível Resgate (2020)|ANIMAÇÃO
-F|Injustiça: Deuses Entre Nós (2021)|FANTASIA
+F|Injustiça: Deuses Entre Nós (2021)|ANIMAÇÃO
 F|Watchmen: Capítulo 1 (2024)|ANIMAÇÃO
 F|Diário de um Banana no Natal: Casa dos Horrores (2023)|ANIMAÇÃO
 F|Os Caras Malvados 2 (2025)|ANIMAÇÃO
@@ -38912,12 +38939,12 @@ F|Snoopy Apresenta: A Escola da Lucy (2022)|ANIMAÇÃO
 F|Liga da Justiça: Crise nas Infinitas Terras - Parte Um (2024)|FICÇÃO CIENTÍFICA
 F|Batman: O Horror Chega a Gotham City (2023)|ANIMAÇÃO
 F|A Fuga das Galinhas: A Ameaça dos Nuggets (2023)|AVENTURA
-F|Encanto (2021)|FANTASIA
+F|Encanto (2021)|ANIMAÇÃO
 F|O Menino e a Garça (2023)|ANIMAÇÃO
 F|Elementos (2023)|ANIMAÇÃO
 F|Kung Fu Panda 4 (2024)|FANTASIA
 F|Resident Evil: Ilha da Morte (2023)|ANIMAÇÃO
-F|DC Liga dos Superpets (2022)|ANIMAÇÃO
+F|DC Liga dos Superpets (2022)|AVENTURA
 F|Constantine - Cidade de Demonios - O Filme (2018)|ANIMAÇÃO
 F|O Natal do Pequeno Batman (2023)|ANIMAÇÃO
 F|Mars Express (2023)|ANIMAÇÃO
@@ -38925,7 +38952,7 @@ F|Watchmen: Capítulo 2 (2024)|ANIMAÇÃO
 F|Luca (2021)|ANIMAÇÃO
 F|Separados pelas Estrelas (2025)|ANIMAÇÃO
 F|Moana 2 (2024)|FAMÍLIA
-F|Pinóquio por Guillermo Del Toro (2022)|ANIMAÇÃO
+F|Pinóquio por Guillermo Del Toro (2022)|AVENTURA
 F|Red: Crescer é Uma Fera (2022)|FANTASIA
 F|A Família Addams 2: Pé na Estrada (2021)|ANIMAÇÃO
 F|Transformers: O Início (2024)|FAMÍLIA
@@ -39082,9 +39109,9 @@ F|Como Não Esquecer Essa Garota (2013)|CINEMA TV
 F|Um Amor de Conto de Fadas (2019)|CINEMA TV
 F|Uma Caixa Especial (2015)|CINEMA TV
 F|Ajuda Natalina (2012)|CINEMA TV
-F|Jesus (1999)|CINEMA TV
+F|Jesus (1999)|AVENTURA
 F|Natal Para Sempre (2018)|CINEMA TV
-F|Ben 10: Destruição Alienígena (2012)|CINEMA TV
+F|Ben 10: Destruição Alienígena (2012)|FICÇÃO CIENTÍFICA
 F|Maria (2023)|CINEMA TV
 F|Grace (2018)|CINEMA TV
 F|Tributo - Lea Garcia (2023)|CINEMA TV
@@ -39299,7 +39326,7 @@ F|Natal Entre Vizinhos (2023)|CINEMA TV
 F|Charlie Brown (2003)|CINEMA TV
 F|A Charlie Brown Celebration (1982)|CINEMA TV
 F|Why? (1990)|CINEMA TV
-F|12 Vésperas de Natal (2022)|FANTASIA
+F|12 Vésperas de Natal (2022)|CINEMA TV
 F|Destino: Natal (2022)|CINEMA TV
 F|South Park: Pós-Covid: A Volta Da Covid (2021)|CINEMA TV
 F|A Estação da Alegria (2021)|CINEMA TV
@@ -39833,8 +39860,8 @@ F|Pagando Bem Que Mal Tem (2008)|ROMANCE
 F|A Scam Called Love (2025)|ROMANCE
 F|O Amor e suas Surpresas (2017)|ROMANCE
 F|Te amo mais (2024)|ROMANCE
-F|Amor e Amizade (2016)|COMÉDIA
-F|Coracoes Apaixonados (1998)|COMÉDIA
+F|Amor e Amizade (2016)|ROMANCE
+F|Coracoes Apaixonados (1998)|ROMANCE
 F|Ironias do Amor (2008)|ROMANCE
 F|Muito Barulho Por Nada (1993)|ROMANCE
 F|Tudo Que Imaginamos Como Luz (2024)|ROMANCE
@@ -40102,7 +40129,7 @@ F|Um Show de Verão (2004)|ROMANCE
 F|Closer (2004)|ROMANCE
 F|Uma Razão para Viver (2017)|ROMANCE
 F|O Homem Certo (2021)|ROMANCE
-F|Ao Seu Lado (2018)|ROMANCE
+F|Ao Seu Lado (2018)|COMÉDIA
 F|Eu Te Amo (2014)|ROMANCE
 F|Cadê os Morgan? (2009)|ROMANCE
 F|Maldita Sorte (2007)|ROMANCE
@@ -40356,7 +40383,7 @@ F|A Melhor Noite de Nossas Vidas (2023)|ROMANCE
 F|Procura-se (2022)|ROMANCE
 F|Uma Vida em Sete Dias (2002)|ROMANCE
 F|7 Dias com Você (2021)|ROMANCE
-F|Desafios do Amor (2021)|ROMANCE
+F|Desafios do Amor (2021)|COMÉDIA
 F|Namorada de Aluguel (1987)|ROMANCE
 F|O Diário de Noel (2022)|ROMANCE
 F|Felicidade é... (2024)|ROMANCE
@@ -40429,7 +40456,7 @@ F|Austenland (2013)|ROMANCE
 F|O Madeireiro (2011)|ROMANCE
 F|Viagem de Volta à Vida (2020)|ROMANCE
 F|O Amor Mandou Mensagem (2023)|ROMANCE
-F|A Mãe da Noiva (2024)|COMÉDIA
+F|A Mãe da Noiva (2024)|ROMANCE
 F|Vidas Passadas (2023)|ROMANCE
 F|Beth Cooper (2009)|ROMANCE
 F|A Vida é Agora (2021)|ROMANCE
@@ -40448,7 +40475,7 @@ F|Bihter (2023)|ROMANCE
 F|Uma Esposa de Mentira (2019)|ROMANCE
 F|Memórias de Um Amor (2020)|ROMANCE
 F|Uma Bela Manhã (2022)|ROMANCE
-F|Viva a Vida (2025)|ROMANCE
+F|Viva a Vida (2025)|COMÉDIA
 F|Cha Cha Real Smooth: O Próximo Passo (2022)|ROMANCE
 F|Roteiro de Casamento (2016)|ROMANCE
 F|O Império dos Sentidos (1976)|ROMANCE
@@ -40671,7 +40698,7 @@ F|Apaixonados: O Filme (2016)|ROMANCE
 F|Encontros ao Acaso (2019)|ROMANCE
 F|Diga-me Baixinho (2025)|ROMANCE
 F|Um Natal no Rancho (2021)|ROMANCE
-F|Las Leyes de la Termodinamica (2018)|ROMANCE
+F|Las Leyes de la Termodinamica (2018)|COMÉDIA
 F|Paixão de Ocasião (1997)|ROMANCE
 F|Grease - Nos Tempos da Brilhantina (1978)|ROMANCE
 F|Larry Crowne: O Amor Está de Volta (2011)|ROMANCE
@@ -40689,7 +40716,7 @@ F|Imagine Eu e Você (2005)|ROMANCE
 F|Minha Vida (1993)|ROMANCE
 F|Eu os Declaro Marido e Larry (2007)|ROMANCE
 F|De Carona para o Amor (2018)|ROMANCE
-F|Um Presente da Tiffany (2022)|COMÉDIA
+F|Um Presente da Tiffany (2022)|ROMANCE
 F|Na Sua Casa ou na Minha? (2023)|ROMANCE
 F|A Casa dos Espíritos (1993)|ROMANCE
 F|Priscilla (2023)|ROMANCE
@@ -40772,7 +40799,7 @@ F|Finding You (2021)|ROMANCE
 F|Secretária (2002)|ROMANCE
 F|Sweet & Sour (2021)|ROMANCE
 F|O Inesperado Acontece (2022)|ROMANCE
-F|O Sol de Amalfi (2022)|COMÉDIA
+F|O Sol de Amalfi (2022)|ROMANCE
 F|Amor (2021)|ROMANCE
 F|Triunfantes em Deus (2016)|ROMANCE
 F|Ao Seu Lado (2022)|ROMANCE
@@ -40874,7 +40901,7 @@ F|Se Fosse Amor (2022)|ROMANCE
 F|O Amor dá Voltas (2022)|ROMANCE
 F|Jogada de Verão (2001)|ROMANCE
 F|Eu Danço 3 (2010)|ROMANCE
-F|Par Perfeito (2019)|ROMANCE
+F|Par Perfeito (2019)|COMÉDIA
 F|Nosso Amor (2019)|ROMANCE
 F|Todas As Cancoes De Amor (2018)|ROMANCE
 F|Dirty Dancing 2 (2004)|ROMANCE
@@ -40975,7 +41002,7 @@ F|Una gran voglia di vivere [Dublagem Nao Oficial] (2023)|ROMANCE
 F|Baladas em NY (1995)|ROMANCE
 F|O Sol de Riccione (2020)|ROMANCE
 F|Tenha Um Bom Luto (2022)|ROMANCE
-F|Natal com Você (2022)|COMÉDIA
+F|Natal com Você (2022)|ROMANCE
 F|Meu Melhor Amigo Vai Casar (2019)|ROMANCE
 F|As Apimentadas Desafio Mundial (2017)|ROMANCE
 F|Maratona do Amor (2007)|ROMANCE
@@ -42537,7 +42564,7 @@ F|A Festa de Léo (2024)|DRAMA
 F|O Dia do Casamento (2021)|DRAMA
 F|Questao de Honra (1992)|DRAMA
 F|Tudo por Jojo (2022)|DRAMA
-F|Tudo é Possível (2022)|ROMANCE
+F|Tudo é Possível (2022)|COMÉDIA
 F|Guerra Entre Herdeiros (2022)|COMÉDIA
 F|Enquanto Houver Amor (2019)|DRAMA
 F|Ponto de Inflexão (2021)|DRAMA
@@ -42729,7 +42756,7 @@ F|Cro - O Filme (2013)|COMÉDIA
 F|Magic Farm (2025)|COMÉDIA
 F|Em seu lugar (2018)|COMÉDIA
 F|O S Rejeitados Operacao Submarino (2025)|COMÉDIA
-F|Golpe Parisiense (2023)|COMÉDIA
+F|Golpe Parisiense (2023)|DRAMA
 F|Magal e os Formigas (2016)|COMÉDIA
 F|O Terror das Mulheres (1961)|COMÉDIA
 F|Ellen DeGeneres For Your Approval (2024)|COMÉDIA
@@ -42753,7 +42780,7 @@ F|O Jeca e a Egua Milagrosa (1980)|COMÉDIA
 F|Liss Pereira: Reteniendo Liquidos (2019)|COMÉDIA
 F|JugJugg Jeeyo (2022)|COMÉDIA
 F|Antes de Partir (2007)|COMÉDIA
-F|Pai Nosso (2021)|COMÉDIA
+F|Pai Nosso (2021)|DRAMA
 F|Bruno (2009)|COMÉDIA
 F|Hotel Bitcoin (2024)|COMÉDIA
 F|Vendo ou Alugo (2013)|COMÉDIA
@@ -42801,7 +42828,7 @@ F|Arturo aos 30 (2023)|COMÉDIA
 F|Adventures in Success (2021)|COMÉDIA
 F|Desconectados 2 Reconectados (2025)|COMÉDIA
 F|220 Volts: Especial de Fim de Ano (2020)|COMÉDIA
-F|Scrapper (2023)|COMÉDIA
+F|Scrapper (2023)|DRAMA
 F|Lady Ballers (2023)|COMÉDIA
 F|Nao Espere Muito do Fim do Mundo (2023)|COMÉDIA
 F|Rodrigo Sant Anna Cheguei (2022)|COMÉDIA
@@ -43068,7 +43095,7 @@ F|Barraco de Família (2023)|COMÉDIA
 F|Mato Sem Cachorro (2013)|COMÉDIA
 F|O Show de Truman (1998)|COMÉDIA
 F|O Terminal (2004)|COMÉDIA
-F|Praca Publica (2018)|COMÉDIA
+F|Praca Publica (2018)|DRAMA
 F|Lutando Pela Familia (2019)|COMÉDIA
 F|Palm Beach (2019)|COMÉDIA
 F|Cro em Familia (2018)|COMÉDIA
@@ -43087,7 +43114,7 @@ F|Altas Expectativas (2017)|COMÉDIA
 F|Em 97 Era Assim (2016)|COMÉDIA
 F|Pérola (2023)|COMÉDIA
 F|Um Dia Cinco Estrelas (2023)|COMÉDIA
-F|4 Latas (2019)|COMÉDIA
+F|4 Latas (2019)|DRAMA
 F|Convidados de Honra (2017)|COMÉDIA
 F|A Casa de Hóspedes (2020)|COMÉDIA
 F|Paz e Chocolate (2021)|COMÉDIA
@@ -43120,7 +43147,7 @@ F|B.O. (2019)|COMÉDIA
 F|Teu Tua (1979)|COMÉDIA
 F|Nosso Ex Marido (2017)|COMÉDIA
 F|Recreo (2018)|COMÉDIA
-F|Break O Poder da Danca (2018)|COMÉDIA
+F|Break O Poder da Danca (2018)|DRAMA
 F|Lar Ideal (2018)|COMÉDIA
 F|Paddleton (2019)|COMÉDIA
 F|Para o que Der e Vier (2013)|COMÉDIA
@@ -43163,7 +43190,7 @@ F|Quero-te Tanto! [PT] (2019)|COMÉDIA
 F|Banana Split (2018)|COMÉDIA
 F|O Babá(ca) (2011)|COMÉDIA
 F|A Vida é Bela (1997)|COMÉDIA
-F|Upstarts (2019)|COMÉDIA
+F|Upstarts (2019)|DRAMA
 F|Os Normais 2 (2009)|COMÉDIA
 F|Minha Vida Dava um Filme (2012)|COMÉDIA
 F|Um Parto de Viagem (2010)|COMÉDIA
@@ -43190,7 +43217,7 @@ F|O Pacote (2018)|COMÉDIA
 F|Lady Bird - A Hora de Voar (2017)|COMÉDIA
 F|Os Sapos (2025)|COMÉDIA
 F|Nadando Com Homens (2018)|COMÉDIA
-F|Hooking Up (2020)|COMÉDIA
+F|Hooking Up (2020)|DRAMA
 F|American Pie: O Livro do Amor (2009)|COMÉDIA
 F|Loucas Pra Casar (2015)|COMÉDIA
 F|Domingo (2018)|COMÉDIA
@@ -43498,7 +43525,7 @@ F|Escorregando Para a Gloria (2007) (2007)|COMÉDIA
 F|Tudo que Quero (2018)|COMÉDIA
 F|Daddy cool (2009)|COMÉDIA
 F|Mulheres de Verdade Têm Curvas (2002)|COMÉDIA
-F|Hannah e Suas Irmãs (1986)|COMÉDIA
+F|Hannah e Suas Irmãs (1986)|DRAMA
 F|Solteira Quase Surtando (2020)|COMÉDIA
 F|Curvas Perigosas (1988)|COMÉDIA
 F|Dave Chappelle Sonhador (2023)|COMÉDIA
@@ -43516,7 +43543,7 @@ F|Afonso Padilha  Nada Planejado (2023)|COMÉDIA
 F|Exit Elena (2012)|COMÉDIA
 F|Zarna Garg One in a Billion (2023)|COMÉDIA
 F|She Ball (2020)|COMÉDIA
-F|Matinee: Uma Sessão Muito Louca (1993)|COMÉDIA
+F|Matinee: Uma Sessão Muito Louca (1993)|DRAMA
 F|Tres Herois Idiotas (2023)|COMÉDIA
 F|As Apimentadas Entrar para Ganhar (2007)|COMÉDIA
 F|Aprendiz de Gigolô (2010)|COMÉDIA
@@ -43652,7 +43679,7 @@ F|Nao Vai Dar (2011)|COMÉDIA
 F|Os Batutinhas: Uma Nova Aventura (2014)|COMÉDIA
 F|O Guia da Família Perfeita (2021)|COMÉDIA
 F|O Candidato Honesto 2 (2018)|COMÉDIA
-F|Os Banshees de Inisherin (2022)|COMÉDIA
+F|Os Banshees de Inisherin (2022)|DRAMA
 F|Lembranças de Hollywood (1990)|COMÉDIA
 F|Quem Você Levaria Para Uma Ilha Deserta (2019)|COMÉDIA
 F|o Piloto Sumiu (1980)|COMÉDIA
@@ -43712,7 +43739,7 @@ F|Quando Você Terminar de Salvar o Mundo (2023)|COMÉDIA
 F|Paris (2022)|COMÉDIA
 F|Tesouros de Família (2018)|COMÉDIA
 F|Atleta de 69 Anos (2024)|COMÉDIA
-F|Do Not Disturb (2023)|COMÉDIA
+F|Do Not Disturb (2023)|DRAMA
 F|Um Amor de Natal (2023)|ROMANCE
 F|A Barraca do Beijo 3 (2021)|ROMANCE
 F|Um Estrangeiro no Ninho (2022)|COMÉDIA
@@ -43821,7 +43848,7 @@ F|O Quarto Passageiro (2022)|COMÉDIA
 F|Vera e o Prazer dos Outros (2024)|COMÉDIA
 F|Um Maluco no Golfe 2 (2025)|COMÉDIA
 F|Morte de um Operador de TeleMarketing (2021)|COMÉDIA
-F|O Verão da Minha Vida (2013)|COMÉDIA
+F|O Verão da Minha Vida (2013)|DRAMA
 F|Demais pra Mim (2020)|ROMANCE
 F|Receita Secreta (2020)|COMÉDIA
 F|O Incrível Mágico Burt Wonderstone (2013)|COMÉDIA
@@ -43837,7 +43864,7 @@ F|Eu Deus E Bin Laden (2016)|COMÉDIA
 F|O Ultimo Desejo (2018)|COMÉDIA
 F|Juntos e Enrolados (2021)|COMÉDIA
 F|A Pequena Suíça (2019)|COMÉDIA
-F|Mais Uma Chance (2018)|COMÉDIA
+F|Mais Uma Chance (2018)|DRAMA
 F|De Perto Ela Não é Normal (2020)|COMÉDIA
 F|Golden Arm (2021)|COMÉDIA
 F|Vai Ter Troco (2023)|COMÉDIA
@@ -43928,7 +43955,7 @@ F|Ninguém Sai (2017)|COMÉDIA
 F|Você Está Sendo Filmado (2015)|COMÉDIA
 F|Tres Solteiroes e um Bebe (1987)|COMÉDIA
 F|Viver Duas Vezes (2019)|COMÉDIA
-F|Lênin! (2003)|COMÉDIA
+F|Lênin! (2003)|DRAMA
 F|BDE [Dublagem Nao Oficial] (2023)|COMÉDIA
 F|Irresistible (2020)|COMÉDIA
 F|S.O.S. Mamis: O Filme (2022)|COMÉDIA
@@ -44043,7 +44070,7 @@ F|Fã ou Hater? (2025)|COMÉDIA
 F|Tiozões (2023)|COMÉDIA
 F|O Quiosque (2024)|COMÉDIA
 F|Suncoast (2024)|COMÉDIA
-F|Certas Pessoas (2023)|ROMANCE
+F|Certas Pessoas (2023)|COMÉDIA
 F|O Pior Vizinho do Mundo (2022)|COMÉDIA
 F|Quase Morta (2023)|ROMANCE
 F|Carnaval (2021)|COMÉDIA
@@ -44342,6 +44369,228 @@ S|Fora de temporada (2024)|DRAMA
 S|Segredos de uma Novela (1991)|COMÉDIA
 S|Oitava Serie (2018)|COMÉDIA
 S|Quarta Série (2021)|COMÉDIA
+S|Miraculous: As Aventuras de LadyBug S07E06|ANIMAÇÃO | ANIMAÇÃO
+S|Tougen Anki S02E10|ANIMES | ANIMES
+S|Os Assassinatos de Are S02E06|SERIES | NETFLIX
+S|Os Assassinatos de Are S02E05|SERIES | NETFLIX
+S|Os Assassinatos de Are S02E04|SERIES | NETFLIX
+S|Os Assassinatos de Are S02E03|SERIES | NETFLIX
+S|Os Assassinatos de Are S02E02|SERIES | NETFLIX
+S|Os Assassinatos de Are S02E01|SERIES | NETFLIX
+S|9-1-1 S10E04|SERIES | DISNEY+
+S|Maxton Hall O Mundo Entre Nos S03E06|SERIES | PRIME VIDEO
+S|Maxton Hall O Mundo Entre Nos S03E05|SERIES | PRIME VIDEO
+S|Dexter Ressurreicao S02E09|SERIES | PARAMOUNT+
+S|Harry Potter S01E02|SERIES | LANÇAMENTO
+S|Harry Potter S01E01|SERIES | LANÇAMENTO
+S|Coração Que Mente S01E71|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E70|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E69|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E68|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E67|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E66|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E65|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E64|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E63|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E62|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E61|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E60|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E59|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E58|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E57|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E56|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E55|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E54|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E53|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E52|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E51|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E50|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E49|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E48|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E47|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E46|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E45|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E44|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E43|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E42|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E41|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E40|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E39|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E38|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E37|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E36|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E35|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E34|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E33|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E32|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E31|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E30|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E29|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E28|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E27|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E26|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E25|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E24|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E23|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E22|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E21|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E20|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E19|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E18|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E17|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E16|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E15|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E13|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E12|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E11|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E10|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E09|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E08|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E07|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E06|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E05|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E04|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E03|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E02|NOVELAS | MEXICANAS
+S|Coração Que Mente S01E01|NOVELAS | MEXICANAS
+S|Paulo Gustavo em 3 Atos S01E03|SERIES | LANÇAMENTO
+S|Paulo Gustavo em 3 Atos S01E02|SERIES | LANÇAMENTO
+S|Paulo Gustavo em 3 Atos S01E01|SERIES | LANÇAMENTO
+S|O Show do Scooby Doo S03E16|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E16|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E15|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E15|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E14|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E14|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E13|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E13|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E12|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E12|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E11|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E11|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E10|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E10|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E09|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E09|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E08|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E08|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E08|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E07|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E07|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E07|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E06|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E06|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E06|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E05|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E05|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E05|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E04|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E04|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E04|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E03|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E03|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E03|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E02|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E02|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E02|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S03E01|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S02E01|ANIMAÇÃO | ANIMAÇÃO
+S|O Show do Scooby Doo S01E01|ANIMAÇÃO | ANIMAÇÃO
+S|Emily em Paris S06E10|SERIES | NETFLIX
+S|Emily em Paris S06E09|SERIES | NETFLIX
+S|Emily em Paris S06E08|SERIES | NETFLIX
+S|Emily em Paris S06E07|SERIES | NETFLIX
+S|Emily em Paris S06E06|SERIES | NETFLIX
+S|Emily em Paris S06E05|SERIES | NETFLIX
+S|Emily em Paris S06E04|SERIES | NETFLIX
+S|Emily em Paris S06E03|SERIES | NETFLIX
+S|Emily em Paris S06E02|SERIES | NETFLIX
+S|Emily em Paris S06E01|SERIES | NETFLIX
+S|Frisco King S01E03|SERIES | LANÇAMENTO
+S|Por Você S01E114|SERIES | LANÇAMENTO
+S|Por Você S01E113|SERIES | LANÇAMENTO
+S|Por Você S01E112|SERIES | LANÇAMENTO
+S|Por Você S01E111|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E06|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E05|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E04|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E03|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E02|SERIES | LANÇAMENTO
+S|O Bom Patrão S01E01|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E06|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E05|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E04|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E03|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E02|SERIES | LANÇAMENTO
+S|Orgulho e Preconceito S01E01|SERIES | LANÇAMENTO
+S|Quem Ama Cuida S01E190|SERIES | LANÇAMENTO
+S|Quem Ama Cuida S01E189|SERIES | LANÇAMENTO
+S|Quem Ama Cuida S01E188|SERIES | LANÇAMENTO
+S|Quem Ama Cuida S01E187|SERIES | LANÇAMENTO
+S|Trinity S01E07|SERIES | LANÇAMENTO
+S|Trinity S01E06|SERIES | LANÇAMENTO
+S|Trinity S01E05|SERIES | LANÇAMENTO
+S|Trinity S01E04|SERIES | LANÇAMENTO
+S|Trinity S01E03|SERIES | LANÇAMENTO
+S|Trinity S01E02|SERIES | LANÇAMENTO
+S|Trinity S01E01|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E25|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E24|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E23|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E22|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E21|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E20|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E19|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E18|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E17|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E16|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E15|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E14|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E13|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E12|SERIES | LANÇAMENTO
+S|Ayô S01E06|SERIES | LANÇAMENTO
+S|Ayô S01E05|SERIES | LANÇAMENTO
+S|Ayô S01E04|SERIES | LANÇAMENTO
+S|Ayô S01E03|SERIES | LANÇAMENTO
+S|Ayô S01E02|SERIES | LANÇAMENTO
+S|Ayô S01E01|SERIES | LANÇAMENTO
+S|Lá na Minha Terra S01E41|SERIES | LANÇAMENTO
+S|Lá na Minha Terra S01E40|SERIES | LANÇAMENTO
+S|Lá na Minha Terra S01E39|SERIES | LANÇAMENTO
+S|Lá na Minha Terra S01E38|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E11|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E12|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E12|SERIES | LANÇAMENTO
+S|A Arena S01E04|SERIES | LANÇAMENTO
+S|A Arena S01E02|SERIES | LANÇAMENTO
+S|Desmascarando um Monstro: Aileen Wuornos S01E03|SERIES | LANÇAMENTO
+S|Arquivos do Céu S01E05|SERIES | LANÇAMENTO
+S|Arquivos do Céu S01E04|SERIES | LANÇAMENTO
+S|Arquivos do Céu S01E03|SERIES | LANÇAMENTO
+S|Arquivos do Céu S01E02|SERIES | LANÇAMENTO
+S|Prisma S01E08|SERIES | VARIADOS
+S|Prisma S01E07|SERIES | VARIADOS
+S|Prisma S01E06|SERIES | VARIADOS
+S|Yellowjackets S04E06|SERIES | NETFLIX
+S|Perseguindo as Chuvas S01E04|SERIES | VARIADOS
+S|Perseguindo as Chuvas S01E03|SERIES | VARIADOS
+S|Perseguindo as Chuvas S01E02|SERIES | VARIADOS
+S|The Exiled Heavy Knight Knows How to Game the System S01E26|SERIES | LANÇAMENTO
+S|Meninas e Estudantes 0 S01E05|SERIES | VARIADOS
+S|Meninas e Estudantes 0 S01E04|SERIES | VARIADOS
+S|Meninas e Estudantes 0 S01E03|SERIES | VARIADOS
+S|Meninas e Estudantes 0 S01E02|SERIES | VARIADOS
+S|Meninas e Estudantes 0 S01E01|SERIES | VARIADOS
+S|Vizinhos S01E13|SERIES | VARIADOS
+S|Vizinhos S01E12|SERIES | VARIADOS
+S|Vizinhos S01E11|SERIES | VARIADOS
+S|Hana Kimi S02E13|SERIES | LANÇAMENTO
+S|Rezero Starting Life in Another World S01E85|ANIMES | ANIMES
+S|Red River S01E13|SERIES | LANÇAMENTO
+S|Dragon Ball Super: Beerus S01E12|SERIES | LANÇAMENTO
+S|Georgie e Mandy Seu Primeiro Casamento S03E09|SERIES | HBO MAX
+S|Harry Potter S01E02|SERIES | LANÇAMENTO
+S|Harry Potter S01E01|SERIES | LANÇAMENTO
 S|The Rainmaker S02E03|SERIES | PRIME VIDEO
 S|The Rainmaker S02E02|SERIES | PRIME VIDEO
 S|The Rainmaker S02E01|SERIES | PRIME VIDEO
@@ -89248,12 +89497,12 @@ S|Bungo Stray Dogs WAN! [L] S02E06|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E05|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E04|SERIES | LEGENDADO
 S|Bungo Stray Dogs WAN! [L] S02E03|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E12|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E11|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E10|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E09|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E08|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E03|SERIES | LEGENDADO
+S|Tomb Raider King S01E12|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E11|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E10|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E09|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E08|SERIES | LANÇAMENTO
+S|Tomb Raider King S01E03|SERIES | LANÇAMENTO
 S|Saga of Tanya the Evil S02E11|ANIMES | ANIMES
 S|Saga of Tanya the Evil S02E08|ANIMES | ANIMES
 S|Thunder 3 S01E12|SERIES | LANÇAMENTO
@@ -91337,10 +91586,10 @@ S|Bleach S17E42|ANIMES | ANIMES
 S|Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School [L] S01E11|SERIES | LEGENDADO
 S|Além da traição S01E08|SERIES | LANÇAMENTO
 S|Além da traição S01E07|SERIES | LANÇAMENTO
-S|The Ogre's Bride [L] S01E11|SERIES | LEGENDADO
+S|The Ogre's Bride S01E11|SERIES | LANÇAMENTO
 S|Let's go KAIKIGUMI [L] S01E11|SERIES | LEGENDADO
 S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E11|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E11|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E11|SERIES | LANÇAMENTO
 S|Skeleton Knight in Another World [L] S02E10|SERIES | LEGENDADO
 S|A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires [L] S01E10|SERIES | LEGENDADO
 S|Mushoku Tensei: Jobless Reincarnation [L] S03E12|SERIES | LEGENDADO
@@ -91381,7 +91630,7 @@ S|Conan O'Brien Vai Nessa [L] S03E04|SERIES | LEGENDADO
 S|Lanchonetes Clássicas com Guy Fieri [L] S56E07|SERIES | LEGENDADO
 S|Unlucky Bae [L] S01E05|SERIES | LEGENDADO
 S|But Showers Me with Adoration [L] S01E11|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E10|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E10|SERIES | LANÇAMENTO
 S|Grow Up Show [L] S01E11|SERIES | LEGENDADO
 S|My Classmate From Far Far Away S01E84|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E83|DORAMAS | DORAMAS
@@ -91583,7 +91832,7 @@ S|A Arca [L] S03E06|SERIES | LEGENDADO
 S|Though I Am an Inept Villainess [L] S01E09|SERIES | LEGENDADO
 S|Presidente Curtis S01E07|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E10|ANIMES | ANIMES
-S|The Ogre's Bride [L] S01E10|SERIES | LEGENDADO
+S|The Ogre's Bride S01E10|SERIES | LANÇAMENTO
 S|But Showers Me with Adoration [L] S01E10|SERIES | LEGENDADO
 S|Stuart Não Consegue Salvar o Universo S01E07|SERIES | LANÇAMENTO
 S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E10|SERIES | LEGENDADO
@@ -91671,7 +91920,7 @@ S|Que Fria! [L] S01E09|SERIES | LEGENDADO
 S|um Cara Comum S02E04|SERIES | VARIADOS
 S|Por Você S01E11|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E09|ANIMES | ANIMES
-S|The Ogre's Bride [L] S01E08|SERIES | LEGENDADO
+S|The Ogre's Bride S01E08|SERIES | LANÇAMENTO
 S|The Elusive Samurai [L] S02E08|SERIES | LEGENDADO
 S|Lara [L] S01E09|SERIES | LEGENDADO
 S|The Oblivious Saint Can't Contain Her Power [L] S01E10|SERIES | LEGENDADO
@@ -92202,7 +92451,7 @@ S|Amor em Ruínas S01E17|SERIES | LANÇAMENTO
 S|Amor em Ruínas S01E16|SERIES | LANÇAMENTO
 S|Amor em Ruínas S01E15|SERIES | LANÇAMENTO
 S|Class Crush Crisis [L] S01E06|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E09|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E09|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E21|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E20|SERIES | LANÇAMENTO
 S|RILAKKUMA S01E19|SERIES | LANÇAMENTO
@@ -92248,7 +92497,7 @@ S|Dara-san of the Reiwa Era [L] S01E09|SERIES | LEGENDADO
 S|From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage [L] S01E10|SERIES | LEGENDADO
 S|KAIJU GIRL CARAMELISE [L] S01E09|SERIES | LEGENDADO
 S|Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs [L] S02E09|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E07|SERIES | LEGENDADO
+S|Tomb Raider King S01E07|SERIES | LANÇAMENTO
 S|The Classroom of a Black Cat and a Witch S01E21|SERIES | LANÇAMENTO
 S|The Classroom of a Black Cat and a Witch S01E20|SERIES | LANÇAMENTO
 S|Quem Ama Cuida S01E87|SERIES | LANÇAMENTO
@@ -92820,10 +93069,10 @@ S|Young Ladies Don't Play Fighting Games [L] S01E08|SERIES | LEGENDADO
 S|Além da traição S01E06|SERIES | LANÇAMENTO
 S|AzurLane: Slow Ahead! S02E08|ANIMES | ANIMES
 S|Lara [L] S01E08|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E08|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E06|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E05|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E04|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E08|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E06|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E05|SERIES | LANÇAMENTO
+S|The World's Strongest Rearguard S01E04|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E27|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E25|SERIES | LANÇAMENTO
 S|Casa do Patrão S01E24|SERIES | LANÇAMENTO
@@ -93175,7 +93424,7 @@ S|Presidente Curtis S01E01|SERIES | LANÇAMENTO
 S|A Batalha dos 100 Cozinheiros S01E01|SERIES | LANÇAMENTO
 S|Echoes of a Thousand Moons [L] S01E24|SERIES | LEGENDADO
 S|Echoes of a Thousand Moons [L] S01E20|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E07|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E07|SERIES | LANÇAMENTO
 S|Smoking Behind the Supermarket with You [L] S01E04|SERIES | LEGENDADO
 S|Video Girl Ai [L] S01E07|SERIES | LEGENDADO
 S|Video Girl Ai [L] S01E01|SERIES | LEGENDADO
@@ -93317,10 +93566,10 @@ S|A Namorada Genial S01E18|SERIES | LANÇAMENTO
 S|A Namorada Genial S01E17|SERIES | LANÇAMENTO
 S|A Namorada Genial S01E16|SERIES | LANÇAMENTO
 S|A Namorada Genial S01E15|SERIES | LANÇAMENTO
-S|The Ogre's Bride [L] S01E07|SERIES | LEGENDADO
-S|The Ogre's Bride [L] S01E06|SERIES | LEGENDADO
-S|The Ogre's Bride [L] S01E05|SERIES | LEGENDADO
-S|The Ogre's Bride [L] S01E03|SERIES | LEGENDADO
+S|The Ogre's Bride S01E07|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E06|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E05|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E03|SERIES | LANÇAMENTO
 S|Assustadoramente Apaixonados S01E10|SERIES | LANÇAMENTO
 S|The Elusive Samurai [L] S02E05|SERIES | LEGENDADO
 S|Daemons do Reino das Sombras [L] S01E19|SERIES | LEGENDADO
@@ -93458,7 +93707,7 @@ S|I Want to End This Love Game S01E04|SERIES | LANÇAMENTO
 S|I Want to End This Love Game S01E03|SERIES | LANÇAMENTO
 S|I Want to End This Love Game S01E02|SERIES | LANÇAMENTO
 S|I Want to End This Love Game S01E01|SERIES | LANÇAMENTO
-S|Tomb Raider King [L] S01E06|SERIES | LEGENDADO
+S|Tomb Raider King S01E06|SERIES | LANÇAMENTO
 S|Orgulho [L] S01E08|SERIES | LEGENDADO
 S|Orgulho [L] S01E07|SERIES | LEGENDADO
 S|but an appraiser (provisional)! S01E12|SERIES | LANÇAMENTO
@@ -94537,7 +94786,7 @@ S|Red River S01E05|SERIES | LANÇAMENTO
 S|Red River S01E03|SERIES | LANÇAMENTO
 S|The Villager of Level 999 [L] S01E07|SERIES | LEGENDADO
 S|The Villager of Level 999 [L] S01E06|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E05|SERIES | LEGENDADO
+S|Tomb Raider King S01E05|SERIES | LANÇAMENTO
 S|Saga of Tanya the Evil S02E05|ANIMES | ANIMES
 S|Saga of Tanya the Evil S02E04|ANIMES | ANIMES
 S|Saga of Tanya the Evil S02E03|ANIMES | ANIMES
@@ -95628,7 +95877,7 @@ S|Flores do Poder [L] S01E10|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E09|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E08|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E07|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E04|SERIES | LEGENDADO
+S|Tomb Raider King S01E04|SERIES | LANÇAMENTO
 S|Video Girl Ai [L] S01E05|SERIES | LEGENDADO
 S|A Casa do Dragao S03E07|SERIES | HBO MAX
 S|Boston Blue S01E14|SERIES | VARIADOS
@@ -96008,9 +96257,9 @@ S|Papel e Tesoura S01E04|ANIMAÇÃO | ANIMAÇÃO
 S|Papel e Tesoura S01E03|ANIMAÇÃO | ANIMAÇÃO
 S|Papel e Tesoura S01E02|ANIMAÇÃO | ANIMAÇÃO
 S|Papel e Tesoura S01E01|ANIMAÇÃO | ANIMAÇÃO
-S|The Ogre's Bride [L] S01E04|SERIES | LEGENDADO
-S|The Ogre's Bride [L] S01E02|SERIES | LEGENDADO
-S|The Ogre's Bride [L] S01E01|SERIES | LEGENDADO
+S|The Ogre's Bride S01E04|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E02|SERIES | LANÇAMENTO
+S|The Ogre's Bride S01E01|SERIES | LANÇAMENTO
 S|The Edge of Horizon [L] S01E06|SERIES | LEGENDADO
 S|But Showers Me with Adoration [L] S01E04|SERIES | LEGENDADO
 S|Stuart Não Consegue Salvar o Universo S01E01|SERIES | LANÇAMENTO
@@ -96511,7 +96760,7 @@ S|Let's go KAIKIGUMI [L] S01E03|SERIES | LEGENDADO
 S|Iron Wok Jan [L] S01E03|SERIES | LEGENDADO
 S|Magical Girl Lyrical Nanoha EXCEEDS: Gun Blaze Vengeance [L] S01E03|SERIES | LEGENDADO
 S|Lara [L] S01E03|SERIES | LEGENDADO
-S|The World's Strongest Rearguard [L] S01E03|SERIES | LEGENDADO
+S|The World's Strongest Rearguard S01E03|SERIES | LANÇAMENTO
 S|My Classmate From Far Far Away S01E30|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E29|DORAMAS | DORAMAS
 S|My Classmate From Far Far Away S01E24|DORAMAS | DORAMAS
@@ -96992,7 +97241,7 @@ S|A Fragância Eterna [L] S01E10|SERIES | LEGENDADO
 S|A Fragância Eterna [L] S01E09|SERIES | LEGENDADO
 S|A Fragância Eterna [L] S01E08|SERIES | LEGENDADO
 S|A Fragância Eterna [L] S01E07|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E02|SERIES | LEGENDADO
+S|Tomb Raider King S01E02|SERIES | LANÇAMENTO
 S|Saga of Tanya the Evil S02E02|ANIMES | ANIMES
 S|Boston Blue S01E12|SERIES | VARIADOS
 S|Cabo do Medo S01E08|SERIES | LANÇAMENTO
@@ -97164,7 +97413,7 @@ S|Rüzgarlı Tepe [L] S02E80|SERIES | LEGENDADO
 S|Flores do Poder [L] S01E15|SERIES | LEGENDADO
 S|Love for You [L] S01E19|SERIES | LEGENDADO
 S|Love for You [L] S01E18|SERIES | LEGENDADO
-S|Tomb Raider King [L] S02E02|SERIES | LEGENDADO
+S|Tomb Raider King S02E02|SERIES | LANÇAMENTO
 S|Video Girl Ai [L] S01E03|SERIES | LEGENDADO
 S|Coracao Acelerado S01E150|SERIES | LANÇAMENTO
 S|Tô de Graça S08E17|SERIES | VARIADOS
@@ -98792,7 +99041,7 @@ S|Não Tenho Medo S01E03|SERIES | LANÇAMENTO
 S|Não Tenho Medo S01E02|SERIES | LANÇAMENTO
 S|Não Tenho Medo S01E01|SERIES | LANÇAMENTO
 S|Smile After Tears [L] S01E09|SERIES | LEGENDADO
-S|Tomb Raider King [L] S01E01|SERIES | LEGENDADO
+S|Tomb Raider King S01E01|SERIES | LANÇAMENTO
 S|Love for You [L] S01E09|SERIES | LEGENDADO
 S|Love for You [L] S01E07|SERIES | LEGENDADO
 S|Love for You [L] S01E06|SERIES | LEGENDADO

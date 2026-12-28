@@ -1,9 +1,9 @@
 Zona Zero (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2427171.mp4|https://image.tmdb.org/t/p/w500/bFKJca5ZcImOtYS2LRHgJiBw3OM.jpg
-Zardoz (1974)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2424714.mp4|https://image.tmdb.org/t/p/w500//6qvQhJhvM7wWPB2LjVpivSNraIv.jpg
+Zardoz (1974)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2424714.mp4|https://image.tmdb.org/t/p/w500//6qvQhJhvM7wWPB2LjVpivSNraIv.jpg
 Zhang: O Bárbaro (1993)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2420174.mp4|https://image.tmdb.org/t/p/w500//n4diDPsEzHDojys2gLgyRVZAMKc.jpg
 Zoya (2016)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2407236.mp4|https://image.tmdb.org/t/p/w500//aIshvPGwDyAl0TpF3By8l85ue0l.jpg
 Zimba (2021)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2399748.mp4|https://image.tmdb.org/t/p/w500//j3allg6y0gtoHLYGq7ct6dWvSe3.jpg
-Zoando na TV (1999) (1999)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2387657.mp4|https://image.tmdb.org/t/p/w500//6RUfwLVTuAjCQsoC3itgcwqUGm3.jpg
+Zoando na TV (1999) (1999)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2387657.mp4|https://image.tmdb.org/t/p/w500//6RUfwLVTuAjCQsoC3itgcwqUGm3.jpg
 Zico (2002) (2002)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2387322.mp4|https://image.tmdb.org/t/p/w500//4v2iFPGjIfid64KGQAJurh0artS.jpg
 Zelador de Condomínio (1974)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2367136.mp4|https://image.tmdb.org/t/p/w500//bJtK1qWaZAwNAL2gj3xVCArJ7JX.jpg
 Zico O Samurai de Quintino (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2361084.mp4|https://image.tmdb.org/t/p/w500/jXkVclcZGysTYWDnJoJSYpnirDz.jpg
@@ -33,9 +33,9 @@ Zone 414 (2021)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256
 Zero Contact (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881604.mp4|https://image.tmdb.org/t/p/w500//r7HHBpntE8ygag10eiglEbkFDi.jpg
 Zombio 2: Chimarrão Zombies (2013)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881579.mp4|https://image.tmdb.org/t/p/w500//k5doBmp5arzi1qn1aCxJf2tRmqy.jpg
 Zoopocalipse - Uma Aventura Animal (2025)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1881345.mp4|https://image.tmdb.org/t/p/w500//e7JjFZTfhTCXtas0NtJorB8dWtp.jpg
-Zona de Confronto (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878400.mp4|https://image.tmdb.org/t/p/w500//m9acLluSUQRFriTHA6V6CNvXouL.jpg
+Zona de Confronto (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878400.mp4|https://image.tmdb.org/t/p/w500//m9acLluSUQRFriTHA6V6CNvXouL.jpg
 Zola (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877790.mp4|https://image.tmdb.org/t/p/w500//bJLCPROp9bmNndurwZpVnOioVpB.jpg
-Z: A Cidade Perdida (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1876562.mp4|https://image.tmdb.org/t/p/w500//ms4UmEmc0cyK5AN2EGPfadkbXae.jpg
+Z: A Cidade Perdida (2017)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1876562.mp4|https://image.tmdb.org/t/p/w500//ms4UmEmc0cyK5AN2EGPfadkbXae.jpg
 Zombies of the Third Reich (2025)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1875632.mp4|https://image.tmdb.org/t/p/w500//hjrgOWoruk9ea0tXaN8l2gtmkeH.jpg
 Zuzu Angel (2006)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1875300.mp4|https://image.tmdb.org/t/p/w500//pC7EFJP7AT4w2RJ1bSLx0gGtPMW.jpg
 Zona mortal (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872751.mp4|https://image.tmdb.org/t/p/w500//3BHYW2Wlcu9ES41Y4OTeSgkhYkD.jpg
@@ -92,14 +92,14 @@ Zerando a Vida (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/18265
 Zack e Cody: O Filme (2011)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1826488.mp4|https://image.tmdb.org/t/p/w500//ajy3ALNpFhC4S1BHoBQq8tWPvlt.jpg
 Zumbis e Robôs (2013)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826366.mp4|https://image.tmdb.org/t/p/w500//csdYAmDnEATx0itAuLxgwGOyxZp.jpg
 Zona De Tubarões (2003)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825474.mp4|https://image.tmdb.org/t/p/w500//no5tHhpwoC5nlc47CtK0MjT4ePe.jpg
-Zoom: Academia de Super-Heróis (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825227.mp4|https://image.tmdb.org/t/p/w500//72jIErd8SMsEmqfhFqTadusECvL.jpg
+Zoom: Academia de Super-Heróis (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825227.mp4|https://image.tmdb.org/t/p/w500//72jIErd8SMsEmqfhFqTadusECvL.jpg
 Zuzubalândia - O Filme (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824531.mp4|https://image.tmdb.org/t/p/w500//e2Pw52A1Ada5SoEy3hxQeCoNW6G.jpg
 Zootopia Essa Cidade e o Bicho (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824495.mp4|https://image.tmdb.org/t/p/w500//ncqVGCX9P3EKQfsOXiB3XxQ0Dip.jpg
 Zoom (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824209.mp4|https://image.tmdb.org/t/p/w500//gbyJSsrJyIOyr9o12B5A2Zsix4T.jpg
-Zumbilenio: O Parque dos Monstros (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824034.mp4|https://image.tmdb.org/t/p/w500//w2HamcBWs8Uv2Xgt2nNPlOtyczU.jpg
+Zumbilenio: O Parque dos Monstros (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824034.mp4|https://image.tmdb.org/t/p/w500//w2HamcBWs8Uv2Xgt2nNPlOtyczU.jpg
 Zarafa (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823962.mp4|https://image.tmdb.org/t/p/w500//r2QvKG2gjG2Jv53rMTQcrCoKBj4.jpg
 Zoolander: Super Modelo (2016)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1823773.mp4|https://image.tmdb.org/t/p/w500//pljm3ffVJYjMPCpfM5TzKnNI2tc.jpg
-Ze Colmeia - O Filme (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822679.mp4|https://image.tmdb.org/t/p/w500//fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg
+Ze Colmeia - O Filme (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822679.mp4|https://image.tmdb.org/t/p/w500//fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg
 Zog e os Doutores Voadores (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1821924.mp4|https://image.tmdb.org/t/p/w500//fEQRCAScwpr6PwEhk6VXqtkBz8P.jpg
 Z-O-M-B-I-E-S 2 (2020)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1820717.mp4|https://image.tmdb.org/t/p/w500//cOnxoQ3kx4mgmWb7yRi6GBWssOh.jpg
 Z-O-M-B-I-E-S (2018)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1820614.mp4|https://image.tmdb.org/t/p/w500//snGVInrnUBK6LrfLZkOdbj5PpJo.jpg
