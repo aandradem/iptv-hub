@@ -1,3 +1,4 @@
+PARAISO (2025)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2433168.mp4|https://image.tmdb.org/t/p/w500//dnLAy6tBMacQVGV96LtTea2I6tB.jpg
 Pecados (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2432655.mp4|https://image.tmdb.org/t/p/w500//jaUEZi2kKNDfgeVQttsIRveH9y0.jpg
 Pistoleiro Sem Destino (1971)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2431697.mp4|https://image.tmdb.org/t/p/w500//qE1fgjbtQinQXvSA2ADnOj5SRdl.jpg
 Projeto de Morte (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2431690.mp4|https://image.tmdb.org/t/p/w500//td4OF5gQzf5mQkota0qpyilEOap.jpg
@@ -22,7 +23,7 @@ Paranoia (2012)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2411108.mp4
 Pink Lady (2024)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2408794.mp4|https://image.tmdb.org/t/p/w500//7szpz3Bq3aXwyYbDIngFAKWobHp.jpg
 Porque é Novembro (2015)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2408778.mp4|https://image.tmdb.org/t/p/w500//90EyuyDtNVailF8ZUXpEZ3eO7Al.jpg
 Peter Pan (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2407239.mp4|https://image.tmdb.org/t/p/w500//dlV2y53liGAFhjDDh4EydvIoLvp.jpg
-Predadores (2018)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2403255.mp4|https://image.tmdb.org/t/p/w500//jxHWPPNXhegzZHCUSgjlPwnuQ2C.jpg
+Predadores (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2403255.mp4|https://image.tmdb.org/t/p/w500//jxHWPPNXhegzZHCUSgjlPwnuQ2C.jpg
 Pesadelo (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2403254.mp4|https://image.tmdb.org/t/p/w500//3u0Gv8qXtZ5faIMBqjwvOZjWOiv.jpg
 Pig (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2402463.mp4|https://image.tmdb.org/t/p/w500//eaFLlAArUshFY88QQ6A8B4mTBMs.jpg
 Pau pra Toda Obra: Miami (2020)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2401572.mp4|https://image.tmdb.org/t/p/w500//sy8MmXSNmJButdK9N5D7CngJQCb.jpg
@@ -140,7 +141,7 @@ Possessão – A Vingança dos Mortos (2022)|TERROR|http://zzzip.lat:80/movie/65
 Pé na Estrada – O Movimento de uma Nação (2025)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2385192.mp4|https://image.tmdb.org/t/p/w500//csvc2q2o4dJWqYipE9Lv0nPoDT4.jpg
 Pé na Estrada – O Movimento de uma Nação [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2384934.mp4|https://image.tmdb.org/t/p/w500//csvc2q2o4dJWqYipE9Lv0nPoDT4.jpg
 Possessão – A Vingança dos Mortos [L] (2022)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2384468.mp4|https://image.tmdb.org/t/p/w500//1q7PxyP0vUZgJrOnxC1XbeeKDUp.jpg
-Pororo - Aventuras no Castelo do Dragão (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2384392.mp4|https://image.tmdb.org/t/p/w500//thtzHB72hdrsrKSm5kYVr3MMEM3.jpg
+Pororo - Aventuras no Castelo do Dragão (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2384392.mp4|https://image.tmdb.org/t/p/w500//thtzHB72hdrsrKSm5kYVr3MMEM3.jpg
 Pippi Meia-longa (1997)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2382314.mp4|https://image.tmdb.org/t/p/w500//nndjAapR3epDSxuNSpgRdfP7L6v.jpg
 People Magazine A Promessa da Cura (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2382130.mp4|https://image.tmdb.org/t/p/w500/2MXkp5etW8S7YBhFvTNavZiqTem.jpg
 Piaf: Um Hino ao Amor (2007)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2381108.mp4|https://image.tmdb.org/t/p/w500//flWWczb3NFUroYxKr3zQ6BlSZB4.jpg
@@ -664,7 +665,7 @@ Porta Amarela: O Cineclube dos Anos 90 (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/
 Paulie  O Papagaio Bom de Papo (1998)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1864014.mp4|https://image.tmdb.org/t/p/w500//7TQIzJzWVud48zGLCC2h22GDPLp.jpg
 Pinocchio (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1864003.mp4|https://image.tmdb.org/t/p/w500//aEQ1PtZcTOYLssXFXDHH2Yp7Cr4.jpg
 Porch Pirates (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863909.mp4|https://image.tmdb.org/t/p/w500//6pimaWdX5hnno4jlpOIqwmiBAn4.jpg
-Postman Pat: The Movie (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863899.mp4|https://image.tmdb.org/t/p/w500//xgglC10ULiTtmfIu60wDP4OCmiC.jpg
+Postman Pat: The Movie (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863899.mp4|https://image.tmdb.org/t/p/w500//xgglC10ULiTtmfIu60wDP4OCmiC.jpg
 Papai Noel Existe (1984)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863874.mp4|https://image.tmdb.org/t/p/w500//3szP5h7tSJdWsX12Wmf0uWOphSR.jpg
 Pequenos Espioes 1 (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863802.mp4|https://image.tmdb.org/t/p/w500//h7GC3f0YBKw6DrLXxdFNMZ1BhwR.jpg
 Paraiso Perdido O Caminho Para Eternidade 2 (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863774.mp4|https://image.tmdb.org/t/p/w500//nHRiCbGRtNLnX0r3vOcKTbg3XUn.jpg
@@ -679,7 +680,7 @@ Pachamama (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863393.mp
 Pinguins: Vida ao Extremo (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863378.mp4|https://image.tmdb.org/t/p/w500//gliWtVkDZ3PrVAzbd4cqNv0SWEn.jpg
 Paddington (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863375.mp4|https://image.tmdb.org/t/p/w500//5OkckWBfVPajkIye5PqommeLtDS.jpg
 PéPequeno (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863341.mp4|https://image.tmdb.org/t/p/w500//sgONktl4877HWn1LcSCSF1p0UtA.jpg
-Pequenas Histórias (2007)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863250.mp4|https://image.tmdb.org/t/p/w500//bqACWSjwvAzulCA9I9Bm0qlXhAL.jpg
+Pequenas Histórias (2007)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863250.mp4|https://image.tmdb.org/t/p/w500//bqACWSjwvAzulCA9I9Bm0qlXhAL.jpg
 Perdido pra Cachorro 2 (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863223.mp4|https://image.tmdb.org/t/p/w500//XGGblbJN5OTqsspH6BZnOTBILs.jpg
 Pluft: O Fantasminha (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863186.mp4|https://image.tmdb.org/t/p/w500//iCrD6A21Wmzzm1v2bOVdqD8HxRP.jpg
 Pura Liberdade (1999)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863123.mp4|https://image.tmdb.org/t/p/w500//gv2BJ6hoDyrmeEIIZg7UsPJxSA9.jpg
@@ -701,8 +702,8 @@ Parcialmente Nublado (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/292782
 Perdas e Ganhos (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862441.mp4|https://image.tmdb.org/t/p/w500//3aeazBA3eNR9fAD0N0dwn4R9etO.jpg
 Precious Life (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862434.mp4|https://image.tmdb.org/t/p/w500//qZVPMVdiTqiE6L47blUOrSID5Ut.jpg
 Pets A Vida Secreta dos Bichos (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862416.mp4|https://image.tmdb.org/t/p/w500//xKpQ8fDDu1qCvBl5bF2vpsZPSUj.jpg
-Patrulha Canina: Super Filhotes (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862335.mp4|https://image.tmdb.org/t/p/w500//x5MpwRn04VeSYWIID9jxLQW9MhI.jpg
-Pegasus: Pônei com uma Asa Quebrada (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862325.mp4|https://image.tmdb.org/t/p/w500//ywNNEM44laI6y8UkiGxpbJPmt0g.jpg
+Patrulha Canina: Super Filhotes (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862335.mp4|https://image.tmdb.org/t/p/w500//x5MpwRn04VeSYWIID9jxLQW9MhI.jpg
+Pegasus: Pônei com uma Asa Quebrada (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862325.mp4|https://image.tmdb.org/t/p/w500//ywNNEM44laI6y8UkiGxpbJPmt0g.jpg
 Pateta 2 - Radicalmente Pateta (2000)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862286.mp4|https://image.tmdb.org/t/p/w500//6R9fbKe3A3cyVdNO9G1HPtysFrH.jpg
 Playground (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862273.mp4|https://image.tmdb.org/t/p/w500//hwKhygbiHIXxsAhFN5BcP1hw5Vy.jpg
 Pee-wee's Big Holiday (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862245.mp4|https://image.tmdb.org/t/p/w500//k5bZS2NsgVswuThBfyJYaV6T6zu.jpg
@@ -724,7 +725,7 @@ Power Rangers: Agora e Sempre (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527
 Pinocchio: O Menino de Madeira (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1861582.mp4|https://image.tmdb.org/t/p/w500//5B5dWRlUOpmHjtvY0jQlsdMbHhY.jpg
 Pequeno Milagre (1998)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861519.mp4|https://image.tmdb.org/t/p/w500//bzqTL1SqO7sD1KPwbiJDAZg46cm.jpg
 Pelotão em Apuros (1995)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1861512.mp4|https://image.tmdb.org/t/p/w500//uycZHrly1ICGjR2ESI3BSghMlAy.jpg
-Ponyo - Uma Amizade que Veio do Mar (2008)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861443.mp4|https://image.tmdb.org/t/p/w500//cvpsmNWc8nyePJMbyMc9X5lLN6L.jpg
+Ponyo - Uma Amizade que Veio do Mar (2008)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861443.mp4|https://image.tmdb.org/t/p/w500//cvpsmNWc8nyePJMbyMc9X5lLN6L.jpg
 Paddington: Uma Aventura na Floresta (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861433.mp4|https://image.tmdb.org/t/p/w500//CGbayx5xToznAJhHJ3TTEHd4Sb.jpg
 Pequenos Mágicos (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861427.mp4|https://image.tmdb.org/t/p/w500//1iB5W30WIGuKRWuPA8dmnN0ChWH.jpg
 Perdido pra Cachorro (2008)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861305.mp4|https://image.tmdb.org/t/p/w500//aKpkqpVYyUYqV8ahTAspbu7cCJw.jpg
@@ -829,8 +830,8 @@ Peixe Grande E Suas Historias Maravilhosas (2003)|FANTASIA|http://zzzip.lat:80/m
 Piratas do Caribe: O Baú da Morte (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855293.mp4|https://image.tmdb.org/t/p/w500//dCXOveWolVMMbJZQ0cNslpqohPM.jpg
 Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 2) (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855219.mp4|https://image.tmdb.org/t/p/w500//lL9jfesH12upoi0mXVqJgTSESOg.jpg
 Perseguição às Bruxas (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855196.mp4|https://image.tmdb.org/t/p/w500//8L7u2Bh0y9QCf0bO0K0y7gzytaK.jpg
-Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855154.mp4|https://image.tmdb.org/t/p/w500//4iikFsNwO1N8c89H0Wk2Ezqwe4t.jpg
-Pokémon 3: O Feitiço dos Unown (2000)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855067.mp4|https://image.tmdb.org/t/p/w500//vqUWAVNetRIIQC6I0UDnubz8Qw3.jpg
+Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855154.mp4|https://image.tmdb.org/t/p/w500//4iikFsNwO1N8c89H0Wk2Ezqwe4t.jpg
+Pokémon 3: O Feitiço dos Unown (2000)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855067.mp4|https://image.tmdb.org/t/p/w500//vqUWAVNetRIIQC6I0UDnubz8Qw3.jpg
 Pedido Irlandês (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854928.mp4|https://image.tmdb.org/t/p/w500//qmTxQvHnsLpiZQiIZu2hsmZSqR8.jpg
 Perdida (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854876.mp4|https://image.tmdb.org/t/p/w500//yYVLZgee1MpLGAB4YMneCdWLpEq.jpg
 Piscina Infinita 4K [HDR] (2023)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/1854688.mp4|https://image.tmdb.org/t/p/w500//wwhmoL0yvjV9BDsDStGJ79cf95Q.jpg
@@ -1255,7 +1256,7 @@ Pesadelo nas Alturas (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256
 Passageiro 57 (1992)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827069.mp4|https://image.tmdb.org/t/p/w500//5eu52PG0wcLM38DbJDb8tEWHCOo.jpg
 Prisioneiros do Poder (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827024.mp4|https://image.tmdb.org/t/p/w500//jLZHQrbu4tIf10e8ZRqVLKHAu9v.jpg
 Piratas das Galáxias (1984)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826824.mp4|https://image.tmdb.org/t/p/w500//u8flHJiqb532axHHHGqTTKwDXBZ.jpg
-Paul: O Alien Fugitivo (2011)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826790.mp4|https://image.tmdb.org/t/p/w500//yR9WqTWubNbCG58EjHObNui9COr.jpg
+Paul: O Alien Fugitivo (2011)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826790.mp4|https://image.tmdb.org/t/p/w500//yR9WqTWubNbCG58EjHObNui9COr.jpg
 Papillon (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826616.mp4|https://image.tmdb.org/t/p/w500//ixMdCpwvpRgVlx9X7wQvIAAVjgC.jpg
 Peter Pan & Wendy (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1826472.mp4|https://image.tmdb.org/t/p/w500//AkWxiUsc32qJHLwt7vt5AvUFNlx.jpg
 Programada para Matar (2021)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826415.mp4|https://image.tmdb.org/t/p/w500//eXENORB2EAbO7OUE7CfZRSdYoua.jpg
@@ -1282,7 +1283,7 @@ Pe Grande vs. Papai Noel (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/2927
 Pinocchio (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824992.mp4|https://image.tmdb.org/t/p/w500//eLGpoWRAXZqRAjsMggmKwvAHKa6.jpg
 Patrulha Canina Resgate de Dino (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824859.mp4|https://image.tmdb.org/t/p/w500//qgqYiiuomYGGqds6WP8q4c7pYNv.jpg
 Paprika (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824780.mp4|https://image.tmdb.org/t/p/w500//aD0uIqGX3xdmUF2Ol2nvhJsfL5C.jpg
-Princesinha Sofia - Era Uma Vez (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824697.mp4|https://image.tmdb.org/t/p/w500//5MGUoGtlOK646iHo8sJLyDSrpDC.jpg
+Princesinha Sofia - Era Uma Vez (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824697.mp4|https://image.tmdb.org/t/p/w500//5MGUoGtlOK646iHo8sJLyDSrpDC.jpg
 Planeta 51 (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824648.mp4|https://image.tmdb.org/t/p/w500//cQqvFrUBOitSvw0kXehYq3vOY1G.jpg
 Pokémon o Filme: Genesect e a Lenda Revelada (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824574.mp4|https://image.tmdb.org/t/p/w500//twhBtwnnLHV5bbgAPilKYHFMzli.jpg
 Peter Pan (2015) (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824509.mp4|https://image.tmdb.org/t/p/w500//gSQRMb0SAgYgyy7ztp49SKqiMCw.jpg
@@ -1302,10 +1303,10 @@ Perlimps (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824125.m
 Perdi Meu Corpo (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824068.mp4|https://image.tmdb.org/t/p/w500//jH0mknMEByXUDTfiS1SQOxYDL5z.jpg
 Pokémon 4: Viajantes do Tempo (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824016.mp4|https://image.tmdb.org/t/p/w500//yKFaC1fj4hzEOrMzvIYuuZyCTx8.jpg
 Pretty Guardian Sailor Moon Eternal: O Filme (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824010.mp4|https://image.tmdb.org/t/p/w500//9wcMrvKvvwrsJaNtraMUUb7q0yE.jpg
-Pokémon: Mewtwo Contra-Ataca! Evolução (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824001.mp4|https://image.tmdb.org/t/p/w500//54TouWa5dWkxPtuzoqVEbgUWBVT.jpg
+Pokémon: Mewtwo Contra-Ataca! Evolução (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824001.mp4|https://image.tmdb.org/t/p/w500//54TouWa5dWkxPtuzoqVEbgUWBVT.jpg
 PLOEY:  Você Nunca Voará Sozinho (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823992.mp4|https://image.tmdb.org/t/p/w500//2ioAymnfrJ28kIyUge2lWN83G5h.jpg
 Patrulha Canina Cavaleiros Do Resgate (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823968.mp4|https://image.tmdb.org/t/p/w500//bnBkX4QbfHRtEeZsBaqQRY8n69g.jpg
-Planeta Do Tesouro (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823914.mp4|https://image.tmdb.org/t/p/w500//4GJnKM1CLylmp8phkyiITiwu7L.jpg
+Planeta Do Tesouro (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823914.mp4|https://image.tmdb.org/t/p/w500//4GJnKM1CLylmp8phkyiITiwu7L.jpg
 Por Água Abaixo (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823905.mp4|https://image.tmdb.org/t/p/w500//qzyUeoCg6fh8nSQD1LFiUiiOs8P.jpg
 Pokémon o Filme: Branco - Victini e Zekrom (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823899.mp4|https://image.tmdb.org/t/p/w500//anQCYFSCR3fxi6L1lNlkQcLdUJI.jpg
 Patrulha Canina: Filhotes Caminhoneiros (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823803.mp4|https://image.tmdb.org/t/p/w500//ac2fY7OJAMv4qKNy8gHbOBdz30x.jpg
@@ -1330,8 +1331,8 @@ Patos! (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823007.mp4
 Poli II - O Fusquinha da Polícia (2013)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822856.mp4|https://image.tmdb.org/t/p/w500//bxw14KauuXSj4C2fZi0jlGkq2l4.jpg
 Pokémon O Filme: Volcanion e a Maravilha Mecânica (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822814.mp4|https://image.tmdb.org/t/p/w500//yzfGkn1nfx4EvYP5axS2jKJmkHK.jpg
 Pokémon o Filme 2000:  O Poder de Um (1999)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822787.mp4|https://image.tmdb.org/t/p/w500//3Msy3zidda5OYpqy6Dp1Fm5AtbJ.jpg
-Pets em Ação! (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822754.mp4|https://image.tmdb.org/t/p/w500//15qZcDm6v9QB8Wcx8su3KNOPKH2.jpg
-Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822649.mp4|https://image.tmdb.org/t/p/w500//hh1ys3QG8LjD3LhdAk2eIJmlUDd.jpg
+Pets em Ação! (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822754.mp4|https://image.tmdb.org/t/p/w500//15qZcDm6v9QB8Wcx8su3KNOPKH2.jpg
+Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822649.mp4|https://image.tmdb.org/t/p/w500//hh1ys3QG8LjD3LhdAk2eIJmlUDd.jpg
 Pokémon: Arceus e a Jóia da Vida (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822634.mp4|https://image.tmdb.org/t/p/w500//pzqwhVEaBDKPbfici20mTXMQY5D.jpg
 Pokémon 6: Jirachi - Realizador de Desejos (2003)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822610.mp4|https://image.tmdb.org/t/p/w500//fIULywQnT4pAJxAhJFNo9yaYRBq.jpg
 Patrulha Canina: Air Rescue (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822502.mp4|https://image.tmdb.org/t/p/w500//lX0KM1qp417LYTBQDZ3ue9ObpUo.jpg

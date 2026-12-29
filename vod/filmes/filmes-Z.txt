@@ -99,7 +99,7 @@ Zoom (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824209.mp4|h
 Zumbilenio: O Parque dos Monstros (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824034.mp4|https://image.tmdb.org/t/p/w500//w2HamcBWs8Uv2Xgt2nNPlOtyczU.jpg
 Zarafa (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823962.mp4|https://image.tmdb.org/t/p/w500//r2QvKG2gjG2Jv53rMTQcrCoKBj4.jpg
 Zoolander: Super Modelo (2016)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1823773.mp4|https://image.tmdb.org/t/p/w500//pljm3ffVJYjMPCpfM5TzKnNI2tc.jpg
-Ze Colmeia - O Filme (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822679.mp4|https://image.tmdb.org/t/p/w500//fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg
+Ze Colmeia - O Filme (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822679.mp4|https://image.tmdb.org/t/p/w500//fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg
 Zog e os Doutores Voadores (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1821924.mp4|https://image.tmdb.org/t/p/w500//fEQRCAScwpr6PwEhk6VXqtkBz8P.jpg
 Z-O-M-B-I-E-S 2 (2020)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1820717.mp4|https://image.tmdb.org/t/p/w500//cOnxoQ3kx4mgmWb7yRi6GBWssOh.jpg
 Z-O-M-B-I-E-S (2018)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1820614.mp4|https://image.tmdb.org/t/p/w500//snGVInrnUBK6LrfLZkOdbj5PpJo.jpg

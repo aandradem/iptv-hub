@@ -1,3 +1,20 @@
+F|O Doce Sal dos Seus Fadigosos Lábios (2025)|ROMANCE
+F|The Loud House: Um Natal Fora do Normal (2025)|ANIMAÇÃO
+F|A Garota no Porão (2025)|CINEMA TV
+F|O que se esconde no silêncio (2025)|CINEMA TV
+F|um campo aberto (2025)|DOCUMENTÁRIO
+F|Um Estranho Não Tão Perfeito (2025)|CINEMA TV
+F|PARAISO (2025)|VARIADOS
+F|A Lenda de Hei 2 (2025)|ANIMAÇÃO
+F|Corações em Chamas (2025)|COMÉDIA
+F|Uma Dragão Carente (2025)|ANIMAÇÃO
+F|A Solidão dos Lagartos (2025)|DRAMA
+F|O Silêncio das Ostras (2025)|DRAMA
+F|3 Obás de Xangô (2025)|DOCUMENTÁRIO
+F|Atena (2025)|MISTÉRIO
+F|Quatro Paredes (2025)|COMÉDIA
+F|Goldau (2025)|HISTÓRIA
+F|Natal Sobre as Nuvens (2025)|FANTASIA
 F|Não Existem Anjos Negros (2026)|LANÇAMENTO
 F|Sobrevivênc.IA (2026)|LANÇAMENTO
 F|Pecados (2026)|LANÇAMENTO
@@ -31,20 +48,3 @@ F|Living with My Mother's Killer (2024)|CINEMA TV
 F|Escrito e Dirigido por Quentin Tarantino (2026)|LANÇAMENTO
 F|Incompletos (2026)|LANÇAMENTO
 F|Missão Cruzada 2 (2026)|LANÇAMENTO
-F|Escorpião (2026)|LANÇAMENTO
-F|The Trust (2026)|LANÇAMENTO
-F|Sr. Plankton (2026)|LANÇAMENTO
-F|Fé em Cena (2026)|LANÇAMENTO
-F|Enclausurada (2026)|LANÇAMENTO
-F|As Novas Desventuras de Cliff Booth (2026)|LANÇAMENTO
-F|Dando o Troco (2026)|LANÇAMENTO
-F|Se Eu Fosse Você 3 (2026)|LANÇAMENTO
-F|A Última Vanguarda (2024)|DOCUMENTÁRIO
-F|O Gráfico Amador (2024)|DOCUMENTÁRIO
-F|Vidas Trocadas (2023)|DRAMA
-F|Dois Sertões (2023)|DOCUMENTÁRIO
-F|Recife Assombrado 2 - A Maldição De Branca Dias (2025)|TERROR
-F|O Que Pode O Corpo? (2024)|DOCUMENTÁRIO
-F|Dolores Duran: O Coração da Noite (2023)|DOCUMENTÁRIO
-F|Nas Mãos de Deus (2024)|FAMÍLIA
-F|Jair Rodrigues - Deixa Que Digam (2023)|DOCUMENTÁRIO

@@ -30,7 +30,7 @@ Jimmy Bolha (2001) (2001)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2
 Jinxed (2013) (2013)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2387640.mp4|https://image.tmdb.org/t/p/w500//v2ClGoeLyX4Vmgzk6Q80OANCFi6.jpg
 Jogos De Assassinos (2013)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2387502.mp4|https://image.tmdb.org/t/p/w500//zvFvEuX1NtIcGCeVtDRUsL7Wrjg.jpg
 Jogo da Vida (2012) (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2387471.mp4|https://image.tmdb.org/t/p/w500//8T2UY7AJX2ZlKmRkmcICeDzEiEj.jpg
-Jimmy Neutron: O Menino Gênio (2001) (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2387469.mp4|https://image.tmdb.org/t/p/w500//wOjPRjDvx56P4GtFSKB1gt33ES0.jpg
+Jimmy Neutron: O Menino Gênio (2001) (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387469.mp4|https://image.tmdb.org/t/p/w500//wOjPRjDvx56P4GtFSKB1gt33ES0.jpg
 Jogo Bonito 4K [DV][HDR] (2024) (2024)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2387426.mp4|https://image.tmdb.org/t/p/w500//lYR7Ob8qmtwxjNzrfGaPNjvbIln.jpg
 Julgamento (2001) (2001)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2387247.mp4|https://image.tmdb.org/t/p/w500//lYWRf40eOtUWp9wwHKUYGX6c8Zk.jpg
 Jovens Canibais (2019) (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2387195.mp4|https://image.tmdb.org/t/p/w500//cor72PrsyggiVrOKiCt8ST4rwEx.jpg
@@ -167,7 +167,7 @@ Jogos Mortais V (2008)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879
 Justica Em Chamas (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879418.mp4|https://image.tmdb.org/t/p/w500//oEqBu2m8CCwFpjB8zAXUGJWAvay.jpg
 Jo Pil-ho - O Despertar da Ira (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879199.mp4|https://image.tmdb.org/t/p/w500//hba1qQ4Jon4fmCkylfzDrdbBcAo.jpg
 Joias Brutas (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879074.mp4|https://image.tmdb.org/t/p/w500//171gYxXVmCJ4WI7megfkL5549N8.jpg
-Ja Nao me Sinto em Casa Nesse Mundo (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878958.mp4|https://image.tmdb.org/t/p/w500//a7RLIppO4PJhUQn2897GyHecdWj.jpg
+Ja Nao me Sinto em Casa Nesse Mundo (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878958.mp4|https://image.tmdb.org/t/p/w500//a7RLIppO4PJhUQn2897GyHecdWj.jpg
 Justiça Vermelha (1997)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878583.mp4|https://image.tmdb.org/t/p/w500//7jtoCR2yEmjS4IgDUvfYT3r5sZg.jpg
 Jogo do Destino (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878458.mp4|https://image.tmdb.org/t/p/w500//3V0iiaCYgaJHL1Z6aiTyacDzfof.jpg
 Jogo Sujo (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878382.mp4|https://image.tmdb.org/t/p/w500//2fXF4GY6eoyjRLjtreVJGajT9WV.jpg

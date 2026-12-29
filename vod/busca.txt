@@ -1,3 +1,20 @@
+F|O Doce Sal dos Seus Fadigosos Lábios (2025)|ROMANCE
+F|The Loud House: Um Natal Fora do Normal (2025)|ANIMAÇÃO
+F|A Garota no Porão (2025)|CINEMA TV
+F|O que se esconde no silêncio (2025)|CINEMA TV
+F|um campo aberto (2025)|DOCUMENTÁRIO
+F|Um Estranho Não Tão Perfeito (2025)|CINEMA TV
+F|PARAISO (2025)|VARIADOS
+F|A Lenda de Hei 2 (2025)|ANIMAÇÃO
+F|Corações em Chamas (2025)|COMÉDIA
+F|Uma Dragão Carente (2025)|ANIMAÇÃO
+F|A Solidão dos Lagartos (2025)|DRAMA
+F|O Silêncio das Ostras (2025)|DRAMA
+F|3 Obás de Xangô (2025)|DOCUMENTÁRIO
+F|Atena (2025)|MISTÉRIO
+F|Quatro Paredes (2025)|COMÉDIA
+F|Goldau (2025)|HISTÓRIA
+F|Natal Sobre as Nuvens (2025)|FANTASIA
 F|Não Existem Anjos Negros (2026)|LANÇAMENTO
 F|Sobrevivênc.IA (2026)|LANÇAMENTO
 F|Pecados (2026)|LANÇAMENTO
@@ -782,7 +799,7 @@ F|Desejos Proibidos (2018)|THRILLER
 F|Instinto (2018)|FAMÍLIA
 F|Verão (2003)|MÚSICA
 F|Druker (2019)|CRIME
-F|Predadores (2018)|FICÇÃO CIENTÍFICA
+F|Predadores (2018)|AVENTURA
 F|Pesadelo (2018)|TERROR
 F|Casa de Praia (2018)|VARIADOS
 F|18 (2018)|VARIADOS
@@ -1036,7 +1053,7 @@ F|oregano e rock (2006) (2006)|ANIMAÇÃO
 F|Salve-Se Quem Puder - O Rally da Juventude (1973) (1973)|COMÉDIA
 F|Bom Mesmo E Carnaval (1962) (1962)|MÚSICA
 F|O Veterano (2015)|CRIME
-F|O Garoto de Ouro (2014) (2014)|FAMÍLIA
+F|O Garoto de Ouro (2014) (2014)|FANTASIA
 F|A Hipótese do Amor 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Federal (2010) (2010)|MISTÉRIO
 F|Bancários (2020) (2020)|CRIME
@@ -1151,7 +1168,7 @@ F|Gatinhas e Gatões (1984) (1984)|COMÉDIA
 F|O Mata Sete (1951) (1951)|FAROESTE
 F|O Morro dos Ventos Uivantes (1939) (1939)|ROMANCE
 F|Byzantium: Uma Vida Eterna (2013) (2013)|FANTASIA
-F|O Ninho (2008)|ANIMAÇÃO
+F|O Ninho (2008)|FANTASIA
 F|Killer Bean – O Super Heroi (2008) (2008)|ANIMAÇÃO
 F|O Que Fica por Dizer 4K (2026) (2026)|FILMES 4K
 F|Claudio (2022)|MÚSICA
@@ -1471,7 +1488,7 @@ F|Menos é Mais (2023)|FAMÍLIA
 F|Memories [PARTE 3] (1995) (1995)|ANIMAÇÃO
 F|O Caso Villa Caprice (2021) (2021)|THRILLER
 F|Solidão: Uma Linda História de Amor (1989) (1989)|VARIADOS
-F|Madagascar 1 (2010)|ANIMAÇÃO
+F|Madagascar 1 (2010)|FAMÍLIA
 F|Jaguaretê-Avá: Pantanal em Chamas 4K (2021) (2021)|VARIADOS
 F|Lendo o Mundo (2025) (2025)|DOCUMENTÁRIO
 F|As Crianças do Lixão (2018) (2018)|VARIADOS
@@ -1571,7 +1588,7 @@ F|Hamlet (1996)|DRAMA
 F|Dossiê Fauci 4K (2026) (2026)|LANÇAMENTO
 F|The Adults (2010)|DOCUMENTÁRIO
 F|O Salário do Medo (1953) (1953)|AVENTURA
-F|Amigos para Sempre (2019) (2019)|AVENTURA
+F|Amigos para Sempre (2019) (2019)|FAMÍLIA
 F|Um Dia e Meio 4K [DV][HDR] (2023) (2023)|FILMES 4K
 F|A Cidadela dos Robinsons (1940)|AVENTURA
 F|A Triste Figura (2018) (2018)|TERROR
@@ -1609,7 +1626,7 @@ F|Trustor: Por Dentro do Escândalo Financeiro 4K [DV][HDR] (2026) (2026)|LANÇA
 F|Jinxed (2013) (2013)|CINEMA TV
 F|The Beads [L] (2024)|LEGENDADO
 F|Hulk vs. Wolverine (2009) (2009)|FANTASIA
-F|Batman vs. Drácula (2005) (2005)|FANTASIA
+F|Batman vs. Drácula (2005) (2005)|ANIMAÇÃO
 F|Alma de Caçador 4K [DV][HDR] (2024) (2024)|FILMES 4K
 F|Don Quijote cabalga de nuevo (1973) (1973)|COMÉDIA
 F|Helen (2020) (2020)|DRAMA
@@ -1702,7 +1719,7 @@ F|ReMember (2004)|ROMANCE
 F|Na Batida do Amor (2017) (2017)|MÚSICA
 F|Untold - Mr. T: Eu Tenho Pena do Tolo 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Fabulosos João e Maria (2025) (2025)|ANIMAÇÃO
-F|3 Ninjas Contra-Atacam (1994) (1994)|FAMÍLIA
+F|3 Ninjas Contra-Atacam (1994) (1994)|AVENTURA
 F|Rompendo Barreiras: Nosso Planeta 4K [Hybrid] (2021) (2021)|FILMES 4K
 F|Surpresa em Dobro (2009) (2009)|FAMÍLIA
 F|Um Príncipe Em Nova York 2 (2021) [L] (2021)|LEGENDADO
@@ -1775,7 +1792,7 @@ F|Império dos Lobos (2005) (2005)|AÇÃO
 F|Miss Dora (1974) (1974)|VARIADOS
 F|Jogo da Vida (2012) (2012)|FAMÍLIA
 F|Alucinação (2007) (2007)|MISTÉRIO
-F|Jimmy Neutron: O Menino Gênio (2001) (2001)|FAMÍLIA
+F|Jimmy Neutron: O Menino Gênio (2001) (2001)|ANIMAÇÃO
 F|Trinity e Seus Companheiros (1975) (1975)|FAROESTE
 F|Star Wars 4 (1988)|ANIMAÇÃO
 F|Belle e Sebástian (2013) (2013)|AVENTURA
@@ -1850,7 +1867,7 @@ F|Euller Miller - Entre Dois Mundos (2018) (2018)|DOCUMENTÁRIO
 F|Em Busca de Lélia (2017) (2017)|DOCUMENTÁRIO
 F|Fátima (2017) (2018)|DRAMA
 F|Glória (1980)|CRIME
-F|Dora: Diga Hello para a Aventura (2023) (2023)|ANIMAÇÃO
+F|Dora: Diga Hello para a Aventura (2023) (2023)|FAMÍLIA
 F|Ponto de Colisão (2009) (2009)|THRILLER
 F|The Fires (2025) (2025)|DOCUMENTÁRIO
 F|Morte no Funeral (2007)|COMÉDIA
@@ -2926,27 +2943,27 @@ F|Os Três Mosqueteiros: D’Artagnan [L] (2023)|LEGENDADO
 F|Era Uma Vez em… Hollywood [L] (2019)|LEGENDADO
 F|仮面ライダーガッチャード GRADUATIONS [L] (2025)|LEGENDADO
 F|मेट्रो... इन दिनों [L] (2025)|LEGENDADO
-F|重返侏罗纪 (2025)|AVENTURA
+F|重返侏罗纪 (2025)|FICÇÃO CIENTÍFICA
 F|Cyborg 2 – (1993)|AVENTURA
 F|A Cacadora – Ruina dos Mortos (2022)|AVENTURA
 F|Mogli – O Menino Lobo 2 (2003)|ANIMAÇÃO
 F|Corrective Measures – Fuga da Prisão (2022)|AVENTURA
-F|Pororo - Aventuras no Castelo do Dragão (2022)|ANIMAÇÃO
+F|Pororo - Aventuras no Castelo do Dragão (2022)|AVENTURA
 F|LEGO DC: Shazam – Magia e Monstros (2020)|ANIMAÇÃO
 F|Gran Turismo – De Jogador a Corredor (2023)|AVENTURA
 F|NARUTO -ナルト- THE CROSS ROADS (2009)|ANIMAÇÃO
 F|Ghost in the Shell - SAC_2045 – Guerra Sustentavel (2021)|ANIMAÇÃO
 F|O Show da Luna – Das Ilhas ao Continente (2019)|ANIMAÇÃO
-F|Scooby-Doo! E a Espad‪a‬ (2021)|ANIMAÇÃO
+F|Scooby-Doo! E a Espad‪a‬ (2021)|FAMÍLIA
 F|Batman:  O Longo Dia das Bruxas – Parte 1 (2021)|ANIMAÇÃO
 F|Liga da Justiça Sombria: Guerra de Apokolip‪s‬ (2020)|ANIMAÇÃO
-F|A Princesa Encantada: Era Uma Vez… (2023)|FAMÍLIA
+F|A Princesa Encantada: Era Uma Vez… (2023)|ANIMAÇÃO
 F|Chainsaw Man – O Filme: Arco da Reze (2025)|ANIMAÇÃO
 F|Miraculous World: Tóquio – Força Estelar (2025)|ANIMAÇÃO
 F|LEGO DC: Aquaman – A Fúria de Atlântida (2018)|ANIMAÇÃO
 F|LUPIN III vs. CAT’S EYE (2023)|ANIMAÇÃO
 F|Rabbids: A Invasão – Missão para Marte (2021)|ANIMAÇÃO
-F|Nanatsu no Taizai: Fúria de Edimburgo – Parte 1 (2022)|AVENTURA
+F|Nanatsu no Taizai: Fúria de Edimburgo – Parte 1 (2022)|ANIMAÇÃO
 F|Hey Arnold! Na Selva – O Filme (2018)|CINEMA TV
 F|今夜、世界からこの恋が消えても (2022)|ROMANCE
 F|Berlim – Lolle e suas opcoes (2020)|ROMANCE
@@ -3023,9 +3040,9 @@ F|Acima da Lei (1988)|MISTÉRIO
 F|Desejo Sombrio (2013)|THRILLER
 F|O Garoto-Formiga (2013)|FAMÍLIA
 F|Férias da Família Johnson (2004)|FAMÍLIA
-F|Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)|FANTASIA
+F|Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)|ANIMAÇÃO
 F|Naruto: Guardiões do Reino da Lua Crescente (2006)|ANIMAÇÃO
-F|Naruto: A Lenda da Pedra de Gelel (2005)|ANIMAÇÃO
+F|Naruto: A Lenda da Pedra de Gelel (2005)|FANTASIA
 F|Tudo Pelo Poder (2011)|DRAMA
 F|Outback Rabbis (2019)|VARIADOS
 F|Chair of the Duwamish Tribe (2018)|VARIADOS
@@ -14832,14 +14849,14 @@ F|Drácula 2 - A Ascensão (2003)|TERROR
 F|2001 Maníacos (2005)|TERROR
 F|Flubber: Uma Invenção Desmiolada (1997)|FAMÍLIA
 F|O Mundo de Sofia (1999)|FAMÍLIA
-F|Os Pequeninos (1997)|FAMÍLIA
+F|Os Pequeninos (1997)|FANTASIA
 F|Tugger: O Jipinho Que Queria Voar (2005)|ANIMAÇÃO
 F|Digimon X-Evolution (2005)|CINEMA TV
 F|Os Animaniacs e a Estrela dos Desejos (1999)|MÚSICA
 F|Vidas em Jogo (1997)|MISTÉRIO
 F|O Justiceiro (1989)|AÇÃO
 F|Ondas do Destino [L] (1996)|LEGENDADO
-F|Kiriku e a Feiticeira (1998)|ANIMAÇÃO
+F|Kiriku e a Feiticeira (1998)|AVENTURA
 F|Hombre (1967)|FAROESTE
 F|A História Da Aia (1990)|FICÇÃO CIENTÍFICA
 F|Arquivo X: O Filme (1998)|FICÇÃO CIENTÍFICA
@@ -16043,9 +16060,9 @@ F|O Genro [L] (2026)|LANÇAMENTO
 F|Em Busca do Vale Encantado XIII: A União dos Amigos (2007)|ANIMAÇÃO
 F|Em Busca do Vale Encantado VIII: A Grande Nevasca (2001)|ANIMAÇÃO
 F|Monstros da Califórnia (2023)|LANÇAMENTO
-F|Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)|ANIMAÇÃO
+F|Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)|FAMÍLIA
 F|Em Busca do Vale Encantado X: A Grande Migração (2003)|ANIMAÇÃO
-F|A Pequena Amélie (2025)|ANIMAÇÃO
+F|A Pequena Amélie (2025)|FAMÍLIA
 F|A Filha do Meu Melhor Amigo (2011)|ROMANCE
 F|Como Esquecer (2010)|DRAMA
 F|Ilha (2018)|DRAMA
@@ -16470,8 +16487,8 @@ F|Gosto Infernal [L] (2025)|LEGENDADO
 F|Como Fotografar um Fantasma [L] (2025)|LEGENDADO
 F|O Fantasma da Montanha (2015)|AVENTURA
 F|Os Meninos Voadores (2008)|AVENTURA
-F|A Pequena Locomotiva (2011)|FAMÍLIA
-F|Um Conto de Natal (2001)|FAMÍLIA
+F|A Pequena Locomotiva (2011)|ANIMAÇÃO
+F|Um Conto de Natal (2001)|ANIMAÇÃO
 F|O 13º Aniversário (1999)|CINEMA TV
 F|Killer (2011)|CINEMA TV
 F|Visões - Você Pode Me Ajudar? (2000)|CINEMA TV
@@ -19126,7 +19143,7 @@ F|O Pálido Olho Azul (2022)|MISTÉRIO
 F|Mercy: Golpe de Misericórdia (2023)|MISTÉRIO
 F|Batman (2022)|MISTÉRIO
 F|As Cores do Mal: Vermelho (2024)|MISTÉRIO
-F|O Contador 2 (2025)|CRIME
+F|O Contador 2 (2025)|MISTÉRIO
 F|Encontros (2021)|MISTÉRIO
 F|Rua do Medo: Rainha do Baile (2025)|MISTÉRIO
 F|Drop: Ameaça Anônima (2025)|MISTÉRIO
@@ -19206,7 +19223,7 @@ F|A Invasao (2018)|FICÇÃO CIENTÍFICA
 F|Cacada Jurassica (2021)|FICÇÃO CIENTÍFICA
 F|Battle Star Wars (2020)|FICÇÃO CIENTÍFICA
 F|Victor Frankenstein (2015)|FICÇÃO CIENTÍFICA
-F|Cocoon - A Aventura dos Corais Perdidos (1985)|MISTÉRIO
+F|Cocoon - A Aventura dos Corais Perdidos (1985)|FICÇÃO CIENTÍFICA
 F|The Alternate (2021)|FICÇÃO CIENTÍFICA
 F|Codigo Terror (2022)|FICÇÃO CIENTÍFICA
 F|Coherence (2013)|FICÇÃO CIENTÍFICA
@@ -19808,7 +19825,7 @@ F|O Milagre Veio do Espaço (1987)|FAMÍLIA
 F|Contra o Tempo (2011)|FICÇÃO CIENTÍFICA
 F|Policial do Futuro (2016)|FICÇÃO CIENTÍFICA
 F|O Sobrevivente (2025)|FICÇÃO CIENTÍFICA
-F|Camisa de Força (2005)|FANTASIA
+F|Camisa de Força (2005)|FICÇÃO CIENTÍFICA
 F|A Guerra do Amanhã (2021)|AVENTURA
 F|007 Contra o Foguete da Morte (1979)|FICÇÃO CIENTÍFICA
 F|De Volta para o Futuro 3 (1990)|FICÇÃO CIENTÍFICA
@@ -19925,9 +19942,9 @@ F|Thunderbolts* (2025)|AVENTURA
 F|Lilo & Stitch (2025)|FAMÍLIA
 F|Destruição Final: O Último Refúgio (2020)|FICÇÃO CIENTÍFICA
 F|Os Irmãos Aventura: O Filme (2023)|ANIMAÇÃO
-F|O Monstro da Lagoa Negra (1954)|FICÇÃO CIENTÍFICA
+F|O Monstro da Lagoa Negra (1954)|AVENTURA
 F|Tropas Estelares: Invasores de Marte (2017)|ANIMAÇÃO
-F|O X do Natal (2020)|ANIMAÇÃO
+F|O X do Natal (2020)|FANTASIA
 F|Jurassic Park 2 (1997)|FICÇÃO CIENTÍFICA
 F|A Experiência II - A Mutação (1998)|FICÇÃO CIENTÍFICA
 F|Matadores De Aliens Do Espaço Sideral (2025)|FICÇÃO CIENTÍFICA
@@ -20049,7 +20066,7 @@ F|Perdido Em marte (2015)|AVENTURA
 F|Homem-Aranha: Sem Volta Para Casa (2021)|AVENTURA
 F|Fantasmas (1998)|FICÇÃO CIENTÍFICA
 F|O Canto do Cisne (2021)|FICÇÃO CIENTÍFICA
-F|Círculo de Fogo - Pacific Rim (2013)|AVENTURA
+F|Círculo de Fogo - Pacific Rim (2013)|FICÇÃO CIENTÍFICA
 F|Valerian e a Cidade dos Mil Planetas (2017)|AVENTURA
 F|Venom: A Última Rodada (2024)|AVENTURA
 F|Duna: Parte Dois (2024)|AVENTURA
@@ -20070,7 +20087,7 @@ F|Criaturas ao Ataque (2020)|FICÇÃO CIENTÍFICA
 F|Capitão América: Admirável Mundo Novo (2025)|FICÇÃO CIENTÍFICA
 F|Acompanhante Perfeita (2025)|FICÇÃO CIENTÍFICA
 F|As Marvels (2023)|AVENTURA
-F|X-Men: Apocalipse (2016)|AVENTURA
+F|X-Men: Apocalipse (2016)|FICÇÃO CIENTÍFICA
 F|Dezesseis Facadas (2023)|FICÇÃO CIENTÍFICA
 F|Piscina Infinita (2023)|FICÇÃO CIENTÍFICA
 F|Adão Negro (2022)|AVENTURA
@@ -20505,7 +20522,7 @@ F|Diario de Um Adolescente (1995)|CRIME
 F|Crimes de Família (2020)|CRIME
 F|O Homem da Cabeça de Laranja (2017)|CRIME
 F|Garotas Sem Rumo (2005)|CRIME
-F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|CRIME
+F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|THRILLER
 F|Silk Road Mercado Clandestino (2021)|CRIME
 F|Meio-Irmãos (2015)|CRIME
 F|Morrer Mil Vezes (1986)|CRIME
@@ -20610,7 +20627,7 @@ F|Ligação Explosiva (2021)|AÇÃO
 F|Um Golpe de Rei (2018)|CRIME
 F|Crise (2021)|CRIME
 F|Laços do Crime (2021)|CRIME
-F|Desvio de Conduta (2021)|CRIME
+F|Desvio de Conduta (2021)|THRILLER
 F|O Roubo do Século (2020)|CRIME
 F|Desaparecidos (2022)|CRIME
 F|O Entregador (2024)|CRIME
@@ -21064,7 +21081,7 @@ F|Trainspotting: Sem Limites (1996)|CRIME
 F|Army of the Dead: Invasão em Las Vegas (2021)|CRIME
 F|Corra que a Policia Vem Ai 3 (1994)|CRIME
 F|Ninguém Brinca com Jesus Quintana (2019)|CRIME
-F|O Profissional (1994)|AÇÃO
+F|O Profissional (1994)|CRIME
 F|Taxi Driver: Motorista de Táxi (1976)|CRIME
 F|Thomas Crown - A Arte do Crime (1999)|CRIME
 F|O Beijo no Asfalto (1981)|CRIME
@@ -21080,7 +21097,7 @@ F|Paixões Violentas (1984)|CRIME
 F|Negócios de Família (1989)|CRIME
 F|Sublime Amor (1961)|CRIME
 F|O Dono da Noite (1992)|CRIME
-F|Colateral (2004)|THRILLER
+F|Colateral (2004)|CRIME
 F|Desejo de Matar (1974)|AÇÃO
 F|O Poderoso Chefão: Parte III (1990)|CRIME
 F|Hooligans (2005)|CRIME
@@ -21807,7 +21824,7 @@ F|Nao Fale o Mal (2022)|TERROR
 F|Doll Face (2021)|TERROR
 F|Hospede Indesejado (2019)|THRILLER
 F|Serpentine Pink (2022)|THRILLER
-F|Sangue da Familia (2018)|TERROR
+F|Sangue da Familia (2018)|THRILLER
 F|A Qualquer Preco (2015)|THRILLER
 F|Concrete Plans (2020)|THRILLER
 F|Janela Para a Morte (2018)|THRILLER
@@ -22851,7 +22868,7 @@ F|Jogo Justo (2023)|THRILLER
 F|Jurado Nº 2 (2024)|THRILLER
 F|Um Motivo para Lutar (2023)|THRILLER
 F|Pearl: Uma História de Origem 'X' (2022)|TERROR
-F|Campo do Medo (2019)|TERROR
+F|Campo do Medo (2019)|THRILLER
 F|Canário Negro (2024)|THRILLER
 F|American Dream - Um Reality Sangrento (2021)|THRILLER
 F|Anônimo 2 (2025)|AÇÃO
@@ -23065,9 +23082,9 @@ F|Ganymede (2023)|THRILLER
 F|A Presenca (2010)|THRILLER
 F|MadS (2024)|TERROR
 F|Wolf Creek - Viagem ao Inferno (2005)|TERROR
-F|Woman in the Maze (2023)|THRILLER
+F|Woman in the Maze (2023)|TERROR
 F|Halloween - A Lenda De Jack (2018)|TERROR
-F|Cacador de Assassinos (1986)|THRILLER
+F|Cacador de Assassinos (1986)|CRIME
 F|Eye Without a Face (2021)|TERROR
 F|Recife Assombrado (2019)|TERROR
 F|O Fascínio (2020)|TERROR
@@ -23108,7 +23125,7 @@ F|Como Sobreviver a um Ataque Zumbi (2015)|TERROR
 F|Downhill (2016)|AÇÃO
 F|Dead List - Sua Hora Chegou (2018)|TERROR
 F|Mama (2013)|TERROR
-F|Escondidos (2015)|THRILLER
+F|Escondidos (2015)|TERROR
 F|Sublime (2007)|TERROR
 F|Terror em Amityville (1979)|TERROR
 F|O Albergue 2 (2007)|TERROR
@@ -23247,7 +23264,7 @@ F|Sexta.Feira.13 -5 (1985)|TERROR
 F|O Retorno dos Malditos (2007)|TERROR
 F|Jason Vai para o Inferno: A Última Sexta-Feira (1993)|THRILLER
 F|Inatividade Paranormal 2 (2014)|TERROR
-F|A Hora do Pesadelo 5 (1989)|TERROR
+F|A Hora do Pesadelo 5 (1989)|THRILLER
 F|Perigo em Alto Mar (2010)|THRILLER
 F|A Casa da Colina (1999)|TERROR
 F|Halloween 4 (1988)|THRILLER
@@ -23620,7 +23637,7 @@ F|A Maldição da Primeira Colheita (2024)|TERROR
 F|A Morada dos Lobisomens (2023)|TERROR
 F|Antes da Lua Cheia (2025)|TERROR
 F|Nós Somos Zumbis (2024)|TERROR
-F|A Armadilha do Diabo (2024)|THRILLER
+F|A Armadilha do Diabo (2024)|TERROR
 F|Aquilo que Você Deseja (2024)|THRILLER
 F|Contos do Além Túmulo: O Bordel de Sangue (1996)|TERROR
 F|A Mansão do Inferno (1980)|TERROR
@@ -23845,7 +23862,7 @@ F|Um Conto Sangrento (2021)|TERROR
 F|O Chapeleiro Louco (2021)|TERROR
 F|The Power: Horror na Escuridão (2021)|TERROR
 F|O Mal que Nos Habita (2023)|THRILLER
-F|Raiva (2023)|TERROR
+F|Raiva (2023)|THRILLER
 F|O Jogo da Invocação (2023)|THRILLER
 F|A Fúria de Becky (2023)|AÇÃO
 F|30 Dias de Noite 1 (2010)|TERROR
@@ -25133,7 +25150,7 @@ F|Pinocchio (2002)|FAMÍLIA
 F|Horse Camp: A Love Tail (2022)|FAMÍLIA
 F|O Carneiro - O Filme: A Fazenda Contra-Ataca (2019)|ANIMAÇÃO
 F|O Voo do Navegador (1986)|AVENTURA
-F|Encolhi a Professora (2015)|FANTASIA
+F|Encolhi a Professora (2015)|FAMÍLIA
 F|Ninguem Segura Esse Bebe (1994)|FAMÍLIA
 F|Tigre (2024)|FAMÍLIA
 F|And the Breadwinner Is (2025)|FAMÍLIA
@@ -25144,7 +25161,7 @@ F|Ella Bella Bingo (2020)|ANIMAÇÃO
 F|Dois Pais para Lulu (2023)|FAMÍLIA
 F|Alta Frequencia (2000)|FAMÍLIA
 F|Angeliena (2021)|FAMÍLIA
-F|LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)|FAMÍLIA
+F|LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)|AVENTURA
 F|Xuxa e o Tesouro da Cidade Perdida (2004)|FAMÍLIA
 F|Barbie Butterfly  A Nova Aventura em Fairytopia (2008)|ANIMAÇÃO
 F|3 Ninjas em Apuros (1995)|FAMÍLIA
@@ -25155,15 +25172,15 @@ F|Minha Familia e o Lobo (2019)|FAMÍLIA
 F|102 Dalmatas (2000)|FAMÍLIA
 F|O Inimigo ao Meu Redor (2019)|FAMÍLIA
 F|Lassie (1994)|FAMÍLIA
-F|LEGO Scooby Doo  Terror com o Cavaleiro Negro (2015)|ANIMAÇÃO
+F|LEGO Scooby Doo  Terror com o Cavaleiro Negro (2015)|FAMÍLIA
 F|Digimon Adventure tri - Capitulo 2 Determinacao (2016)|FICÇÃO CIENTÍFICA
 F|Doutora Brinquedos: Amizade e o melhor remedio (2012)|ANIMAÇÃO
 F|Cacando Fantasmas (2014)|FAMÍLIA
 F|Porch Pirates (2024)|FAMÍLIA
 F|O Grande Mentiroso (2002)|AVENTURA
 F|Alvin e os Esquilos (2007)|FAMÍLIA
-F|Postman Pat: The Movie (2014)|FAMÍLIA
-F|O Susto de Shrek (2010)|FAMÍLIA
+F|Postman Pat: The Movie (2014)|ANIMAÇÃO
+F|O Susto de Shrek (2010)|ANIMAÇÃO
 F|Doces ou Travessuras (2018)|FAMÍLIA
 F|Filhos do Paraiso (1997)|FAMÍLIA
 F|Querida Estiquei o Bebe (1992)|FAMÍLIA
@@ -25195,7 +25212,7 @@ F|Tom e Jerry  O Anel Magico (2002)|FAMÍLIA
 F|Pequenos Espioes 1 (2001)|FAMÍLIA
 F|Larva: Ilhados - O Filme (2020)|ANIMAÇÃO
 F|os Meus e os Nossos (2005)|FAMÍLIA
-F|Cacadores de Dragoes (2008)|ANIMAÇÃO
+F|Cacadores de Dragoes (2008)|FAMÍLIA
 F|Barbie: Um Natal Perfeito (2011)|FAMÍLIA
 F|O Rapaz e o Monstro (2015)|FAMÍLIA
 F|Doutora Brinquedos - Veterinaria (2015)|FAMÍLIA
@@ -25238,7 +25255,7 @@ F|D.P.A. Detetives do Predio Azul - O Filme (2017)|FAMÍLIA
 F|LEGO Star Wars: The Padawan Menace (2011)|ANIMAÇÃO
 F|Corina Uma Baba Perfeita (1994)|FAMÍLIA
 F|Se Meu Fusca Falasse 2 (1997)|AVENTURA
-F|LEGO DC Comics Super Herois: Liga da Justica vs Liga Bizarro (2015)|FAMÍLIA
+F|LEGO DC Comics Super Herois: Liga da Justica vs Liga Bizarro (2015)|ANIMAÇÃO
 F|Le Pupille (2022)|FAMÍLIA
 F|Mogli - O Menino Lobo (1967)|AVENTURA
 F|Team Marco (2020)|FAMÍLIA
@@ -25290,8 +25307,8 @@ F|Percy Jackson e o Mar de Monstros (2013)|FANTASIA
 F|Os Ursinhos de Yellowstone (1963)|FAMÍLIA
 F|Treinando o Papai (2007)|FAMÍLIA
 F|Agente Mirim (2016)|FAMÍLIA
-F|O Baile das Bruxas (2017)|FAMÍLIA
-F|O Filho do Máskara (2005)|AVENTURA
+F|O Baile das Bruxas (2017)|FANTASIA
+F|O Filho do Máskara (2005)|FAMÍLIA
 F|Missao Quase Impossivel (2010)|FAMÍLIA
 F|Klaus (2019)|ANIMAÇÃO
 F|O Diario Da Princesa 1 (2001)|FAMÍLIA
@@ -25348,12 +25365,12 @@ F|Dr. Dolittle 3 (2006)|FAMÍLIA
 F|A Menina e o Leão (2018)|AVENTURA
 F|Ilha Dos Dinossauros (2014)|FICÇÃO CIENTÍFICA
 F|O Pimentinha (1993)|FAMÍLIA
-F|Nancy Drew e o Mistério de Hollywood (2007)|FAMÍLIA
+F|Nancy Drew e o Mistério de Hollywood (2007)|AVENTURA
 F|Caca Fantasmas Na Trilha Do Gelo (2015)|FANTASIA
 F|Caçadoras de Aventuras (1995)|FAMÍLIA
 F|Licoes Para Toda Vida (2003)|FAMÍLIA
 F|Dormindo Fora de Casa (2004)|FAMÍLIA
-F|Dr. Dolittle (1998)|FAMÍLIA
+F|Dr. Dolittle (1998)|FANTASIA
 F|Uma Virada do Destino (1994)|FAMÍLIA
 F|Soul Surfer: Coragem de Viver (2011)|FAMÍLIA
 F|Spot - Um Cão da Pesada (2001)|FAMÍLIA
@@ -25364,7 +25381,7 @@ F|Um Amor de Mãe (2018)|FAMÍLIA
 F|As Fantasias De Nicolas (2021)|ANIMAÇÃO
 F|Uma Escola Atrapalhada (1990)|FAMÍLIA
 F|Um Tio Quase Perfeito (2017)|FAMÍLIA
-F|Pequenas Histórias (2007)|FAMÍLIA
+F|Pequenas Histórias (2007)|FANTASIA
 F|Labirinto: A Magia do Tempo (1986)|FANTASIA
 F|Moana Um Mar de Aventuras (2016)|ANIMAÇÃO
 F|o Golfinho (2018)|AVENTURA
@@ -25412,8 +25429,8 @@ F|Sky High: Super Escola de Heróis (2005)|FAMÍLIA
 F|A Cidadela dos Robinsons (1960)|FAMÍLIA
 F|o Golfinho 2 (2014)|FAMÍLIA
 F|Uma Aventura e Tanto (2017)|FAMÍLIA
-F|Tomorrowland - Um Lugar Onde Nada e impossivel (2015)|AVENTURA
-F|Uma Viagem Extraordinária (2013)|AVENTURA
+F|Tomorrowland - Um Lugar Onde Nada e impossivel (2015)|FAMÍLIA
+F|Uma Viagem Extraordinária (2013)|FAMÍLIA
 F|Esqueceram de Mim 2: Perdido em Nova York (1992)|FAMÍLIA
 F|Tudo Que Uma Garota Quer (2003)|FAMÍLIA
 F|Uma Fada Veio Me Visitar (2023)|FAMÍLIA
@@ -25446,7 +25463,7 @@ F|Zeus & Roxanne (1997)|FAMÍLIA
 F|Separacao e Reencontro (2017)|FAMÍLIA
 F|Cada um tem a Gemea que Merece (2011)|FAMÍLIA
 F|Um Anjo em Minha Vida (1996)|FANTASIA
-F|O Rei Leao 2 (1998)|AVENTURA
+F|O Rei Leao 2 (1998)|ANIMAÇÃO
 F|Um Hóspede do Barulho (1987)|FANTASIA
 F|O Mistério de Robin Hood (1990)|FAMÍLIA
 F|A Incrível História da Pera Gigante (2017)|ANIMAÇÃO
@@ -25478,8 +25495,8 @@ F|As Aventuras de uma Super Professora (2018)|FAMÍLIA
 F|A Cabana (2017)|FAMÍLIA
 F|O Grande Dave (2008)|AVENTURA
 F|Tinker Bell 6 (2014)|ANIMAÇÃO
-F|Convencao das Bruxas (1990)|FANTASIA
-F|Emoji O Filme (2017)|FAMÍLIA
+F|Convencao das Bruxas (1990)|FAMÍLIA
+F|Emoji O Filme (2017)|ANIMAÇÃO
 F|Os Três Mosqueteiros Trapalhões (1980)|FAMÍLIA
 F|Uma Prova de Fé 2: Voltando para Casa (2019)|FAMÍLIA
 F|Free Willy - A Grande Fuga (2010)|FAMÍLIA
@@ -25511,7 +25528,7 @@ F|A.X.L O Cao Robo (2018)|FAMÍLIA
 F|As Aventuras de Shoom (2020)|FAMÍLIA
 F|Na Rédea Curta (2022)|FAMÍLIA
 F|O Bicho Vai Pegar 1 (2006)|AVENTURA
-F|Os Heróis Trapalhões: Uma Aventura na Selva (1988)|AVENTURA
+F|Os Heróis Trapalhões: Uma Aventura na Selva (1988)|FAMÍLIA
 F|Turma da Mônica: Laços (2019)|AVENTURA
 F|Jack (1996)|FAMÍLIA
 F|Luccas Neto em: Dia das Crianças (2019)|AVENTURA
@@ -25532,7 +25549,7 @@ F|Toy Story - Um Mundo de Aventuras (1995)|ANIMAÇÃO
 F|Free Willy 3 - O Resgate (1997)|AVENTURA
 F|Perdido pra Cachorro 3 (2012)|FAMÍLIA
 F|A Ultima Musica (2010)|FAMÍLIA
-F|Tudo Bem no Natal Que Vem (2020)|FANTASIA
+F|Tudo Bem no Natal Que Vem (2020)|FAMÍLIA
 F|Meu Amigo Robô (2019)|FICÇÃO CIENTÍFICA
 F|As Aventuras de Paddington 2 (2017)|AVENTURA
 F|Fantasy Football (2022)|FAMÍLIA
@@ -25565,7 +25582,7 @@ F|Um Anjo em Nossas Vidas (2020)|FAMÍLIA
 F|Ivy e Bean Entram na Dança (2022)|FAMÍLIA
 F|Em Guerra com o Vovô (2020)|FAMÍLIA
 F|Hachiko: Para Sempre (2023)|FAMÍLIA
-F|A Jovem Bruxa (2018)|FANTASIA
+F|A Jovem Bruxa (2018)|FAMÍLIA
 F|Marmaduke (2022)|FAMÍLIA
 F|Pesos Pesados (1995)|FAMÍLIA
 F|Leo (2023)|FAMÍLIA
@@ -25585,8 +25602,8 @@ F|Sonic 3: O Filme (2024)|FAMÍLIA
 F|O Menino e o Tigre (2022)|FAMÍLIA
 F|Prancer: Um Conto de Natal (2022)|FAMÍLIA
 F|João e Maria - Depois do para Sempre (2021)|FAMÍLIA
-F|A Jornada Mágica de Emily (2020)|FAMÍLIA
-F|Irmã de Neve (2024)|AVENTURA
+F|A Jornada Mágica de Emily (2020)|FANTASIA
+F|Irmã de Neve (2024)|FANTASIA
 F|Os Piratas da Rua Debaixo (2020)|AVENTURA
 F|O Futebol ou Eu (2017)|FAMÍLIA
 F|Aya e a Bruxa (2021)|ANIMAÇÃO
@@ -25625,10 +25642,10 @@ F|Babe - O Porquinho Atrapalhado na Cidade (1998)|FAMÍLIA
 F|Operação Divórcio (2021)|FAMÍLIA
 F|Diário de um Banana 3: Dias de Cão (2012)|FAMÍLIA
 F|O Colar de Coralina (2016)|FAMÍLIA
-F|Patrulha Canina: Super Filhotes (2018)|ANIMAÇÃO
+F|Patrulha Canina: Super Filhotes (2018)|FAMÍLIA
 F|Um Conto Americano 3: O Tesouro de Nova Iorque (1998)|ANIMAÇÃO
 F|Deu Zebra! (2005)|FAMÍLIA
-F|Pegasus: Pônei com uma Asa Quebrada (2019)|FAMÍLIA
+F|Pegasus: Pônei com uma Asa Quebrada (2019)|FANTASIA
 F|Uma Segunda Chance: Rivais! (2019)|FAMÍLIA
 F|Hook - A Volta do Capitao Gancho (1991)|FAMÍLIA
 F|Uma História de Natal Natalina (2022)|FAMÍLIA
@@ -25684,7 +25701,7 @@ F|Jogada de Mestre (2000)|FAMÍLIA
 F|Ugly Benny (2014)|FAMÍLIA
 F|Asterix & Obelix Contra Cesar (1999)|FAMÍLIA
 F|Rugrats em Paris  O Filme (2000)|FAMÍLIA
-F|Tom e Jerry  A Fantastica Fabrica de Chocolates (2017)|ANIMAÇÃO
+F|Tom e Jerry  A Fantastica Fabrica de Chocolates (2017)|FAMÍLIA
 F|Uma Equipe Boa pra Cachorro (2022)|FAMÍLIA
 F|Menino Maluquinho 2 A Aventura (1998)|FAMÍLIA
 F|Virei Um Peixe! (2000)|FAMÍLIA
@@ -25726,7 +25743,7 @@ F|De Portas Abertas Para o Natal (2022)|CINEMA TV
 F|A Magia Começa na Rocha Encantada (2025)|ANIMAÇÃO
 F|Um Amor com Sabor de Natal (2022)|CINEMA TV
 F|Quem Vai Salvar o Natal? 2 (2025)|FAMÍLIA
-F|A Incrivel Jornada II Perdidos em Sao Francisco (1996)|AVENTURA
+F|A Incrivel Jornada II Perdidos em Sao Francisco (1996)|FAMÍLIA
 F|Atlantis: O Retorno de Milo (2003)|ANIMAÇÃO
 F|As Novas Aventuras do Fusca (1974)|FAMÍLIA
 F|A Casa de Ação de Graças (2013)|CINEMA TV
@@ -25748,7 +25765,7 @@ F|Quem Vê Cara Não Vê Coração (1989)|FAMÍLIA
 F|Cidade das Sombras (2008)|FANTASIA
 F|As Novas Viagens de Simbad (1973)|FAMÍLIA
 F|A Caminho de Casa (2019)|FAMÍLIA
-F|Muppets do Espaço (1999)|FAMÍLIA
+F|Muppets do Espaço (1999)|FICÇÃO CIENTÍFICA
 F|Charlie Brown (1980)|ANIMAÇÃO
 F|ZUMBI Tona com Os Vizinhos Green (2022)|FAMÍLIA
 F|As Cronicas de Narnia - Principe Caspian (2008)|FAMÍLIA
@@ -25761,7 +25778,7 @@ F|O Jeremias (2016)|FAMÍLIA
 F|Menino Maluquinho: O Filme (1995)|FAMÍLIA
 F|A Busca pelo Ouro de Tom Sawyer [Dublagem Nao Oficial] (2023)|FAMÍLIA
 F|As Aventuras de Peter Pan (1953)|FANTASIA
-F|A Estranha Vida De Timothy Green (2012)|FAMÍLIA
+F|A Estranha Vida De Timothy Green (2012)|FANTASIA
 F|Pets Unidos (2019)|ANIMAÇÃO
 F|Procura-se um dono (2012)|FAMÍLIA
 F|Luccas Neto em: O Mapa do Tesouro 2 (2021)|FAMÍLIA
@@ -25803,9 +25820,9 @@ F|Super Quem? Heróis Por Acidente (2022)|FAMÍLIA
 F|Chapeuzinho Vermelho - Herança de Família (2022)|FANTASIA
 F|Um Paparazzi Animal (2019)|FAMÍLIA
 F|Entre Pais e Filhos (2024)|FAMÍLIA
-F|Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)|AVENTURA
+F|Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)|FAMÍLIA
 F|Franklin! (2024)|ANIMAÇÃO
-F|Os Peludos (2022)|FAMÍLIA
+F|Os Peludos (2022)|FANTASIA
 F|Pinóquio (2022) (2022)|FAMÍLIA
 F|Férias de Verão (2023)|FAMÍLIA
 F|Branca de Neve [Cinema] - 2025|FAMÍLIA
@@ -25839,8 +25856,8 @@ F|O Céu de Outubro (1999)|FAMÍLIA
 F|Uma Mensagem Através do Tempo (2019)|FAMÍLIA
 F|A Menina que Acredita em Milagres (2021)|FAMÍLIA
 F|Victoria e Mistério (2021)|FAMÍLIA
-F|Uma Noite no Museu 2 (2009)|FANTASIA
-F|A Princesa e o Feitiço do Tempo (2022)|FAMÍLIA
+F|Uma Noite no Museu 2 (2009)|FAMÍLIA
+F|A Princesa e o Feitiço do Tempo (2022)|FANTASIA
 F|Abracadabra 2 (2022)|FAMÍLIA
 F|Modo Herói (2021)|FAMÍLIA
 F|Time do Coração (2022)|FAMÍLIA
@@ -25850,7 +25867,7 @@ F|De Volta para Casa (2020) (2020)|FAMÍLIA
 F|Um Filme Minecraft (2025)|FAMÍLIA
 F|Faça Um Desejo! (2020)|FANTASIA
 F|Copperman - Um Herói Especial (2019)|FAMÍLIA
-F|12 Horas Para o Fim do Mundo (2022)|FAMÍLIA
+F|12 Horas Para o Fim do Mundo (2022)|FICÇÃO CIENTÍFICA
 F|Noelle (2019)|FANTASIA
 F|Big Trip 2 Special Delivery (2022)|FAMÍLIA
 F|Debaixo do Píer (2023)|ANIMAÇÃO
@@ -25873,7 +25890,7 @@ F|Luccas Neto em: Acampamento de Férias 3 (2021)|FAMÍLIA
 F|A Família Addams 2 (1993)|FAMÍLIA
 F|A Guerra dos Botões (2011)|FAMÍLIA
 F|Ali Babá e os Quarenta Ladrões (1972)|FAMÍLIA
-F|A Fada do Dente (2022)|ANIMAÇÃO
+F|A Fada do Dente (2022)|FAMÍLIA
 F|Rock My Heart (2017)|FAMÍLIA
 F|Blankman: Um Super-Herói Muito Atrapalhado (1994)|AVENTURA
 F|Reuniao De Família Natal Especial (2019)|FAMÍLIA
@@ -25899,13 +25916,13 @@ F|Cheios de Graça (2022)|FAMÍLIA
 F|Convencao das Bruxas (2020)|FAMÍLIA
 F|Cinderella (2015)|FANTASIA
 F|Um Novo Conto de Cinderela (2018)|FAMÍLIA
-F|Super Urso: Um Resgate na Cidade Grande (2019)|FAMÍLIA
+F|Super Urso: Um Resgate na Cidade Grande (2019)|ANIMAÇÃO
 F|Dino Trem: Ilha da Aventura (2021)|ANIMAÇÃO
 F|David e os Duendes de Natal (2021)|FAMÍLIA
 F|Natal Outra Vez? (2022)|FAMÍLIA
 F|Acampamento em Família (2022)|FAMÍLIA
 F|A Fantástica Fábrica de Chocolate (1971)|FANTASIA
-F|Ponyo - Uma Amizade que Veio do Mar (2008)|FAMÍLIA
+F|Ponyo - Uma Amizade que Veio do Mar (2008)|ANIMAÇÃO
 F|Camp Hideout (2023)|FAMÍLIA
 F|Um Fiasco de Férias (2024)|FAMÍLIA
 F|Paddington: Uma Aventura na Floresta (2024)|FAMÍLIA
@@ -25997,7 +26014,7 @@ F|Miss Potter (2006)|FAMÍLIA
 F|O Melhor Verão da Minha Vida (2018)|FAMÍLIA
 F|Elio (2025)|ANIMAÇÃO
 F|Alibi.com 2 (2023)|FAMÍLIA
-F|O Menino que Queria Ser Rei (2019)|FANTASIA
+F|O Menino que Queria Ser Rei (2019)|FAMÍLIA
 F|Sonic 2: O Filme (2022)|FAMÍLIA
 F|Esquadrão Secreto (2022)|FAMÍLIA
 F|Espantosa e Horrorosa (2025)|FAMÍLIA
@@ -26025,7 +26042,7 @@ F|A Fita Cassete (2021)|FAMÍLIA
 F|O Lobo E O Leão (2021)|FAMÍLIA
 F|Togo (2019)|AVENTURA
 F|Invencível (2025)|FAMÍLIA
-F|Wish: O Poder dos Desejos (2023)|AVENTURA
+F|Wish: O Poder dos Desejos (2023)|ANIMAÇÃO
 F|O Lendário Cão Guerreiro (2022)|FAMÍLIA
 F|Procura-se Gonker (2023)|FAMÍLIA
 F|Flow (2024)|ANIMAÇÃO
@@ -26287,7 +26304,7 @@ F|A Escalada (2002) (2002)|AÇÃO
 F|O Atirador 2 (2002)|AÇÃO
 F|Rede de Corrupcao (2001)|CRIME
 F|Quebrando Regras (2008)|AÇÃO
-F|Até a Morte (2007)|THRILLER
+F|Até a Morte (2007)|CRIME
 F|Zona Desmilitarizada (2018)|AÇÃO
 F|A Vinganca do Dragao (1979)|AÇÃO
 F|Maquina Mortifera 3 (1992)|CRIME
@@ -26621,7 +26638,7 @@ F|Desespero Profundo (2024)|AÇÃO
 F|Xeque Mate (2024)|AÇÃO
 F|A Vilã (2017)|CRIME
 F|Hitman O Rei dos Assassinos (1998)|THRILLER
-F|Block Z (2020)|THRILLER
+F|Block Z (2020)|AÇÃO
 F|Uma Corrida Pela Vida (2016)|AÇÃO
 F|Predadores (2017)|AÇÃO
 F|Jacob Tyler (2024)|AÇÃO
@@ -26703,7 +26720,7 @@ F|Elyas (2024)|AÇÃO
 F|Na Mira dos Mercenários (2023)|AÇÃO
 F|Quando Bangladesh Chorou (2023)|THRILLER
 F|Night Cops (2023)|AÇÃO
-F|O Reino (2007)|AÇÃO
+F|O Reino (2007)|THRILLER
 F|Batalha Real (2000)|AÇÃO
 F|Risque - 2025 (L) (2025)|CRIME
 F|684: Unidade de Combate (2003)|AÇÃO
@@ -26776,7 +26793,7 @@ F|UFC on ESPN 70: Lewis vs. Teixeira (2025)|AÇÃO
 F|Operação França (1971)|AÇÃO
 F|O Matador (2005)|AÇÃO
 F|Fúria Sobre Rodas (2003) (2003)|AÇÃO
-F|Feito na América (2017)|CRIME
+F|Feito na América (2017)|AÇÃO
 F|O Atirador: Legado (2014)|AÇÃO
 F|O Doutrinador (2018)|CRIME
 F|Cade a Minha Entrega (2009)|AÇÃO
@@ -26838,7 +26855,7 @@ F|Segurança em Risco (2017)|THRILLER
 F|Estrada do Crime (2018)|CRIME
 F|A Negociadora (2022)|AÇÃO
 F|A Confissão (2005)|AÇÃO
-F|Na Mira (2023)|AÇÃO
+F|Na Mira (2023)|THRILLER
 F|Loucos por Justiça (2020)|AÇÃO
 F|Caça Implacável (2022)|AÇÃO
 F|Linha de Fogo (2025)|AÇÃO
@@ -27171,7 +27188,7 @@ F|Coracao de Dragao 1 (1996)|AVENTURA
 F|Mil Seculos Antes de Cristo (1966)|FANTASIA
 F|Mayday (2021)|FANTASIA
 F|One Piece Filme 10  Strong World (2009)|ANIMAÇÃO
-F|Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)|ANIMAÇÃO
+F|Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)|FANTASIA
 F|Bird (2024)|FANTASIA
 F|Faust (2011)|FANTASIA
 F|Fallen (2016)|FANTASIA
@@ -27194,7 +27211,7 @@ F|Morte de um Unicornio (2025)|FANTASIA
 F|A Torre de Gelo (2025)|FANTASIA
 F|Os Quatro 3 - A Batalha Final (2014)|FANTASIA
 F|A Antena (2020)|FANTASIA
-F|Isekai Quartet Movie Another World (2022)|FANTASIA
+F|Isekai Quartet Movie Another World (2022)|ANIMAÇÃO
 F|O Novissimo Testamento (2015)|FANTASIA
 F|Liga da Justica: Sombria (2017)|FANTASIA
 F|Loucos por Dinheiro (2012)|FANTASIA
@@ -27220,7 +27237,7 @@ F|Uma Aventura Lego (2014)|ANIMAÇÃO
 F|O Aviso (2018)|FANTASIA
 F|Starve Acre (2024)|FANTASIA
 F|Legiao (2010)|FANTASIA
-F|Naruto Shippuden: O Filme (2007)|ANIMAÇÃO
+F|Naruto Shippuden: O Filme (2007)|FANTASIA
 F|Coracao de Dragao 4 - A Batalha pelo Coracao de Fogo (2017)|FANTASIA
 F|Dr Dolittle 4 (2008)|FAMÍLIA
 F|Daaaaaali (2024)|FANTASIA
@@ -27234,7 +27251,7 @@ F|Principe Lu e a Lenda do Dragao (2024)|FANTASIA
 F|Unwelcome (2023)|FANTASIA
 F|The Show (2021)|FANTASIA
 F|Festa da Salsicha (2016)|ANIMAÇÃO
-F|Iceman A Roda do Tempo (2014)|AVENTURA
+F|Iceman A Roda do Tempo (2014)|FANTASIA
 F|Sete Minutos Depois da Meia Noite (2016)|FANTASIA
 F|Uma Casa em Jerusalem (2023)|FANTASIA
 F|Sexo Drogas e Jingle Bells (2015)|AVENTURA
@@ -27326,7 +27343,7 @@ F|My Little Pony: O Filme (2017)|FANTASIA
 F|Gremlins (1984)|FANTASIA
 F|Os Dragões de Camelot (2014)|FANTASIA
 F|O Pacto (2006) (2006)|FANTASIA
-F|A Estrela de Belem (2017)|FAMÍLIA
+F|A Estrela de Belem (2017)|ANIMAÇÃO
 F|De Volta ao Jardim Secreto (2000)|FANTASIA
 F|Turma da Mônica Jovem: Reflexos do Medo (2024)|FANTASIA
 F|o Bárbaro (2011)|FANTASIA
@@ -27399,7 +27416,7 @@ F|A Fantastica Fábrica de Chocolate (2005) (2005)|FAMÍLIA
 F|A Montanha Enfeitiçada (1975)|FAMÍLIA
 F|Meu Monstro de Estimação (2007)|FAMÍLIA
 F|Luccas Neto em: O Plano dos Vilões (2022)|FAMÍLIA
-F|Detetives do Predio Azul 2 (2018)|FANTASIA
+F|Detetives do Predio Azul 2 (2018)|FAMÍLIA
 F|A Noite do Chupacabras (2011)|FANTASIA
 F|Fúria de Titãs 2 (2012)|FANTASIA
 F|Presas no Paraíso (2019)|FANTASIA
@@ -27415,7 +27432,7 @@ F|Especial De Natal Porta Dos Fundos - A Primeira Tentacao De Cristo (2019)|FANT
 F|Encontro com um Anjo (1987)|FANTASIA
 F|Circo dos Horrores - Aprendiz de Vampiro (2009)|FANTASIA
 F|Os Cavaleiros do Zodíaco: A Lenda dos Defensores de Atena (1988)|ANIMAÇÃO
-F|Tom and Jerry: Back to Oz (2016)|FANTASIA
+F|Tom and Jerry: Back to Oz (2016)|ANIMAÇÃO
 F|Pokémon 7: Alma Gêmea (2004)|ANIMAÇÃO
 F|Uma Dobra no Tempo (2018)|FAMÍLIA
 F|A Rainha da Noite (2023)|FANTASIA
@@ -27426,7 +27443,7 @@ F|A Lua (2012)|FANTASIA
 F|Halloween 2 (2018)|FANTASIA
 F|O Estranho Mundo de Jack (1993)|FANTASIA
 F|The Ash Lad Em Busca do Castelo Dourado (2019)|FANTASIA
-F|A Lenda da Befana (2018)|FANTASIA
+F|A Lenda da Befana (2018)|FAMÍLIA
 F|A Criança Zombie (2019)|FANTASIA
 F|O Guerreiro Silencioso (2009)|FANTASIA
 F|Abigail e a Cidade Proibida (2019)|AVENTURA
@@ -27437,7 +27454,7 @@ F|Mad God (2021)|ANIMAÇÃO
 F|Dona Flor e Seus Dois Maridos (1976)|FANTASIA
 F|Loja de Unicornios (2017)|FANTASIA
 F|Dragonball Evolution (2009)|FANTASIA
-F|Virei um Gato (2016)|FANTASIA
+F|Virei um Gato (2016)|FAMÍLIA
 F|Super Monstros - Superamigos para Sempre (2019)|ANIMAÇÃO
 F|Pequenos Grandes Astros (2002)|FANTASIA
 F|Ted 2 (2015)|FANTASIA
@@ -27447,17 +27464,17 @@ F|Branca de Neve e o Cacador (2012)|AVENTURA
 F|Highlander 2: A Ressurreição (1991)|FANTASIA
 F|Muito Além do Ordinário (2019)|FANTASIA
 F|Deu A Louca Em Hollywood (2007)|FANTASIA
-F|Viagem Sem Destino (2002)|FANTASIA
+F|Viagem Sem Destino (2002)|AVENTURA
 F|Clube dos Pervertidos (2004)|FANTASIA
 F|Jumanji (1995)|FAMÍLIA
 F|Ted (2012)|FANTASIA
 F|A Maldição (1996) (1996)|FANTASIA
 F|Darkman 2: O Retorno de Durant (1995)|FANTASIA
-F|Arthur e os Minimoys (2006)|FANTASIA
+F|Arthur e os Minimoys (2006)|FAMÍLIA
 F|Natal Shrektacular do Burro (2010)|ANIMAÇÃO
 F|Marte Ataca! (1996)|FICÇÃO CIENTÍFICA
 F|A Incrivel Historia de Adaline (2015)|FANTASIA
-F|Gato de Botas (2011)|ANIMAÇÃO
+F|Gato de Botas (2011)|FAMÍLIA
 F|Historia de um Assassino (2006)|FANTASIA
 F|Cidade dos Anjos (1998)|FANTASIA
 F|Samurai X 2: O Inferno de Kyoto (2014)|FANTASIA
@@ -27482,7 +27499,7 @@ F|Hellraiser - Renascido do Inferno (1987)|FANTASIA
 F|Maya (III) (2020)|FANTASIA
 F|A Forma da Agua (2017)|FANTASIA
 F|O Mestre dos Desejos (1997)|FANTASIA
-F|2019: O Ano da Extinção (2010)|FICÇÃO CIENTÍFICA
+F|2019: O Ano da Extinção (2010)|FANTASIA
 F|Medusa (2021)|FANTASIA
 F|O Escorpiao Rei 4 (2015)|FANTASIA
 F|O Professor Aloprado (1996)|FANTASIA
@@ -27527,12 +27544,12 @@ F|9 Satra: A Lenda do Muay Thai (2018)|ANIMAÇÃO
 F|Mavka: Aventura na Floresta (2023)|ANIMAÇÃO
 F|O Último Sacrifício (2024)|FANTASIA
 F|As Aventuras de Tadeo e a Tábua de Esmeralda (2022)|FANTASIA
-F|Nelly Rapp e o Espelho da Morte (2023)|FANTASIA
+F|Nelly Rapp e o Espelho da Morte (2023)|AVENTURA
 F|O Hobbit: Uma Jornada Inesperada (2012)|FANTASIA
 F|O Mestre da Fumaça (2023)|FANTASIA
 F|O Fantástico Mundo de Blaze (2022)|FANTASIA
 F|Esticando a Festa (2021)|FANTASIA
-F|A Pedra Magica (2009)|FANTASIA
+F|A Pedra Magica (2009)|FAMÍLIA
 F|Tequila Repasado (2023)|FANTASIA
 F|HollyBlood (2022)|FANTASIA
 F|Querido David (2023)|FANTASIA
@@ -27573,7 +27590,7 @@ F|Big Gold Brick (2022)|FANTASIA
 F|Mortal (2020)|FANTASIA
 F|Vale dos Deuses (2020)|FANTASIA
 F|Lâmina Dos 47 Ronins (2022)|FANTASIA
-F|Feitiçaria (2023)|FANTASIA
+F|Feitiçaria (2023)|AVENTURA
 F|Bela Maldição (2021)|FANTASIA
 F|Peter Pan: Pesadelo na Terra do Nunca (2025)|FANTASIA
 F|The Witcher: Lenda do Lobo (2021)|FANTASIA
@@ -27606,7 +27623,7 @@ F|A Profecia do Mal (2023)|FICÇÃO CIENTÍFICA
 F|Jovens Bruxas: Nova Irmandade (2020)|FANTASIA
 F|Liga da Justica de Zack Snyder [CROP] (2021)|AVENTURA
 F|O Mito (2005)|FANTASIA
-F|O Jardim Secreto (2020)|FAMÍLIA
+F|O Jardim Secreto (2020)|FANTASIA
 F|O Mestre das Sombras (2022)|FANTASIA
 F|Nas Trevas (2018)|FANTASIA
 F|Coelhos Assassinos (2024)|FANTASIA
@@ -27649,7 +27666,7 @@ F|The Mortuary Collection (2020)|FANTASIA
 F|Fuuto PI The Portrait of Kamen Rider Skull (2024)|ANIMAÇÃO
 F|O Despertal do Mal (2022)|FANTASIA
 F|A Lenda do Rei Macaco: A Volta do Heroi (2015)|ANIMAÇÃO
-F|A Bruxinha (2002)|AVENTURA
+F|A Bruxinha (2002)|FAMÍLIA
 F|A Mao Assassina (1999)|FANTASIA
 F|Abraham Lincoln Cacador de Vampiros (2012)|FANTASIA
 F|O Invisivel (2007)|FANTASIA
@@ -27755,7 +27772,7 @@ F|Palooza Pura Curticao (2013)|FANTASIA
 F|A Grande Muralha (2016)|FANTASIA
 F|O Dom da Serpente (2020)|FANTASIA
 F|Encontro Marcado (1998)|FANTASIA
-F|Tom E Jerry O Dragao Perdido (2014)|ANIMAÇÃO
+F|Tom E Jerry O Dragao Perdido (2014)|FAMÍLIA
 F|Dragon Ball: A Caminho do Poder (1996)|ANIMAÇÃO
 F|Eragon (2006)|FAMÍLIA
 F|Amaldiçoado (2013)|FANTASIA
@@ -27791,7 +27808,7 @@ F|Mansão Mal-Assombrada (2023)|FANTASIA
 F|Hellboy e o Homem Torto (2024)|FANTASIA
 F|O Jantar Está Servido (2020)|FANTASIA
 F|O Salvador de Almas (2022)|FANTASIA
-F|Sri Asih (2022)|FANTASIA
+F|Sri Asih (2022)|FICÇÃO CIENTÍFICA
 F|A Maldição da Bruxa (2018)|FANTASIA
 F|O Guardiao Dos Mundos (2018)|FANTASIA
 F|Os Instrumentos Mortais (2013)|FANTASIA
@@ -27855,7 +27872,7 @@ F|Os Novos Vingadores (2018)|FANTASIA
 F|Gremlins 2: A Nova Geração (1990)|FANTASIA
 F|Fullmetal Alchemist: A Alquimia Final (2022)|FANTASIA
 F|Warcraft O Primeiro Encontro de Dois Mundos (2016)|FANTASIA
-F|Tinker Bell 2 (2009)|AVENTURA
+F|Tinker Bell 2 (2009)|ANIMAÇÃO
 F|o Fantasminha Camarada (1995)|FAMÍLIA
 F|O Destino de Jupiter (2015)|FANTASIA
 F|Joao e Maria Cacadores de Bruxas (2013)|FANTASIA
@@ -27897,7 +27914,7 @@ F|Vampiros de John Carpenter (1998)|FANTASIA
 F|Mortal Kombat 1 (1995)|FANTASIA
 F|Melodia do Mal (2023)|FANTASIA
 F|O Portão (1987)|FANTASIA
-F|Mortal Kombat Legends: A Vingança de Scorpion (2020)|ANIMAÇÃO
+F|Mortal Kombat Legends: A Vingança de Scorpion (2020)|FANTASIA
 F|Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)|FANTASIA
 F|Kaamelott: Parte 1 (2021)|FANTASIA
 F|Along With the Gods: The Last 49 Days (2018)|FANTASIA
@@ -27923,7 +27940,7 @@ F|Stardust - O Mistério da Estrela (2007)|FAMÍLIA
 F|A Princesa e o Dragao (2018)|ANIMAÇÃO
 F|Thor (2011)|FANTASIA
 F|O Elfo Construtor (2023)|FANTASIA
-F|Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|FANTASIA
+F|Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)|ANIMAÇÃO
 F|Histórias Que Nossas Babás Não Contavam (1979)|FANTASIA
 F|Questão de Tempo (2013)|FANTASIA
 F|O Mestre dos Desejos 2 - O Mal Nunca Morre (1999)|FANTASIA
@@ -27945,21 +27962,21 @@ F|A Garota da Capa Vermelha (2011)|FANTASIA
 F|Joe e as Baratas (1996)|FANTASIA
 F|Uma Noite no Museu 3 - O Segredo da Tumba (2014)|FAMÍLIA
 F|O Feitico de Aquila (1985)|FANTASIA
-F|Os Smurfs 2 (2013)|FAMÍLIA
+F|Os Smurfs 2 (2013)|FANTASIA
 F|Seu Passado a Espera (1986)|FANTASIA
 F|Não Abra Jamais (2016)|FANTASIA
-F|Nanny McPhee: A Babá Encantada (2005)|FANTASIA
+F|Nanny McPhee: A Babá Encantada (2005)|FAMÍLIA
 F|Uma Noite Alucinante 3 (1992)|FANTASIA
 F|Lendas da Guerra [Dublagem Nao Oficial] (2020)|FANTASIA
 F|O Rei da Montanha (2017)|FANTASIA
-F|Pokémon 3: O Feitiço dos Unown (2000)|ANIMAÇÃO
+F|Pokémon 3: O Feitiço dos Unown (2000)|FAMÍLIA
 F|Contos do Amanhã (2020)|FANTASIA
 F|Stoyan [Dublagem Nao Oficial] (2022)|FANTASIA
 F|Desculpe te Incomodar (2018)|FICÇÃO CIENTÍFICA
 F|Scooby-Doo! e a Maldição do Monstro do Lago (2010)|AVENTURA
 F|Alice no País das Maravilhas (2010)|FANTASIA
 F|Te Amarei Para Sempre (2009)|FANTASIA
-F|Harry Potter e as Relíquias da Morte - Parte 1 (2010)|FANTASIA
+F|Harry Potter e as Relíquias da Morte - Parte 1 (2010)|AVENTURA
 F|Um Faz de Conta que Acontece (2008)|FAMÍLIA
 F|Freaky: No Corpo de um Assassino (2020)|FANTASIA
 F|A Chefinha (2019)|FANTASIA
@@ -28007,11 +28024,11 @@ F|Mundo em Caos (2021)|FANTASIA
 F|Mulher maravilha (2017)|FANTASIA
 F|Wicked (2024)|FANTASIA
 F|Shazam! Fúria dos Deuses (2023)|FANTASIA
-F|A Origem (2018)|AVENTURA
+F|A Origem (2018)|FANTASIA
 F|Perdida (2023)|FANTASIA
 F|Aquaman (2018)|FANTASIA
 F|Doutor Sono (2019)|FANTASIA
-F|A Lenda de Ochi (2025)|AVENTURA
+F|A Lenda de Ochi (2025)|FAMÍLIA
 F|Aladdin (2019) (2019)|FANTASIA
 F|Harry Potter e a Ordem da Fênix (2007)|FANTASIA
 F|A Incrível História de Henry Sugar (2023)|AVENTURA
@@ -37166,7 +37183,7 @@ F|O Golpe De Ouro (2018)|AVENTURA
 F|Xuxa e os Duendes (2001)|FANTASIA
 F|Terra a Deriva 2 (2023)|LANÇAMENTO
 F|A Estrada (2009)|AVENTURA
-F|Batman 4 - Batman & Robin (1997)|FICÇÃO CIENTÍFICA
+F|Batman 4 - Batman & Robin (1997)|AVENTURA
 F|O Comboio do Medo (1977)|AVENTURA
 F|Sou Espiao (2002)|AVENTURA
 F|Road to Damascus (2021)|AVENTURA
@@ -37183,7 +37200,7 @@ F|O Forasteiro - Violencia Sem Limites (2012)|AVENTURA
 F|Grand Tour (2024)|AVENTURA
 F|Inimigos de Sangue (2013)|AVENTURA
 F|Turma da Monica em Uma Aventura no Tempo (2007)|AVENTURA
-F|Os Rugrats e os Thornberrys Vao Aprontar (2003)|ANIMAÇÃO
+F|Os Rugrats e os Thornberrys Vao Aprontar (2003)|FAMÍLIA
 F|o Curioso (2006)|ANIMAÇÃO
 F|Canguru Jack (2003)|AVENTURA
 F|Gundala A Ascensao de um Heroi (2019)|AVENTURA
@@ -37202,7 +37219,7 @@ F|O Homem das Cavernas (2018)|ANIMAÇÃO
 F|Khumba (2013)|AVENTURA
 F|De Volta ao Sitio do Picapau Amarelo - 0|FAMÍLIA
 F|Triplo X 2 - Estado de Emergencia (2005)|AVENTURA
-F|Flash Gordon (1980)|FICÇÃO CIENTÍFICA
+F|Flash Gordon (1980)|AVENTURA
 F|Ferias Frustradas (2015)|AVENTURA
 F|Robin Hood: O Principe dos Ladroes (1991)|AVENTURA
 F|Monstros A Maldicao do Dragao (2024)|AVENTURA
@@ -37215,7 +37232,7 @@ F|Vigaristas (2008)|AVENTURA
 F|Nausicaä do Vale do Vento (1984)|ANIMAÇÃO
 F|Caca às Bruxas (2011)|FANTASIA
 F|American Girl - Lea e a Grande Aventura no Brasil (2016)|FAMÍLIA
-F|Superman 3 (1983)|FICÇÃO CIENTÍFICA
+F|Superman 3 (1983)|AÇÃO
 F|Stargate: A Arca da Verdade (2008)|AVENTURA
 F|Aguia de Aco 4 - O Combate Final (1995)|AVENTURA
 F|A Marca (2004)|AVENTURA
@@ -37234,7 +37251,7 @@ F|Digimon Adventure tri - Capitulo 4 Perda (2017)|FAMÍLIA
 F|Zootopia 2 (2025)|ANIMAÇÃO
 F|A Fuga do Planeta Terra (2013)|ANIMAÇÃO
 F|Survive (2024)|AVENTURA
-F|Skyline - Alem do Horizonte (2017)|FICÇÃO CIENTÍFICA
+F|Skyline - Alem do Horizonte (2017)|AVENTURA
 F|Hero Dog: The Journey Home (2021)|AVENTURA
 F|16 Quadras (2006)|AVENTURA
 F|Amazonia (2013)|FAMÍLIA
@@ -37310,7 +37327,7 @@ F|Tainá 3: A Origem (2011)|FAMÍLIA
 F|A Lenda do Tesouro Perdido (2004)|AVENTURA
 F|Operacao Fronteira (2019)|AVENTURA
 F|Comando Para Matar (1985)|AVENTURA
-F|Okja (2017)|AVENTURA
+F|Okja (2017)|FICÇÃO CIENTÍFICA
 F|Operação Zodíaco (2012)|AVENTURA
 F|A Lagoa Azul (1980)|AVENTURA
 F|Os Mercenarios 2 (2012)|AVENTURA
@@ -37430,7 +37447,7 @@ F|Os Três Mosqueteiros (2011)|AVENTURA
 F|Caindo na Estrada (2000)|AVENTURA
 F|Missão: Impossível 3 (2006)|AVENTURA
 F|Gato Galáctico e O Feitiço do Tempo (2024)|AVENTURA
-F|X-Men 2 (2003)|AVENTURA
+F|X-Men 2 (2003)|FICÇÃO CIENTÍFICA
 F|O Reino das Espadas (2018)|AVENTURA
 F|Furia em Alto Mar (2018)|AVENTURA
 F|Anaconda (1997)|AVENTURA
@@ -37465,7 +37482,7 @@ F|Jungle - Protegendo a Selva (2019)|AVENTURA
 F|Onda de Choque (2017)|AVENTURA
 F|Armageddon (1998)|FICÇÃO CIENTÍFICA
 F|Limite Da Honra (2017)|AVENTURA
-F|Paul: O Alien Fugitivo (2011)|FICÇÃO CIENTÍFICA
+F|Paul: O Alien Fugitivo (2011)|AVENTURA
 F|A Gente Se Ve Ontem (2019)|FICÇÃO CIENTÍFICA
 F|Naufrago (2000)|AVENTURA
 F|Todos a Bordo (1996)|AVENTURA
@@ -37503,7 +37520,7 @@ F|O Pequeno Orfao (2018)|FAMÍLIA
 F|Doze é Demais 2 (2005)|AVENTURA
 F|Star Wars 5 (1980)|FICÇÃO CIENTÍFICA
 F|Guerra dos Mundos (2005)|AVENTURA
-F|Acampamento Intergaláctico (2022)|FICÇÃO CIENTÍFICA
+F|Acampamento Intergaláctico (2022)|AVENTURA
 F|O Duelista (2016)|AVENTURA
 F|Big Bad (2016)|AVENTURA
 F|Hércules (2014)|AVENTURA
@@ -37565,8 +37582,8 @@ F|Capitão América 2: O Soldado Invernal (2014)|AVENTURA
 F|Desbravadores (2007)|AVENTURA
 F|Ouro e Cobiça (2016)|AVENTURA
 F|Dois Loucos com Sorte (1983)|AVENTURA
-F|Luccas Neto em: O Meu Aniversário (2023)|FAMÍLIA
-F|Ivy e Bean (2022)|AVENTURA
+F|Luccas Neto em: O Meu Aniversário (2023)|AVENTURA
+F|Ivy e Bean (2022)|FAMÍLIA
 F|Zack e Cody: O Filme (2011)|CINEMA TV
 F|Amor à Venda (2021)|AVENTURA
 F|Attack on Titan: O Último Ataque (2024)|AVENTURA
@@ -37629,7 +37646,7 @@ F|Ender's Game: O Jogo do Exterminador (2013)|FICÇÃO CIENTÍFICA
 F|Vidas à Deriva (2018)|AVENTURA
 F|Dunki (2023)|AVENTURA
 F|Pantera Negra (2018)|AVENTURA
-F|Hardcore: Missão Extrema (2015)|AVENTURA
+F|Hardcore: Missão Extrema (2015)|FICÇÃO CIENTÍFICA
 F|Strain 100 (2020)|AVENTURA
 F|A Cidade das Criancas (2008)|FANTASIA
 F|Reino do Superman (2019)|ANIMAÇÃO
@@ -37669,7 +37686,7 @@ F|O Tesouro da Montanha Nebulosa (2023)|AVENTURA
 F|Bunyan e Babe: Os Amigos da Floresta (2017)|ANIMAÇÃO
 F|Em Nome do Rei 3 A Ultima Missao (2014)|AVENTURA
 F|Ayalaan (2024)|AVENTURA
-F|O Ataque dos Dinossauros (2022)|FICÇÃO CIENTÍFICA
+F|O Ataque dos Dinossauros (2022)|AVENTURA
 F|El Halcon Sed de Venganza (2023)|AVENTURA
 F|O Outro Lado do Ceu (2001)|FAMÍLIA
 F|Kamen Rider Gotchard The Future Daybreak (2024)|AVENTURA
@@ -37694,7 +37711,7 @@ F|Deu a Louca na Branca de Neve (2009)|ANIMAÇÃO
 F|Gueules noires (2023)|AVENTURA
 F|Os Mercenarios (2010)|AVENTURA
 F|A 200 Metros (2020)|AVENTURA
-F|o Carneiro: O Filme (2015)|FAMÍLIA
+F|o Carneiro: O Filme (2015)|ANIMAÇÃO
 F|Destruicao - Los Angeles (2020)|AVENTURA
 F|As Tartarugas Ninja (1990)|FAMÍLIA
 F|Ultraman Taiga: Clímax da Nova Geração (2020)|AVENTURA
@@ -37716,7 +37733,7 @@ F|Boa A Cobra Assassina (2006)|AVENTURA
 F|Vida de Cabra (2024)|AVENTURA
 F|Fuga de Los Angeles (1996)|FICÇÃO CIENTÍFICA
 F|Robosapien - Meu Melhor Amigo (2013)|FAMÍLIA
-F|Surpresas da Vida (2004)|FANTASIA
+F|Surpresas da Vida (2004)|AVENTURA
 F|Lena and Snowball (2021)|FAMÍLIA
 F|13 Dias no Lago da Morte (2024)|LANÇAMENTO
 F|Superman: Sem Limites (2013)|ANIMAÇÃO
@@ -37739,11 +37756,11 @@ F|Eternamente Jovem (1992)|FANTASIA
 F|A princesa e o piloto (2011)|ANIMAÇÃO
 F|Liga da Justica: Deuses e Monstros (2015)|FANTASIA
 F|O Homem com Punhos de Ferro 2 (2015)|AVENTURA
-F|Era Uma Vez Um Conto de Fadas (2022)|FAMÍLIA
+F|Era Uma Vez Um Conto de Fadas (2022)|FANTASIA
 F|Anaconda (2024)|AVENTURA
 F|A Extraordinaria Jornada do Fakir (2018)|AVENTURA
 F|My Hero Academia: Missao Mundial de Herois (2021)|ANIMAÇÃO
-F|Tom e Jerry  O Magico de Oz (2011)|FANTASIA
+F|Tom e Jerry  O Magico de Oz (2011)|ANIMAÇÃO
 F|O Reino dos Gatos (2002)|FAMÍLIA
 F|Liga da Justica 3: Trono de Atlantis (2015)|ANIMAÇÃO
 F|Voce e o Universo (2025)|AVENTURA
@@ -37767,7 +37784,7 @@ F|O Elo Perdido (1988)|AVENTURA
 F|Hector e a Procura da Felicidade (2014)|AVENTURA
 F|Caçada Sangrenta (2024)|AVENTURA
 F|Superman (2025)|FICÇÃO CIENTÍFICA
-F|Simbad e a Princesa (1958)|FAMÍLIA
+F|Simbad e a Princesa (1958)|FANTASIA
 F|Dragonlance: Dragões do Crepúsculo do Outono (2008)|FANTASIA
 F|As Grandes Aventuras de Pee-wee (1985)|AVENTURA
 F|Yu-Gi-Oh! O Lado Negro das Dimensoes (2016)|ANIMAÇÃO
@@ -37865,7 +37882,7 @@ F|As Superpoderosas (2023)|AVENTURA
 F|Velozes e Furiosos: Hobbs & Shaw (2019)|AVENTURA
 F|Perseguição em Taipei (2024)|AVENTURA
 F|Conexões Perigosas (2023)|AVENTURA
-F|Ressurreição (2016)|FANTASIA
+F|Ressurreição (2016)|AVENTURA
 F|Barbie (2023)|AVENTURA
 F|Desafio Mortal (1996)|AVENTURA
 F|Escalada Sem Limites (2022)|AVENTURA
@@ -37951,9 +37968,9 @@ F|Heróis da Máscara Dourada (2023)|ANIMAÇÃO
 F|Guardiões da Galáxia: Especial de Festas (2022)|AVENTURA
 F|As Aventuras de Gulliver (2021)|ANIMAÇÃO
 F|Supervilões (2018)|ANIMAÇÃO
-F|Batman: A Alma do Dragão (2021)|ANIMAÇÃO
+F|Batman: A Alma do Dragão (2021)|AVENTURA
 F|Vale das Sombras (2024)|AVENTURA
-F|A Elefanta do Mágico (2023)|AVENTURA
+F|A Elefanta do Mágico (2023)|FAMÍLIA
 F|o Unicórnio (1998)|FANTASIA
 F|Luccas Neto Em Perdidos Na Noite De Natal (2018)|FAMÍLIA
 F|De Volta aos Dinossauros (2022)|FAMÍLIA
@@ -37966,9 +37983,9 @@ F|Ace Ventura 2: Um Maluco na África (1995)|AVENTURA
 F|Viúva Negra (2021)|AVENTURA
 F|Operacao Big Hero (2014)|ANIMAÇÃO
 F|Team America - Detonando o Mundo (2004)|AVENTURA
-F|Ainbo: A Guerreira da Amazônia (2021)|ANIMAÇÃO
+F|Ainbo: A Guerreira da Amazônia (2021)|FANTASIA
 F|Slime - Uma Aventura Pegajosa (2020)|FAMÍLIA
-F|Lara Croft: Tomb Raider - A Origem da Vida (2003)|FANTASIA
+F|Lara Croft: Tomb Raider - A Origem da Vida (2003)|AVENTURA
 F|Harry Potter e o Prisioneiro de Azkaban (2004)|FANTASIA
 F|Indiana Jones e a Última Cruzada (1989)|AVENTURA
 F|As Fantásticas Aventuras de Spirou e Fantasio (2018)|AVENTURA
@@ -37988,7 +38005,7 @@ F|A Origem (2010) (2010)|AVENTURA
 F|Independence Day (1996)|AVENTURA
 F|Star Wars: Episódio I - A Ameaça Fantasma (1999)|AVENTURA
 F|Capitão América: O Primeiro Vingador (2011)|AVENTURA
-F|Aladim e a Lâmpada Maravilhosa (1973)|AVENTURA
+F|Aladim e a Lâmpada Maravilhosa (1973)|FAMÍLIA
 F|O Incrível Monstro Trapalhão (1980)|FAMÍLIA
 F|DOA: Vivo ou Morto (2006)|AVENTURA
 F|Conexão Jamaica (2002)|AVENTURA
@@ -38071,13 +38088,13 @@ F|A Garota que Conquistou o Tempo (2006)|FANTASIA
 F|KIZUMONOGATARI Koyomi Vamp (2024)|ANIMAÇÃO
 F|Godzilla: O Devorador de Planetas (2018)|AVENTURA
 F|Lupin III: O Segredo de Mamo (1978)|ANIMAÇÃO
-F|O Gato de Botas: Os Tres Diabos (2012)|AVENTURA
+F|O Gato de Botas: Os Tres Diabos (2012)|ANIMAÇÃO
 F|Scooby-Doo na Ilha dos Zumbis (1998)|ANIMAÇÃO
 F|Aladdin e os 40 Ladroes (1996)|ANIMAÇÃO
 F|Pe Grande vs. Papai Noel (2019)|FAMÍLIA
 F|Digimon Adventure tri - Capitulo 1 Reuniao (2015)|ANIMAÇÃO
 F|Street Fighter II: O Filme (1994)|ANIMAÇÃO
-F|Sussuros do Coracao (1995)|ANIMAÇÃO
+F|Sussuros do Coracao (1995)|FAMÍLIA
 F|A Turma da Floresta 2 Ao Redor do Mundo (2023)|ANIMAÇÃO
 F|Shopkins - World Vacation (2017)|ANIMAÇÃO
 F|A Cancao do Oceano (2014)|FAMÍLIA
@@ -38111,7 +38128,7 @@ F|Mundo Proibido (1992)|ANIMAÇÃO
 F|From Ground Zero (2025)|ANIMAÇÃO
 F|Asterix e o Dominio dos Deuses (2014)|ANIMAÇÃO
 F|Metropolis (2001)|ANIMAÇÃO
-F|Lego Friends - Para Sempre Amigas (2016)|FAMÍLIA
+F|Lego Friends - Para Sempre Amigas (2016)|ANIMAÇÃO
 F|Sinbad - A Lenda dos Sete Mares (2003)|ANIMAÇÃO
 F|Grand Theft Hamlet (2024)|ANIMAÇÃO
 F|Tesouros da Disney (1935 a 1951) (2004)|ANIMAÇÃO
@@ -38124,14 +38141,14 @@ F|A Ilha dos Monstros (2017)|ANIMAÇÃO
 F|Eu Posso Ouvir o Oceano (1993)|ANIMAÇÃO
 F|O Grande Milagre (2011)|ANIMAÇÃO
 F|Soul Land O Mestre da Espada (2025)|ANIMAÇÃO
-F|Os Jogos no Refugio das Fadas (2011)|ANIMAÇÃO
+F|Os Jogos no Refugio das Fadas (2011)|FAMÍLIA
 F|Love Me (2025)|ANIMAÇÃO
 F|The Concierge (2023)|FANTASIA
 F|O Menino e o Mundo (2014)|ANIMAÇÃO
 F|Fatal Fury 2 - O Desafio de Krauser (1993)|ANIMAÇÃO
 F|Blue Lock O Filme Episodio NAGI (2024)|ANIMAÇÃO
 F|Patrulha Canina Resgate de Dino (2020)|ANIMAÇÃO
-F|Ato 2: A Batalha de Doldrey (2012)|AVENTURA
+F|Ato 2: A Batalha de Doldrey (2012)|FANTASIA
 F|Fullmetal Alchemist o Filme  O Conquistador de Shamballa (2005)|AVENTURA
 F|Mary e Max Uma Amizade Diferente (2009)|ANIMAÇÃO
 F|Guerreiros Magicos-A Lenda das Oito Luas (2023)|ANIMAÇÃO
@@ -38161,7 +38178,7 @@ F|Batman Sem Limites Instintos Animais (2015)|FAMÍLIA
 F|Working Girls (2020)|ANIMAÇÃO
 F|Trigun Badlands Rumble (2010)|ANIMAÇÃO
 F|Initial D Third Stage (2001)|ANIMAÇÃO
-F|Lupin III: O Castelo de Cagliostro (1979)|AVENTURA
+F|Lupin III: O Castelo de Cagliostro (1979)|ANIMAÇÃO
 F|Superman/Batman: Inimigos Publicos (2009)|ANIMAÇÃO
 F|O Real Mundo de Any Malu (2023)|ANIMAÇÃO
 F|Sakura Card Captor O Filme (1999)|AVENTURA
@@ -38185,7 +38202,7 @@ F|A Dama e o Vagabundo 2: As Aventuras de Banze (2001)|ANIMAÇÃO
 F|Batman: O Misterio da Mulher Morcego (2003)|FANTASIA
 F|Um Monstro em Paris (2011)|FAMÍLIA
 F|Monster High: A Assustadora Barreira de Coral (2016)|ANIMAÇÃO
-F|Princesinha Sofia - Era Uma Vez (2012)|ANIMAÇÃO
+F|Princesinha Sofia - Era Uma Vez (2012)|FAMÍLIA
 F|Memorias de um Caracol (2024)|ANIMAÇÃO
 F|Toku Touken Ranbu Hanamaru Setsugetsuka Hana no Maki (2022)|ANIMAÇÃO
 F|Doraemon: Nobita e Os Herois do Espaco (2015)|FAMÍLIA
@@ -38196,7 +38213,7 @@ F|Futurama O Grande Golpe de Bender (2007)|ANIMAÇÃO
 F|Furare (2020)|ANIMAÇÃO
 F|Child of Kamiari Month (2021)|FANTASIA
 F|Hello World (2019)|ANIMAÇÃO
-F|Hunter x Hunter: A Ultima Missao (2013)|FANTASIA
+F|Hunter x Hunter: A Ultima Missao (2013)|ANIMAÇÃO
 F|Batman: O Cavaleiro das Trevas Parte 1 (2012)|ANIMAÇÃO
 F|Barbie Aventura nas Estrelas (2016)|ANIMAÇÃO
 F|Tinker Bell 4 (2012)|ANIMAÇÃO
@@ -38217,11 +38234,11 @@ F|O Segredo dos Animais (2006)|ANIMAÇÃO
 F|Scooby-Doo! A Máscara do Falcão Azul (2012)|FANTASIA
 F|Arthur e a Guerra dos Dois Mundos (2010)|AVENTURA
 F|Bons de Bico (2013)|FAMÍLIA
-F|Os Croods (2013)|FANTASIA
+F|Os Croods (2013)|ANIMAÇÃO
 F|A Casa Monstro (2006)|FAMÍLIA
 F|Carros (2006)|AVENTURA
 F|Melhor e Sem Cortes (1999)|ANIMAÇÃO
-F|Shrek 3 (2007)|ANIMAÇÃO
+F|Shrek 3 (2007)|AVENTURA
 F|A Pequena Sereia: A História de Ariel (2008)|FAMÍLIA
 F|Manda Chuva O Filme (2011)|ANIMAÇÃO
 F|Scooby-Doo (2005)|ANIMAÇÃO
@@ -38229,15 +38246,15 @@ F|A Pequena Sereia (1989)|FANTASIA
 F|Barbie Dreamtopia Festival Da Alegria (2018)|FAMÍLIA
 F|Pokémon o Filme: Genesect e a Lenda Revelada (2013)|ANIMAÇÃO
 F|Madagascar 2 (2008)|FAMÍLIA
-F|Octonautas e o Circulo de Fogo (2021)|AVENTURA
+F|Octonautas e o Circulo de Fogo (2021)|ANIMAÇÃO
 F|Fantástica - Uma Aventura no Mundo Boonie Bears (2017)|ANIMAÇÃO
 F|Minions (2015)|ANIMAÇÃO
 F|As Aventuras de Peabody e Sherman (2014)|ANIMAÇÃO
 F|O Bicho Vai Pegar 4 (2015)|FAMÍLIA
 F|Lucas  Um Intruso no Formigueiro (2006)|ANIMAÇÃO
 F|Marnie E Os Amigos (2019)|FAMÍLIA
-F|Anastasia (1997)|ANIMAÇÃO
-F|A História de Nessie (2011)|ANIMAÇÃO
+F|Anastasia (1997)|FAMÍLIA
+F|A História de Nessie (2011)|FAMÍLIA
 F|Tom e Jerry - Velozes e Ferozes (2005)|ANIMAÇÃO
 F|O Poderoso Chefinho (2017)|FAMÍLIA
 F|Tinker Bell 3 (2010)|ANIMAÇÃO
@@ -38261,7 +38278,7 @@ F|Os Incríveis 2 (2018)|ANIMAÇÃO
 F|A Bela Adormecida (1959)|FANTASIA
 F|Megamente (2010)|ANIMAÇÃO
 F|Dragon Ball Z: Uma Vingança Para Freeza (1991)|ANIMAÇÃO
-F|O Ritmo da Selva: O Filme (2020)|FAMÍLIA
+F|O Ritmo da Selva: O Filme (2020)|ANIMAÇÃO
 F|Seu Nome (2016)|ANIMAÇÃO
 F|Boogey Um Monstro Adorável (2022)|FAMÍLIA
 F|Bao (2018)|ANIMAÇÃO
@@ -38279,7 +38296,7 @@ F|Mulher-Maravilha - Linhagem de Sangue (2019)|ANIMAÇÃO
 F|Os Incríveis (2004)|FAMÍLIA
 F|Donkey Xote (2007)|ANIMAÇÃO
 F|Barbie e as Tres Mosqueteiras (2009)|FAMÍLIA
-F|A Abelha Maya: O Filme (2014)|ANIMAÇÃO
+F|A Abelha Maya: O Filme (2014)|FAMÍLIA
 F|A Familia do Futuro (2007)|FAMÍLIA
 F|Enrolados para Sempre (2012)|ANIMAÇÃO
 F|Barbie e o Portal Secreto (2014)|ANIMAÇÃO
@@ -38294,7 +38311,7 @@ F|Caninos Brancos (2018)|FAMÍLIA
 F|Scooby-Doo! Gol de Fantasma (2014)|FAMÍLIA
 F|Hop: Rebelde Sem Páscoa (2011)|ANIMAÇÃO
 F|Spycies: Agentes Selvagens (2020)|AVENTURA
-F|Como Treinar o Seu Dragão: Volta Ao Lar (2019)|FANTASIA
+F|Como Treinar o Seu Dragão: Volta Ao Lar (2019)|ANIMAÇÃO
 F|Boruto: Naruto O Filme (2015)|ANIMAÇÃO
 F|Ato 3: A Queda (2013)|ANIMAÇÃO
 F|Pokémon o Filme: Kyurem contra a Espada da Justiça (2012)|FAMÍLIA
@@ -38324,11 +38341,11 @@ F|Mulan 1 (1998)|FAMÍLIA
 F|Scooby-Doo! E o Monstro do México (2003)|ANIMAÇÃO
 F|Tom & Jerry: Terra do Boneco de Neve (2022)|ANIMAÇÃO
 F|Escola de Magia (2020)|FAMÍLIA
-F|O Espanta Tubaroes (2004)|ANIMAÇÃO
-F|Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)|FAMÍLIA
+F|O Espanta Tubaroes (2004)|FAMÍLIA
+F|Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)|ANIMAÇÃO
 F|Tito e os Passaros (2019)|FAMÍLIA
 F|Bob Esponja - Um Heroi Fora dagua (2015)|ANIMAÇÃO
-F|Oliver e Sua Turma (1988)|ANIMAÇÃO
+F|Oliver e Sua Turma (1988)|FAMÍLIA
 F|A Dama e o Vagabundo (1955)|ANIMAÇÃO
 F|Barbie Em Um Mundo de Video Game (2017)|ANIMAÇÃO
 F|WALL-E (2008)|ANIMAÇÃO
@@ -38345,7 +38362,7 @@ F|A Fuga Das Galinhas (2000)|ANIMAÇÃO
 F|A Lenda de Beowulf (2007)|ANIMAÇÃO
 F|A Era do Gelo: O Big Bang (2016)|ANIMAÇÃO
 F|Distante da Árvore (2021)|ANIMAÇÃO
-F|Scooby-Doo! e a Espada do Samurai (2009)|ANIMAÇÃO
+F|Scooby-Doo! e a Espada do Samurai (2009)|FANTASIA
 F|O Fusquinha de Polícia (2010)|ANIMAÇÃO
 F|Procurando Nemo (2003)|FAMÍLIA
 F|Batman Silencio (2019)|ANIMAÇÃO
@@ -38362,8 +38379,8 @@ F|O Bom Dinossauro (2015)|ANIMAÇÃO
 F|Meu Amigo Vampiro (2017)|ANIMAÇÃO
 F|Bombay Rose (2019)|ANIMAÇÃO
 F|Fantasia (1940)|ANIMAÇÃO
-F|Kung Fu Panda 3 (2016)|AVENTURA
-F|As Aventuras de Robinson Crusoé (2016)|ANIMAÇÃO
+F|Kung Fu Panda 3 (2016)|ANIMAÇÃO
+F|As Aventuras de Robinson Crusoé (2016)|FAMÍLIA
 F|A Noiva Cadaver (2005)|ANIMAÇÃO
 F|Em Busca do Vale Encantado 3 (1995)|ANIMAÇÃO
 F|Os Pinguins De Madagascar (2014)|ANIMAÇÃO
@@ -38374,7 +38391,7 @@ F|UP Altas Aventuras (2009)|FAMÍLIA
 F|Racetime - Hora da Corrida (2018)|AVENTURA
 F|Procurando Dory (2016)|ANIMAÇÃO
 F|Monstros S.A (2001)|ANIMAÇÃO
-F|O Castelo Animado (2004)|FANTASIA
+F|O Castelo Animado (2004)|ANIMAÇÃO
 F|O Expresso Polar (2004)|ANIMAÇÃO
 F|A Árvore dos Desejos (2020)|ANIMAÇÃO
 F|A Era do Gelo 4 (2012)|ANIMAÇÃO
@@ -38422,7 +38439,7 @@ F|Pokémon 4: Viajantes do Tempo (2001)|FAMÍLIA
 F|Cinderela III: Uma Volta no Tempo (2007)|ANIMAÇÃO
 F|Pretty Guardian Sailor Moon Eternal: O Filme (2021)|ANIMAÇÃO
 F|Um Espião Animal (2019)|FAMÍLIA
-F|Pokémon: Mewtwo Contra-Ataca! Evolução (2019)|FAMÍLIA
+F|Pokémon: Mewtwo Contra-Ataca! Evolução (2019)|FANTASIA
 F|A Pequena Sereia II - O Retorno Para o Mar (2000)|ANIMAÇÃO
 F|Uma Aventura Lego 2 (2019)|ANIMAÇÃO
 F|PLOEY:  Você Nunca Voará Sozinho (2018)|ANIMAÇÃO
@@ -38436,7 +38453,7 @@ F|Patrulha Canina Cavaleiros Do Resgate (2022)|ANIMAÇÃO
 F|Os Fantasmas de Scrooge (2009)|FAMÍLIA
 F|Zarafa (2012)|FAMÍLIA
 F|O Caldeirão Mágico (1985)|ANIMAÇÃO
-F|Meu Malvado Favorito (2010)|ANIMAÇÃO
+F|Meu Malvado Favorito (2010)|FAMÍLIA
 F|José: O Rei dos Sonhos (2000)|ANIMAÇÃO
 F|Astro Kid (2019)|ANIMAÇÃO
 F|O Príncipe do Egito (1998)|ANIMAÇÃO
@@ -38445,11 +38462,11 @@ F|Shrek 4 (2010)|FANTASIA
 F|A Princesa e o Sapo (2009)|FANTASIA
 F|X-Men Origens: Wolverine (2013)|ANIMAÇÃO
 F|Dragon Ball Z: O Homem Mais Forte do Mundo (1990)|ANIMAÇÃO
-F|Turbo (2013)|FAMÍLIA
+F|Turbo (2013)|ANIMAÇÃO
 F|Dragon Ball Z: A Árvore do Poder (1990)|ANIMAÇÃO
 F|Uma Família Feliz (2017)|ANIMAÇÃO
 F|Até os Ratos Merecem o Céu (2021)|ANIMAÇÃO
-F|Planeta Do Tesouro (2002)|FAMÍLIA
+F|Planeta Do Tesouro (2002)|FANTASIA
 F|Resident Evil: Degeneração (2008)|ANIMAÇÃO
 F|As Aventuras do Avião Vermelho (2014)|FAMÍLIA
 F|Por Água Abaixo (2006)|ANIMAÇÃO
@@ -38459,11 +38476,11 @@ F|Wolfwalkers (2020)|FANTASIA
 F|Corgi: Top Dog (2019)|FAMÍLIA
 F|Shrek 1 (2001)|FANTASIA
 F|Mogli - O Menino Lobo (2016)|ANIMAÇÃO
-F|Festa no Ceu (2014)|FAMÍLIA
-F|Um Panda em Apuros (2019)|FAMÍLIA
-F|Voando Alto (2019)|ANIMAÇÃO
+F|Festa no Ceu (2014)|FANTASIA
+F|Um Panda em Apuros (2019)|ANIMAÇÃO
+F|Voando Alto (2019)|AVENTURA
 F|O Reino Gelado 2 (2014)|FANTASIA
-F|Stitch! O Filme (2003)|FAMÍLIA
+F|Stitch! O Filme (2003)|ANIMAÇÃO
 F|Marte Precisa de Mães (2011)|FAMÍLIA
 F|O Que Será de Nozes? (2014)|ANIMAÇÃO
 F|Lego Scooby-Doo! Hollywood Assombrada (2016)|ANIMAÇÃO
@@ -38504,7 +38521,7 @@ F|Ultraman: A Ascensão (2024)|ANIMAÇÃO
 F|Babylon 5: O Caminho (2023)|ANIMAÇÃO
 F|A Missão de Sandy Bochechas (2024)|ANIMAÇÃO
 F|THE FIRST SLAM DUNK (2022)|ANIMAÇÃO
-F|Corrida Maluca (2023)|FAMÍLIA
+F|Corrida Maluca (2023)|ANIMAÇÃO
 F|Scrooge: Um Conto de Natal (2022)|FAMÍLIA
 F|Uma Aventura Lunática (2021)|ANIMAÇÃO
 F|Legião dos Super-Heróis (2023)|ANIMAÇÃO
@@ -38516,7 +38533,7 @@ F|Aventuras de Betty (2020)|ANIMAÇÃO
 F|O Touro Ferdinando (2017)|ANIMAÇÃO
 F|Wendell & Wild (2022)|FAMÍLIA
 F|PAW Patrol: Aqua Pups (2023)|ANIMAÇÃO
-F|Bernardo e Bianca (1977)|FAMÍLIA
+F|Bernardo e Bianca (1977)|AVENTURA
 F|Avioes 2 (2014)|ANIMAÇÃO
 F|Meu Amigo Totoro (1988)|FANTASIA
 F|Patrulha Canina: Um Filme Superpoderoso (2023)|ANIMAÇÃO
@@ -38531,7 +38548,7 @@ F|Aquele Natal (2024)|ANIMAÇÃO
 F|Pedro Coelho 2: O Fugitivo (2021)|ANIMAÇÃO
 F|One Piece Gold: O Filme (2016)|ANIMAÇÃO
 F|Kingsglaive: Final Fantasy XV (2016)|ANIMAÇÃO
-F|Bernardo e Bianca na Terra dos Cangurus (1990)|ANIMAÇÃO
+F|Bernardo e Bianca na Terra dos Cangurus (1990)|FANTASIA
 F|A Nossa Guerra dos 7 Dias (2019)|ANIMAÇÃO
 F|Companhia das Focas (2021)|FAMÍLIA
 F|Os Caras Malvados (2022)|ANIMAÇÃO
@@ -38541,7 +38558,7 @@ F|Superman: Entre a Foice e o Martelo (2020)|ANIMAÇÃO
 F|Superman/Shazam!: O Retorno do Adão Negro (2010)|ANIMAÇÃO
 F|Batman e Superman: Batalha dos Super Filhos (2022)|ANIMAÇÃO
 F|A Morte do Superman (2007)|ANIMAÇÃO
-F|Superman: O Homem do Amanhã (2020)|FICÇÃO CIENTÍFICA
+F|Superman: O Homem do Amanhã (2020)|ANIMAÇÃO
 F|LEGO Disney Frozen: Operation Puffins (2025)|ANIMAÇÃO
 F|Scooby-Doo e o Abominável Homem das Neves (2007)|FAMÍLIA
 F|Scooby-Doo! De Volta à Ilha dos Zumbis (2019)|FANTASIA
@@ -38549,7 +38566,7 @@ F|Um Lobo em Pele de Cordeiro 2 (2019)|ANIMAÇÃO
 F|As Aventuras De Ichabod E Sr. Sapo (1949)|FANTASIA
 F|Dragon Ball Z: O Retorno dos Androides (1992)|ANIMAÇÃO
 F|Aqua Teen Forever: Plantasm (2022)|ANIMAÇÃO
-F|Homem-Aranha: Através do Aranhaverso (2023)|ANIMAÇÃO
+F|Homem-Aranha: Através do Aranhaverso (2023)|AVENTURA
 F|Se Algo Acontecer... Te Amo (2020)|ANIMAÇÃO
 F|Batman: A Máscara do Fantasma (1993)|ANIMAÇÃO
 F|O Conto da Princesa Kaguya (2013)|ANIMAÇÃO
@@ -38559,12 +38576,12 @@ F|As Múmias e o Anel Perdido (2023)|FANTASIA
 F|Scooby-Doo! e a Maldição do 13° Fantasma (2019)|FAMÍLIA
 F|A Viagem Encantada (2022)|ANIMAÇÃO
 F|Joey e Anna - Mundo de Aventuras (2022)|ANIMAÇÃO
-F|Miraculous: As Aventuras de Ladybug - O Filme (2023)|FAMÍLIA
+F|Miraculous: As Aventuras de Ladybug - O Filme (2023)|ANIMAÇÃO
 F|Patrulha Canina: O Filme (2021)|FAMÍLIA
 F|O Dia da Castração (2025)|ANIMAÇÃO
-F|Barbie - O Poder das Sereias (2022)|ANIMAÇÃO
-F|a Rinoceronte (2025)|FAMÍLIA
-F|Amarelo e o Novo Preto (2018)|ANIMAÇÃO
+F|Barbie - O Poder das Sereias (2022)|FAMÍLIA
+F|a Rinoceronte (2025)|ANIMAÇÃO
+F|Amarelo e o Novo Preto (2018)|FAMÍLIA
 F|Homem-Aranha: No Aranhaverso (2018)|ANIMAÇÃO
 F|Mamma Mu - Voltando Para Casa (2021)|ANIMAÇÃO
 F|A Travessia (2021)|ANIMAÇÃO
@@ -38578,7 +38595,7 @@ F|Big Família (2020)|ANIMAÇÃO
 F|LEGO Disney Princesa: Aventura no Castelo (2023)|ANIMAÇÃO
 F|Esquadrão Suicida: Acerto de Contas (2018)|FANTASIA
 F|a Concha de Sapatos (2022)|ANIMAÇÃO
-F|Super Mario Bros.: O Filme (2023)|ANIMAÇÃO
+F|Super Mario Bros.: O Filme (2023)|AVENTURA
 F|O Senhor dos Anéis: A Guerra dos Rohirrim (2024)|FANTASIA
 F|Boonie Bears - Aventura em Miniatura (2018)|ANIMAÇÃO
 F|Piratas Pirados! (2012)|ANIMAÇÃO
@@ -38587,13 +38604,13 @@ F|My Year of Dicks (2023)|ANIMAÇÃO
 F|Ni no Kuni (2019)|FANTASIA
 F|Frankie e os Monstros (2025)|ANIMAÇÃO
 F|Kuramerukagari (2024)|ANIMAÇÃO
-F|SK8 the Infinity EXTRA PART (2025)|ANIMAÇÃO
+F|SK8 the Infinity EXTRA PART (2025)|AVENTURA
 F|Kung Fu Panda 2 (2011)|ANIMAÇÃO
 F|O Pequeno Narigudo (2003)|ANIMAÇÃO
 F|Toku Touken Ranbu Hanamaru Setsugetsuka Yuki no Maki (2022)|ANIMAÇÃO
 F|Hunter x Hunter Fantasma Vermelho (2013)|FANTASIA
 F|A Morte do Superman (2018)|ANIMAÇÃO
-F|Viagem para Agartha (2011)|FANTASIA
+F|Viagem para Agartha (2011)|AVENTURA
 F|Tom & Jerry: Uma Aventura no Museu (2025)|LANÇAMENTO
 F|Batman Sem Limites: Robos Vs Mutantes (2016)|FICÇÃO CIENTÍFICA
 F|Super Wings: Em Velocidade Máxima (2023)|ANIMAÇÃO
@@ -38605,9 +38622,9 @@ F|Futurama  A Besta de Um Bilhao de Traseiros (2008)|ANIMAÇÃO
 F|Apneia (2019)|ANIMAÇÃO
 F|A Princesa Encantada  O Casamento Real (2020)|ANIMAÇÃO
 F|Mune O Guardiao da Lua (2015)|ANIMAÇÃO
-F|Norm e os Invenciveis (2016)|FAMÍLIA
+F|Norm e os Invenciveis (2016)|ANIMAÇÃO
 F|Aconteceu no Natal do Mickey (1999)|ANIMAÇÃO
-F|OFilho de Batman 3 - Sangue Ruim - (2016)|AVENTURA
+F|OFilho de Batman 3 - Sangue Ruim - (2016)|ANIMAÇÃO
 F|Hold Me Tight (2021)|ANIMAÇÃO
 F|Fate/stay night: Heaven's Feel I. Presage Flower (2017)|ANIMAÇÃO
 F|Bita e o Corpo Humano (2016)|ANIMAÇÃO
@@ -38619,18 +38636,18 @@ F|Monkey King Reborn (2021)|FAMÍLIA
 F|Lego DC Super Hero Girls - Escola de Super Vilas (2018)|FAMÍLIA
 F|As Aventuras de Azur e Asmar (2006)|FAMÍLIA
 F|Altered Carbon: Nova Capa (2020)|ANIMAÇÃO
-F|O Senhor dos Milagres (2000)|ANIMAÇÃO
+F|O Senhor dos Milagres (2000)|FAMÍLIA
 F|Que a Forca Materna Esteja com Voce (2024)|ANIMAÇÃO
 F|O Bem Aventurado (2018)|ANIMAÇÃO
 F|Toy Story  Esquecidos Pelo Tempo (2014)|FAMÍLIA
 F|James e o Pessego Gigante (1996)|AVENTURA
-F|O Golfinho - A História de Um Sonhador (2009)|FANTASIA
+F|O Golfinho - A História de Um Sonhador (2009)|ANIMAÇÃO
 F|Mosley (2019)|AVENTURA
 F|Eu e Meu Avô Nihonjin (2025)|ANIMAÇÃO
 F|Batman: A Piada Mortal (2016)|ANIMAÇÃO
 F|Duda e os Gnomos (2017)|ANIMAÇÃO
 F|Team Hot Wheels: A Mega Corrida (2015)|ANIMAÇÃO
-F|Digimon Adventure 02: Revenge of Diaboromon (2001)|FAMÍLIA
+F|Digimon Adventure 02: Revenge of Diaboromon (2001)|ANIMAÇÃO
 F|Stopmotion (2024)|ANIMAÇÃO
 F|A Corrida dos 100 Metros (2025)|ANIMAÇÃO
 F|The House (2022)|ANIMAÇÃO
@@ -38642,8 +38659,8 @@ F|O Natal da Patrulha Canina (2025)|ANIMAÇÃO
 F|Irmaos Urso: A Viagem de Volta Pra Casa (2013)|ANIMAÇÃO
 F|Mirai no Mirai (2018)|ANIMAÇÃO
 F|Adult Swims The Elephant - (2025)|ANIMAÇÃO
-F|Norm e os Invencíveis - Uma Aventura nas Férias (2020)|ANIMAÇÃO
-F|Masha e o Urso  Vol 1 (2009)|ANIMAÇÃO
+F|Norm e os Invencíveis - Uma Aventura nas Férias (2020)|FAMÍLIA
+F|Masha e o Urso  Vol 1 (2009)|FAMÍLIA
 F|Mortadelo e Salaminho: Missao Inacreditavel (2014)|ANIMAÇÃO
 F|I Am What I Am 2 - 2024 (L) (2024)|ANIMAÇÃO
 F|Fullmetal Alchemist: The Sacred Star of Milos (2011)|ANIMAÇÃO
@@ -38662,7 +38679,7 @@ F|Dragon Ball 3 - Uma Grande Aventura Mistica (1988)|ANIMAÇÃO
 F|A Voz do Silencio (2016)|ANIMAÇÃO
 F|Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)|FAMÍLIA
 F|Amigos Alienígenas (2018)|ANIMAÇÃO
-F|Deu a Louca na Chapeuzinho 2 (2011)|ANIMAÇÃO
+F|Deu a Louca na Chapeuzinho 2 (2011)|FAMÍLIA
 F|Charlie Brown (1992)|CINEMA TV
 F|Tom e Jerry: Ajudantes do Papai Noel (2014)|ANIMAÇÃO
 F|Diário de um Banana: A Gota d'Água (2025)|ANIMAÇÃO
@@ -38693,7 +38710,7 @@ F|Batman: Retorno do Cavaleiro das Trevas (2013)|ANIMAÇÃO
 F|Mulher-Maravilha (2009)|ANIMAÇÃO
 F|Josee to Tora to Sakana-tachi (2020)|ANIMAÇÃO
 F|Ne Zha 2: O Renascer da Alma (2025)|ANIMAÇÃO
-F|Looney Tunes De Volta a Acao (2003)|FAMÍLIA
+F|Looney Tunes De Volta a Acao (2003)|ANIMAÇÃO
 F|Asterix E O Segredo Da Pocao Magica (2018)|ANIMAÇÃO
 F|Os Jovens Titas em Acao Vs. Os Jovens Titas (2019)|FANTASIA
 F|O Começo (2020)|ANIMAÇÃO
@@ -38719,8 +38736,8 @@ F|Cegonhas A Historia que Nao te Contaram (2016)|ANIMAÇÃO
 F|Barbie e as Agentes Secretas (2016)|FAMÍLIA
 F|Era uma Vez um Estúdio (2023)|FANTASIA
 F|Os Trapalhões no Rabo do Cometa (1986)|ANIMAÇÃO
-F|Deu A Louca Na Cinderela (2007)|ANIMAÇÃO
-F|Ranma 1 2 Filme 2  Nihao My Concubine (1992)|ANIMAÇÃO
+F|Deu A Louca Na Cinderela (2007)|FANTASIA
+F|Ranma 1 2 Filme 2  Nihao My Concubine (1992)|AVENTURA
 F|Atlantis - O Reino Perdido (2001)|AVENTURA
 F|As Quíntuplas: O Filme (2022)|ANIMAÇÃO
 F|Apollo 10 e Meio: Aventura na Era Espacial (2022)|ANIMAÇÃO
@@ -38740,13 +38757,13 @@ F|Jovens Titãs: O Contrato de Judas (2017)|ANIMAÇÃO
 F|Liga da Justiça: Guerra (2014)|ANIMAÇÃO
 F|Winnie the Pooh: Wonderful Word Adventure (2006)|ANIMAÇÃO
 F|Milagros: Uma Ursa Extraordinária (2023)|ANIMAÇÃO
-F|O Filme: O Tesouro da Lâmpada Perdida (1990)|FAMÍLIA
+F|O Filme: O Tesouro da Lâmpada Perdida (1990)|ANIMAÇÃO
 F|O Jogo de Geri (1997)|FAMÍLIA
 F|Tarzan e Jane (2002)|ANIMAÇÃO
 F|Purl (2019)|ANIMAÇÃO
 F|Thomas e sues Amigos: Resgatando o Natal (2024)|ANIMAÇÃO
 F|OVERLORD: O Reino Sagrado (2024)|ANIMAÇÃO
-F|O Rei Leão (2019)|FAMÍLIA
+F|O Rei Leão (2019)|ANIMAÇÃO
 F|Liga da Justiça: Mundo Bélico (2023)|AVENTURA
 F|Look Back (2024)|ANIMAÇÃO
 F|Mortal Kombat Legends: Cegueira Glacial (2022)|FANTASIA
@@ -38759,11 +38776,11 @@ F|Wheely - Velozes e Divertidos (2018)|ANIMAÇÃO
 F|Gigantes (2024)|ANIMAÇÃO
 F|Futebol em Apuros (2022)|FAMÍLIA
 F|Próxima Parada: Lar Doce Lar (2021)|AVENTURA
-F|Crazy Racing (2021)|FAMÍLIA
+F|Crazy Racing (2021)|ANIMAÇÃO
 F|As Tartarugas Ninjas: Caos Mutante (2023)|ANIMAÇÃO
 F|Primal: Tales of Savagery (2019)|ANIMAÇÃO
 F|Peter Pan: À Procura do Livro do Nunca (2018)|ANIMAÇÃO
-F|Master Kid - O Despertar de um Herói (2021)|ANIMAÇÃO
+F|Master Kid - O Despertar de um Herói (2021)|FANTASIA
 F|Patos! (2023)|ANIMAÇÃO
 F|Uma Família Feliz 2 (2021)|ANIMAÇÃO
 F|Scooby-Doo! Gostosuras ou Travessuras (2022)|FAMÍLIA
@@ -38771,7 +38788,7 @@ F|Curtas dos Minions 2 (2022)|ANIMAÇÃO
 F|Scooby-Doo e o Fantasma Gourmet (2018)|AVENTURA
 F|Viagem ao Topo da Terra (2021)|ANIMAÇÃO
 F|Curtas dos Minions Volume 1 (2022)|FAMÍLIA
-F|Barbie & Chelsea: O Aniversário Perdido (2021)|FAMÍLIA
+F|Barbie & Chelsea: O Aniversário Perdido (2021)|ANIMAÇÃO
 F|Além do Céu (2020)|ANIMAÇÃO
 F|Loud House: Sem Tempo Para Espionar (2024)|ANIMAÇÃO
 F|Demon Slayer - Mugen Train: O Filme (2020)|FANTASIA
@@ -38780,7 +38797,7 @@ F|Mundo Estranho (2022)|FAMÍLIA
 F|Uma Noite no Museu: O Retorno de Kahmunrah (2022)|ANIMAÇÃO
 F|Bambi 1 (1942)|FAMÍLIA
 F|Bem-Vindo ao Mundo dos Ogglies (2021)|ANIMAÇÃO
-F|Charlie Brown (1975)|ANIMAÇÃO
+F|Charlie Brown (1975)|FAMÍLIA
 F|Drifting Home (2022)|ANIMAÇÃO
 F|A Pequena Sereia - Um Oceano de Aventuras (2023)|ANIMAÇÃO
 F|Blush (2021)|ANIMAÇÃO
@@ -38788,20 +38805,20 @@ F|Okko e Os Espíritos (2018)|FAMÍLIA
 F|Aviões (2013)|FAMÍLIA
 F|Lava (2014)|FAMÍLIA
 F|Dragon Ball Super: SUPER HERO (2022)|FICÇÃO CIENTÍFICA
-F|A Era do Gelo: As Aventuras de Buck (2022)|AVENTURA
+F|A Era do Gelo: As Aventuras de Buck (2022)|ANIMAÇÃO
 F|100% Lobo (2020)|FANTASIA
 F|Descendentes: O Casamento Real (2021)|FAMÍLIA
 F|O Diário de um Banana: As Regras do Rodrick (2022)|ANIMAÇÃO
 F|Urkel Salva o Papai Noel: O Filme! (2023)|ANIMAÇÃO
 F|Ataque dos Mortos-Vivos (2021)|ANIMAÇÃO
-F|My Hero Academia: Agora é a Sua Vez (2024)|ANIMAÇÃO
+F|My Hero Academia: Agora é a Sua Vez (2024)|AVENTURA
 F|Coração de Fogo (2022)|ANIMAÇÃO
 F|One Piece: Stampede (2019)|ANIMAÇÃO
 F|In the Shadow of the Cypress (2023)|ANIMAÇÃO
 F|Akira (1988) (1988)|ANIMAÇÃO
 F|Snoopy Apresenta: Para Mamãe (e Papai) Com Amor (2022)|ANIMAÇÃO
 F|Os Patrulheiros em Ação Salvam o Natal (2022)|ANIMAÇÃO
-F|A Sabiá Sabiazinha (2021)|ANIMAÇÃO
+F|A Sabiá Sabiazinha (2021)|FAMÍLIA
 F|Foodiverso: Uma Galáxia em Perigo (2018)|ANIMAÇÃO
 F|Kaiju No. 8: Missão de Reconhecimento (2025)|ANIMAÇÃO
 F|Batman Ninja vs. Liga da Yakuza (2025)|ANIMAÇÃO
@@ -38837,7 +38854,7 @@ F|Spark Uma Aventura Espacial (2016)|ANIMAÇÃO
 F|Eterno 831 (2022)|ANIMAÇÃO
 F|Irmao Urso 2 (2006)|ANIMAÇÃO
 F|O Peixe Grande & Begonia (2016)|AVENTURA
-F|Felix E O Tesouro de Morga (2021)|FAMÍLIA
+F|Felix E O Tesouro de Morga (2021)|ANIMAÇÃO
 F|Arthur e a Vingança de Maltazard (2009)|FANTASIA
 F|Contra-Filé (2019)|ANIMAÇÃO
 F|Guaxuma (2019)|ANIMAÇÃO
@@ -38852,14 +38869,14 @@ F|Leroy & Stitch (2006)|FAMÍLIA
 F|As Aventuras de Tintim (2011)|ANIMAÇÃO
 F|O Rei dos Reis (2025)|ANIMAÇÃO
 F|9: A Salvação (2009)|ANIMAÇÃO
-F|Pets em Ação! (2024)|FAMÍLIA
+F|Pets em Ação! (2024)|AVENTURA
 F|Missão Antena: Uma Aventura Intergaláctica (2022)|AVENTURA
 F|Teen Titans Go! See Space Jam (2021)|FAMÍLIA
 F|Bright: Alma de Samurai (2021)|FANTASIA
 F|Uma Cilada para Roger Rabbit (1988)|FANTASIA
 F|Evangelion: Death (True)² (1998)|ANIMAÇÃO
 F|Lanterna Verde: Cuidado Com Meu Poder (2022)|FANTASIA
-F|Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)|FANTASIA
+F|Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)|ANIMAÇÃO
 F|A Jornada de Vivo (2021)|FAMÍLIA
 F|Minha Querida Oni (2024)|FANTASIA
 F|Rock Dog: Uma Batida Animal (2023)|ANIMAÇÃO
@@ -38870,25 +38887,25 @@ F|SPY x FAMILY CÓDIGO: Branco (2023)|AVENTURA
 F|Space Jam: Um Novo Legado (2021)|ANIMAÇÃO
 F|Dragon Ball Z: O Retorno de Cooler (1992)|ANIMAÇÃO
 F|Snoopy Apresenta: Um Musical de Verão (2025)|FAMÍLIA
-F|Mulan 2 (2004)|FAMÍLIA
+F|Mulan 2 (2004)|ANIMAÇÃO
 F|No Life: Zero (2017)|ANIMAÇÃO
 F|Tina & Téo - A Pedra Encantada (2019)|ANIMAÇÃO
 F|Scooby-Doo e a Caçada Virtual (2001)|ANIMAÇÃO
 F|Bolt: Supercão (2008)|FAMÍLIA
 F|Garotos em Guerra (2015)|ANIMAÇÃO
-F|Ze Colmeia - O Filme (2010)|FAMÍLIA
+F|Ze Colmeia - O Filme (2010)|AVENTURA
 F|Os Smurfs (2011)|ANIMAÇÃO
-F|Dudu e Edu - Namorados a Força (2005)|FAMÍLIA
+F|Dudu e Edu - Namorados a Força (2005)|ANIMAÇÃO
 F|As Tartarugas Ninja: O Retorno (2007)|ANIMAÇÃO
 F|Orion e o Escuro (2024)|ANIMAÇÃO
 F|Mononoke - O Filme: Capítulo 2 - As Cinzas da Ira (2025)|ANIMAÇÃO
 F|Dragon Ball Z: O Retorno do Guerreiro Lendário (1994)|ANIMAÇÃO
 F|Os Barkers E Os Gatos (2020)|ANIMAÇÃO
-F|Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)|FANTASIA
+F|Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)|ANIMAÇÃO
 F|The Last: Naruto O Filme (2014)|ANIMAÇÃO
 F|Lucy! (2021)|ANIMAÇÃO
-F|Nem Que a Vaca Tussa (2004)|ANIMAÇÃO
-F|o Bart e o Loki (2021)|FAMÍLIA
+F|Nem Que a Vaca Tussa (2004)|FAMÍLIA
+F|o Bart e o Loki (2021)|ANIMAÇÃO
 F|Pokémon: Arceus e a Jóia da Vida (2009)|ANIMAÇÃO
 F|A Melhor Escolha (2014)|ANIMAÇÃO
 F|O Touro Ferdinando (1938)|ANIMAÇÃO
@@ -38900,9 +38917,9 @@ F|Coisas de Pássaros (2000)|ANIMAÇÃO
 F|Pokémon 6: Jirachi - Realizador de Desejos (2003)|FAMÍLIA
 F|Batman Ninja (2018)|ANIMAÇÃO
 F|Epa! Cadê o Noé? (2015)|ANIMAÇÃO
-F|BoBoiBoy Movie 2 (2019)|AVENTURA
+F|BoBoiBoy Movie 2 (2019)|ANIMAÇÃO
 F|Bio-Broly (1994)|ANIMAÇÃO
-F|Bee Movie: A História de uma Abelha (2007)|ANIMAÇÃO
+F|Bee Movie: A História de uma Abelha (2007)|AVENTURA
 F|Os Cavaleiros do Zodíaco: A Lenda do Santuário (2014)|ANIMAÇÃO
 F|Lupin III: O Primeiro (2019)|ANIMAÇÃO
 F|Meu Malvado Favorito 2 (2013)|ANIMAÇÃO
@@ -38917,8 +38934,8 @@ F|É Doce! (2019)|FAMÍLIA
 F|New Gods Nezha Reborn (2021)|FANTASIA
 F|Cinderela e o Principe Secreto (2018)|AVENTURA
 F|Barbie: Skipper e a Grande Aventura de Babás (2023)|ANIMAÇÃO
-F|Hotel Transilvânia: Transformonstrão (2022)|FAMÍLIA
-F|Flummels: Extintos! (2021)|ANIMAÇÃO
+F|Hotel Transilvânia: Transformonstrão (2022)|ANIMAÇÃO
+F|Flummels: Extintos! (2021)|FAMÍLIA
 F|Jujutsu Kaisen 0: O Filme (2021)|ANIMAÇÃO
 F|o Filme: Segredos da Selva (2020)|ANIMAÇÃO
 F|LEGO Marvel Vingadores: Missão Demolição (2024)|FICÇÃO CIENTÍFICA
@@ -38947,7 +38964,7 @@ F|Snoopy Apresenta: A Escola da Lucy (2022)|ANIMAÇÃO
 F|Liga da Justiça: Crise nas Infinitas Terras - Parte Um (2024)|FICÇÃO CIENTÍFICA
 F|Batman: O Horror Chega a Gotham City (2023)|ANIMAÇÃO
 F|A Fuga das Galinhas: A Ameaça dos Nuggets (2023)|AVENTURA
-F|Encanto (2021)|ANIMAÇÃO
+F|Encanto (2021)|FANTASIA
 F|O Menino e a Garça (2023)|ANIMAÇÃO
 F|Elementos (2023)|ANIMAÇÃO
 F|Kung Fu Panda 4 (2024)|FANTASIA
@@ -44377,6 +44394,569 @@ S|Fora de temporada (2024)|DRAMA
 S|Segredos de uma Novela (1991)|COMÉDIA
 S|Oitava Serie (2018)|COMÉDIA
 S|Quarta Série (2021)|COMÉDIA
+S|MARRIAGETOXIN S01E08|SERIES | LANÇAMENTO
+S|MARRIAGETOXIN S01E07|SERIES | LANÇAMENTO
+S|Yamishibai Japanese Ghost Stories S15E05|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S15E04|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S15E03|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S15E02|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S15E01|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E07|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S04E06|ANIMES | ANIMES
+S|Bem-vindos ao Wrexham S04E08|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E07|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E06|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E05|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E04|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S05E03|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E03|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E02|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S04E01|SERIES | DISNEY+
+S|Resident Alien S04E10|SERIES | DISNEY+
+S|Resident Alien S04E09|SERIES | DISNEY+
+S|Resident Alien S04E08|SERIES | DISNEY+
+S|Resident Alien S04E07|SERIES | DISNEY+
+S|Resident Alien S04E06|SERIES | DISNEY+
+S|Resident Alien S04E05|SERIES | DISNEY+
+S|Resident Alien S04E04|SERIES | DISNEY+
+S|Resident Alien S04E03|SERIES | DISNEY+
+S|Resident Alien S04E02|SERIES | DISNEY+
+S|Resident Alien S04E01|SERIES | DISNEY+
+S|Abbott Elementary S05E03|SERIES | DISNEY+
+S|Kaiju No. 8 S01E17|ANIMES | ANIMES
+S|Kaiju No. 8 S01E16|ANIMES | ANIMES
+S|Kaiju No. 8 S01E15|ANIMES | ANIMES
+S|Kaiju No. 8 S01E14|ANIMES | ANIMES
+S|Kaiju No. 8 S01E13|ANIMES | ANIMES
+S|Os Sete Cavaleiros do Reino Marronnier S01E12|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E11|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E10|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E09|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E08|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E07|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E06|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E05|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E04|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E03|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E02|SERIES | LANÇAMENTO
+S|Os Sete Cavaleiros do Reino Marronnier S01E01|SERIES | LANÇAMENTO
+S|Sheriff Country S01E20|SERIES | VARIADOS
+S|Sheriff Country S01E19|SERIES | VARIADOS
+S|Sheriff Country S02E04|SERIES | VARIADOS
+S|Monteverde S01E45|NOVELAS | MEXICANAS
+S|Monteverde S01E44|NOVELAS | MEXICANAS
+S|Monteverde S01E43|NOVELAS | MEXICANAS
+S|Monteverde S01E42|NOVELAS | MEXICANAS
+S|Monteverde S01E41|NOVELAS | MEXICANAS
+S|Monteverde S01E40|NOVELAS | MEXICANAS
+S|Monteverde S01E39|NOVELAS | MEXICANAS
+S|Monteverde S01E38|NOVELAS | MEXICANAS
+S|Monteverde S01E37|NOVELAS | MEXICANAS
+S|Monteverde S01E36|NOVELAS | MEXICANAS
+S|Monteverde S01E35|NOVELAS | MEXICANAS
+S|Monteverde S01E33|NOVELAS | MEXICANAS
+S|Monteverde S01E32|NOVELAS | MEXICANAS
+S|Monteverde S01E31|NOVELAS | MEXICANAS
+S|Monteverde S01E30|NOVELAS | MEXICANAS
+S|Monteverde S01E29|NOVELAS | MEXICANAS
+S|Monteverde S01E28|NOVELAS | MEXICANAS
+S|Monteverde S01E27|NOVELAS | MEXICANAS
+S|Monteverde S01E26|NOVELAS | MEXICANAS
+S|Monteverde S01E25|NOVELAS | MEXICANAS
+S|Monteverde S01E24|NOVELAS | MEXICANAS
+S|Monteverde S01E23|NOVELAS | MEXICANAS
+S|Monteverde S01E22|NOVELAS | MEXICANAS
+S|Monteverde S01E21|NOVELAS | MEXICANAS
+S|Monteverde S01E16|NOVELAS | MEXICANAS
+S|Monteverde S01E15|NOVELAS | MEXICANAS
+S|Monteverde S01E14|NOVELAS | MEXICANAS
+S|Monteverde S01E13|NOVELAS | MEXICANAS
+S|Monteverde S01E12|NOVELAS | MEXICANAS
+S|Monteverde S01E11|NOVELAS | MEXICANAS
+S|Monteverde S01E10|NOVELAS | MEXICANAS
+S|Monteverde S01E09|NOVELAS | MEXICANAS
+S|Monteverde S01E08|NOVELAS | MEXICANAS
+S|Monteverde S01E07|NOVELAS | MEXICANAS
+S|Monteverde S01E06|NOVELAS | MEXICANAS
+S|Monteverde S01E05|NOVELAS | MEXICANAS
+S|Monteverde S01E04|NOVELAS | MEXICANAS
+S|Monteverde S01E03|NOVELAS | MEXICANAS
+S|Monteverde S01E02|NOVELAS | MEXICANAS
+S|Monteverde S01E01|NOVELAS | MEXICANAS
+S|911 Nashville S02E03|SERIES | VARIADOS
+S|Aoashi S02E10|ANIMES | ANIMES
+S|Aoashi S02E09|ANIMES | ANIMES
+S|Aoashi S02E08|ANIMES | ANIMES
+S|Grey's Anatomy S23E06|SERIES | DISNEY+
+S|RILAKKUMA S01E08|SERIES | LANÇAMENTO
+S|RILAKKUMA S01E07|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E41|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E40|SERIES | LANÇAMENTO
+S|Ben-Hur: A Série S01E39|SERIES | LANÇAMENTO
+S|MasterChef: Profissionais S06E12|SERIES | PRIME VIDEO
+S|Krypto Salva o Dia S01E01|ANIMAÇÃO | ANIMAÇÃO
+S|The Food Diary of Miss Maid S01E08|SERIES | LANÇAMENTO
+S|The Food Diary of Miss Maid S01E07|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E08|SERIES | LANÇAMENTO
+S|Even a Replica Can Fall in Love S01E07|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E08|SERIES | LANÇAMENTO
+S|Kusunoki's Garden of Gods S01E07|SERIES | LANÇAMENTO
+S|Mistress Kanan is Devilishly Easy S01E08|SERIES | LANÇAMENTO
+S|Mistress Kanan is Devilishly Easy S01E07|SERIES | LANÇAMENTO
+S|Petals of Reincarnation S01E08|SERIES | LANÇAMENTO
+S|Summer Pockets S01E19|ANIMES | ANIMES
+S|Summer Pockets S01E18|ANIMES | ANIMES
+S|Summer Pockets S01E17|ANIMES | ANIMES
+S|Summer Pockets S01E16|ANIMES | ANIMES
+S|Summer Pockets S01E15|ANIMES | ANIMES
+S|Summer Pockets S01E14|ANIMES | ANIMES
+S|Summer Pockets S01E13|ANIMES | ANIMES
+S|Summer Pockets S01E12|ANIMES | ANIMES
+S|Summer Pockets S01E11|ANIMES | ANIMES
+S|Summer Pockets S01E10|ANIMES | ANIMES
+S|Summer Pockets S01E09|ANIMES | ANIMES
+S|Summer Pockets S01E08|ANIMES | ANIMES
+S|Summer Pockets S01E07|ANIMES | ANIMES
+S|Summer Pockets S01E06|ANIMES | ANIMES
+S|Scum of the Brave S01E19|SERIES | LANÇAMENTO
+S|Scum of the Brave S01E18|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E08|SERIES | LANÇAMENTO
+S|but an appraiser (provisional)! S01E07|SERIES | LANÇAMENTO
+S|Ascendance of a Bookworm S02E07|ANIMES | ANIMES
+S|Ascendance of a Bookworm S02E06|ANIMES | ANIMES
+S|When You Can Warble? S01E07|SERIES | LANÇAMENTO
+S|Yowayowa Sensei S01E07|SERIES | LANÇAMENTO
+S|Dekin no Mogura: The Earthbound Mole S01E06|ANIMES | ANIMES
+S|Dekin no Mogura: The Earthbound Mole S01E05|ANIMES | ANIMES
+S|Dekin no Mogura: The Earthbound Mole S01E04|ANIMES | ANIMES
+S|Dekin no Mogura: The Earthbound Mole S01E03|ANIMES | ANIMES
+S|Dekin no Mogura: The Earthbound Mole S01E02|ANIMES | ANIMES
+S|Dekin no Mogura: The Earthbound Mole S01E01|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E07|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E06|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E05|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E04|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E03|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E02|ANIMES | ANIMES
+S|Watari-kun's ****** Is about to Collapse S01E01|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E06|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E05|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E04|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E03|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E02|ANIMES | ANIMES
+S|Grand Blue Dreaming S02E01|ANIMES | ANIMES
+S|Mr. Detective. S01E08|SERIES | LANÇAMENTO
+S|Mr. Detective. S01E07|SERIES | LANÇAMENTO
+S|KOWLOON GENERIC ROMANCE S01E12|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E11|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E10|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E09|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E08|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E07|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E06|ANIMES | ANIMES
+S|MAO S01E08|SERIES | LANÇAMENTO
+S|MAO S01E07|SERIES | LANÇAMENTO
+S|Hitori No Shita - The Outcast S06E22|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E06|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E05|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E04|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E03|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E02|ANIMES | ANIMES
+S|A Cozinha de Fermat S01E01|ANIMES | ANIMES
+S|Can Bagi S01E29|NOVELAS | TURCAS
+S|Can Bagi S01E28|NOVELAS | TURCAS
+S|Can Bagi S01E27|NOVELAS | TURCAS
+S|Can Bagi S01E26|NOVELAS | TURCAS
+S|Can Bagi S01E25|NOVELAS | TURCAS
+S|Can Bagi S01E24|NOVELAS | TURCAS
+S|Can Bagi S01E23|NOVELAS | TURCAS
+S|Can Bagi S01E22|NOVELAS | TURCAS
+S|Can Bagi S01E21|NOVELAS | TURCAS
+S|Can Bagi S01E20|NOVELAS | TURCAS
+S|Can Bagi S01E19|NOVELAS | TURCAS
+S|Can Bagi S01E18|NOVELAS | TURCAS
+S|Can Bagi S01E17|NOVELAS | TURCAS
+S|Can Bagi S01E16|NOVELAS | TURCAS
+S|Can Bagi S01E15|NOVELAS | TURCAS
+S|Can Bagi S01E14|NOVELAS | TURCAS
+S|Can Bagi S01E13|NOVELAS | TURCAS
+S|Can Bagi S01E12|NOVELAS | TURCAS
+S|Can Bagi S01E11|NOVELAS | TURCAS
+S|Can Bagi S01E10|NOVELAS | TURCAS
+S|Can Bagi S01E09|NOVELAS | TURCAS
+S|Can Bagi S01E08|NOVELAS | TURCAS
+S|Can Bagi S01E07|NOVELAS | TURCAS
+S|Can Bagi S01E06|NOVELAS | TURCAS
+S|Can Bagi S01E05|NOVELAS | TURCAS
+S|Can Bagi S01E04|NOVELAS | TURCAS
+S|İnci Taneleri S02E27|NOVELAS | TURCAS
+S|Aile Bir İmtihandır S01E17|SERIES | LANÇAMENTO
+S|Aile Bir İmtihandır S01E16|SERIES | LANÇAMENTO
+S|Yeraltı S01E16|SERIES | LANÇAMENTO
+S|O Gênio S01E31|NOVELAS | TURCAS
+S|Gals Can't Be Kind to Otaku!? S01E07|SERIES | LANÇAMENTO
+S|Ichijyoma Mankitsu Gurashi! S01E07|SERIES | LANÇAMENTO
+S|Ichijyoma Mankitsu Gurashi! S01E06|SERIES | LANÇAMENTO
+S|Celestial Above All S01E17|ANIMES | ANIMES
+S|Celestial Above All S01E16|ANIMES | ANIMES
+S|Celestial Above All S01E15|ANIMES | ANIMES
+S|Celestial Above All S01E14|ANIMES | ANIMES
+S|Celestial Above All S01E13|ANIMES | ANIMES
+S|Celestial Above All S01E12|ANIMES | ANIMES
+S|Celestial Above All S01E11|ANIMES | ANIMES
+S|Celestial Above All S01E10|ANIMES | ANIMES
+S|Celestial Above All S01E09|ANIMES | ANIMES
+S|Celestial Above All S01E08|ANIMES | ANIMES
+S|Celestial Above All S01E07|ANIMES | ANIMES
+S|Celestial Above All S01E06|ANIMES | ANIMES
+S|Celestial Above All S01E05|ANIMES | ANIMES
+S|Celestial Above All S01E04|ANIMES | ANIMES
+S|Celestial Above All S01E03|ANIMES | ANIMES
+S|Celestial Above All S01E02|ANIMES | ANIMES
+S|Celestial Above All S01E01|ANIMES | ANIMES
+S|My Ribdiculous Reincarnation S01E07|SERIES | LANÇAMENTO
+S|Karna the Guardian S01E03|SERIES | LANÇAMENTO
+S|The Water Magician S01E06|ANIMES | ANIMES
+S|The Water Magician S01E05|ANIMES | ANIMES
+S|The Water Magician S01E04|ANIMES | ANIMES
+S|The Water Magician S01E03|ANIMES | ANIMES
+S|The Water Magician S01E02|ANIMES | ANIMES
+S|The Water Magician S01E01|ANIMES | ANIMES
+S|Star Detective Precure! S01E17|SERIES | LANÇAMENTO
+S|Star Detective Precure! S01E16|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E08|SERIES | LANÇAMENTO
+S|GHOST CONCERT : missing Songs S01E07|SERIES | LANÇAMENTO
+S|See You Tomorrow at the Food Court S01E06|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E05|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E04|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E03|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E02|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E01|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E06|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E05|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E04|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E03|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E02|ANIMES | ANIMES
+S|Dealing with Mikadono Sisters Is a Breeze S01E01|ANIMES | ANIMES
+S|Eren the Southpaw S01E07|SERIES | LANÇAMENTO
+S|Hell Teacher: Jigoku Sensei Nube S01E07|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E06|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E05|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E04|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E03|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E02|ANIMES | ANIMES
+S|Hell Teacher: Jigoku Sensei Nube S01E01|ANIMES | ANIMES
+S|I Made Friends with the Second Prettiest Girl in My Class S01E08|SERIES | LANÇAMENTO
+S|I Made Friends with the Second Prettiest Girl in My Class S01E07|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E08|SERIES | LANÇAMENTO
+S|The Klutzy Class Monitor and the Girl with the Short Skirt S01E07|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E08|SERIES | LANÇAMENTO
+S|An Observation Log of My Fiancée Who Calls Herself a Villainess S01E07|SERIES | LANÇAMENTO
+S|Meu Anjo de Vizinha Me Mima Demais S02E08|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E07|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E06|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E05|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E04|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E03|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E02|ANIMES | ANIMES
+S|Secrets of the Silent Witch S01E01|ANIMES | ANIMES
+S|Haibara's Teenage New Game+ S01E08|SERIES | LANÇAMENTO
+S|Takamine-san S01E12|ANIMES | ANIMES
+S|Takamine-san S01E11|ANIMES | ANIMES
+S|Takamine-san S01E10|ANIMES | ANIMES
+S|Takamine-san S01E09|ANIMES | ANIMES
+S|Takamine-san S01E08|ANIMES | ANIMES
+S|Takamine-san S01E07|ANIMES | ANIMES
+S|Dragon Raja S02E07|ANIMES | ANIMES
+S|Dragon Raja S02E06|ANIMES | ANIMES
+S|Dragon Raja S02E05|ANIMES | ANIMES
+S|Dragon Raja S02E04|ANIMES | ANIMES
+S|Dragon Raja S02E03|ANIMES | ANIMES
+S|Dragon Raja S02E02|ANIMES | ANIMES
+S|Dragon Raja S02E01|ANIMES | ANIMES
+S|The Classroom of a Black Cat and a Witch S01E07|SERIES | LANÇAMENTO
+S|The Classroom of a Black Cat and a Witch S01E06|SERIES | LANÇAMENTO
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E03|SERIES | DISNEY+
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E02|SERIES | DISNEY+
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E01|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E10|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E09|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E01|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E05|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E04|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E03|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E02|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E01|SERIES | DISNEY+
+S|Alex Cooper: A voz por trás de Call Her Daddy S01E02|SERIES | DISNEY+
+S|Alex Cooper: A voz por trás de Call Her Daddy S01E01|SERIES | DISNEY+
+S|Capturando seu Assassino: As Garotas da Ponte S01E03|SERIES | DISNEY+
+S|Capturando seu Assassino: As Garotas da Ponte S01E02|SERIES | DISNEY+
+S|Capturando seu Assassino: As Garotas da Ponte S01E01|SERIES | DISNEY+
+S|A Herança S01E110|NOVELAS | NOVELAS
+S|A Herança S01E109|NOVELAS | NOVELAS
+S|A Herança S01E108|NOVELAS | NOVELAS
+S|A Herança S01E107|NOVELAS | NOVELAS
+S|A Herança S01E106|NOVELAS | NOVELAS
+S|A Herança S01E105|NOVELAS | NOVELAS
+S|A Herança S01E104|NOVELAS | NOVELAS
+S|A Herança S01E103|NOVELAS | NOVELAS
+S|A Herança S01E102|NOVELAS | NOVELAS
+S|A Herança S01E101|NOVELAS | NOVELAS
+S|A Herança S01E100|NOVELAS | NOVELAS
+S|A Herança S01E99|NOVELAS | NOVELAS
+S|A Herança S01E98|NOVELAS | NOVELAS
+S|A Herança S01E97|NOVELAS | NOVELAS
+S|A Herança S01E96|NOVELAS | NOVELAS
+S|A Herança S01E95|NOVELAS | NOVELAS
+S|A Herança S01E94|NOVELAS | NOVELAS
+S|A Herança S01E93|NOVELAS | NOVELAS
+S|A Herança S01E92|NOVELAS | NOVELAS
+S|A Herança S01E91|NOVELAS | NOVELAS
+S|A Herança S01E90|NOVELAS | NOVELAS
+S|A Herança S01E89|NOVELAS | NOVELAS
+S|A Herança S01E88|NOVELAS | NOVELAS
+S|A Herança S01E87|NOVELAS | NOVELAS
+S|A Herança S01E86|NOVELAS | NOVELAS
+S|A Herança S01E85|NOVELAS | NOVELAS
+S|A Herança S01E84|NOVELAS | NOVELAS
+S|A Herança S01E83|NOVELAS | NOVELAS
+S|A Herança S01E82|NOVELAS | NOVELAS
+S|A Herança S01E81|NOVELAS | NOVELAS
+S|A Herança S01E80|NOVELAS | NOVELAS
+S|A Herança S01E79|NOVELAS | NOVELAS
+S|A Herança S01E78|NOVELAS | NOVELAS
+S|A Herança S01E77|NOVELAS | NOVELAS
+S|A Herança S01E76|NOVELAS | NOVELAS
+S|A Herança S01E75|NOVELAS | NOVELAS
+S|A Vinganca de Analia S02E64|SERIES | VARIADOS
+S|A Vinganca de Analia S02E63|SERIES | VARIADOS
+S|A Vinganca de Analia S02E62|SERIES | VARIADOS
+S|A Vinganca de Analia S02E61|SERIES | VARIADOS
+S|A Vinganca de Analia S02E60|SERIES | VARIADOS
+S|A Vinganca de Analia S02E59|SERIES | VARIADOS
+S|A Vinganca de Analia S02E58|SERIES | VARIADOS
+S|A Vinganca de Analia S02E57|SERIES | VARIADOS
+S|A Vinganca de Analia S02E56|SERIES | VARIADOS
+S|A Vinganca de Analia S02E55|SERIES | VARIADOS
+S|A Vinganca de Analia S02E54|SERIES | VARIADOS
+S|A Vinganca de Analia S02E53|SERIES | VARIADOS
+S|A Vinganca de Analia S02E52|SERIES | VARIADOS
+S|A Vinganca de Analia S02E51|SERIES | VARIADOS
+S|A Vinganca de Analia S02E50|SERIES | VARIADOS
+S|A Vinganca de Analia S02E49|SERIES | VARIADOS
+S|A Vinganca de Analia S02E48|SERIES | VARIADOS
+S|A Vinganca de Analia S02E47|SERIES | VARIADOS
+S|A Vinganca de Analia S02E46|SERIES | VARIADOS
+S|A Vinganca de Analia S02E45|SERIES | VARIADOS
+S|A Vinganca de Analia S02E44|SERIES | VARIADOS
+S|A Vinganca de Analia S02E43|SERIES | VARIADOS
+S|A Vinganca de Analia S02E42|SERIES | VARIADOS
+S|A Vinganca de Analia S02E41|SERIES | VARIADOS
+S|A Vinganca de Analia S02E40|SERIES | VARIADOS
+S|A Vinganca de Analia S02E38|SERIES | VARIADOS
+S|A Vinganca de Analia S02E37|SERIES | VARIADOS
+S|A Vinganca de Analia S02E35|SERIES | VARIADOS
+S|A Vinganca de Analia S02E34|SERIES | VARIADOS
+S|A Vinganca de Analia S02E33|SERIES | VARIADOS
+S|A Vinganca de Analia S02E32|SERIES | VARIADOS
+S|A Vinganca de Analia S02E31|SERIES | VARIADOS
+S|A Vinganca de Analia S02E30|SERIES | VARIADOS
+S|A Vinganca de Analia S02E29|SERIES | VARIADOS
+S|A Vinganca de Analia S02E27|SERIES | VARIADOS
+S|A Vinganca de Analia S02E26|SERIES | VARIADOS
+S|A Vinganca de Analia S02E25|SERIES | VARIADOS
+S|A Vinganca de Analia S02E24|SERIES | VARIADOS
+S|A Vinganca de Analia S02E23|SERIES | VARIADOS
+S|A Vinganca de Analia S02E22|SERIES | VARIADOS
+S|A Vinganca de Analia S02E21|SERIES | VARIADOS
+S|A Vinganca de Analia S02E20|SERIES | VARIADOS
+S|A Vinganca de Analia S02E19|SERIES | VARIADOS
+S|A Vinganca de Analia S02E18|SERIES | VARIADOS
+S|A Vinganca de Analia S02E17|SERIES | VARIADOS
+S|A Vinganca de Analia S02E16|SERIES | VARIADOS
+S|A Vinganca de Analia S02E15|SERIES | VARIADOS
+S|A Vinganca de Analia S02E14|SERIES | VARIADOS
+S|A Vinganca de Analia S02E13|SERIES | VARIADOS
+S|A Vinganca de Analia S02E12|SERIES | VARIADOS
+S|A Vinganca de Analia S02E11|SERIES | VARIADOS
+S|A Vinganca de Analia S02E10|SERIES | VARIADOS
+S|A Vinganca de Analia S02E08|SERIES | VARIADOS
+S|A Vinganca de Analia S02E07|SERIES | VARIADOS
+S|A Vinganca de Analia S02E06|SERIES | VARIADOS
+S|A Vinganca de Analia S02E05|SERIES | VARIADOS
+S|A Vinganca de Analia S02E04|SERIES | VARIADOS
+S|A Vinganca de Analia S02E03|SERIES | VARIADOS
+S|A Vinganca de Analia S02E02|SERIES | VARIADOS
+S|A Vinganca de Analia S02E01|SERIES | VARIADOS
+S|Me atrevo a amarte S01E87|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E86|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E85|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E84|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E83|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E82|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E81|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E80|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E79|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E78|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E77|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E76|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E75|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E74|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E73|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E72|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E71|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E70|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E69|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E68|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E67|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E66|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E65|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E64|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E63|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E62|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E61|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E60|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E59|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E58|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E57|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E56|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E55|NOVELAS | MEXICANAS
+S|#COMPASS2.0 ANIMATION PROJECT S01E10|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E09|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E08|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E07|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E06|ANIMES | ANIMES
+S|The Beginning After the End S01E12|ANIMES | ANIMES
+S|The Beginning After the End S01E11|ANIMES | ANIMES
+S|The Beginning After the End S01E10|ANIMES | ANIMES
+S|The Beginning After the End S02E09|ANIMES | ANIMES
+S|The Beginning After the End S01E09|ANIMES | ANIMES
+S|The Beginning After the End S02E08|ANIMES | ANIMES
+S|The Beginning After the End S01E08|ANIMES | ANIMES
+S|The Beginning After the End S01E07|ANIMES | ANIMES
+S|The Warrior Princess and the Barbaric King S01E07|SERIES | LANÇAMENTO
+S|The Drops of God S01E07|SERIES | LANÇAMENTO
+S|Dorohedoro S02E11|ANIMES | ANIMES
+S|Dorohedoro S02E10|ANIMES | ANIMES
+S|A Hundred Scenes of AWAJIMA S01E07|SERIES | LANÇAMENTO
+S|Onmyo Kaiten Re:Birth Verse S01E07|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E06|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E05|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E04|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E03|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E02|ANIMES | ANIMES
+S|Onmyo Kaiten Re:Birth Verse S01E01|ANIMES | ANIMES
+S|Digimon Beatbreak S01E31|ANIMES | ANIMES
+S|Mating Season S01E10|SERIES | LANÇAMENTO
+S|Mating Season S01E09|SERIES | LANÇAMENTO
+S|Mating Season S01E08|SERIES | LANÇAMENTO
+S|Mating Season S01E07|SERIES | LANÇAMENTO
+S|Mating Season S01E06|SERIES | LANÇAMENTO
+S|Mating Season S01E05|SERIES | LANÇAMENTO
+S|Mating Season S01E04|SERIES | LANÇAMENTO
+S|Mating Season S01E03|SERIES | LANÇAMENTO
+S|Mating Season S01E02|SERIES | LANÇAMENTO
+S|Mating Season S01E01|SERIES | LANÇAMENTO
+S|Dating Game S01E05|SERIES | VARIADOS
+S|Dating Game S01E03|SERIES | VARIADOS
+S|Dating Game S01E01|SERIES | VARIADOS
+S|Em Ritmo de Vingança S01E17|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E15|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E13|SERIES | LANÇAMENTO
+S|Em Ritmo de Vingança S01E11|SERIES | LANÇAMENTO
+S|Cinderella Closet S01E07|DORAMAS | DORAMAS
+S|Cinderella Closet S01E06|DORAMAS | DORAMAS
+S|Cinderella Closet S01E05|DORAMAS | DORAMAS
+S|Cinderella Closet S01E04|DORAMAS | DORAMAS
+S|Cinderella Closet S01E03|DORAMAS | DORAMAS
+S|Cinderella Closet S01E02|DORAMAS | DORAMAS
+S|Cinderella Closet S01E01|DORAMAS | DORAMAS
+S|STRIKE! S01E04|SERIES | LANÇAMENTO
+S|La Favorita 1922 S02E08|SERIES | VARIADOS
+S|La Favorita 1922 S01E08|SERIES | VARIADOS
+S|La Favorita 1922 S02E07|SERIES | VARIADOS
+S|La Favorita 1922 S02E06|SERIES | VARIADOS
+S|La Favorita 1922 S02E05|SERIES | VARIADOS
+S|La Favorita 1922 S02E04|SERIES | VARIADOS
+S|La Favorita 1922 S02E03|SERIES | VARIADOS
+S|La Favorita 1922 S02E02|SERIES | VARIADOS
+S|La Favorita 1922 S02E01|SERIES | VARIADOS
+S|SNOWBALL EARTH S01E08|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E07|SERIES | LANÇAMENTO
+S|Botan Kamiina Fully Blossoms When Drunk S01E06|SERIES | LANÇAMENTO
+S|Esref - Sonho Perfeito S01E13|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E11|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E10|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E09|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E08|NOVELAS | TURCAS
+S|Não Tem Dinheiro que Pague S01E08|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E07|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E06|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E05|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E04|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E03|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E02|SERIES | LANÇAMENTO
+S|Não Tem Dinheiro que Pague S01E01|SERIES | LANÇAMENTO
+S|Animais Drogados S01E03|SERIES | VARIADOS
+S|Animais Drogados S01E02|SERIES | VARIADOS
+S|Animais Drogados S01E01|SERIES | VARIADOS
+S|A Missao S02E07|ANIMES | ANIMES
+S|A Missao S02E06|ANIMES | ANIMES
+S|Fantasmas S05E22|SERIES | NETFLIX
+S|Bye Bye Earth S01E19|ANIMES | ANIMES
+S|Bye Bye Earth S01E18|ANIMES | ANIMES
+S|Bye Bye Earth S01E17|ANIMES | ANIMES
+S|Bye Bye Earth S01E16|ANIMES | ANIMES
+S|Bad Genius: The Series S01E05|SERIES | VARIADOS
+S|Bad Genius: The Series S01E04|SERIES | VARIADOS
+S|Bad Genius: The Series S01E03|SERIES | VARIADOS
+S|Bad Genius: The Series S01E02|SERIES | VARIADOS
+S|Bad Genius: The Series S01E01|SERIES | VARIADOS
+S|Rezero Starting Life in Another World S01E73|ANIMES | ANIMES
+S|Agents of the Four Seasons Dance of Spring (2026) S01E09|SERIES | LANÇAMENTO
+S|Agents of the Four Seasons Dance of Spring (2026) S01E08|SERIES | LANÇAMENTO
+S|Mr. Osomatsu S04E06|ANIMES | ANIMES
+S|Mr. Osomatsu S04E05|ANIMES | ANIMES
+S|Mr. Osomatsu S04E04|ANIMES | ANIMES
+S|Mr. Osomatsu S04E03|ANIMES | ANIMES
+S|Mr. Osomatsu S04E02|ANIMES | ANIMES
+S|Mr. Osomatsu S04E01|ANIMES | ANIMES
+S|LIAR GAME S01E08|SERIES | LANÇAMENTO
+S|LIAR GAME S01E07|SERIES | LANÇAMENTO
+S|Benjaman Kyle: O Homem Sem Identidade S01E04|SERIES | LANÇAMENTO
+S|Benjaman Kyle: O Homem Sem Identidade S01E03|SERIES | LANÇAMENTO
+S|Benjaman Kyle: O Homem Sem Identidade S01E02|SERIES | LANÇAMENTO
+S|Benjaman Kyle: O Homem Sem Identidade S01E01|SERIES | LANÇAMENTO
+S|No Fogo Com Bronze S01E03|SERIES | LANÇAMENTO
+S|No Fogo Com Bronze S01E02|SERIES | LANÇAMENTO
+S|O Rastreador S04E08|SERIES | DISNEY+
+S|O Rastreador S04E07|SERIES | DISNEY+
+S|O Rastreador S04E06|SERIES | DISNEY+
+S|Conversas que Curam S01E05|DORAMAS | DORAMAS
+S|Conversas que Curam S01E04|DORAMAS | DORAMAS
+S|Conversas que Curam S01E03|DORAMAS | DORAMAS
+S|Conversas que Curam S01E02|DORAMAS | DORAMAS
+S|Conversas que Curam S01E01|DORAMAS | DORAMAS
+S|Encontros Secretos: Amor ou Contatinho? S01E10|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E09|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E08|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E07|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E06|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E05|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E04|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E03|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E02|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E01|SERIES | NETFLIX
+S|Irmãos S01E06|SERIES | LANÇAMENTO
+S|Irmãos S01E05|SERIES | LANÇAMENTO
 S|A Batalha dos 100 Cozinheiros S01E08|SERIES | LANÇAMENTO
 S|A Batalha dos 100 Cozinheiros S01E07|SERIES | LANÇAMENTO
 S|MARRIAGETOXIN S01E09|SERIES | LANÇAMENTO
@@ -171945,16 +172525,16 @@ S|Even Given the Worthless Appraiser Class Im Actually the Strongest [L] S01E03|
 S|Even Given the Worthless Appraiser Class Im Actually the Strongest [L] S01E02|SERIES | LEGENDADO
 S|Even Given the Worthless Appraiser Class Im Actually the Strongest [L] S01E01|SERIES | LEGENDADO
 S|SHIROHIYO Reincarnated as a Neglected Noble Raising My Baby Brother With Memories From My Past Life [L] S01E01|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E10|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E09|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E08|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E07|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E06|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E05|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E04|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E03|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E02|SERIES | LEGENDADO
-S|Encontros Secretos Amor ou Contatinho [L] S01E01|SERIES | LEGENDADO
+S|Encontros Secretos: Amor ou Contatinho? S01E10|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E09|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E08|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E07|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E06|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E05|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E04|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E03|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E02|SERIES | NETFLIX
+S|Encontros Secretos: Amor ou Contatinho? S01E01|SERIES | NETFLIX
 S|Losmen Bu Broto A Serie [L] S01E08|SERIES | LEGENDADO
 S|Losmen Bu Broto A Serie [L] S01E07|SERIES | LEGENDADO
 S|Losmen Bu Broto A Serie [L] S01E06|SERIES | LEGENDADO
@@ -171963,8 +172543,8 @@ S|Losmen Bu Broto A Serie [L] S01E04|SERIES | LEGENDADO
 S|Losmen Bu Broto A Serie [L] S01E03|SERIES | LEGENDADO
 S|Losmen Bu Broto A Serie [L] S01E02|SERIES | LEGENDADO
 S|Losmen Bu Broto A Serie [L] S01E01|SERIES | LEGENDADO
-S|Alex Cooper A voz por tras de Call Her Daddy [L] S01E02|SERIES | LEGENDADO
-S|Alex Cooper A voz por tras de Call Her Daddy [L] S01E01|SERIES | LEGENDADO
+S|Alex Cooper: A voz por trás de Call Her Daddy S01E02|SERIES | DISNEY+
+S|Alex Cooper: A voz por trás de Call Her Daddy S01E01|SERIES | DISNEY+
 S|Yandere Dark Elf She Chased Me All the Way from Another World [L] S01E12|SERIES | LEGENDADO
 S|Yandere Dark Elf She Chased Me All the Way from Another World [L] S01E11|SERIES | LEGENDADO
 S|Yandere Dark Elf She Chased Me All the Way from Another World [L] S01E10|SERIES | LEGENDADO
@@ -171979,12 +172559,12 @@ S|Yandere Dark Elf She Chased Me All the Way from Another World [L] S01E02|SERIE
 S|Yandere Dark Elf She Chased Me All the Way from Another World [L] S01E01|SERIES | LEGENDADO
 S|Billy Joel And So It Goes [L] S01E02|SERIES | LEGENDADO
 S|Billy Joel And So It Goes [L] S01E01|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E06|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E05|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E04|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E03|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E02|SERIES | LEGENDADO
-S|See You Tomorrow at the Food Court [L] S01E01|SERIES | LEGENDADO
+S|See You Tomorrow at the Food Court S01E06|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E05|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E04|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E03|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E02|ANIMES | ANIMES
+S|See You Tomorrow at the Food Court S01E01|ANIMES | ANIMES
 S|De Memphis as Montanhas [L] S01E03|SERIES | LEGENDADO
 S|De Memphis as Montanhas [L] S01E02|SERIES | LEGENDADO
 S|De Memphis as Montanhas [L] S01E01|SERIES | LEGENDADO
@@ -269790,18 +270370,18 @@ S|Catch Me at the Ballpark [L] S01E01|SERIES | LEGENDADO
 S|Real Madrid Ate o Fim [L] S01E03|SERIES | LEGENDADO
 S|Real Madrid Ate o Fim [L] S01E02|SERIES | LEGENDADO
 S|Real Madrid Ate o Fim [L] S01E01|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E12|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E11|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E10|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E09|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E08|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E07|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E06|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E05|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E04|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E03|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E02|SERIES | LEGENDADO
-S|Please Put Them On Takamine san [L] S01E01|SERIES | LEGENDADO
+S|Takamine-san S01E12|ANIMES | ANIMES
+S|Takamine-san S01E11|ANIMES | ANIMES
+S|Takamine-san S01E10|ANIMES | ANIMES
+S|Takamine-san S01E09|ANIMES | ANIMES
+S|Takamine-san S01E08|ANIMES | ANIMES
+S|Takamine-san S01E07|ANIMES | ANIMES
+S|Takamine-san S01E06|ANIMES | ANIMES
+S|Takamine-san S01E05|ANIMES | ANIMES
+S|Takamine-san S01E04|ANIMES | ANIMES
+S|Takamine-san S01E03|ANIMES | ANIMES
+S|Takamine-san S01E02|ANIMES | ANIMES
+S|Takamine-san S01E01|ANIMES | ANIMES
 S|The Beginning After the End S01E12|ANIMES | ANIMES
 S|The Beginning After the End S01E11|ANIMES | ANIMES
 S|The Beginning After the End S01E10|ANIMES | ANIMES
@@ -269826,18 +270406,18 @@ S|The Brilliant Healers New Life in the Shadows [L] S01E04|SERIES | LEGENDADO
 S|The Brilliant Healers New Life in the Shadows [L] S01E03|SERIES | LEGENDADO
 S|The Brilliant Healers New Life in the Shadows [L] S01E02|SERIES | LEGENDADO
 S|The Brilliant Healers New Life in the Shadows [L] S01E01|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E12|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E11|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E10|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E09|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E08|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E07|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E06|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E05|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E04|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E03|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E02|SERIES | LEGENDADO
-S|COMPASS2.0 ANIMATION PROJECT [L] S01E01|SERIES | LEGENDADO
+S|#COMPASS2.0 ANIMATION PROJECT S01E12|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E11|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E10|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E09|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E08|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E07|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E06|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E05|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E04|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E03|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E02|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E01|ANIMES | ANIMES
 S|Im the Evil Lord of an Intergalactic Empire [L] S01E12|SERIES | LEGENDADO
 S|Im the Evil Lord of an Intergalactic Empire [L] S01E11|SERIES | LEGENDADO
 S|Im the Evil Lord of an Intergalactic Empire [L] S01E10|SERIES | LEGENDADO
@@ -270066,19 +270646,19 @@ S|I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths [L]
 S|I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths [L] S01E02|SERIES | LEGENDADO
 S|I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths [L] S01E01|SERIES | LEGENDADO
 S|I Left my A Rank Party to Help My Former Students Reach the Dungeon Depths [L] S01E00|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E13|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E12|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E11|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E10|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E09|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E08|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E07|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E06|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E05|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E04|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E03|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E02|SERIES | LEGENDADO
-S|KOWLOON GENERIC ROMANCE [L] S01E01|SERIES | LEGENDADO
+S|KOWLOON GENERIC ROMANCE S01E13|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E12|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E11|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E10|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E09|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E08|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E07|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E06|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E05|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E04|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E03|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E02|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E01|ANIMES | ANIMES
 S|O Último Navio S05E10|SERIES | HBO MAX
 S|O Último Navio S05E09|SERIES | HBO MAX
 S|O Último Navio S05E08|SERIES | HBO MAX
@@ -270327,56 +270907,56 @@ S|Aqui Nasceu o Hip Hop [L] S01E04|SERIES | LEGENDADO
 S|Aqui Nasceu o Hip Hop [L] S01E03|SERIES | LEGENDADO
 S|Aqui Nasceu o Hip Hop [L] S01E02|SERIES | LEGENDADO
 S|Aqui Nasceu o Hip Hop [L] S01E01|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E10|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E09|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E08|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E07|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E06|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E05|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E04|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E03|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E02|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S04E01|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E11|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E10|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E09|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E08|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E07|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E06|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E05|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E04|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E03|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E02|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S03E01|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E10|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E09|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E08|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E07|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E06|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E05|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E04|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E03|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E02|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S02E01|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E08|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E07|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E06|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E05|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E04|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E03|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E02|SERIES | LEGENDADO
-S|A Vida Secreta das Esposas Mormons [L] S01E01|SERIES | LEGENDADO
+S|A Vida Secreta das Esposas Mórmons S04E10|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E09|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S04E01|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E11|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E10|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E09|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S03E01|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E10|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E09|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S02E01|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E01|SERIES | DISNEY+
 S|Especies Raras [L] S01E06|SERIES | LEGENDADO
 S|Especies Raras [L] S01E05|SERIES | LEGENDADO
 S|Especies Raras [L] S01E04|SERIES | LEGENDADO
 S|Especies Raras [L] S01E03|SERIES | LEGENDADO
 S|Especies Raras [L] S01E02|SERIES | LEGENDADO
 S|Especies Raras [L] S01E01|SERIES | LEGENDADO
-S|Furacao Katrina Corrida Contra o Tempo [L] S01E05|SERIES | LEGENDADO
-S|Furacao Katrina Corrida Contra o Tempo [L] S01E04|SERIES | LEGENDADO
-S|Furacao Katrina Corrida Contra o Tempo [L] S01E03|SERIES | LEGENDADO
-S|Furacao Katrina Corrida Contra o Tempo [L] S01E02|SERIES | LEGENDADO
-S|Furacao Katrina Corrida Contra o Tempo [L] S01E01|SERIES | LEGENDADO
+S|Furacão Katrina: Corrida Contra o Tempo S01E05|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E04|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E03|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E02|SERIES | DISNEY+
+S|Furacão Katrina: Corrida Contra o Tempo S01E01|SERIES | DISNEY+
 S|Hitmakers [L] S01E06|SERIES | LEGENDADO
 S|Hitmakers [L] S01E05|SERIES | LEGENDADO
 S|Hitmakers [L] S01E04|SERIES | LEGENDADO
@@ -270847,12 +271427,12 @@ S|A Ascensao Imortal [L] S01E04|SERIES | LEGENDADO
 S|A Ascensao Imortal [L] S01E03|SERIES | LEGENDADO
 S|A Ascensao Imortal [L] S01E02|SERIES | LEGENDADO
 S|A Ascensao Imortal [L] S01E01|SERIES | LEGENDADO
-S|A Ultima Transmissao O Sequestro de Jodi Huisentruit [L] S01E03|SERIES | LEGENDADO
-S|A Ultima Transmissao O Sequestro de Jodi Huisentruit [L] S01E02|SERIES | LEGENDADO
-S|A Ultima Transmissao O Sequestro de Jodi Huisentruit [L] S01E01|SERIES | LEGENDADO
-S|Assassinato Tem Duas Caras [L] S01E03|SERIES | LEGENDADO
-S|Assassinato Tem Duas Caras [L] S01E02|SERIES | LEGENDADO
-S|Assassinato Tem Duas Caras [L] S01E01|SERIES | LEGENDADO
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E03|SERIES | DISNEY+
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E02|SERIES | DISNEY+
+S|A Última Transmissão: O Sequestro de Jodi Huisentruit S01E01|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E03|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E02|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E01|SERIES | DISNEY+
 S|Kapil Sharma para Viagem [L] S01E13|SERIES | LEGENDADO
 S|Kapil Sharma para Viagem [L] S01E12|SERIES | LEGENDADO
 S|Kapil Sharma para Viagem [L] S01E11|SERIES | LEGENDADO
@@ -270866,9 +271446,9 @@ S|Kapil Sharma para Viagem [L] S01E04|SERIES | LEGENDADO
 S|Kapil Sharma para Viagem [L] S01E03|SERIES | LEGENDADO
 S|Kapil Sharma para Viagem [L] S01E02|SERIES | LEGENDADO
 S|Kapil Sharma para Viagem [L] S01E01|SERIES | LEGENDADO
-S|Capturando seu Assassino As Garotas da Ponte [L] S01E03|SERIES | LEGENDADO
-S|Capturando seu Assassino As Garotas da Ponte [L] S01E02|SERIES | LEGENDADO
-S|Capturando seu Assassino As Garotas da Ponte [L] S01E01|SERIES | LEGENDADO
+S|Capturando seu Assassino: As Garotas da Ponte S01E03|SERIES | DISNEY+
+S|Capturando seu Assassino: As Garotas da Ponte S01E02|SERIES | DISNEY+
+S|Capturando seu Assassino: As Garotas da Ponte S01E01|SERIES | DISNEY+
 S|Celestial Bonds [L] S01E05|SERIES | LEGENDADO
 S|Celestial Bonds [L] S01E04|SERIES | LEGENDADO
 S|Celestial Bonds [L] S01E03|SERIES | LEGENDADO

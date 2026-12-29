@@ -357,8 +357,8 @@ Vesper (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1857502.mp4|h
 Vento Seco (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857154.mp4|https://image.tmdb.org/t/p/w500//z4c8zDuivrNZ2PbLrCPYTH01IH8.jpg
 Valhalla: A Lenda de Thor (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857074.mp4|https://image.tmdb.org/t/p/w500//wls6yVzkdVaPNYEUnO0mI0K839u.jpg
 Virei uma Garota! (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856966.mp4|https://image.tmdb.org/t/p/w500//b4Vt2IKLYpCRvouqGNj4hbft4Vk.jpg
-Virei um Gato (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856680.mp4|https://image.tmdb.org/t/p/w500//fZXms7VBxpRZlJbunf2CRMW0hyJ.jpg
-Viagem Sem Destino (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856645.mp4|https://image.tmdb.org/t/p/w500//fttL2ZL2KA0XB34ONNkLMyIIWdU.jpg
+Virei um Gato (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1856680.mp4|https://image.tmdb.org/t/p/w500//fZXms7VBxpRZlJbunf2CRMW0hyJ.jpg
+Viagem Sem Destino (2002)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1856645.mp4|https://image.tmdb.org/t/p/w500//fttL2ZL2KA0XB34ONNkLMyIIWdU.jpg
 Vozes da Escuridão (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856595.mp4|https://image.tmdb.org/t/p/w500//phH7UIoDPLtYgJTw3P4uzEyhJib.jpg
 Vestido Maldito (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856555.mp4|https://image.tmdb.org/t/p/w500//sBFi1ni8mSzm1ZQ1ZypCXy3yoCi.jpg
 Vida Eterna (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856289.mp4|https://image.tmdb.org/t/p/w500//sivfft3vrFMW7mGaNWR8DdI96eF.jpg
@@ -615,9 +615,9 @@ Vic o Viking e a Espada Mágica (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/6568
 Vera - Sonhos de Inverno (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824403.mp4|https://image.tmdb.org/t/p/w500//oBUKoeZNhHppEmGlhbNZPDBTgiW.jpg
 Vixen: O Filme (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824257.mp4|https://image.tmdb.org/t/p/w500//oS2gHXw1wAopBsmrk3F6Dkmsng1.jpg
 Voltando do Inferno (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824065.mp4|https://image.tmdb.org/t/p/w500//9XVuzv16QH63OUMGIHrfBOctWUM.jpg
-Voando Alto (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823878.mp4|https://image.tmdb.org/t/p/w500//in8pqzzRf7FzLtpU9FvPrznDtjU.jpg
+Voando Alto (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823878.mp4|https://image.tmdb.org/t/p/w500//in8pqzzRf7FzLtpU9FvPrznDtjU.jpg
 Vombate Ao Combate (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823797.mp4|https://image.tmdb.org/t/p/w500//h9Q9XlyIBspegMLCuxo4UWZyZlm.jpg
-Viagem para Agartha (2011)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823487.mp4|https://image.tmdb.org/t/p/w500//hgjyoE10IrjpkQ34qWNN1mWmNCT.jpg
+Viagem para Agartha (2011)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823487.mp4|https://image.tmdb.org/t/p/w500//hgjyoE10IrjpkQ34qWNN1mWmNCT.jpg
 Violet Evergarden: O Filme (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823099.mp4|https://image.tmdb.org/t/p/w500//klSuPjBIpZcogieQgETCkBYoM8S.jpg
 Viagem ao Topo da Terra (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822991.mp4|https://image.tmdb.org/t/p/w500//fj8wv7ip5JbnJFqwNicNKHLClYH.jpg
 Violet Evergarden Gaiden: Eternidade e a Boneca de Automemória (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822781.mp4|https://image.tmdb.org/t/p/w500//hfUMPxcN9AGgOYRQNsN8tpVMExI.jpg

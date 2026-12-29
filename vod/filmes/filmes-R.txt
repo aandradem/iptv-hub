@@ -391,7 +391,7 @@ Regresso do Mal (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/186865
 Rosario (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868579.mp4|https://image.tmdb.org/t/p/w500//5vxiStdziuLEy47fKJYP6nxsUVg.jpg
 Rádio Pesadelo (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868572.mp4|https://image.tmdb.org/t/p/w500//6VqfFOYWVvVGzuloiUgvAb01yKl.jpg
 Rua dos Pecados (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868555.mp4|https://image.tmdb.org/t/p/w500//d3fsra3Sv0L59AlIAS3GRKLCVyf.jpg
-Raiva (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868096.mp4|https://image.tmdb.org/t/p/w500//1xIvYJ6HcmD5lcXlaOhChPxLLcY.jpg
+Raiva (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868096.mp4|https://image.tmdb.org/t/p/w500//1xIvYJ6HcmD5lcXlaOhChPxLLcY.jpg
 Rainha de Espadas (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868076.mp4|https://image.tmdb.org/t/p/w500//amo0kVRHtc7Ju4ngqCJKfTzCOa.jpg
 Remanescentes - Esquecidos Por Deus (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867881.mp4|https://image.tmdb.org/t/p/w500//uVZY6gS3qWxsLrQIOB8e2FelyC0.jpg
 Rompendo Barreiras: Nosso Planeta (2021)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867452.mp4|https://image.tmdb.org/t/p/w500//kRs7kdlw06DVkxOVidWloqZ3HCw.jpg
@@ -764,7 +764,7 @@ Resgate Polar (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/182613
 Robosapien - Meu Melhor Amigo (2013)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1826053.mp4|https://image.tmdb.org/t/p/w500//gaqSskw7kNNpyZjtW5QA8nnKQUn.jpg
 Reprisal: Contra Ataque (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825849.mp4|https://image.tmdb.org/t/p/w500//fRUhfGW4WSZ6XpJcMz6CwLgMAkS.jpg
 Rocketeer (1991)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825743.mp4|https://image.tmdb.org/t/p/w500//iN3I8XDaoGKAMgGidGzJOCnfh8i.jpg
-Ressurreição (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825629.mp4|https://image.tmdb.org/t/p/w500//s94MQfIpOx2cqhbTBLBXEmjs5LL.jpg
+Ressurreição (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825629.mp4|https://image.tmdb.org/t/p/w500//s94MQfIpOx2cqhbTBLBXEmjs5LL.jpg
 Rebel Moon - Parte 2: A Marcadora de Cicatrizes [Corte do Diretor] (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825609.mp4|https://image.tmdb.org/t/p/w500//kkP50MUDBqt4JqDEwxk32wUHePk.jpg
 Ragnarok (2013)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825561.mp4|https://image.tmdb.org/t/p/w500//z52N6K9TwF8kRsvEZ1pkk9qHi4n.jpg
 Risco Total (1993)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825531.mp4|https://image.tmdb.org/t/p/w500//aLI8UlMRs92XH8IrGT0TeNMdbIw.jpg
@@ -781,7 +781,7 @@ Racetime - Hora da Corrida (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29
 Resident Evil: Condenação (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823980.mp4|https://image.tmdb.org/t/p/w500//mzc5K7Lz4d3CM91pdQA7xAatDt7.jpg
 Resident Evil: Degeneração (2008)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823911.mp4|https://image.tmdb.org/t/p/w500//aC9RinOuPR6DEgwAZZd9IzUA6Qa.jpg
 Rio 2 (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823848.mp4|https://image.tmdb.org/t/p/w500//e0CKmNlKfWwc8LSgfyf4gYsTjjP.jpg
-Ranma 1 2 Filme 2  Nihao My Concubine (1992)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823130.mp4|https://image.tmdb.org/t/p/w500//wmYWCVWCM81XiQTI0I7EWG5y5ur.jpg
+Ranma 1 2 Filme 2  Nihao My Concubine (1992)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823130.mp4|https://image.tmdb.org/t/p/w500//wmYWCVWCM81XiQTI0I7EWG5y5ur.jpg
 Riki: O Rinoceronte Corajoso (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823043.mp4|https://image.tmdb.org/t/p/w500//gUcmK9VcMLRMPvpbaKW0Rqekrcx.jpg
 Rock Dog: Uma Batida Animal (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822721.mp4|https://image.tmdb.org/t/p/w500//q69N7l4ioEqs5Tlz7lH61DL01eh.jpg
 Resident Evil: Ilha da Morte (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822442.mp4|https://image.tmdb.org/t/p/w500//bDqY2AYYdZQykEhmDr87i8RKKTT.jpg

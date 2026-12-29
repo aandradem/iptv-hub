@@ -85,7 +85,7 @@ Mega Shark vs. Crocosaurus (2010) (2010)|FICÇÃO CIENTÍFICA|http://zzzip.lat:8
 Metade Mussarela (2002) (2002)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2387787.mp4|https://image.tmdb.org/t/p/w500//tILGuk9DXeQN9ZAR3EkHYlFtqeT.jpg
 Menos é Mais (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2387784.mp4|https://image.tmdb.org/t/p/w500//gDQKBAw2JLnWCb49AzQXgpM26RR.jpg
 Memories [PARTE 3] (1995) (1995)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387783.mp4|https://image.tmdb.org/t/p/w500//3HvAi9ksy6IC2u9DRW277b9gJLu.jpg
-Madagascar 1 (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387780.mp4|https://image.tmdb.org/t/p/w500//bOuABqAsiLS1yKfnadiKJ8CVFbm.jpg
+Madagascar 1 (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2387780.mp4|https://image.tmdb.org/t/p/w500//bOuABqAsiLS1yKfnadiKJ8CVFbm.jpg
 Meu Último Desejo (2022) (2022)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2387752.mp4|https://image.tmdb.org/t/p/w500//esrobDvR6vz1yA6l3lf0kYr3VCw.jpg
 Mercenário (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2387721.mp4|https://image.tmdb.org/t/p/w500//npR35ZbX6nyI0H46ccBSTgTCgm7.jpg
 Mamãe Querida (2023) (2023)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2387706.mp4|https://image.tmdb.org/t/p/w500//bIRPwjKqJy0cQkT0ur4cOHtBwzi.jpg
@@ -831,7 +831,7 @@ Mee-Shee: O Gigante das Aguas (2005)|AVENTURA|http://zzzip.lat:80/movie/65689527
 Meu Amigo Flash (1997)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862107.mp4|https://image.tmdb.org/t/p/w500//8X8HeeIzNAR4OhoGRHOdz4qffb6.jpg
 Meus Pais Foram Abduzidos e Agora Me Sinto um Completo Estranho - (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862094.mp4|https://image.tmdb.org/t/p/w500//aRlHTQamlkXgaQ1OpcXQzV8lcdQ.jpg
 Max 2 - Um Agente Animal (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862084.mp4|https://image.tmdb.org/t/p/w500//rDj2K783WY3FprK3AkEJuqD1W1l.jpg
-Muppets do Espaço (1999)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861948.mp4|https://image.tmdb.org/t/p/w500//u3Na6RxYBgOQZHKCzRFDjO9dUwa.jpg
+Muppets do Espaço (1999)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1861948.mp4|https://image.tmdb.org/t/p/w500//u3Na6RxYBgOQZHKCzRFDjO9dUwa.jpg
 Menino Maluquinho: O Filme (1995)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861914.mp4|https://image.tmdb.org/t/p/w500//jjfE6gZW0TfjskQXAzcsy5Qp6wd.jpg
 Mickey e os Muitos Natais (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861796.mp4|https://image.tmdb.org/t/p/w500//7BWgoomwbMkimDHA6tWDDuZsrB0.jpg
 Meu Cachorro é um Robô (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861783.mp4|https://image.tmdb.org/t/p/w500//ds6Pqh14d8cxMUdveOEUIgngZof.jpg
@@ -956,7 +956,7 @@ Megarromantico (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/18553
 Maldição de Crom: A Lenda do Halloween (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855280.mp4|https://image.tmdb.org/t/p/w500//g8YqXTQoInK3ZnO47Rlc33P19VL.jpg
 Mortal Kombat 1 (1995)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855242.mp4|https://image.tmdb.org/t/p/w500//mxH8ko3KfD1sKe8H8U4a5hvH8ko.jpg
 Melodia do Mal (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855239.mp4|https://image.tmdb.org/t/p/w500//up1Xb3kmlIRWyIR0zDtTM1kNZrf.jpg
-Mortal Kombat Legends: A Vingança de Scorpion (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855233.mp4|https://image.tmdb.org/t/p/w500//zO5913BWcWYrhgACNpaaw9CCycX.jpg
+Mortal Kombat Legends: A Vingança de Scorpion (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855233.mp4|https://image.tmdb.org/t/p/w500//zO5913BWcWYrhgACNpaaw9CCycX.jpg
 Mulan (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1854938.mp4|https://image.tmdb.org/t/p/w500//72I82eKXCadZWEYygV9GkJOQNEq.jpg
 Mortal Kombat Legends: Batalha dos Reinos (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1854925.mp4|https://image.tmdb.org/t/p/w500//nILcbiddghZiSvNL6KWttqS7DzW.jpg
 Morbius (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1854899.mp4|https://image.tmdb.org/t/p/w500//6JjfSchsU6daXk2AKX8EEBjO3Fm.jpg
@@ -1631,12 +1631,12 @@ Mulher-Maravilha - Linhagem de Sangue (2019)|ANIMAÇÃO|http://zzzip.lat:80/movi
 Marvel Rising: Coracao de Ferro (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824406.mp4|https://image.tmdb.org/t/p/w500//j2UPS5hPBFgRN1Zbs7RKvn0iipu.jpg
 Modest Heroes (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824353.mp4|https://image.tmdb.org/t/p/w500//ebFDPnk9bom1rK8OxhoNbon5TOC.jpg
 Mulan 1 (1998)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824305.mp4|https://image.tmdb.org/t/p/w500//bj3iSjLlkwHtJrPmvHXa8P7edI9.jpg
-Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824284.mp4|https://image.tmdb.org/t/p/w500//xkr8i5zDRVnV4OiNjvfWXr0OsVN.jpg
+Mickey e Seus Amigos: Gostosuras ou Travessuras (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824284.mp4|https://image.tmdb.org/t/p/w500//xkr8i5zDRVnV4OiNjvfWXr0OsVN.jpg
 Meu Amigo Vampiro (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824183.mp4|https://image.tmdb.org/t/p/w500//zhsPZXCBwt2fL8GoQtmLIomVRpA.jpg
 Monstros S.A (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824147.mp4|https://image.tmdb.org/t/p/w500//celHliwvSgMu15e7ExkxvecBLnL.jpg
 Meu Tio José (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824118.mp4|https://image.tmdb.org/t/p/w500//6jJS0gyBhv17peeKyqzmHdToxvz.jpg
 Mobile Suit Gundam: Hathaway (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823977.mp4|https://image.tmdb.org/t/p/w500//r13nVjpvwyobKKgJ2VpVE15FLgh.jpg
-Meu Malvado Favorito (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823956.mp4|https://image.tmdb.org/t/p/w500//pgDbf2DPNWVz5D8PvgsCoI21k7j.jpg
+Meu Malvado Favorito (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823956.mp4|https://image.tmdb.org/t/p/w500//pgDbf2DPNWVz5D8PvgsCoI21k7j.jpg
 Mogli - O Menino Lobo (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823887.mp4|https://image.tmdb.org/t/p/w500//5qf7bJm1aEtTQ7Ce0uPxMRQ9IAe.jpg
 Marte Precisa de Mães (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823869.mp4|https://image.tmdb.org/t/p/w500//uCT6HwfN2xPvmrIT7OCxpKnNFtQ.jpg
 Meu Amigo Ninja (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823839.mp4|https://image.tmdb.org/t/p/w500//caBe5O2r4aJ8bUY3zT71qnyr1Vb.jpg
@@ -1644,27 +1644,27 @@ Megamente Vs. O Sindicato da Perdição (2024)|ANIMAÇÃO|http://zzzip.lat:80/mo
 Mononoke - O Filme: O Fantasma na Chuva (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823821.mp4|https://image.tmdb.org/t/p/w500//vIwXbqTQT6jwdcS7u7J4nZBNzNW.jpg
 My Little Pony: Nova Geração (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823782.mp4|https://image.tmdb.org/t/p/w500//gsd8CzmWi4daZbEvuH4rgWbu5yT.jpg
 Meu Amigo Totoro (1988)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823704.mp4|https://image.tmdb.org/t/p/w500//ub3oHcMlMgjNMdAeeJonMTZ8som.jpg
-Miraculous: As Aventuras de Ladybug - O Filme (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823587.mp4|https://image.tmdb.org/t/p/w500//oa9tkk1vF5pefeHHWJzRK3Lo1jo.jpg
+Miraculous: As Aventuras de Ladybug - O Filme (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823587.mp4|https://image.tmdb.org/t/p/w500//oa9tkk1vF5pefeHHWJzRK3Lo1jo.jpg
 Mamma Mu - Voltando Para Casa (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823568.mp4|https://image.tmdb.org/t/p/w500//lOcMhqlyhL28cYnTEjDND03MozJ.jpg
 My Year of Dicks (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823517.mp4|https://image.tmdb.org/t/p/w500//pJDxugqyIjvwrhQdnYuCeMzEpAu.jpg
 Mune O Guardiao da Lua (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823454.mp4|https://image.tmdb.org/t/p/w500//lUuHaAgU5NmWlpQeeRgFPH0uexP.jpg
 Monkey King Reborn (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823420.mp4|https://image.tmdb.org/t/p/w500//xZYTo8hxbqCvXhrn0hXhZ1lKY7G.jpg
 Mosley (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823391.mp4|https://image.tmdb.org/t/p/w500//xRWDliPINkVz5IRl4mCbJFCsQf4.jpg
 Mirai no Mirai (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823352.mp4|https://image.tmdb.org/t/p/w500//koz5dqWUfXnapmwgko6o8caZn4b.jpg
-Masha e o Urso  Vol 1 (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823344.mp4|https://image.tmdb.org/t/p/w500//uSi7AgeqUvVZDuUm76HKOwO48Ml.jpg
+Masha e o Urso  Vol 1 (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823344.mp4|https://image.tmdb.org/t/p/w500//uSi7AgeqUvVZDuUm76HKOwO48Ml.jpg
 Mortadelo e Salaminho: Missao Inacreditavel (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823342.mp4|https://image.tmdb.org/t/p/w500//mBKoXlVMGol8YpoMgbqcBU33bZc.jpg
 Mulher-Maravilha (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823212.mp4|https://image.tmdb.org/t/p/w500//wUhVYGSEWyb9xOl9kWspxLTpAxQ.jpg
 Milagros: Uma Ursa Extraordinária (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823077.mp4|https://image.tmdb.org/t/p/w500//srGK179sVHiuk4gwIQKGvnRtVJs.jpg
 Mortal Kombat Legends: Cegueira Glacial (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823049.mp4|https://image.tmdb.org/t/p/w500//pJvZHaduX9GeASdZ16hc8O9JCWz.jpg
 Mufasa: O Rei Leão (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823034.mp4|https://image.tmdb.org/t/p/w500//iMVuv6Gz5fj7vZ51IjRF3AiW87y.jpg
-Master Kid - O Despertar de um Herói (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823010.mp4|https://image.tmdb.org/t/p/w500//pxl3gQG1BebbA8GhcJXAvwuipgj.jpg
+Master Kid - O Despertar de um Herói (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823010.mp4|https://image.tmdb.org/t/p/w500//pxl3gQG1BebbA8GhcJXAvwuipgj.jpg
 Mundo Estranho (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822973.mp4|https://image.tmdb.org/t/p/w500//uAlwqJbFqMRWXUA45E1aw1Pacun.jpg
-My Hero Academia: Agora é a Sua Vez (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822922.mp4|https://image.tmdb.org/t/p/w500//lA1ph3BIWgQq0asDYxAxFLtxzx1.jpg
+My Hero Academia: Agora é a Sua Vez (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822922.mp4|https://image.tmdb.org/t/p/w500//lA1ph3BIWgQq0asDYxAxFLtxzx1.jpg
 Master Moley em O Convite Real (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822859.mp4|https://image.tmdb.org/t/p/w500//99h0I9Lj00KkXVuput3vlgzjQSt.jpg
 Meu Malvado Favorito 3 (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822838.mp4|https://image.tmdb.org/t/p/w500//nJcT21OKUiS3XDxBo2IWafkSIMk.jpg
 Missão Antena: Uma Aventura Intergaláctica (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822751.mp4|https://image.tmdb.org/t/p/w500//ishu8UT71z7YNWCRuYvdKcDhf9r.jpg
 Minha Querida Oni (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822727.mp4|https://image.tmdb.org/t/p/w500//v3ZFyWedC1bbNwOk6jc50C80aqS.jpg
-Mulan 2 (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822697.mp4|https://image.tmdb.org/t/p/w500//lWcoRhckk3F1v1HvaMvIyc9faZA.jpg
+Mulan 2 (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822697.mp4|https://image.tmdb.org/t/p/w500//lWcoRhckk3F1v1HvaMvIyc9faZA.jpg
 Mononoke - O Filme: Capítulo 2 - As Cinzas da Ira (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822658.mp4|https://image.tmdb.org/t/p/w500//2ezp2AJI816izxeUACQuI2a2s0m.jpg
 Meu Malvado Favorito 2 (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822586.mp4|https://image.tmdb.org/t/p/w500//rbl6J630P7yjJbjSH87qcf8RbaX.jpg
 My Hero Academia: 2 Heróis - O Filme (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822583.mp4|https://image.tmdb.org/t/p/w500//zUvte49bppXNUL5QGUZdhzTE9Q6.jpg

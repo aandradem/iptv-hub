@@ -11,6 +11,29 @@ Ozark|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342996|https://image.
 Os Vingadores A Serie|24H | MARVEL|http://zzzip.lat:80/65689527/29278256/2343024|https://image.tmdb.org/t/p/w500/91RvfAB6xYQR60vOPXcWzWWafEW.png
 O Assassino em Série de Long Island (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822000.mp4|https://image.tmdb.org/t/p/w500//lTRTHmMBoJAynzGC0VrutOpgph9.jpg
 Oitava Serie (2018)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810160.mp4|https://image.tmdb.org/t/p/w500//5cXqKpHo2vydjnaYOGbYrKbqXk8.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433203.mp4|https://image.tmdb.org/t/p/w300/rDN5rg0K4r0ELGqRCFSrpy0fYrh.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433202.mp4|https://image.tmdb.org/t/p/w300/bE1n3T5d7hRtn8TjfKdYChGVg70.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433201.mp4|https://image.tmdb.org/t/p/w300/hUkCNInofrY7APYAZfDfOqVpeET.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E09|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433200.mp4|https://image.tmdb.org/t/p/w300/4KZ4qmdoAeyWnoLQhphPf7MKpO8.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E08|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433199.mp4|https://image.tmdb.org/t/p/w300/ceCd1NUHdfLFlVMwIs6mEjF4ArX.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433198.mp4|https://image.tmdb.org/t/p/w300/5MwQzYXpv6QgWxU8PIFrE8dL5Ag.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E06|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433197.mp4|https://image.tmdb.org/t/p/w300/rK2TuUTezWuggzih6o1VWmfcFKf.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E05|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433196.mp4|https://image.tmdb.org/t/p/w300/qtIIZzZwSe58r6lSMzvunscvS5g.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E04|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433195.mp4|https://image.tmdb.org/t/p/w300/z7r7YNNfGcr6mY8nSq2nMlm13RJ.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E03|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433194.mp4|https://image.tmdb.org/t/p/w300/6cC7rpr5AcQHC89P4QkgOAo8D5c.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E02|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433193.mp4|https://image.tmdb.org/t/p/w300/4PFPfIkQKeaHeKLvtaYzXTr6rtO.jpg
+Os Sete Cavaleiros do Reino Marronnier S01E01|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433192.mp4|https://image.tmdb.org/t/p/w300/lIl8sGoWBoiLdfDDeiFeIkJwgXe.jpg
+O Gênio S01E31|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433021.mp4|https://image.tmdb.org/t/p/w300/yyCrURlqaFNwKiT9i3YcA1HfUnT.jpg
+Onmyo Kaiten Re:Birth Verse S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432767.mp4|https://image.tmdb.org/t/p/w300/7ZkaANyEFfkVWDGMZu9btKTD0IG.jpg
+Onmyo Kaiten Re:Birth Verse S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432766.mp4|https://image.tmdb.org/t/p/w300/vKHHTe2pAcEmNlLJVmOQG6BcLEb.jpg
+Onmyo Kaiten Re:Birth Verse S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432765.mp4|https://image.tmdb.org/t/p/w300/5Q2gfP0sWion8mAIIxeG2C731MC.jpg
+Onmyo Kaiten Re:Birth Verse S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432764.mp4|https://image.tmdb.org/t/p/w300/iL9ovCHrXgDCDYYF6jekebEIsQp.jpg
+Onmyo Kaiten Re:Birth Verse S01E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432763.mp4|https://image.tmdb.org/t/p/w300/hBZ98lFbYG8L6fG6ryQ6GCZDs9G.jpg
+Onmyo Kaiten Re:Birth Verse S01E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432762.mp4|https://image.tmdb.org/t/p/w300/lVgSRVBLBleTPP08zqFYuuwkRt6.jpg
+Onmyo Kaiten Re:Birth Verse S01E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432761.mp4|https://image.tmdb.org/t/p/w300/2m4JLXGt5Iv7cpcFdazMwbu7Z3y.jpg
+O Rastreador S04E08|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2432677.mp4|https://image.tmdb.org/t/p/w300/hFinpcW0zclSrbrkN3rSvMrLKA.jpg
+O Rastreador S04E07|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2432676.mp4|https://image.tmdb.org/t/p/w300/yt52rudSht2Z5MRBEbzyyJC0WCJ.jpg
+O Rastreador S04E06|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2432675.mp4|https://image.tmdb.org/t/p/w300/y7CDKU4Fp911nX65qGNXbT5VART.jpg
 One Piece S23E1180|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432026.mp4|https://image.tmdb.org/t/p/w300/dLPMULo2Vz6IRjO92pTqu5GyqR2.jpg
 One Piece S23E1179|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2432025.mp4|https://image.tmdb.org/t/p/w300/v4guMMGl5Oj8cjvhFRV6RVbqp9w.jpg
 Os Assassinatos de Are S02E06|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2431920.mp4|https://image.tmdb.org/t/p/w500//1TUSNZdN1HWSGDMhjre0y33y1Me.jpg

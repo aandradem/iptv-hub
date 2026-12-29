@@ -188,7 +188,7 @@ Eles Vão te Matar [L] (2026)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278
 Espíritos 2: Você Nunca Está Sozinho [L] (2007)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2069160.mp4|https://image.tmdb.org/t/p/w500//zNGLi2oxX7pLcNRjFb1iGfUX7hw.jpg
 Em Busca do Vale Encantado XIII: A União dos Amigos (2007)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2069155.mp4|https://image.tmdb.org/t/p/w500//8LGMXtvokMHkUVL3uj4TWk87XVZ.jpg
 Em Busca do Vale Encantado VIII: A Grande Nevasca (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2069154.mp4|https://image.tmdb.org/t/p/w500//bC32Md5o0IjecA3LhMRZ4UA5mei.jpg
-Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2069152.mp4|https://image.tmdb.org/t/p/w500//76KW3XYGLcDqN0mBeUVudAd0avY.jpg
+Em Busca do Vale Encantado IX: Viagem à Água Grande (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2069152.mp4|https://image.tmdb.org/t/p/w500//76KW3XYGLcDqN0mBeUVudAd0avY.jpg
 Em Busca do Vale Encantado X: A Grande Migração (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2069151.mp4|https://image.tmdb.org/t/p/w500//o0SOb16IJF0pxe1UtuYcWA4NCHX.jpg
 Em Busca do Vale Encantado VI: O Segredo do Rochedo (1998)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2068759.mp4|https://image.tmdb.org/t/p/w500//tm4tCx29uJ0HKAO0WPzE9Edt8c0.jpg
 Em Busca do Vale Encantado XII: O Grande Dia dos Voadores (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2068757.mp4|https://image.tmdb.org/t/p/w500//1ti4gUlkYfxQqupXTLvIHySlY2W.jpg
@@ -459,7 +459,7 @@ Eerie (1974)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871060.mp4|http
 Entes Queridos (2010)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870869.mp4|https://image.tmdb.org/t/p/w500//orCP71boRFsMzzx0wix6Zhwp6Nh.jpg
 Estrela Nua (1984)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870851.mp4|https://image.tmdb.org/t/p/w500//hwGcFVGwciO0uZJrpY1CfUmao8c.jpg
 Eye Without a Face (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870654.mp4|https://image.tmdb.org/t/p/w500//24Xxf6C0ciCi1iGtBkjP5CJ7J7h.jpg
-Escondidos (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870522.mp4|https://image.tmdb.org/t/p/w500//tj6T8Y4JvVIsF7W6kXvBOSvEOXr.jpg
+Escondidos (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870522.mp4|https://image.tmdb.org/t/p/w500//tj6T8Y4JvVIsF7W6kXvBOSvEOXr.jpg
 Espontânea (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870485.mp4|https://image.tmdb.org/t/p/w500//2ZffUR7JjVosp72AQOl8R3o1fB.jpg
 Esquiando para a Morte (2003)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870295.mp4|https://image.tmdb.org/t/p/w500//zgdtRAnOstFyTPMyf2LhvtxfhGN.jpg
 Evocando Espiritos 1 (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870014.mp4|https://image.tmdb.org/t/p/w500//h8YctT9uEOv2iOIF4TKDMGSg3GT.jpg
@@ -546,7 +546,7 @@ Escândalos Na Igreja A Luz Do Mundo (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/mo
 Elas Contra o Serial Killer (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1864366.mp4|https://image.tmdb.org/t/p/w500//j9CuECCbDTpAymAf71ZvwHKlpT1.jpg
 EU (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864286.mp4|https://image.tmdb.org/t/p/w500//2pqvKW9VMpJQUscyFaFPJdhXcw1.jpg
 Ed Stafford: Desafio em Família (2019)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864062.mp4|https://image.tmdb.org/t/p/w500//maIRbTRF88duVEXPFP9Sw4ohsOY.jpg
-Encolhi a Professora (2015)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863990.mp4|https://image.tmdb.org/t/p/w500//pKMOSVrgpTbEfa0E27EdQmSkyxD.jpg
+Encolhi a Professora (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863990.mp4|https://image.tmdb.org/t/p/w500//pKMOSVrgpTbEfa0E27EdQmSkyxD.jpg
 Ella Bella Bingo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863969.mp4|https://image.tmdb.org/t/p/w500//4ufDe3ZL4FLd3VTnuI0swhLYkZo.jpg
 Efeito Pigmaleao (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863742.mp4|https://image.tmdb.org/t/p/w500//y63hJ4VcZCBYgN3xcTUinbTjgzB.jpg
 Ernest O Bobo e A Fera (1991)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863536.mp4|https://image.tmdb.org/t/p/w500//UE3nwKph9wSO1Hm3xgYT7lzODr.jpg
@@ -559,7 +559,7 @@ Epiphany Amor e Perdao (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/292782
 Esqueceram de Mim (1990)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862941.mp4|https://image.tmdb.org/t/p/w500//pmtroTSObvJpIofRx9JN1QjsWTB.jpg
 Extraordinário (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862931.mp4|https://image.tmdb.org/t/p/w500//2oCqYAm00tMOPNgYPYfYAwMhcPn.jpg
 Eu Acredito (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862860.mp4|https://image.tmdb.org/t/p/w500//2xtqkht2u7SkrZPd6zyMRymE4nt.jpg
-Emoji O Filme (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862840.mp4|https://image.tmdb.org/t/p/w500//g4LW0JOeHyOFRsN6PAyWrH4qbG.jpg
+Emoji O Filme (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862840.mp4|https://image.tmdb.org/t/p/w500//g4LW0JOeHyOFRsN6PAyWrH4qbG.jpg
 Espelho Meu (2012)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862753.mp4|https://image.tmdb.org/t/p/w500//SzYZdrFn6esiwIKP0Mx2ukaIqn.jpg
 Enrolados (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862696.mp4|https://image.tmdb.org/t/p/w500//9xZ121KTPABOR1IyCdYY8IQVkD1.jpg
 Em Guerra com o Vovô (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862546.mp4|https://image.tmdb.org/t/p/w500//ewvz24Ck6OwWoEGOzUkTksDA9TB.jpg
@@ -1008,7 +1008,7 @@ Em Nome do Rei 3 A Ultima Missao (2014)|AVENTURA|http://zzzip.lat:80/movie/65689
 El Halcon Sed de Venganza (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826182.mp4|https://image.tmdb.org/t/p/w500//nUCkSoWsL9L77HdLFLCTiEyJlO7.jpg
 Estação Polar Zebra (1968)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826156.mp4|https://image.tmdb.org/t/p/w500//1SaoKRSA3FSgnYkMrWBBkwOcdlj.jpg
 Eternamente Jovem (1992)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825999.mp4|https://image.tmdb.org/t/p/w500//rxocLtWrBqNPSQWuy8elB87rQYu.jpg
-Era Uma Vez Um Conto de Fadas (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825989.mp4|https://image.tmdb.org/t/p/w500//rBNX6kXx9ojBGLHTTqmC0z4QhSG.jpg
+Era Uma Vez Um Conto de Fadas (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825989.mp4|https://image.tmdb.org/t/p/w500//rBNX6kXx9ojBGLHTTqmC0z4QhSG.jpg
 Em Retirada (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825833.mp4|https://image.tmdb.org/t/p/w500//qQfybAMGw5Cu6tkPY994yAzAovl.jpg
 Expedição ao Ártico (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825786.mp4|https://image.tmdb.org/t/p/w500//hEcTpixzVjj5o8VZ35jljM56jam.jpg
 Em Chamas (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825734.mp4|https://image.tmdb.org/t/p/w500//dh0xebH7dT8keNFflIdjhqeiMVY.jpg
@@ -1038,7 +1038,7 @@ Eterno 831 (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822808
 Evangelion: Death (True)² (1998)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822739.mp4|https://image.tmdb.org/t/p/w500//m9kucLjJLzcdCCiIFnkaqK0DpGj.jpg
 Epa! Cadê o Noé? (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822604.mp4|https://image.tmdb.org/t/p/w500//tWQgAbAWp1Iu0f3dTQnTYnEEpUW.jpg
 É Doce! (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822556.mp4|https://image.tmdb.org/t/p/w500//4oCmkNaTfS4gJRiml2US95t1Nte.jpg
-Encanto (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822454.mp4|https://image.tmdb.org/t/p/w500//nUG2CEEYbuvaARFUdyWXAIvM8RR.jpg
+Encanto (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822454.mp4|https://image.tmdb.org/t/p/w500//nUG2CEEYbuvaARFUdyWXAIvM8RR.jpg
 Elementos (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822448.mp4|https://image.tmdb.org/t/p/w500//gRkfQ25Hd5afFSzYN2zsIoM1XQS.jpg
 Explorer Misterio no Artico (2023)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822259.mp4|https://image.tmdb.org/t/p/w500//uc029aPnNIyRz2O7XgdABw93reS.jpg
 Enfrentando a Barra (2017)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822234.mp4|https://image.tmdb.org/t/p/w500//foMww5B4dbQdoqVeYI4hIDKIDRz.jpg

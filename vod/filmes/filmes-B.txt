@@ -49,7 +49,7 @@ Belo Horizonte (1958)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/
 Belo - Pagode da Feira RJ (2006)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2387749.mp4|https://image.tmdb.org/t/p/w500//wdoGONkoSP2o2Efr92UCeqjFuG7.jpg
 Boneca de Luxo (2017) (2017)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2387690.mp4|https://image.tmdb.org/t/p/w500//nxes0g0XmYpjj44BT6QFcmhNm8K.jpg
 Batman: Retorno do Cavaleiro das Trevas (2013) (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387686.mp4|https://image.tmdb.org/t/p/w500//54piRt2f4EctOX8LEzR9nkuE5Bs.jpg
-Batman vs. Drácula (2005) (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2387637.mp4|https://image.tmdb.org/t/p/w500//3xknruZ8w9Lh4NETB28N1jrKsue.jpg
+Batman vs. Drácula (2005) (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387637.mp4|https://image.tmdb.org/t/p/w500//3xknruZ8w9Lh4NETB28N1jrKsue.jpg
 Barretão (2019) (2019)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2387607.mp4|https://image.tmdb.org/t/p/w500//zE22PHAig1YBSaLL36PojcSixsc.jpg
 Bela (1991) (2021)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2387537.mp4|https://image.tmdb.org/t/p/w500//6qF6SY2xl0vGUZb85PkHv08v4Dx.jpg
 Batman: A Queda do Morcego - Parte 1 4K [HDR] (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2387476.mp4|https://image.tmdb.org/t/p/w500//kOeLi6uIhAlWchS7ZkgDwWSavYT.jpg
@@ -623,7 +623,7 @@ Batman: O Cavaleiro das Trevas (2008)|AÇÃO|http://zzzip.lat:80/movie/65689527/
 Blitz (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859410.mp4|https://image.tmdb.org/t/p/w500//qjqmhhc7uLub22mhu4V6DjOBwXM.jpg
 Bronx (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859353.mp4|https://image.tmdb.org/t/p/w500//hSpm2mMbkd0hLTRWBz0zolnLAyK.jpg
 Bratstvo Legendado - 2018|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859316.mp4|https://image.tmdb.org/t/p/w780/8SNJ1Y0j6ARfwl1h9ek1XixXz0G.jpg
-Block Z (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859243.mp4|https://image.tmdb.org/t/p/w500//n6jAasaOFvg0LNEpx7tLr5gVAEP.jpg
+Block Z (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859243.mp4|https://image.tmdb.org/t/p/w500//n6jAasaOFvg0LNEpx7tLr5gVAEP.jpg
 Banquete no Inferno (2005)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859200.mp4|https://image.tmdb.org/t/p/w500//mmDTzpkU3JBXonavwcym093xR7M.jpg
 Busca Explosiva 2 (2009)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859017.mp4|https://image.tmdb.org/t/p/w500//6eGlig64s1MCv4GkaXeEDczEkRQ.jpg
 Batalha Real (2000)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858976.mp4|https://image.tmdb.org/t/p/w500//vb9uxz4bnrIESHOPfNYohq9wKNw.jpg
@@ -988,7 +988,7 @@ Bolo de Limão com Sementes de Papoula [L] (2021)|LEGENDADO|http://zzzip.lat:80/
 Banha [L] (2020)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1827906.mp4|https://image.tmdb.org/t/p/w500//9tWnnYR4uWivO5lTHLbKLCYu8wH.jpg
 Becoming Led Zeppelin [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1827842.mp4|https://image.tmdb.org/t/p/w500//cAxteOtjaeQN045qNNbSEwu78c4.jpg
 Black Easter (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827690.mp4|https://image.tmdb.org/t/p/w500//nTitmXhgVusUUQlqeUYvvMzu92p.jpg
-Batman 4 - Batman & Robin (1997)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1827672.mp4|https://image.tmdb.org/t/p/w500//6KbcLXpbV7GeblzB4lJCGkXPJni.jpg
+Batman 4 - Batman & Robin (1997)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827672.mp4|https://image.tmdb.org/t/p/w500//6KbcLXpbV7GeblzB4lJCGkXPJni.jpg
 Benjamin Falck & Dødsdolken (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827604.mp4|https://image.tmdb.org/t/p/w500//r9iVJVfLOjhDkcGBN2X4OmYTQFF.jpg
 Ben e Jody (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827489.mp4|https://image.tmdb.org/t/p/w500//klEycDI8ciKP9Kb6T1ed8FzXyDw.jpg
 Bill & Ted - Dois Loucos no Tempo (1991)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827438.mp4|https://image.tmdb.org/t/p/w500//3tn2TOWg3YZTYSh0XlKZ9DtbMoT.jpg
@@ -1005,7 +1005,7 @@ Bumblebee (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825617.mp
 Bill & Ted Encare a Música (2020)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825588.mp4|https://image.tmdb.org/t/p/w500//8I2oy8pXP6T70bVxYSjwUTKn2DS.jpg
 Ben 10 Contra o Universo: O Filme (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825503.mp4|https://image.tmdb.org/t/p/w500//eWSPQSIZqc38SYRCvbIU0j5HFqj.jpg
 Bender - O Início (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825439.mp4|https://image.tmdb.org/t/p/w500//z6gN1mxIS87nmDBaRc2gahTY2C4.jpg
-Batman: A Alma do Dragão (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825382.mp4|https://image.tmdb.org/t/p/w500//ydnDIq7NLIzBb2dThiFaR5MAdKb.jpg
+Batman: A Alma do Dragão (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825382.mp4|https://image.tmdb.org/t/p/w500//ydnDIq7NLIzBb2dThiFaR5MAdKb.jpg
 Bob Esponja Calça Quadrada apresenta: Zona das Marés (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825320.mp4|https://image.tmdb.org/t/p/w500//75psx0oyjq0n3458fq2bfrDreSu.jpg
 Battleship A Batalha dos Mares (2012)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825317.mp4|https://image.tmdb.org/t/p/w500//a33ODXEpYK6hBUhajrCGphxscWk.jpg
 Belle e Sebastian - Amigos para Sempre (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825224.mp4|https://image.tmdb.org/t/p/w500//fWTtiXp8wVe47lGGdeROpbCtaUh.jpg
@@ -1054,12 +1054,12 @@ Bebe's Kids (1992)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/182385
 Bem-Vindos ao Clube (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823827.mp4|https://image.tmdb.org/t/p/w500//w3c90Vf7COkNr3ig2BHh8ucdOq2.jpg
 Bobbleheads O Filme (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823793.mp4|https://image.tmdb.org/t/p/w500//tGm4xo1fVDzXYBm5La0VeZkbmLW.jpg
 Babylon 5: O Caminho (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823755.mp4|https://image.tmdb.org/t/p/w500//7BcIRtnOOY1iOQtsF4DyWo38bLr.jpg
-Bernardo e Bianca (1977)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823710.mp4|https://image.tmdb.org/t/p/w500//wQzrtMYlWgiirWSx9Sf19UUtkV0.jpg
+Bernardo e Bianca (1977)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823710.mp4|https://image.tmdb.org/t/p/w500//wQzrtMYlWgiirWSx9Sf19UUtkV0.jpg
 Bubble (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823686.mp4|https://image.tmdb.org/t/p/w500//rDbzBK4Uo1bQGxLvxuBXQ8ubfv0.jpg
-Bernardo e Bianca na Terra dos Cangurus (1990)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823665.mp4|https://image.tmdb.org/t/p/w500//uRYhDfnXrkRhUr76bBUO0AqXN9p.jpg
+Bernardo e Bianca na Terra dos Cangurus (1990)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823665.mp4|https://image.tmdb.org/t/p/w500//uRYhDfnXrkRhUr76bBUO0AqXN9p.jpg
 Batman e Superman: Batalha dos Super Filhos (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823645.mp4|https://image.tmdb.org/t/p/w500//jkJjwFsZeQByufSkoY52SsmxdP0.jpg
 Batman: A Máscara do Fantasma (1993)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823614.mp4|https://image.tmdb.org/t/p/w500//opeo3R9l1AgbiIgPqpp1rtPXBwb.jpg
-Barbie - O Poder das Sereias (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823578.mp4|https://image.tmdb.org/t/p/w500//8qb8cLDBAWdahrtixN2mQdI6e52.jpg
+Barbie - O Poder das Sereias (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823578.mp4|https://image.tmdb.org/t/p/w500//8qb8cLDBAWdahrtixN2mQdI6e52.jpg
 Bleach the Movie Memories of Nobody (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823553.mp4|https://image.tmdb.org/t/p/w500//zRD0KfrIEyIneKUfumgsPl9fjo0.jpg
 Big Família (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823544.mp4|https://image.tmdb.org/t/p/w500//6Wqr1Jthqs801DAsNI71PnrPjdX.jpg
 Boonie Bears - Aventura em Miniatura (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823526.mp4|https://image.tmdb.org/t/p/w500//2ffiPWRHrTqLvfknRKnzUo1Msyz.jpg
@@ -1074,7 +1074,7 @@ Batman do Futuro: O Retorno do Coringa (2000)|ANIMAÇÃO|http://zzzip.lat:80/mov
 Batman: Retorno do Cavaleiro das Trevas (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823215.mp4|https://image.tmdb.org/t/p/w500//jDKq5vGJXabDWNc6NxzJyKi0Gov.jpg
 Barbie: Lago dos Cisnes (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823181.mp4|https://image.tmdb.org/t/p/w500//oOIdyQDj06G8V6AHQl4I7i1UCTT.jpg
 Barbie e as Agentes Secretas (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823141.mp4|https://image.tmdb.org/t/p/w500//vk5RC1h4h5t50Opic3yo4hH8qAq.jpg
-Barbie & Chelsea: O Aniversário Perdido (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822985.mp4|https://image.tmdb.org/t/p/w500//i2pMxkhKpDjMHXxmgAYVKXfGVxP.jpg
+Barbie & Chelsea: O Aniversário Perdido (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822985.mp4|https://image.tmdb.org/t/p/w500//i2pMxkhKpDjMHXxmgAYVKXfGVxP.jpg
 Bambi 1 (1942)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822966.mp4|https://image.tmdb.org/t/p/w500//dpgRyhfvS2ieJbS50z7vDrHrTXb.jpg
 Bem-Vindo ao Mundo dos Ogglies (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822963.mp4|https://image.tmdb.org/t/p/w500//lQpEQKVtBqIQrYFccdoxGxQkDvJ.jpg
 Blush (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822953.mp4|https://image.tmdb.org/t/p/w500//xRUTWExrqX40qUr5vZRR0MGAc7i.jpg
@@ -1083,9 +1083,9 @@ Black Clover: A Espada do Rei Mago (2023)|FANTASIA|http://zzzip.lat:80/movie/656
 Bright: Alma de Samurai (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822745.mp4|https://image.tmdb.org/t/p/w500//29fMPd2rYriD1xHYZiHO7MaAgEI.jpg
 Bolt: Supercão (2008)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822685.mp4|https://image.tmdb.org/t/p/w500//puAIiFICbqLehrE8X884ZbNxI8N.jpg
 Batman Ninja (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822607.mp4|https://image.tmdb.org/t/p/w500//zaw7PQ7GvTliBVmfg2o8OJfhWjU.jpg
-BoBoiBoy Movie 2 (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822601.mp4|https://image.tmdb.org/t/p/w500//9Pg0W8imUq8ISQEdmIFCTaP9XUS.jpg
+BoBoiBoy Movie 2 (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822601.mp4|https://image.tmdb.org/t/p/w500//9Pg0W8imUq8ISQEdmIFCTaP9XUS.jpg
 Bio-Broly (1994)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822598.mp4|https://image.tmdb.org/t/p/w500//vYENLK3LUDGyqz9t2G4wivDMR3W.jpg
-Bee Movie: A História de uma Abelha (2007)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822595.mp4|https://image.tmdb.org/t/p/w500//nr057R7XSUfee19fhxmumsh0Yps.jpg
+Bee Movie: A História de uma Abelha (2007)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822595.mp4|https://image.tmdb.org/t/p/w500//nr057R7XSUfee19fhxmumsh0Yps.jpg
 Barbie: Skipper e a Grande Aventura de Babás (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822547.mp4|https://image.tmdb.org/t/p/w500//nQbNLUUchtSm0FSXeCBcIaPKg3G.jpg
 Batman: Morte em Família (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822529.mp4|https://image.tmdb.org/t/p/w500//97zKwVhOLyTnFbnuLZHbOboLyrM.jpg
 Batman: Contra o Capuz Vermelho (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822523.mp4|https://image.tmdb.org/t/p/w500//yx8MJ6Vk4taCfI6EKkvhd2oUX2k.jpg

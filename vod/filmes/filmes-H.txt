@@ -354,7 +354,7 @@ Há Algo no Celeiro (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/
 Hellboy (2004) (2004)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855290.mp4|https://image.tmdb.org/t/p/w500//9ov29KV3ktK0rVLPFxSYvMNSTK1.jpg
 Hércules (1997) (1997)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855194.mp4|https://image.tmdb.org/t/p/w500//gKwBRP5o8t6BpUfSeIy09q9AiH0.jpg
 Histórias Que Nossas Babás Não Contavam (1979)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855150.mp4|https://image.tmdb.org/t/p/w500//rWGjFn9PkPYMLSjoHCRYMCZ7oCf.jpg
-Harry Potter e as Relíquias da Morte - Parte 1 (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855040.mp4|https://image.tmdb.org/t/p/w500//cx33TCxiNGcqIPjARGE7qkTxwMq.jpg
+Harry Potter e as Relíquias da Morte - Parte 1 (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1855040.mp4|https://image.tmdb.org/t/p/w500//cx33TCxiNGcqIPjARGE7qkTxwMq.jpg
 Herbie: Meu Fusca Turbinado (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855004.mp4|https://image.tmdb.org/t/p/w500//z3dDSU387L19TNEJkYhYAMjU4Sr.jpg
 Harry Potter e a Ordem da Fênix (2007)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854859.mp4|https://image.tmdb.org/t/p/w500//tIf9aUyNljda9MG1pjlOLHCZ3b0.jpg
 Homem Aranha de Volta ao Lar 4K (2017)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/1854797.mp4|https://image.tmdb.org/t/p/w500//eHbPgd18AI4zsXED58OK2X8acNX.jpg
@@ -550,7 +550,7 @@ Homem-Aranha 3 (2007)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/18266
 Hanna (2011)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826619.mp4|https://image.tmdb.org/t/p/w500//w5CE2YRInfNGWTqdCzu9HcXgfbR.jpg
 Han Solo Uma Historia Star Wars (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826521.mp4|https://image.tmdb.org/t/p/w500//jAMEX0syUh6sbjBiysibzrFpbo.jpg
 Harold e o Lápis Mágico (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1826340.mp4|https://image.tmdb.org/t/p/w500//8LV7FJmmuFXA6468yTBIUDsszBc.jpg
-Hardcore: Missão Extrema (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826310.mp4|https://image.tmdb.org/t/p/w500//hWhH3rD0rzh9L1S9FMeHZkiChU9.jpg
+Hardcore: Missão Extrema (2015)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826310.mp4|https://image.tmdb.org/t/p/w500//hWhH3rD0rzh9L1S9FMeHZkiChU9.jpg
 Homem-Aranha: De Volta ao Lar (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826215.mp4|https://image.tmdb.org/t/p/w500//eHbPgd18AI4zsXED58OK2X8acNX.jpg
 Home2Home (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826169.mp4|https://image.tmdb.org/t/p/w500//xAY9Dwn5O2nhOfnXe3wZPtds2XA.jpg
 Hector e a Procura da Felicidade (2014)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825914.mp4|https://image.tmdb.org/t/p/w500//7txoUYvjP9UK5pVetfoOHDRjnyQ.jpg
@@ -564,7 +564,7 @@ Harry Potter e o Prisioneiro de Azkaban (2004)|FANTASIA|http://zzzip.lat:80/movi
 Harry Potter e a Câmara Secreta (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825095.mp4|https://image.tmdb.org/t/p/w500//27DNJjNTLpKDsuhqjSjklyPnos4.jpg
 Harry Potter e o Enigma do Príncipe (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825070.mp4|https://image.tmdb.org/t/p/w500//rssGxuqkB2TAX9g2VsbBiUZIVzm.jpg
 Hello World (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824669.mp4|https://image.tmdb.org/t/p/w500//qIqySVQWNBhruTpUa6HCjdyLDRl.jpg
-Hunter x Hunter: A Ultima Missao (2013)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824663.mp4|https://image.tmdb.org/t/p/w500//nCBLqj1C0BzSs0ObCyk7ZZh5QWT.jpg
+Hunter x Hunter: A Ultima Missao (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824663.mp4|https://image.tmdb.org/t/p/w500//nCBLqj1C0BzSs0ObCyk7ZZh5QWT.jpg
 Horton e o Mundo dos Quem! (2008)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824500.mp4|https://image.tmdb.org/t/p/w500//ccbrPygrecMP2QnGcC6taskeiNS.jpg
 Hello Kitty e amigos: Nossa Casa (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824493.mp4|https://image.tmdb.org/t/p/w500//oD8Gpi2ZM9Cp7fgIHCihnJFt2Pk.jpg
 Hibike! Euphonium Movie 3: Chikai no Finale (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824452.mp4|https://image.tmdb.org/t/p/w500//8v9G5CKQeA2YenKdulse77EBTgG.jpg
@@ -572,7 +572,7 @@ Hop: Rebelde Sem Páscoa (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29
 Hey Arnold! O Filme (2002)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824206.mp4|https://image.tmdb.org/t/p/w500//xbLyR7nVeZSnUKtQHsytgfcfZtM.jpg
 Hotel Transilvania 3 (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824071.mp4|https://image.tmdb.org/t/p/w500//yyDm9V7xSyxpgu7MfcMatyZcR03.jpg
 Happy Feet - O Pinguim (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824019.mp4|https://image.tmdb.org/t/p/w500//vd5OoU5rhfKblLoLwaCK5QU0yJS.jpg
-Homem-Aranha: Através do Aranhaverso (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823619.mp4|https://image.tmdb.org/t/p/w500//4CwKj1fw33BXYzxvrpM3GlAhK4L.jpg
+Homem-Aranha: Através do Aranhaverso (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823619.mp4|https://image.tmdb.org/t/p/w500//4CwKj1fw33BXYzxvrpM3GlAhK4L.jpg
 Homem-Aranha: No Aranhaverso (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823569.mp4|https://image.tmdb.org/t/p/w500//ybQSBSrINtjWsJQ6Ih8sva8HlEZ.jpg
 Historietas Assombradas - O Filme (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823556.mp4|https://image.tmdb.org/t/p/w500//7Ko8bZMi9GFgGDkwIN9Gl6YetaI.jpg
 Hunter x Hunter Fantasma Vermelho (2013)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823493.mp4|https://image.tmdb.org/t/p/w500//oSd11JwDhmiGYGjGiFvcSQUShkp.jpg
@@ -583,7 +583,7 @@ Hot Wheels AcceleRacers: A Velocidade Do Silêncio (2005)|FAMÍLIA|http://zzzip.
 Hello Kitty e Amigos: Vamos Aprender (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822851.mp4|https://image.tmdb.org/t/p/w500//4GXUvjcUz8AtiSsFkp65ztxk06Q.jpg
 HAIKYU!! The Dumpster Battle (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822715.mp4|https://image.tmdb.org/t/p/w500//pRfLrwbfUWmUj1Jh1NGLSQceHoT.jpg
 Heróis Pokémon: Latios & Latias (2002)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822559.mp4|https://image.tmdb.org/t/p/w500//vGH8Z20nC7KagAHagdfk9g8iAq5.jpg
-Hotel Transilvânia: Transformonstrão (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822544.mp4|https://image.tmdb.org/t/p/w500//9PbtCo5IIkd26WPQfZUpPyn6fTz.jpg
+Hotel Transilvânia: Transformonstrão (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822544.mp4|https://image.tmdb.org/t/p/w500//9PbtCo5IIkd26WPQfZUpPyn6fTz.jpg
 Hercules 2 - e o Reino Perdido (1994)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822326.mp4|https://image.tmdb.org/t/p/w500//1ZeDv8ffdIqLxTV1glIKCTC1xLX.jpg
 Haruki Murakami de Underground 1Q84 (2025)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822291.mp4|https://image.tmdb.org/t/p/w500//1b5lHH2TfN7wE6PATMeKAxn1sW1.jpg
 Hercules 1 - e as Amazonas (1994)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822229.mp4|https://image.tmdb.org/t/p/w500//aTcAL4khfIAZjmbOeKIMqOtv1kd.jpg

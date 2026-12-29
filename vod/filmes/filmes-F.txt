@@ -409,7 +409,7 @@ Força Bruta: Sem Saída (2023)|CRIME|http://zzzip.lat:80/movie/65689527/2927825
 Força Bruta: Punição (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858820.mp4|https://image.tmdb.org/t/p/w500//fd9cQmvXFfrIKDZYovFZQg0Q1x7.jpg
 Fuga à Meia-Noite (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858787.mp4|https://image.tmdb.org/t/p/w500//blkFzzbn4Z3by49dzUnupAu10CI.jpg
 Fúria Sobre Rodas (2003) (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858762.mp4|https://image.tmdb.org/t/p/w500//58KpagwIhEX6fUv4I9naINLKYTo.jpg
-Feito na América (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858759.mp4|https://image.tmdb.org/t/p/w500//dVT4QjAxdNnGW4ChUiokO0u2oW7.jpg
+Feito na América (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858759.mp4|https://image.tmdb.org/t/p/w500//dVT4QjAxdNnGW4ChUiokO0u2oW7.jpg
 Fuks 2 (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858702.mp4|https://image.tmdb.org/t/p/w500//uKKNwx8DAashLXt4Ri3cylkHGVB.jpg
 Furioza 2 (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858617.mp4|https://image.tmdb.org/t/p/w500//huvM6PcelNHpL3ldtgDpxstQWqN.jpg
 Força Letal (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858456.mp4|https://image.tmdb.org/t/p/w500//lFZR3GOUBSuIB1EATHUpLRF9ZAb.jpg
@@ -439,7 +439,7 @@ Freaks Um de Nós (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/18
 Fogo no Céu (1993)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856578.mp4|https://image.tmdb.org/t/p/w500//g56zuOb45qTQVS32ItxHF7dth4K.jpg
 Fúria Sobre Rodas (2011)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856565.mp4|https://image.tmdb.org/t/p/w500//ysYTf7VEPAtHWDgBMqqfsKWKadF.jpg
 Fúria de Titãs (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856478.mp4|https://image.tmdb.org/t/p/w500//cTIpamJpMmPYwrcgSSkVUewIVEV.jpg
-Feitiçaria (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856245.mp4|https://image.tmdb.org/t/p/w500//99wdStgFDTnrPbgpBt29lI87vai.jpg
+Feitiçaria (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1856245.mp4|https://image.tmdb.org/t/p/w500//99wdStgFDTnrPbgpBt29lI87vai.jpg
 Feitiço do Tempo (1993)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856175.mp4|https://image.tmdb.org/t/p/w500//rhiOgetrHuYAIJkGjReCDkbEBJ5.jpg
 Frangoelho e o Hamster das Trevas (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856164.mp4|https://image.tmdb.org/t/p/w500//aIzqgCqKh69G95HDB9LWTLnLT8H.jpg
 Formatura Fantasma (2012)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856063.mp4|https://image.tmdb.org/t/p/w500//dFpmBzHveMHem14xZR9OIz1RtaP.jpg
@@ -740,7 +740,7 @@ Filha do Mal [L] (2012)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/18
 Flechas da Vingança [L] (2022)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1827860.mp4|https://image.tmdb.org/t/p/w500//wSaDo8CtKq85wu1cja7ACxbjk8j.jpg
 Família [L] (2023)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1827796.mp4|https://image.tmdb.org/t/p/w500//e44swaaIFaYXegjP3N8LDskopJU.jpg
 Fora de Alcance (2004)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827739.mp4|https://image.tmdb.org/t/p/w500//vhjIndW3ukB8tTegjUCYV8j4WBr.jpg
-Flash Gordon (1980)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1827567.mp4|https://image.tmdb.org/t/p/w500//eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg
+Flash Gordon (1980)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827567.mp4|https://image.tmdb.org/t/p/w500//eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg
 Ferias Frustradas (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827564.mp4|https://image.tmdb.org/t/p/w500//tnt6zhUzarBNgO49KJDodbeSkhl.jpg
 Forca G (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1827514.mp4|https://image.tmdb.org/t/p/w500//mebBWpOzmwEwdMfcQV8NjKXL5Ff.jpg
 Férias Frustradas (1983) (1983)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827327.mp4|https://image.tmdb.org/t/p/w500//aXOPr98PcLiWpY5oscttIg1Z8dC.jpg
@@ -777,7 +777,7 @@ Fantástica - Uma Aventura no Mundo Boonie Bears (2017)|ANIMAÇÃO|http://zzzip.
 Fantasia (1940)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824177.mp4|https://image.tmdb.org/t/p/w500//hKg8Zpm4fMOy7KmrBHdo4YCT5dS.jpg
 Formiguinhaz (1998)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824102.mp4|https://image.tmdb.org/t/p/w500//plM5vyLRiiVrVlLC7bQPVmjSwN2.jpg
 Fatal Fury 1 - Rei dos Lutadores (1992)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823974.mp4|https://image.tmdb.org/t/p/w500//3WU8cu3jtKAZMlY4FEoSakxW89i.jpg
-Festa no Ceu (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823884.mp4|https://image.tmdb.org/t/p/w500//l6luVQ9F7t7wErnSOq6Vd0SgDxV.jpg
+Festa no Ceu (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823884.mp4|https://image.tmdb.org/t/p/w500//l6luVQ9F7t7wErnSOq6Vd0SgDxV.jpg
 Flee: Nenhum Lugar Para Chamar de Lar (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823547.mp4|https://image.tmdb.org/t/p/w500//92sguHEFTZm5bvvTYRoGksFrasb.jpg
 Frankie e os Monstros (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823511.mp4|https://image.tmdb.org/t/p/w500//uLxz8dZ4HXAaxOi7Pdh3gqOVLik.jpg
 Futurama  A Besta de Um Bilhao de Traseiros (2008)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823463.mp4|https://image.tmdb.org/t/p/w500//adxVETrVpuztpLaBa79gtgflHgw.jpg
@@ -787,9 +787,9 @@ Fatal Fury 3: A Fúria (1994)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/2927
 Frankenweenie (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823239.mp4|https://image.tmdb.org/t/p/w500//wiZdvpoT7y5BRTPkgR3EyNpn4xR.jpg
 Futebol em Apuros (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823025.mp4|https://image.tmdb.org/t/p/w500//1WHeh743USzQoCrzPQYUKEDsTjZ.jpg
 Foodiverso: Uma Galáxia em Perigo (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822901.mp4|https://image.tmdb.org/t/p/w500//ccqk2sgua9GChsWL7PEExiK7SP5.jpg
-Felix E O Tesouro de Morga (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822799.mp4|https://image.tmdb.org/t/p/w500//a4uzmvJEQ251fXF0L4G7D1RdRai.jpg
+Felix E O Tesouro de Morga (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822799.mp4|https://image.tmdb.org/t/p/w500//a4uzmvJEQ251fXF0L4G7D1RdRai.jpg
 Feliz Halloween Scooby-Doo! (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822565.mp4|https://image.tmdb.org/t/p/w500//7hGtLCW4JGqpa8u3j4Ct89LjChz.jpg
-Flummels: Extintos! (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822541.mp4|https://image.tmdb.org/t/p/w500//9AMJnitm4Kmw7ZrC7EnwXpYpwFK.jpg
+Flummels: Extintos! (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822541.mp4|https://image.tmdb.org/t/p/w500//9AMJnitm4Kmw7ZrC7EnwXpYpwFK.jpg
 Faye (2024)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822278.mp4|https://image.tmdb.org/t/p/w500//dpeUP8kX4mjDqqQXmByv6OKXTs0.jpg
 Fireball (2009)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822261.mp4|https://image.tmdb.org/t/p/w500//gg3W4HuDaAd1X0spFsD6bb7VvcD.jpg
 Fica a Vontade Agora Vaza (2025)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822158.mp4|https://image.tmdb.org/t/p/w500//vo9aZGOxKPOtZMPlnV8Mdk8zu4r.jpg

@@ -307,7 +307,7 @@ Inspetor Bugiganga (1999)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1
 Ilha Dos Dinossauros (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1863305.mp4|https://image.tmdb.org/t/p/w500//xOe4S3eGogWQk4H8NhVe6eNJZSO.jpg
 Imagine Só (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863146.mp4|https://image.tmdb.org/t/p/w500//5NpLfSEcvoMPjScMMSl0KsBD17p.jpg
 Ivy e Bean Entram na Dança (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862550.mp4|https://image.tmdb.org/t/p/w500//33rar2W6gp0ErhHxFMYzQkbqFpD.jpg
-Irmã de Neve (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862471.mp4|https://image.tmdb.org/t/p/w500//ljS93csJXgVP35RpDQgaT03y3LY.jpg
+Irmã de Neve (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862471.mp4|https://image.tmdb.org/t/p/w500//ljS93csJXgVP35RpDQgaT03y3LY.jpg
 Inspetor Aranha (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862311.mp4|https://image.tmdb.org/t/p/w500//2mRCD2Hn9eaeZszKc6AsFo0VAkM.jpg
 Inabalável: A Trajetória de Amy Newhouse (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861568.mp4|https://image.tmdb.org/t/p/w500//5BLkarlSyLhGdRsYym6RS7Y8agZ.jpg
 Ivy e Bean: O Fantasma do Banheiro (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861349.mp4|https://image.tmdb.org/t/p/w500//3E6qOU3ClxrkWM5Cz5NHHTqGtos.jpg
@@ -337,9 +337,9 @@ Inferno Vermelho (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/18581
 Invasao a Londres (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857937.mp4|https://image.tmdb.org/t/p/w500//zR1JAiCplsizue3WqDn8hw7P8Bj.jpg
 Inferno no Pântano (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1857882.mp4|https://image.tmdb.org/t/p/w500//ygbHafMDeuwpZcGAh9cjs9c5FUA.jpg
 Interreflections (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857574.mp4|https://image.tmdb.org/t/p/w500//r7dA6ju7gPdHhVEr06wa3IY3VyJ.jpg
-Isekai Quartet Movie Another World (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857459.mp4|https://image.tmdb.org/t/p/w500//93G6bPDyOH6TfGGzF87rHyJ8jOu.jpg
+Isekai Quartet Movie Another World (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857459.mp4|https://image.tmdb.org/t/p/w500//93G6bPDyOH6TfGGzF87rHyJ8jOu.jpg
 Ilusoes Perigosas (1995)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857355.mp4|https://image.tmdb.org/t/p/w500//5sJyBJafGtBuvHv6zkXsTFtA3vu.jpg
-Iceman A Roda do Tempo (2014)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1857334.mp4|https://image.tmdb.org/t/p/w500//gMA0oDfPEWyNkwxRQi6QrlXNwUT.jpg
+Iceman A Roda do Tempo (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857334.mp4|https://image.tmdb.org/t/p/w500//gMA0oDfPEWyNkwxRQi6QrlXNwUT.jpg
 Imortais (2011)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856497.mp4|https://image.tmdb.org/t/p/w500//d6AAE8SUJR6PEPkiQHtBPPLqQDe.jpg
 Impuratus: A Confissão do Diabo (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856438.mp4|https://image.tmdb.org/t/p/w500//uoxXcTlZTqNX3qiYaxUxLdM39nq.jpg
 Indomáveis (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1856284.mp4|https://image.tmdb.org/t/p/w500//lRfobPWMv6PSRyu5C5JKCZcHJM1.jpg
@@ -544,7 +544,7 @@ Indiana Jones e o Reino da Caveira de Cristal (2008)|AVENTURA|http://zzzip.lat:8
 Inimigo Mortal (2017)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826766.mp4|https://image.tmdb.org/t/p/w500//tzz1t8UvSvISZxDxBmEd531nIPg.jpg
 Inferno na montanha (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826601.mp4|https://image.tmdb.org/t/p/w500//oMCCk5TsjTiHQkh0bJNJfcyckbf.jpg
 Invasão Zumbi 2 Península (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826547.mp4|https://image.tmdb.org/t/p/w500//wftS9sRgmzZnHS4JrbRchaHqnju.jpg
-Ivy e Bean (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826491.mp4|https://image.tmdb.org/t/p/w500//622G9bcbZWFT61ZUhPfZhhMKilq.jpg
+Ivy e Bean (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1826491.mp4|https://image.tmdb.org/t/p/w500//622G9bcbZWFT61ZUhPfZhhMKilq.jpg
 Indiana Jones e A Relíquia do Destino (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826406.mp4|https://image.tmdb.org/t/p/w500//v9hytHJF57wcrfgbMSSWWVRnqQx.jpg
 Indiana Jones e o Templo da Perdição (1984)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825830.mp4|https://image.tmdb.org/t/p/w500//k0zOx7m7oI6tYWXkvpJj2YQll1r.jpg
 Invasão Cósmica (2021)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825721.mp4|https://image.tmdb.org/t/p/w500//v5Jodmj8equxBklBlhZMHJtkp5J.jpg
