@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Natal Sobre as Nuvens (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//sMHF7beWXqWzXqtclqrz6vd95xV.jpg" group-title="FANTASIA",Natal Sobre as Nuvens (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433158.mp4
 #EXTINF:-1 tvg-name="A Maldição do Sangue de Pantera (1944)" tvg-logo="https://image.tmdb.org/t/p/w500//a2KedIReZYiPLjy1Ib89OSYo8Iv.jpg" group-title="FANTASIA",A Maldição do Sangue de Pantera (1944)
 http://zzzip.lat:80/movie/65689527/29278256/2425843.mp4
 #EXTINF:-1 tvg-name="O Filho de Robin Hood (1946)" tvg-logo="https://image.tmdb.org/t/p/w500//r0m4PoYd5ZyiLy6vG9csucvko37.jpg" group-title="FANTASIA",O Filho de Robin Hood (1946)
@@ -51,6 +53,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2404805.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2400658.mp4
 #EXTINF:-1 tvg-name="Policial do Futuro (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//5deJou6gae2w8j9tSvYLOEyyqvW.jpg" group-title="FANTASIA",Policial do Futuro (1990)
 http://zzzip.lat:80/movie/65689527/29278256/2394184.mp4
+#EXTINF:-1 tvg-name="O Garoto de Ouro (2014) (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//tbcNJAsBXZqgRQ6xnMMSyFz76ob.jpg" group-title="FANTASIA",O Garoto de Ouro (2014) (2014)
+http://zzzip.lat:80/movie/65689527/29278256/2393722.mp4
 #EXTINF:-1 tvg-name="Neon Genesis Evangelion: O Fim do Evangelho (1997) (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//42SN2dxxGPOTDrhntM1uP3RSaUb.jpg" group-title="FANTASIA",Neon Genesis Evangelion: O Fim do Evangelho (1997) (1997)
 http://zzzip.lat:80/movie/65689527/29278256/2393696.mp4
 #EXTINF:-1 tvg-name="Pumpkinhead: O Retorno (1995) (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//huLhwuaNilfFYkmeGFTByOMSGHA.jpg" group-title="FANTASIA",Pumpkinhead: O Retorno (1995) (1995)
@@ -63,6 +67,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2393660.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2393614.mp4
 #EXTINF:-1 tvg-name="Byzantium: Uma Vida Eterna (2013) (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//pmQ46zB6qEWvPu8neE3noBsE5d8.jpg" group-title="FANTASIA",Byzantium: Uma Vida Eterna (2013) (2013)
 http://zzzip.lat:80/movie/65689527/29278256/2393606.mp4
+#EXTINF:-1 tvg-name="O Ninho (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//nCOw4LTjXrLvlberzLTRLHGYi6I.jpg" group-title="FANTASIA",O Ninho (2008)
+http://zzzip.lat:80/movie/65689527/29278256/2393605.mp4
 #EXTINF:-1 tvg-name="Distrito 9 (2019) (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//cL5VSFwHitG80nH7ssDckG7N3GG.jpg" group-title="FANTASIA",Distrito 9 (2019) (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2388036.mp4
 #EXTINF:-1 tvg-name="Trabalhamos para os Mortos (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1llKFdyhC8rnVLpKZHky6SMv0eB.jpg" group-title="FANTASIA",Trabalhamos para os Mortos (2024) (2024)
@@ -83,8 +89,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387657.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387649.mp4
 #EXTINF:-1 tvg-name="Hulk vs. Wolverine (2009) (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//p8PZfkrCuXanfYr3k6xAS6WzN8Y.jpg" group-title="FANTASIA",Hulk vs. Wolverine (2009) (2009)
 http://zzzip.lat:80/movie/65689527/29278256/2387638.mp4
-#EXTINF:-1 tvg-name="Batman vs. Drácula (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//3xknruZ8w9Lh4NETB28N1jrKsue.jpg" group-title="FANTASIA",Batman vs. Drácula (2005) (2005)
-http://zzzip.lat:80/movie/65689527/29278256/2387637.mp4
 #EXTINF:-1 tvg-name="Deu a Louca nos Monstros (1987) (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//5gy03NWpb4DltQGY64iya4ES58T.jpg" group-title="FANTASIA",Deu a Louca nos Monstros (1987) (1987)
 http://zzzip.lat:80/movie/65689527/29278256/2387484.mp4
 #EXTINF:-1 tvg-name="Cryptozoo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//xABkUfBl7YG0Z2uIkYMMd5SjTum.jpg" group-title="FANTASIA",Cryptozoo (2021)
@@ -147,8 +151,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2385178.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2385176.mp4
 #EXTINF:-1 tvg-name="Escapando do Inferno (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//5sHUSHHtiFSRclvTLBqGXvRawo.jpg" group-title="FANTASIA",Escapando do Inferno (2000)
 http://zzzip.lat:80/movie/65689527/29278256/2382156.mp4
-#EXTINF:-1 tvg-name="Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//7TQFZZQhai2MY0FoWsWAMMtYANb.jpg" group-title="FANTASIA",Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo (2009)
-http://zzzip.lat:80/movie/65689527/29278256/2381132.mp4
+#EXTINF:-1 tvg-name="Naruto: A Lenda da Pedra de Gelel (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//sEFGtnyVYQwFY4FmJ9snCRGTtqp.jpg" group-title="FANTASIA",Naruto: A Lenda da Pedra de Gelel (2005)
+http://zzzip.lat:80/movie/65689527/29278256/2381130.mp4
 #EXTINF:-1 tvg-name="Megiddo (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//gBFh6xxEManI9YJ5acKBfhqT9Nu.jpg" group-title="FANTASIA",Megiddo (2001)
 http://zzzip.lat:80/movie/65689527/29278256/2381089.mp4
 #EXTINF:-1 tvg-name="Antes Que Eu Vá (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//yv2SEabyL9BVVJsmXM52s9kTHLD.jpg" group-title="FANTASIA",Antes Que Eu Vá (2017)
@@ -181,6 +185,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2346150.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2344278.mp4
 #EXTINF:-1 tvg-name="Apanhador de Almas (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//awhPCcgZCJFK5ntjihTqALAcbXo.jpg" group-title="FANTASIA",Apanhador de Almas (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2343342.mp4
+#EXTINF:-1 tvg-name="Os Pequeninos (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//gWebyRvPFChtDBk14QJ7HFv4APo.jpg" group-title="FANTASIA",Os Pequeninos (1997)
+http://zzzip.lat:80/movie/65689527/29278256/2335253.mp4
 #EXTINF:-1 tvg-name="Phoenix - A Guerreira do Século XXI (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//ysCgqtzftq8RE7JdYHXUJmxsanK.jpg" group-title="FANTASIA",Phoenix - A Guerreira do Século XXI (1988)
 http://zzzip.lat:80/movie/65689527/29278256/2334347.mp4
 #EXTINF:-1 tvg-name="De Caso com o Acaso (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//buxJFW7CmmK7mCMpOVMNiGBwYXp.jpg" group-title="FANTASIA",De Caso com o Acaso (1998)
@@ -257,10 +263,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1881393.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881333.mp4
 #EXTINF:-1 tvg-name="Liga da Justica: Crise em Duas Terras (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//bdlmUeBn2k2LGADnJKsyzuegaXC.jpg" group-title="FANTASIA",Liga da Justica: Crise em Duas Terras (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1881320.mp4
-#EXTINF:-1 tvg-name="Camisa de Força (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//4NYrcNgwR9TXeC8ksKkokEItaRo.jpg" group-title="FANTASIA",Camisa de Força (2005)
-http://zzzip.lat:80/movie/65689527/29278256/1881307.mp4
 #EXTINF:-1 tvg-name="Meet Cute (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pa0iyWDejP4yCbJd2dnOgBOYepX.jpg" group-title="FANTASIA",Meet Cute (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1880999.mp4
+#EXTINF:-1 tvg-name="O X do Natal (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//3UGrAX6D1AMVra80jmUMUOLq8Qr.jpg" group-title="FANTASIA",O X do Natal (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1880928.mp4
 #EXTINF:-1 tvg-name="Undergods: Contos do Submundo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//puVUV2UWmuN6a4E0givje2q1HRu.jpg" group-title="FANTASIA",Undergods: Contos do Submundo (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1880732.mp4
 #EXTINF:-1 tvg-name="Power Rangers: O Filme (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//2cwqXv7yGZH1csl8xshmaJurNZM.jpg" group-title="FANTASIA",Power Rangers: O Filme (1995)
@@ -271,8 +277,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1880425.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880389.mp4
 #EXTINF:-1 tvg-name="O Jogo do Medo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//cmbBqnLjawUQblDb29wWqhYT6oA.jpg" group-title="FANTASIA",O Jogo do Medo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1867653.mp4
-#EXTINF:-1 tvg-name="Encolhi a Professora (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//pKMOSVrgpTbEfa0E27EdQmSkyxD.jpg" group-title="FANTASIA",Encolhi a Professora (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1863990.mp4
 #EXTINF:-1 tvg-name="Lua de Cristal (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//ykEm0EvCtGI0727XK6xt7fCbUlQ.jpg" group-title="FANTASIA",Lua de Cristal (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1863877.mp4
 #EXTINF:-1 tvg-name="Trolls  Vamos Festejar (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//yPMRsLakrUzyD4NFs5faJCtyCHM.jpg" group-title="FANTASIA",Trolls  Vamos Festejar (2017)
@@ -289,10 +293,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1863631.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863516.mp4
 #EXTINF:-1 tvg-name="Percy Jackson e o Mar de Monstros (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//izLw6mf5coAJZV6n9wDfbYWXXHW.jpg" group-title="FANTASIA",Percy Jackson e o Mar de Monstros (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1863492.mp4
+#EXTINF:-1 tvg-name="O Baile das Bruxas (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//70RiLlSIi5q17Ybnq61rUt8JVoU.jpg" group-title="FANTASIA",O Baile das Bruxas (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1863479.mp4
 #EXTINF:-1 tvg-name="Manual de Caça a Monstros (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//vEKwyhgdAfw41zcMc9VAuKOdNN8.jpg" group-title="FANTASIA",Manual de Caça a Monstros (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1863458.mp4
 #EXTINF:-1 tvg-name="Caca Fantasmas Na Trilha Do Gelo (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//p92WwqcS1goU9VpViH6fAwaoXP4.jpg" group-title="FANTASIA",Caca Fantasmas Na Trilha Do Gelo (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1863295.mp4
+#EXTINF:-1 tvg-name="Dr. Dolittle (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//tLrchGMIkdo1KamQJA6fwvDQEy0.jpg" group-title="FANTASIA",Dr. Dolittle (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1863282.mp4
+#EXTINF:-1 tvg-name="Pequenas Histórias (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//bqACWSjwvAzulCA9I9Bm0qlXhAL.jpg" group-title="FANTASIA",Pequenas Histórias (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1863250.mp4
 #EXTINF:-1 tvg-name="Labirinto: A Magia do Tempo (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//aSrFoc9uzaAiwELpqZvLx5GydbQ.jpg" group-title="FANTASIA",Labirinto: A Magia do Tempo (1986)
 http://zzzip.lat:80/movie/65689527/29278256/1863246.mp4
 #EXTINF:-1 tvg-name="O Jardim Secreto (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//fVeMN35BExINaKiO78ThVTwn1xS.jpg" group-title="FANTASIA",O Jardim Secreto (1993)
@@ -319,8 +329,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862964.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862938.mp4
 #EXTINF:-1 tvg-name="Sorte no Amor (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//jigV1jf9joqJj2O2gttd84Zc1hV.jpg" group-title="FANTASIA",Sorte no Amor (2006) (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1862901.mp4
-#EXTINF:-1 tvg-name="Convencao das Bruxas (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//tqOZFKgFtTMhm61skWYGLeMYFfp.jpg" group-title="FANTASIA",Convencao das Bruxas (1990)
-http://zzzip.lat:80/movie/65689527/29278256/1862843.mp4
 #EXTINF:-1 tvg-name="O Mágico de Oz (1939)" tvg-logo="https://image.tmdb.org/t/p/w500//hkZuporgbnjv7o5p3nOyTCgRZ3a.jpg" group-title="FANTASIA",O Mágico de Oz (1939)
 http://zzzip.lat:80/movie/65689527/29278256/1862776.mp4
 #EXTINF:-1 tvg-name="Um Passe de Magica (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//iIpIqEoqaCzkENfwLKQiZYR0WxP.jpg" group-title="FANTASIA",Um Passe de Magica (1997)
@@ -329,20 +337,22 @@ http://zzzip.lat:80/movie/65689527/29278256/1862763.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862758.mp4
 #EXTINF:-1 tvg-name="Espelho, Espelho Meu (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//SzYZdrFn6esiwIKP0Mx2ukaIqn.jpg" group-title="FANTASIA",Espelho, Espelho Meu (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1862753.mp4
-#EXTINF:-1 tvg-name="Tudo Bem no Natal Que Vem (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//7gCwW0My3JCjhXeqHnBrfZK3bbk.jpg" group-title="FANTASIA",Tudo Bem no Natal Que Vem (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1862651.mp4
 #EXTINF:-1 tvg-name="Um Natal Encantado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//w6DxGIVLTCp3LVaD1eP04hDUZBr.jpg" group-title="FANTASIA",Um Natal Encantado (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1862605.mp4
 #EXTINF:-1 tvg-name="Sparkle: Um Conto Mágico (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cS1XzPqKJqgVBp78Ijth3SEtVwX.jpg" group-title="FANTASIA",Sparkle: Um Conto Mágico (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1862595.mp4
-#EXTINF:-1 tvg-name="A Jovem Bruxa (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//1lLnHXXPzS0flcw1VhE2qiDn3EU.jpg" group-title="FANTASIA",A Jovem Bruxa (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1862539.mp4
+#EXTINF:-1 tvg-name="A Jornada Mágica de Emily (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//8bhp4YgYqHFMgEVdUOouDjqZ2bu.jpg" group-title="FANTASIA",A Jornada Mágica de Emily (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1862475.mp4
+#EXTINF:-1 tvg-name="Irmã de Neve (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ljS93csJXgVP35RpDQgaT03y3LY.jpg" group-title="FANTASIA",Irmã de Neve (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1862471.mp4
 #EXTINF:-1 tvg-name="Enrolados Outra Vez: Rainha por um dia (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//7D5Z1J1HlMepZxLZxT2piPa3EEq.jpg" group-title="FANTASIA",Enrolados Outra Vez: Rainha por um dia (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1862428.mp4
 #EXTINF:-1 tvg-name="A Máscara de Ferro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//f4TV8H3kQQdzXtAXPRDCzLILKIy.jpg" group-title="FANTASIA",A Máscara de Ferro (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1862365.mp4
 #EXTINF:-1 tvg-name="Alice dos Anjos (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//1eaNYp8sgO0SUPoolQPIzICvvfM.jpg" group-title="FANTASIA",Alice dos Anjos (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1862355.mp4
+#EXTINF:-1 tvg-name="Pegasus: Pônei com uma Asa Quebrada (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ywNNEM44laI6y8UkiGxpbJPmt0g.jpg" group-title="FANTASIA",Pegasus: Pônei com uma Asa Quebrada (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1862325.mp4
 #EXTINF:-1 tvg-name="Bibi, A Bruxinha 2 - O Segredo Das Corujas Azuis (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//tKd0RJaygLmp0TBPXEtso4HBc94.jpg" group-title="FANTASIA",Bibi, A Bruxinha 2 - O Segredo Das Corujas Azuis (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1862223.mp4
 #EXTINF:-1 tvg-name="Mary Poppins (1964)" tvg-logo="https://image.tmdb.org/t/p/w500//pHyWpWn2pRIfhS3Arcn4SKtKKW4.jpg" group-title="FANTASIA",Mary Poppins (1964)
@@ -361,12 +371,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1861956.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861937.mp4
 #EXTINF:-1 tvg-name="As Aventuras de Peter Pan (1953)" tvg-logo="https://image.tmdb.org/t/p/w500//ooZYY1HiuekAYoZgR91xdndCFCh.jpg" group-title="FANTASIA",As Aventuras de Peter Pan (1953)
 http://zzzip.lat:80/movie/65689527/29278256/1861907.mp4
+#EXTINF:-1 tvg-name="A Estranha Vida De Timothy Green (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//4DzAiR21jQpuy832gIGCdUdnOvm.jpg" group-title="FANTASIA",A Estranha Vida De Timothy Green (2012)
+http://zzzip.lat:80/movie/65689527/29278256/1861904.mp4
 #EXTINF:-1 tvg-name="Clifford, o Gigante Cão Vermelho (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//g51VeVAIM7q9ZqpZRlPEqqhLThR.jpg" group-title="FANTASIA",Clifford, o Gigante Cão Vermelho (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1861826.mp4
 #EXTINF:-1 tvg-name="Chapeuzinho Vermelho - Herança de Família (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//zxDqtu6kP1uEZAQ1a5rfcfB6k2a.jpg" group-title="FANTASIA",Chapeuzinho Vermelho - Herança de Família (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861773.mp4
-#EXTINF:-1 tvg-name="Uma Noite no Museu 2 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//36QBO6MzM6FIGaT36GHA6E2TPMY.jpg" group-title="FANTASIA",Uma Noite no Museu 2 (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1861647.mp4
+#EXTINF:-1 tvg-name="Os Peludos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//q0poNkSayOtlwRzY6MKHTQcBauq.jpg" group-title="FANTASIA",Os Peludos (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1861756.mp4
+#EXTINF:-1 tvg-name="A Princesa e o Feitiço do Tempo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//t6Q6B0Iv3n9Vrrc4VcYgYS8y28y.jpg" group-title="FANTASIA",A Princesa e o Feitiço do Tempo (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1861643.mp4
 #EXTINF:-1 tvg-name="A Magia de Sonhar (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//m0kNfI6RnLzoH2e7l2dButHKF9T.jpg" group-title="FANTASIA",A Magia de Sonhar (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1861630.mp4
 #EXTINF:-1 tvg-name="Faça Um Desejo! (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//801RIZKpUeSrXjgmWGiiurzERls.jpg" group-title="FANTASIA",Faça Um Desejo! (2020)
@@ -389,8 +403,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861414.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861212.mp4
 #EXTINF:-1 tvg-name="Em Busca do Anel Perdido (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ge3TbVIHZrnaWz2LKwtK5My7Flq.jpg" group-title="FANTASIA",Em Busca do Anel Perdido (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861201.mp4
-#EXTINF:-1 tvg-name="O Menino que Queria Ser Rei (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//bu0BurnKgnobJoCEXUsHKxvlXd4.jpg" group-title="FANTASIA",O Menino que Queria Ser Rei (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1861150.mp4
 #EXTINF:-1 tvg-name="A Batalha de Natal (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7xz7evAsp4wqwSBSZLnNd13wBZt.jpg" group-title="FANTASIA",A Batalha de Natal (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861127.mp4
 #EXTINF:-1 tvg-name="Pequena Mãe (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dCh06z8p0rZxLmEET1li1kDIVXX.jpg" group-title="FANTASIA",Pequena Mãe (2021)
@@ -495,6 +507,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1857550.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857543.mp4
 #EXTINF:-1 tvg-name="Mayday (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//dNyaHdnXM5ewq0zI0qsdjrpMJ0g.jpg" group-title="FANTASIA",Mayday (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1857540.mp4
+#EXTINF:-1 tvg-name="Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//skma6TxKgk2Scko2rQh3Aes9jmn.jpg" group-title="FANTASIA",Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1857536.mp4
 #EXTINF:-1 tvg-name="Bird (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//wKshd6n8EKrwbE2fLOUqC4TSG6O.jpg" group-title="FANTASIA",Bird (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1857532.mp4
 #EXTINF:-1 tvg-name="Faust (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//91J0oGT1nIVea6TSnLanQhYQujZ.jpg" group-title="FANTASIA",Faust (2011)
@@ -533,8 +547,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1857469.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857466.mp4
 #EXTINF:-1 tvg-name="A Antena (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//3B1kLgdTZ3x1UdoVCkxuDUtIO7s.jpg" group-title="FANTASIA",A Antena (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1857463.mp4
-#EXTINF:-1 tvg-name="Isekai Quartet Movie Another World (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//93G6bPDyOH6TfGGzF87rHyJ8jOu.jpg" group-title="FANTASIA",Isekai Quartet Movie Another World (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1857459.mp4
 #EXTINF:-1 tvg-name="O Novissimo Testamento (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//loAd6xxwucGjogXrxiOXqIMhCdT.jpg" group-title="FANTASIA",O Novissimo Testamento (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1857456.mp4
 #EXTINF:-1 tvg-name="Liga da Justica: Sombria (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//3vgqMPgkJ4WuSIs3ZGhO4ojTkE9.jpg" group-title="FANTASIA",Liga da Justica: Sombria (2017)
@@ -567,6 +579,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1857386.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857383.mp4
 #EXTINF:-1 tvg-name="Legiao (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//4w83G68shLcuFcHaWfdPxPu1pUA.jpg" group-title="FANTASIA",Legiao (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1857381.mp4
+#EXTINF:-1 tvg-name="Naruto Shippuden: O Filme (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//x2CL0VzHq8DwD1UDG9Jck7VZH1L.jpg" group-title="FANTASIA",Naruto Shippuden: O Filme (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1857378.mp4
 #EXTINF:-1 tvg-name="Coracao de Dragao 4 - A Batalha pelo Coracao de Fogo (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//e8JBfdyQNK3EJ12mfI9jzt3PtoA.jpg" group-title="FANTASIA",Coracao de Dragao 4 - A Batalha pelo Coracao de Fogo (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1857375.mp4
 #EXTINF:-1 tvg-name="Daaaaaali (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9jlGTo6GiHeri1lx2czChvLzTO3.jpg" group-title="FANTASIA",Daaaaaali (2024)
@@ -587,6 +601,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1857345.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857342.mp4
 #EXTINF:-1 tvg-name="The Show (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//iZJ3IEJ5rvWgxbVbkAF4uU6ZIo.jpg" group-title="FANTASIA",The Show (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1857339.mp4
+#EXTINF:-1 tvg-name="Iceman A Roda do Tempo (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//gMA0oDfPEWyNkwxRQi6QrlXNwUT.jpg" group-title="FANTASIA",Iceman A Roda do Tempo (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1857334.mp4
 #EXTINF:-1 tvg-name="Sete Minutos Depois da Meia Noite (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//2YyikxaXMqouiyBmO6I1OUf5T9v.jpg" group-title="FANTASIA",Sete Minutos Depois da Meia Noite (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1857331.mp4
 #EXTINF:-1 tvg-name="Uma Casa em Jerusalem (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5IG15nLTAWi6dlWih3ycx40vaEB.jpg" group-title="FANTASIA",Uma Casa em Jerusalem (2023)
@@ -863,8 +879,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856822.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856819.mp4
 #EXTINF:-1 tvg-name="Dracula - A Historia Nunca Contada (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//t8bA9xbOtqRaR8KwvzWlWwbvZvI.jpg" group-title="FANTASIA",Dracula - A Historia Nunca Contada (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1856816.mp4
-#EXTINF:-1 tvg-name="Detetives do Predio Azul 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2LH9E43vriqJNO8YMGENmfE0uhK.jpg" group-title="FANTASIA",Detetives do Predio Azul 2 (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1856803.mp4
 #EXTINF:-1 tvg-name="A Noite do Chupacabras (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//5zPkA2XIv09ddBPVW5Nnglm1ZEa.jpg" group-title="FANTASIA",A Noite do Chupacabras (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1856800.mp4
 #EXTINF:-1 tvg-name="Fúria de Titãs 2 (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//9yyAOtBlWlMBOAUp2lWTRytVgOG.jpg" group-title="FANTASIA",Fúria de Titãs 2 (2012)
@@ -893,8 +907,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856767.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856763.mp4
 #EXTINF:-1 tvg-name="Circo dos Horrores - Aprendiz de Vampiro (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//axRtGR62F8EpQkwTA35LxexVD9T.jpg" group-title="FANTASIA",Circo dos Horrores - Aprendiz de Vampiro (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1856757.mp4
-#EXTINF:-1 tvg-name="Tom and Jerry: Back to Oz (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//so0orzDTAeat2p6oZeaHYmTo4U1.jpg" group-title="FANTASIA",Tom and Jerry: Back to Oz (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1856752.mp4
 #EXTINF:-1 tvg-name="A Rainha da Noite (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6PXnnEBhbtsUk8pK3BUz33pT3VA.jpg" group-title="FANTASIA",A Rainha da Noite (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1856742.mp4
 #EXTINF:-1 tvg-name="Durante a Tormenta (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//9budLmEhV6mw4ewT56JVL2sAIe7.jpg" group-title="FANTASIA",Durante a Tormenta (2018)
@@ -907,8 +919,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856728.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856725.mp4
 #EXTINF:-1 tvg-name="The Ash Lad Em Busca do Castelo Dourado (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//aDKrLfuaqVAQ8L3etC7Kd34fjDu.jpg" group-title="FANTASIA",The Ash Lad Em Busca do Castelo Dourado (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1856721.mp4
-#EXTINF:-1 tvg-name="A Lenda da Befana (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//fWr6Cs4Bzolo0scGOoRThKuD084.jpg" group-title="FANTASIA",A Lenda da Befana (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1856715.mp4
 #EXTINF:-1 tvg-name="A Criança Zombie (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//iOGd9M2bxx6yxpvfZ6p9pYD13W.jpg" group-title="FANTASIA",A Criança Zombie (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1856711.mp4
 #EXTINF:-1 tvg-name="O Guerreiro Silencioso (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//8TICiaQrtSdfdNTk6gcI7mq688s.jpg" group-title="FANTASIA",O Guerreiro Silencioso (2009)
@@ -925,8 +935,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856688.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856685.mp4
 #EXTINF:-1 tvg-name="Dragonball Evolution (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//ztlqrY7VgFIFmtzVsh3TPYiXCdF.jpg" group-title="FANTASIA",Dragonball Evolution (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1856683.mp4
-#EXTINF:-1 tvg-name="Virei um Gato (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//fZXms7VBxpRZlJbunf2CRMW0hyJ.jpg" group-title="FANTASIA",Virei um Gato (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1856680.mp4
 #EXTINF:-1 tvg-name="Pequenos Grandes Astros (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//gE0jEkBlRVawbcOdlskPebe8TAS.jpg" group-title="FANTASIA",Pequenos Grandes Astros (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1856673.mp4
 #EXTINF:-1 tvg-name="Ted 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//lruuJbmZERNvxcO3HOhnyhFCu3E.jpg" group-title="FANTASIA",Ted 2 (2015)
@@ -941,8 +949,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856655.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856652.mp4
 #EXTINF:-1 tvg-name="Deu A Louca Em Hollywood (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//jkC8e0HaEwZWltjxPO8RhG6HlL2.jpg" group-title="FANTASIA",Deu A Louca Em Hollywood (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1856649.mp4
-#EXTINF:-1 tvg-name="Viagem Sem Destino (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//fttL2ZL2KA0XB34ONNkLMyIIWdU.jpg" group-title="FANTASIA",Viagem Sem Destino (2002)
-http://zzzip.lat:80/movie/65689527/29278256/1856645.mp4
 #EXTINF:-1 tvg-name="Clube dos Pervertidos (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//b0nu9nbPrxXyR194MBeB60tf0s1.jpg" group-title="FANTASIA",Clube dos Pervertidos (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1856642.mp4
 #EXTINF:-1 tvg-name="Ted (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//patvtN6QlClCRZlswIPxDSYJRzW.jpg" group-title="FANTASIA",Ted (2012)
@@ -951,8 +957,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856638.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856634.mp4
 #EXTINF:-1 tvg-name="Darkman 2: O Retorno de Durant (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//lanzh3CCocWfunp4pIzk5ZehZAo.jpg" group-title="FANTASIA",Darkman 2: O Retorno de Durant (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1856631.mp4
-#EXTINF:-1 tvg-name="Arthur e os Minimoys (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//4h8zDLrDJhZISdYVWVNLPl9WuW5.jpg" group-title="FANTASIA",Arthur e os Minimoys (2006)
-http://zzzip.lat:80/movie/65689527/29278256/1856628.mp4
 #EXTINF:-1 tvg-name="A Incrivel Historia de Adaline (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//gU84OUm9c4R44Zx8U1YPbCzKqIo.jpg" group-title="FANTASIA",A Incrivel Historia de Adaline (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1856618.mp4
 #EXTINF:-1 tvg-name="Perfume, Historia de um Assassino (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//mjjzpozbBAi5Xd4Y2SWbXKkNQfT.jpg" group-title="FANTASIA",Perfume, Historia de um Assassino (2006)
@@ -999,6 +1003,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1856540.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856537.mp4
 #EXTINF:-1 tvg-name="O Mestre dos Desejos (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//i8z8bsl0DnvRUqjnL2d5iqveWgk.jpg" group-title="FANTASIA",O Mestre dos Desejos (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1856530.mp4
+#EXTINF:-1 tvg-name="2019: O Ano da Extinção (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//yWkkCjHaJaxEEbWTTNunYPNxqYo.jpg" group-title="FANTASIA",2019: O Ano da Extinção (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1856527.mp4
 #EXTINF:-1 tvg-name="Medusa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//da45lotiMcUGbnQgQ4thYZpoFIw.jpg" group-title="FANTASIA",Medusa (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1856524.mp4
 #EXTINF:-1 tvg-name="O Escorpiao Rei 4 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//KXfXTed3otdXYhlWDb4cXgTZcD.jpg" group-title="FANTASIA",O Escorpiao Rei 4 (2015)
@@ -1071,8 +1077,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856399.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856386.mp4
 #EXTINF:-1 tvg-name="As Aventuras de Tadeo e a Tábua de Esmeralda (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//9KADuZT3KwmCYIrmarPuGyGTriw.jpg" group-title="FANTASIA",As Aventuras de Tadeo e a Tábua de Esmeralda (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1856383.mp4
-#EXTINF:-1 tvg-name="Nelly Rapp e o Espelho da Morte (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vvVs7Oy4NgyOtQ6bz9081xhzjQx.jpg" group-title="FANTASIA",Nelly Rapp e o Espelho da Morte (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1856380.mp4
 #EXTINF:-1 tvg-name="O Hobbit: Uma Jornada Inesperada (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//ghSOjNRLpXjp9PB22CnGRuZgXJW.jpg" group-title="FANTASIA",O Hobbit: Uma Jornada Inesperada (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1856376.mp4
 #EXTINF:-1 tvg-name="O Mestre da Fumaça (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tYKoNjCOQ9dbXaQnHRiJ3bQ6Fjk.jpg" group-title="FANTASIA",O Mestre da Fumaça (2023)
@@ -1081,8 +1085,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856373.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856366.mp4
 #EXTINF:-1 tvg-name="Esticando a Festa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ygKMsqCscAnRl0F8utCh23w5M2C.jpg" group-title="FANTASIA",Esticando a Festa (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1856363.mp4
-#EXTINF:-1 tvg-name="A Pedra Magica (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//ry3eJ1mfV5fqe0I7dIi5c5VENjh.jpg" group-title="FANTASIA",A Pedra Magica (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1856362.mp4
 #EXTINF:-1 tvg-name="Tequila Repasado (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7onQmk5ZzUjx6SEAiqILWQFTaYC.jpg" group-title="FANTASIA",Tequila Repasado (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1856359.mp4
 #EXTINF:-1 tvg-name="HollyBlood (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ts82TuL0Uz2P3YNbMzZWC9Kp16Q.jpg" group-title="FANTASIA",HollyBlood (2022)
@@ -1157,8 +1159,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856253.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856250.mp4
 #EXTINF:-1 tvg-name="Lâmina Dos 47 Ronins (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yCNloDOXFDMn2GnXFcbtjfn1i7z.jpg" group-title="FANTASIA",Lâmina Dos 47 Ronins (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1856247.mp4
-#EXTINF:-1 tvg-name="Feitiçaria (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//99wdStgFDTnrPbgpBt29lI87vai.jpg" group-title="FANTASIA",Feitiçaria (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1856245.mp4
 #EXTINF:-1 tvg-name="Bela Maldição (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//o5lFvZw1UqU3eRGDDBHP6Q9JO2l.jpg" group-title="FANTASIA",Bela Maldição (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1856241.mp4
 #EXTINF:-1 tvg-name="Peter Pan: Pesadelo na Terra do Nunca (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5p0wQ24CWJ4rBxcJtBNs0uc4ech.jpg" group-title="FANTASIA",Peter Pan: Pesadelo na Terra do Nunca (2025)
@@ -1203,6 +1203,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1856161.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856153.mp4
 #EXTINF:-1 tvg-name="O Mito (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//y5x3qlWbPExOh2i1quShN1aL0ta.jpg" group-title="FANTASIA",O Mito (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1856146.mp4
+#EXTINF:-1 tvg-name="O Jardim Secreto (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pXufpZD0LvThqlAljov6UOXcS68.jpg" group-title="FANTASIA",O Jardim Secreto (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1856143.mp4
 #EXTINF:-1 tvg-name="O Mestre das Sombras (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yFQ3mmGtZsNluNwfbh8i35b8up.jpg" group-title="FANTASIA",O Mestre das Sombras (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1856139.mp4
 #EXTINF:-1 tvg-name="Nas Trevas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2N6fkTKTKzkb8ywF9A4OoyuAVTM.jpg" group-title="FANTASIA",Nas Trevas (2018)
@@ -1501,8 +1503,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1855575.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855574.mp4
 #EXTINF:-1 tvg-name="O Salvador de Almas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//zmoLngFlVqFHPbHBjfLZksuQBzp.jpg" group-title="FANTASIA",O Salvador de Almas (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1855570.mp4
-#EXTINF:-1 tvg-name="Sri Asih (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jQSvpSCag0IIvPVtlgLZhJJe4LX.jpg" group-title="FANTASIA",Sri Asih (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1855567.mp4
 #EXTINF:-1 tvg-name="A Maldição da Bruxa (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//eNZmedLm117ei3nTiYI0BZ3v7NI.jpg" group-title="FANTASIA",A Maldição da Bruxa (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1855564.mp4
 #EXTINF:-1 tvg-name="O Guardiao Dos Mundos (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//6McPx1oITdAFuaDlzl5NRCrcTOO.jpg" group-title="FANTASIA",O Guardiao Dos Mundos (2018)
@@ -1671,6 +1671,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1855242.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855239.mp4
 #EXTINF:-1 tvg-name="O Portão (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//vQRcDd8rAQ8S9rbtWNp6WldIRvb.jpg" group-title="FANTASIA",O Portão (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1855236.mp4
+#EXTINF:-1 tvg-name="Mortal Kombat Legends: A Vingança de Scorpion (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//zO5913BWcWYrhgACNpaaw9CCycX.jpg" group-title="FANTASIA",Mortal Kombat Legends: A Vingança de Scorpion (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1855233.mp4
 #EXTINF:-1 tvg-name="Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kIzMlyaIFWWkFDVbla2O10kYe1b.jpg" group-title="FANTASIA",Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1855230.mp4
 #EXTINF:-1 tvg-name="Kaamelott: Parte 1 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//4mcovnajaLoy7dbv5arykJjDFFC.jpg" group-title="FANTASIA",Kaamelott: Parte 1 (2021)
@@ -1709,8 +1711,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1855170.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855160.mp4
 #EXTINF:-1 tvg-name="Trip, O Elfo Construtor (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8elBfIT1glTjn0KeArTJhWuf5Dj.jpg" group-title="FANTASIA",Trip, O Elfo Construtor (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1855157.mp4
-#EXTINF:-1 tvg-name="Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4iikFsNwO1N8c89H0Wk2Ezqwe4t.jpg" group-title="FANTASIA",Pretty Guardian Sailor Moon Cosmos: O Filme (Parte 1) (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1855154.mp4
 #EXTINF:-1 tvg-name="Histórias Que Nossas Babás Não Contavam (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//rWGjFn9PkPYMLSjoHCRYMCZ7oCf.jpg" group-title="FANTASIA",Histórias Que Nossas Babás Não Contavam (1979)
 http://zzzip.lat:80/movie/65689527/29278256/1855150.mp4
 #EXTINF:-1 tvg-name="Questão de Tempo (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//uqEzxvGDYNzoQE7rayv7gRXBomt.jpg" group-title="FANTASIA",Questão de Tempo (2013)
@@ -1749,12 +1749,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1855096.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855092.mp4
 #EXTINF:-1 tvg-name="O Feitico de Aquila (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//ukD0bIefPRm12ZBPYNtWdGd0c7L.jpg" group-title="FANTASIA",O Feitico de Aquila (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1855087.mp4
+#EXTINF:-1 tvg-name="Os Smurfs 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//52p2PtBAebB0HwvfY5YIowT7sFI.jpg" group-title="FANTASIA",Os Smurfs 2 (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1855085.mp4
 #EXTINF:-1 tvg-name="Peggy Sue, Seu Passado a Espera (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//bi4RVMemokr8b0FBqsMsASqot1E.jpg" group-title="FANTASIA",Peggy Sue, Seu Passado a Espera (1986)
 http://zzzip.lat:80/movie/65689527/29278256/1855082.mp4
 #EXTINF:-1 tvg-name="Não Abra Jamais (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//jjAi6q7ROlXoZEgITpyHAjyGIWX.jpg" group-title="FANTASIA",Não Abra Jamais (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1855081.mp4
-#EXTINF:-1 tvg-name="Nanny McPhee: A Babá Encantada (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//eUMsZbnhquxIpr7lV5w78P2P7CH.jpg" group-title="FANTASIA",Nanny McPhee: A Babá Encantada (2005)
-http://zzzip.lat:80/movie/65689527/29278256/1855077.mp4
 #EXTINF:-1 tvg-name="Uma Noite Alucinante 3 (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//l9f2prMV3b9VtyZRIFHZ6gSfWdD.jpg" group-title="FANTASIA",Uma Noite Alucinante 3 (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1855074.mp4
 #EXTINF:-1 tvg-name="Lendas da Guerra [Dublagem Nao Oficial] (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//aC0YLhS0K5JbONctAlIZVvxXO0c.jpg" group-title="FANTASIA",Lendas da Guerra [Dublagem Nao Oficial] (2020)
@@ -1769,8 +1769,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1855060.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855047.mp4
 #EXTINF:-1 tvg-name="Te Amarei Para Sempre (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//i8nNtrji1DRpVIyJL4br2Di4CRi.jpg" group-title="FANTASIA",Te Amarei Para Sempre (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1855044.mp4
-#EXTINF:-1 tvg-name="Harry Potter e as Relíquias da Morte - Parte 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//cx33TCxiNGcqIPjARGE7qkTxwMq.jpg" group-title="FANTASIA",Harry Potter e as Relíquias da Morte - Parte 1 (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1855040.mp4
 #EXTINF:-1 tvg-name="Freaky: No Corpo de um Assassino (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//asCCNF72JPwxEDVoKXZc6u8fzRa.jpg" group-title="FANTASIA",Freaky: No Corpo de um Assassino (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1855034.mp4
 #EXTINF:-1 tvg-name="A Chefinha (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4qP1KMrkvVS5240HotxADSMbUMe.jpg" group-title="FANTASIA",A Chefinha (2019)
@@ -1847,6 +1845,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1854889.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1854886.mp4
 #EXTINF:-1 tvg-name="Shazam! Fúria dos Deuses (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6GE5FwsQIQKNDWkSEBVIWYx7zCK.jpg" group-title="FANTASIA",Shazam! Fúria dos Deuses (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1854882.mp4
+#EXTINF:-1 tvg-name="A Origem (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//aGkgDTOfgiXUIWC52tjFUZnzrWZ.jpg" group-title="FANTASIA",A Origem (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1854879.mp4
 #EXTINF:-1 tvg-name="Perdida (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yYVLZgee1MpLGAB4YMneCdWLpEq.jpg" group-title="FANTASIA",Perdida (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1854876.mp4
 #EXTINF:-1 tvg-name="Aquaman (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//4CKtfsbNqAf0uDfpLfKQyig6SDu.jpg" group-title="FANTASIA",Aquaman (2018)
@@ -1907,14 +1907,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1826304.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826138.mp4
 #EXTINF:-1 tvg-name="No Reino das Sombras (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//3F5BcXma9q91Sulyz6O2RBk4NEB.jpg" group-title="FANTASIA",No Reino das Sombras (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1826134.mp4
-#EXTINF:-1 tvg-name="Surpresas da Vida (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//dbLyWQPdiGGBWWbxYvS3dMl5KGq.jpg" group-title="FANTASIA",Surpresas da Vida (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1826050.mp4
 #EXTINF:-1 tvg-name="Eternamente Jovem (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//rxocLtWrBqNPSQWuy8elB87rQYu.jpg" group-title="FANTASIA",Eternamente Jovem (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1825999.mp4
 #EXTINF:-1 tvg-name="Liga da Justica: Deuses e Monstros (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//su5lmAMy438kYaAjJeGk2k17jnZ.jpg" group-title="FANTASIA",Liga da Justica: Deuses e Monstros (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1825993.mp4
-#EXTINF:-1 tvg-name="Tom e Jerry  O Magico de Oz (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//kUs6z0aZdJo99rJ62voOlF0BUOr.jpg" group-title="FANTASIA",Tom e Jerry  O Magico de Oz (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1825979.mp4
+#EXTINF:-1 tvg-name="Era Uma Vez Um Conto de Fadas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rBNX6kXx9ojBGLHTTqmC0z4QhSG.jpg" group-title="FANTASIA",Era Uma Vez Um Conto de Fadas (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1825989.mp4
 #EXTINF:-1 tvg-name="Dynasty Warriors (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9Y9mBU305rbJov60e6LDv0sTRhA.jpg" group-title="FANTASIA",Dynasty Warriors (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1825960.mp4
 #EXTINF:-1 tvg-name="O Troll da Montanha 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dj5hjgvxd64kcaWzhO7R22lhC2Y.jpg" group-title="FANTASIA",O Troll da Montanha 2 (2025)
@@ -1923,6 +1921,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1825951.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825932.mp4
 #EXTINF:-1 tvg-name="Os Bárbaros (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//gRMoHAeSYRZmiX45hwpEN1csd0G.jpg" group-title="FANTASIA",Os Bárbaros (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1825923.mp4
+#EXTINF:-1 tvg-name="Simbad e a Princesa (1958)" tvg-logo="https://image.tmdb.org/t/p/w500//3GEQDiku6kybhxWqICjowg5T9qb.jpg" group-title="FANTASIA",Simbad e a Princesa (1958)
+http://zzzip.lat:80/movie/65689527/29278256/1825905.mp4
 #EXTINF:-1 tvg-name="Dragonlance: Dragões do Crepúsculo do Outono (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//cssz1AP3foW0FfeKqiPd1Ix868u.jpg" group-title="FANTASIA",Dragonlance: Dragões do Crepúsculo do Outono (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1825902.mp4
 #EXTINF:-1 tvg-name="Os Ratos: Uma História de The Witcher (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//kC3RUDlTk0KcOFWEPWlgtDxcTTz.jpg" group-title="FANTASIA",Os Ratos: Uma História de The Witcher (2025)
@@ -1943,8 +1943,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1825715.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825712.mp4
 #EXTINF:-1 tvg-name="Harry Potter e a Pedra Filosofal (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//4rtsbE9aQ1qw4gv7yYwaNYfWFoS.jpg" group-title="FANTASIA",Harry Potter e a Pedra Filosofal (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1825691.mp4
-#EXTINF:-1 tvg-name="Ressurreição (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//s94MQfIpOx2cqhbTBLBXEmjs5LL.jpg" group-title="FANTASIA",Ressurreição (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1825629.mp4
 #EXTINF:-1 tvg-name="A Guerra dos Deuses (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//n9BAAbc28r4jubft6XpNKC6tlxR.jpg" group-title="FANTASIA",A Guerra dos Deuses (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1825615.mp4
 #EXTINF:-1 tvg-name="Shortcut (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//miO9vSJsONyQAjkALVp74dCSbYX.jpg" group-title="FANTASIA",Shortcut (2020)
@@ -1955,8 +1953,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1825438.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825403.mp4
 #EXTINF:-1 tvg-name="Meu Amigo, o Unicórnio (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//9lUJmAndoZWCeIivimGRgswIlxR.jpg" group-title="FANTASIA",Meu Amigo, o Unicórnio (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1825373.mp4
-#EXTINF:-1 tvg-name="Lara Croft: Tomb Raider - A Origem da Vida (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//hEt3GTGknWBtfnWQAlUS3vqMKE2.jpg" group-title="FANTASIA",Lara Croft: Tomb Raider - A Origem da Vida (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1825332.mp4
+#EXTINF:-1 tvg-name="Ainbo: A Guerreira da Amazônia (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//xGkmm8YB1HzM3GaQ3FBv1NTwWxS.jpg" group-title="FANTASIA",Ainbo: A Guerreira da Amazônia (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1825336.mp4
 #EXTINF:-1 tvg-name="Harry Potter e o Prisioneiro de Azkaban (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//1HdMUghqlgOIvbsU9ZtO40IPRzl.jpg" group-title="FANTASIA",Harry Potter e o Prisioneiro de Azkaban (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1825329.mp4
 #EXTINF:-1 tvg-name="A Mumia Tumba do Imperador Dragao (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//eg4HA3XkAPeeKZt2sYD1SJfYIz6.jpg" group-title="FANTASIA",A Mumia Tumba do Imperador Dragao (2008)
@@ -1979,36 +1977,34 @@ http://zzzip.lat:80/movie/65689527/29278256/1825053.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1824943.mp4
 #EXTINF:-1 tvg-name="The Concierge (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//x7U7SZI3MA9sDwLc5oYm1UYfEgQ.jpg" group-title="FANTASIA",The Concierge (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1824870.mp4
+#EXTINF:-1 tvg-name="Berserk - A Era de Ouro, Ato 2: A Batalha de Doldrey (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//6ytPHimWtZDVObGcSmazMo4noRc.jpg" group-title="FANTASIA",Berserk - A Era de Ouro, Ato 2: A Batalha de Doldrey (2012)
+http://zzzip.lat:80/movie/65689527/29278256/1824856.mp4
 #EXTINF:-1 tvg-name="Ao no Exorcist: Filme (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//VrYTAlyK3TDa379pk20WpAHKmh.jpg" group-title="FANTASIA",Ao no Exorcist: Filme (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1824803.mp4
 #EXTINF:-1 tvg-name="Batman: O Misterio da Mulher Morcego (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//pJCDOMdjmy3yyClzJxGkJesyCiU.jpg" group-title="FANTASIA",Batman: O Misterio da Mulher Morcego (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1824708.mp4
 #EXTINF:-1 tvg-name="Child of Kamiari Month (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//giByHdz551UBfwNQQZ0hBR2MeHk.jpg" group-title="FANTASIA",Child of Kamiari Month (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1824672.mp4
-#EXTINF:-1 tvg-name="Hunter x Hunter: A Ultima Missao (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//nCBLqj1C0BzSs0ObCyk7ZZh5QWT.jpg" group-title="FANTASIA",Hunter x Hunter: A Ultima Missao (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1824663.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo! A Máscara do Falcão Azul (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//ghH7KNij80B7SzBsKiXCNEBPRrc.jpg" group-title="FANTASIA",Scooby-Doo! A Máscara do Falcão Azul (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1824609.mp4
-#EXTINF:-1 tvg-name="Os Croods (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7k9w3RgKYoJ9MCwdBY0ZBxC323L.jpg" group-title="FANTASIA",Os Croods (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1824600.mp4
 #EXTINF:-1 tvg-name="A Pequena Sereia (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//5SLa56lfNinhVgqpMIHvsOKG775.jpg" group-title="FANTASIA",A Pequena Sereia (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1824578.mp4
 #EXTINF:-1 tvg-name="A Bela Adormecida (1959)" tvg-logo="https://image.tmdb.org/t/p/w500//2MjuCYa6RkhNHmNDl4MqktxK8XH.jpg" group-title="FANTASIA",A Bela Adormecida (1959)
 http://zzzip.lat:80/movie/65689527/29278256/1824487.mp4
-#EXTINF:-1 tvg-name="Como Treinar o Seu Dragão: Volta Ao Lar (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//xZbfgH0pXsv0I3LWYlEc8LSrNcd.jpg" group-title="FANTASIA",Como Treinar o Seu Dragão: Volta Ao Lar (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1824381.mp4
 #EXTINF:-1 tvg-name="Dragon Ball: A Lenda de Shenlong (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//9CxRXbiutg7vn2rNTPFN3wGVyRe.jpg" group-title="FANTASIA",Dragon Ball: A Lenda de Shenlong (1986)
 http://zzzip.lat:80/movie/65689527/29278256/1824260.mp4
 #EXTINF:-1 tvg-name="Raya e o Último Dragão (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yXrb84zJidCefyhTWHwo4yCDvwz.jpg" group-title="FANTASIA",Raya e o Último Dragão (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1824242.mp4
-#EXTINF:-1 tvg-name="O Castelo Animado (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//1hTfaEWktMJPxCk5nZNtK7F86C9.jpg" group-title="FANTASIA",O Castelo Animado (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1824144.mp4
+#EXTINF:-1 tvg-name="Scooby-Doo! e a Espada do Samurai (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//thzMM3VVO5ovNB9w9s6VC2NsIM0.jpg" group-title="FANTASIA",Scooby-Doo! e a Espada do Samurai (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1824224.mp4
 #EXTINF:-1 tvg-name="Din e o Dragão Genial (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//uHPXKyQIkZMlUq8cQPfrua8qOgJ.jpg" group-title="FANTASIA",Din e o Dragão Genial (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1824115.mp4
 #EXTINF:-1 tvg-name="Tarsilinha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//szoK1qZ0YThXajLnkE8l7wygXpG.jpg" group-title="FANTASIA",Tarsilinha (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1824095.mp4
 #EXTINF:-1 tvg-name="Zumbilenio: O Parque dos Monstros (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//w2HamcBWs8Uv2Xgt2nNPlOtyczU.jpg" group-title="FANTASIA",Zumbilenio: O Parque dos Monstros (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1824034.mp4
+#EXTINF:-1 tvg-name="Pokémon: Mewtwo Contra-Ataca! Evolução (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//54TouWa5dWkxPtuzoqVEbgUWBVT.jpg" group-title="FANTASIA",Pokémon: Mewtwo Contra-Ataca! Evolução (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1824001.mp4
 #EXTINF:-1 tvg-name="O Reino Gelado: A Terra dos Espelhos (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//r9o9YYuS1MKv1jsYu47hnWqqkC3.jpg" group-title="FANTASIA",O Reino Gelado: A Terra dos Espelhos (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1823989.mp4
 #EXTINF:-1 tvg-name="Tinker Bell 1 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//x3jDIWe2Tu68BgH6LE20q1cFCVU.jpg" group-title="FANTASIA",Tinker Bell 1 (2008)
@@ -2017,10 +2013,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1823941.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823938.mp4
 #EXTINF:-1 tvg-name="A Princesa e o Sapo (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//7uyZwjeHH9JmfULo4WzMsDpfW0S.jpg" group-title="FANTASIA",A Princesa e o Sapo (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1823935.mp4
+#EXTINF:-1 tvg-name="Planeta Do Tesouro (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//4GJnKM1CLylmp8phkyiITiwu7L.jpg" group-title="FANTASIA",Planeta Do Tesouro (2002)
+http://zzzip.lat:80/movie/65689527/29278256/1823914.mp4
 #EXTINF:-1 tvg-name="Wolfwalkers (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gCa0yDjBb6zHgy2dhbud9mfsTLK.jpg" group-title="FANTASIA",Wolfwalkers (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1823896.mp4
 #EXTINF:-1 tvg-name="Shrek 1 (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//iB64vpL3dIObOtMZgX3RqdVdQDc.jpg" group-title="FANTASIA",Shrek 1 (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1823890.mp4
+#EXTINF:-1 tvg-name="Festa no Ceu (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//l6luVQ9F7t7wErnSOq6Vd0SgDxV.jpg" group-title="FANTASIA",Festa no Ceu (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1823884.mp4
 #EXTINF:-1 tvg-name="O Reino Gelado 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//mZJGBPMZy2Fy1yFVHmLNK3BznP4.jpg" group-title="FANTASIA",O Reino Gelado 2 (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1823875.mp4
 #EXTINF:-1 tvg-name="Meu Amigo Ninja (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//caBe5O2r4aJ8bUY3zT71qnyr1Vb.jpg" group-title="FANTASIA",Meu Amigo Ninja (2018)
@@ -2033,6 +2033,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1823797.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823704.mp4
 #EXTINF:-1 tvg-name="Os Simpsons em Plusniversário (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//954yrReDyxuQZW5W5FoZ3ksZDA6.jpg" group-title="FANTASIA",Os Simpsons em Plusniversário (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823692.mp4
+#EXTINF:-1 tvg-name="Bernardo e Bianca na Terra dos Cangurus (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//uRYhDfnXrkRhUr76bBUO0AqXN9p.jpg" group-title="FANTASIA",Bernardo e Bianca na Terra dos Cangurus (1990)
+http://zzzip.lat:80/movie/65689527/29278256/1823665.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo! De Volta à Ilha dos Zumbis (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//9DWSsLs8jltBxH2LSazuSR9FjpQ.jpg" group-title="FANTASIA",Scooby-Doo! De Volta à Ilha dos Zumbis (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823632.mp4
 #EXTINF:-1 tvg-name="As Aventuras De Ichabod E Sr. Sapo (1949)" tvg-logo="https://image.tmdb.org/t/p/w500//mK6JBRA9g7g4dzejndEp2j346Ap.jpg" group-title="FANTASIA",As Aventuras De Ichabod E Sr. Sapo (1949)
@@ -2047,10 +2049,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1823529.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823514.mp4
 #EXTINF:-1 tvg-name="Hunter x Hunter Fantasma Vermelho (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//oSd11JwDhmiGYGjGiFvcSQUShkp.jpg" group-title="FANTASIA",Hunter x Hunter Fantasma Vermelho (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1823493.mp4
-#EXTINF:-1 tvg-name="Viagem para Agartha (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//hgjyoE10IrjpkQ34qWNN1mWmNCT.jpg" group-title="FANTASIA",Viagem para Agartha (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1823487.mp4
-#EXTINF:-1 tvg-name="O Golfinho - A História de Um Sonhador (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//f1jSTZY3POZl7cA4qWOgx0zyfUx.jpg" group-title="FANTASIA",O Golfinho - A História de Um Sonhador (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1823393.mp4
 #EXTINF:-1 tvg-name="Os Jovens Titas em Acao Vs. Os Jovens Titas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mj4UgJWzCPhvUSqB9kMh1cJRCtP.jpg" group-title="FANTASIA",Os Jovens Titas em Acao Vs. Os Jovens Titas (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823197.mp4
 #EXTINF:-1 tvg-name="Os Cavaleiros do Zodíaco: O Santo Guerreiro (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//nziTxFxx0l2hO7ZddZo903kVVU0.jpg" group-title="FANTASIA",Os Cavaleiros do Zodíaco: O Santo Guerreiro (1987)
@@ -2059,12 +2057,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1823194.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823152.mp4
 #EXTINF:-1 tvg-name="Era uma Vez um Estúdio (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//s9kAmpg4F95vJXx1BD3T7zC9oYT.jpg" group-title="FANTASIA",Era uma Vez um Estúdio (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1823140.mp4
+#EXTINF:-1 tvg-name="Deu A Louca Na Cinderela (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//iQHANwF0Gd1aY9bbbtspzFdMun9.jpg" group-title="FANTASIA",Deu A Louca Na Cinderela (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1823133.mp4
 #EXTINF:-1 tvg-name="Violet Evergarden: O Filme (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//klSuPjBIpZcogieQgETCkBYoM8S.jpg" group-title="FANTASIA",Violet Evergarden: O Filme (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1823099.mp4
 #EXTINF:-1 tvg-name="O Cavaleiro do Dragão (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//v8O3Sk7xw50LMLpxYNhEY4gTZvd.jpg" group-title="FANTASIA",O Cavaleiro do Dragão (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1823089.mp4
 #EXTINF:-1 tvg-name="Mortal Kombat Legends: Cegueira Glacial (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//pJvZHaduX9GeASdZ16hc8O9JCWz.jpg" group-title="FANTASIA",Mortal Kombat Legends: Cegueira Glacial (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1823049.mp4
+#EXTINF:-1 tvg-name="Master Kid - O Despertar de um Herói (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//pxl3gQG1BebbA8GhcJXAvwuipgj.jpg" group-title="FANTASIA",Master Kid - O Despertar de um Herói (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1823010.mp4
 #EXTINF:-1 tvg-name="Demon Slayer - Mugen Train: O Filme (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//jlGL6yoyDTAZeVzqTfD9aU1tFnr.jpg" group-title="FANTASIA",Demon Slayer - Mugen Train: O Filme (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1822976.mp4
 #EXTINF:-1 tvg-name="100% Lobo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//n1oFUoYmj4JuJl5T417VQnZNCgB.jpg" group-title="FANTASIA",100% Lobo (2020)
@@ -2085,16 +2087,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1822745.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1822742.mp4
 #EXTINF:-1 tvg-name="Lanterna Verde: Cuidado Com Meu Poder (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//9jKuuMoCuAlu0NHvPSHzabkmXtz.jpg" group-title="FANTASIA",Lanterna Verde: Cuidado Com Meu Poder (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1822736.mp4
-#EXTINF:-1 tvg-name="Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//tPCpAZmw1wUMxkVWvOgFmaZq4zp.jpg" group-title="FANTASIA",Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1822733.mp4
 #EXTINF:-1 tvg-name="Minha Querida Oni (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//v3ZFyWedC1bbNwOk6jc50C80aqS.jpg" group-title="FANTASIA",Minha Querida Oni (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1822727.mp4
-#EXTINF:-1 tvg-name="Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//hh1ys3QG8LjD3LhdAk2eIJmlUDd.jpg" group-title="FANTASIA",Pretty Guardian Sailor Moon Eternal: O Filme - Parte 2 (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1822649.mp4
 #EXTINF:-1 tvg-name="New Gods Nezha Reborn (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//gvcFFHbxpJSaasHa8S4lx4WvbRW.jpg" group-title="FANTASIA",New Gods Nezha Reborn (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1822553.mp4
 #EXTINF:-1 tvg-name="Pinóquio 3000 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//ipYHDeZQSm2NbGmtvxB587O8T3a.jpg" group-title="FANTASIA",Pinóquio 3000 (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1822469.mp4
+#EXTINF:-1 tvg-name="Encanto (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nUG2CEEYbuvaARFUdyWXAIvM8RR.jpg" group-title="FANTASIA",Encanto (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1822454.mp4
 #EXTINF:-1 tvg-name="Kung Fu Panda 4 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vU5MZaZfdl6P7SRHGjpWYiNYa1t.jpg" group-title="FANTASIA",Kung Fu Panda 4 (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1822445.mp4
 #EXTINF:-1 tvg-name="Red: Crescer é Uma Fera (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//fRRHQNxmmnlOxBGjsHoB3UT01Rk.jpg" group-title="FANTASIA",Red: Crescer é Uma Fera (2022)
