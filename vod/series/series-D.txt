@@ -17,6 +17,12 @@ Debris|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342974|https://image
 Defiance|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342975|https://image.tmdb.org/t/p/w500/vrqlmKhqUpVA22apv5rMZ5pqo7P.png
 Devs|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342976|https://image.tmdb.org/t/p/w500/7ME3wcj4qOgXvv1Q7AxztaJTQfr.png
 Desventuras em Serie (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863872.mp4|https://image.tmdb.org/t/p/w500//uwyMKPAG56T8SkiwMrmkkB6Gqmc.jpg
+Deusa dos Golpes S01E06|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433562.mp4|https://image.tmdb.org/t/p/w300/zcwwNCABgkHls3gczcYkOLw4UIL.jpg
+Deusa dos Golpes S01E05|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433561.mp4|https://image.tmdb.org/t/p/w300/vCy4UtAEJZ5tu8n8HRvpOUFGyDV.jpg
+Deusa dos Golpes S01E04|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433560.mp4|https://image.tmdb.org/t/p/w300/rg8T6ucDzspePsWOyGUQmfVQmOR.jpg
+Deusa dos Golpes S01E03|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433559.mp4|https://image.tmdb.org/t/p/w300/zsYRlLlE4ZPvHPOgT1nS3lNbSme.jpg
+Deusa dos Golpes S01E02|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433558.mp4|https://image.tmdb.org/t/p/w300/yB47p7qqVl7t6Y4LtfTh85TQIMm.jpg
+Deusa dos Golpes S01E01|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2433557.mp4|https://image.tmdb.org/t/p/w300/xYaX2kpggoweN16hWquVyWkw6Rp.jpg
 Dekin no Mogura: The Earthbound Mole S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433088.mp4|https://image.tmdb.org/t/p/w300/2KFYbukdhl2nWg9OWShlh3y7oA3.jpg
 Dekin no Mogura: The Earthbound Mole S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433087.mp4|https://image.tmdb.org/t/p/w300/uJbiBwYujLfliphIr74iQUpnbUF.jpg
 Dekin no Mogura: The Earthbound Mole S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433086.mp4|https://image.tmdb.org/t/p/w300/e7X1K2rVMzBkudp7P5pP8wCHmyW.jpg
@@ -12668,12 +12674,12 @@ Doctor Odyssey [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527
 Doctor Odyssey [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892013.mp4|https://image.tmdb.org/t/p/w300/kui9mgxi0RQ6xVfXA9Yo80Lxv5g.jpg
 Doctor Odyssey [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892012.mp4|https://image.tmdb.org/t/p/w300/A8e9zrRzdpSc6MG01FBNJHQuLGX.jpg
 Doctor Odyssey [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892011.mp4|https://image.tmdb.org/t/p/w300/hlqCbQRgLy3mkLxYf8t7Nmf6fxB.jpg
-Deusa dos Golpes [L] S01E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891438.mp4|https://image.tmdb.org/t/p/w300/zcwwNCABgkHls3gczcYkOLw4UIL.jpg
-Deusa dos Golpes [L] S01E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891437.mp4|https://image.tmdb.org/t/p/w300/vCy4UtAEJZ5tu8n8HRvpOUFGyDV.jpg
-Deusa dos Golpes [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891436.mp4|https://image.tmdb.org/t/p/w300/rg8T6ucDzspePsWOyGUQmfVQmOR.jpg
-Deusa dos Golpes [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891434.mp4|https://image.tmdb.org/t/p/w300/zsYRlLlE4ZPvHPOgT1nS3lNbSme.jpg
-Deusa dos Golpes [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891433.mp4|https://image.tmdb.org/t/p/w300/yB47p7qqVl7t6Y4LtfTh85TQIMm.jpg
-Deusa dos Golpes [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891431.mp4|https://image.tmdb.org/t/p/w300/xYaX2kpggoweN16hWquVyWkw6Rp.jpg
+Deusa dos Golpes S01E06|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891438.mp4|https://image.tmdb.org/t/p/w300/zcwwNCABgkHls3gczcYkOLw4UIL.jpg
+Deusa dos Golpes S01E05|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891437.mp4|https://image.tmdb.org/t/p/w300/vCy4UtAEJZ5tu8n8HRvpOUFGyDV.jpg
+Deusa dos Golpes S01E04|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891436.mp4|https://image.tmdb.org/t/p/w300/rg8T6ucDzspePsWOyGUQmfVQmOR.jpg
+Deusa dos Golpes S01E03|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891434.mp4|https://image.tmdb.org/t/p/w300/zsYRlLlE4ZPvHPOgT1nS3lNbSme.jpg
+Deusa dos Golpes S01E02|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891433.mp4|https://image.tmdb.org/t/p/w300/yB47p7qqVl7t6Y4LtfTh85TQIMm.jpg
+Deusa dos Golpes S01E01|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/1891431.mp4|https://image.tmdb.org/t/p/w300/xYaX2kpggoweN16hWquVyWkw6Rp.jpg
 DI Ray [L] S02E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891312.mp4|https://image.tmdb.org/t/p/w300/mcPmDDE2M6RB7fP0c4JsmH0x59v.jpg
 DI Ray [L] S02E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891310.mp4|https://image.tmdb.org/t/p/w300/ndKfng8GthFvDyBNDZBX16RAFgZ.jpg
 DI Ray [L] S02E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1891309.mp4|https://image.tmdb.org/t/p/w300/ApPwN0J85uVhyBlFMmzBbWYTqRB.jpg

@@ -11,6 +11,49 @@ Ozark|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342996|https://image.
 Os Vingadores A Serie|24H | MARVEL|http://zzzip.lat:80/65689527/29278256/2343024|https://image.tmdb.org/t/p/w500/91RvfAB6xYQR60vOPXcWzWWafEW.png
 O Assassino em Série de Long Island (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822000.mp4|https://image.tmdb.org/t/p/w500//lTRTHmMBoJAynzGC0VrutOpgph9.jpg
 Oitava Serie (2018)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810160.mp4|https://image.tmdb.org/t/p/w500//5cXqKpHo2vydjnaYOGbYrKbqXk8.jpg
+O Gênio S01E30|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433671.mp4|https://image.tmdb.org/t/p/w300/dOOKk7XR9dszIpFH3ASqeZLRb8U.jpg
+O Gênio S01E29|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433670.mp4|https://image.tmdb.org/t/p/w300/8ClIt7DcwdVIwW8aBY1kJTEwLVU.jpg
+O Gênio S01E28|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433669.mp4|https://image.tmdb.org/t/p/w300/unU5RseIpgvw6ZKR5mVcbQ9aIhB.jpg
+O Gênio S01E27|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433668.mp4|https://image.tmdb.org/t/p/w300/9jqwGXwLeAJUdcHYMd6mz4Egfbp.jpg
+O Gênio S01E26|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433667.mp4|https://image.tmdb.org/t/p/w300/tKXrXo4hTrgc9gmsw0KeFjARsMm.jpg
+O Gênio S01E25|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433666.mp4|https://image.tmdb.org/t/p/w300/xat0nDCmDaD0r3psoOURidaU6ZZ.jpg
+O Gênio S01E24|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433665.mp4|https://image.tmdb.org/t/p/w300/we1uivfprJrBs0xTn6FVCAu3a27.jpg
+O Gênio S01E23|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433664.mp4|https://image.tmdb.org/t/p/w300/tiZCMk4hFOK3yaqv2ItrGXXxYfx.jpg
+O Gênio S01E22|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433663.mp4|https://image.tmdb.org/t/p/w300/2Tr7vtZiPMlSTdVQrxsWtjvNa7q.jpg
+O Gênio S01E21|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433662.mp4|https://image.tmdb.org/t/p/w300/yyLC6YJYQ8aEGnBVtZw9Ibj2Etu.jpg
+O Gênio S01E20|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433661.mp4|https://image.tmdb.org/t/p/w300/pdvFcK50gaC9YB2wDCwU6JHyFZk.jpg
+O Gênio S01E19|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433660.mp4|https://image.tmdb.org/t/p/w300/zZ1ZN7GKxbn7XUx9aWQiqIrUX5c.jpg
+O Gênio S01E18|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433659.mp4|https://image.tmdb.org/t/p/w300/6IZaw4Fk4D4XMlwr7vfW8F4cXyx.jpg
+O Gênio S01E17|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433658.mp4|https://image.tmdb.org/t/p/w300/mETm7pXE7LEuCfDdzMSULUmFIfK.jpg
+O Gênio S01E16|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433657.mp4|https://image.tmdb.org/t/p/w300/e5YzGzgQZTXkBCCfCrW230xigAf.jpg
+O Gênio S01E15|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433656.mp4|https://image.tmdb.org/t/p/w300/ken3ipbrd0sBJ2ZoEpJUUfpkgeR.jpg
+O Gênio S01E14|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433655.mp4|https://image.tmdb.org/t/p/w300/ib9hBR6tJCBafb1BPuAuxHTgD0s.jpg
+O Gênio S01E13|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433654.mp4|https://image.tmdb.org/t/p/w300/lwtIMS6SoURvU07OGeExuIxwwpR.jpg
+O Gênio S01E12|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433653.mp4|https://image.tmdb.org/t/p/w300/rETRbEyNGppy3sT5fFBMzEIY0S2.jpg
+O Gênio S01E11|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433652.mp4|https://image.tmdb.org/t/p/w300/wxIY3K5BhbL5KedbLhRnlafSAae.jpg
+O Gênio S01E10|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433651.mp4|https://image.tmdb.org/t/p/w300/ycVxomtMFCQ6i1njcr5HVipiQ3D.jpg
+O Gênio S01E09|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433650.mp4|https://image.tmdb.org/t/p/w300/3bALBEGFBdsFixPZU13ubWGpoi7.jpg
+O Gênio S01E08|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433649.mp4|https://image.tmdb.org/t/p/w300/7bG7ihsyM7CcTXBhy1UDT0EFlYQ.jpg
+O Gênio S01E07|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433648.mp4|https://image.tmdb.org/t/p/w300/jxHBrRuBhW5sGIuZekqw6lCRlMQ.jpg
+O Gênio S01E06|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433647.mp4|https://image.tmdb.org/t/p/w300/4HIb7sHUufX8OAwS8i1yq4ps235.jpg
+O Nascer da Lua S01E18|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433369.mp4|https://image.tmdb.org/t/p/w300/fUsjbdOume84wAFx9wfrHkFBTPz.jpg
+O Nascer da Lua S01E17|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433368.mp4|https://image.tmdb.org/t/p/w300/tlSjs4y1nJmr34DgX7NBQ8GnTeF.jpg
+O Nascer da Lua S01E16|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433367.mp4|https://image.tmdb.org/t/p/w300/k5H8GnJn5lum11Mwy4B8p3crAEo.jpg
+O Nascer da Lua S01E15|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433366.mp4|https://image.tmdb.org/t/p/w300/lreh4aeimsqv68zWVvcI86WCwoQ.jpg
+O Nascer da Lua S01E14|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433365.mp4|https://image.tmdb.org/t/p/w300/eJHLRC6WH2kMbmk7M8CUJObxjIy.jpg
+O Nascer da Lua S01E13|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433364.mp4|https://image.tmdb.org/t/p/w300/stKuwb7zb8WGc0KYMAoqRJ60nCK.jpg
+O Nascer da Lua S01E12|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433363.mp4|https://image.tmdb.org/t/p/w300/t2Vjf1ctNEd3iO8GpoeJpjV0Qpq.jpg
+O Nascer da Lua S01E11|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433362.mp4|https://image.tmdb.org/t/p/w300/9jfXJTOP32Sc4RP0vYdlQ2oQAb1.jpg
+O Nascer da Lua S01E10|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433361.mp4|https://image.tmdb.org/t/p/w300/z00h3PltM07jIkyenRNlYK1NXOF.jpg
+O Nascer da Lua S01E09|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433360.mp4|https://image.tmdb.org/t/p/w300/7PoGBykSideUHl23vnCts7fIrdS.jpg
+O Nascer da Lua S01E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433359.mp4|https://image.tmdb.org/t/p/w300/arx5nqL5XoLfUnF16M3lBhEycYg.jpg
+O Nascer da Lua S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433358.mp4|https://image.tmdb.org/t/p/w300/qaJ8LoZcPm4phfu1Izx5E7bBxkM.jpg
+O Nascer da Lua S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433357.mp4|https://image.tmdb.org/t/p/w300/bn2Yt1HCRc9KvoACWjNJmQWNWvB.jpg
+O Nascer da Lua S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433356.mp4|https://image.tmdb.org/t/p/w300/sgrYDFKrQFz8iZPUrVIKms0Fdc.jpg
+O Nascer da Lua S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433355.mp4|https://image.tmdb.org/t/p/w300/ekMt2I4BXDrWZWBgmb4OyhC1Px2.jpg
+O Nascer da Lua S01E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433354.mp4|https://image.tmdb.org/t/p/w300/wUTD9Fx6o2k3pyihBnCGnGYZIjf.jpg
+O Nascer da Lua S01E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433353.mp4|https://image.tmdb.org/t/p/w300/qgP91LoDT0REgbT41r4l2uWhNa3.jpg
+O Nascer da Lua S01E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433352.mp4|https://image.tmdb.org/t/p/w300/3WcGIlOFnc8b7tULfb5sDRHs8lD.jpg
 Os Sete Cavaleiros do Reino Marronnier S01E12|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433203.mp4|https://image.tmdb.org/t/p/w300/rDN5rg0K4r0ELGqRCFSrpy0fYrh.jpg
 Os Sete Cavaleiros do Reino Marronnier S01E11|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433202.mp4|https://image.tmdb.org/t/p/w300/bE1n3T5d7hRtn8TjfKdYChGVg70.jpg
 Os Sete Cavaleiros do Reino Marronnier S01E10|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433201.mp4|https://image.tmdb.org/t/p/w300/hUkCNInofrY7APYAZfDfOqVpeET.jpg

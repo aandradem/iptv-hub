@@ -1,9 +1,41 @@
+F|Um Abraço (2025)|VARIADOS
+F|Natal no Alasca (2024)|CINEMA TV
+F|Trago Meu Amor de Volta (2025)|FANTASIA
+F|Aniversário Sangrento (2025)|TERROR
+F|Correndo em Família (2024)|ROMANCE
+F|A Espada da Vingança (2024)|FICÇÃO CIENTÍFICA
+F|Queda Livre (2024)|VARIADOS
+F|O Ouro do Mal (2024)|FAROESTE
+F|A Queda do Céu (2025)|DOCUMENTÁRIO
+F|Era Uma Vez Minha Mãe (2025)|COMÉDIA
+F|A Fada das Trevas (2025)|COMÉDIA
+F|Reconhecidos (2025)|DOCUMENTÁRIO
+F|Pau D'Arco (2025)|DOCUMENTÁRIO
+F|Detetive Chinatown: O Mistério de (1900)|MISTÉRIO
+F|Espírito Materno (2025)|TERROR
+F|O acordo (2025)|ROMANCE
+F|O Carnaval é de Pelé (2025)|MÚSICA
+F|Mexeu Comigo (2024)|MÚSICA
+F|Legends and Monsters (2024)|TERROR
+F|A Canção Que Me Salvou (2025)|DRAMA
+F|Sombras do Passado (2024)|MISTÉRIO
+F|Alegria (2024)|COMÉDIA
+F|A Febre (2024)|FANTASIA
+F|Marco: A Verdade Inventada (2024)|HISTÓRIA
+F|Inferno na Torre (2024)|DRAMA
+F|Kabuki (2024)|ANIMAÇÃO
+F|O Bebê Maldito (2025)|TERROR
+F|O Diabo Não Tem Descanso (2024)|DOCUMENTÁRIO
+F|Fight or Flight (2024)|VARIADOS
+F|Every Breath You Take (2025)|VARIADOS
+F|Fly (2025)|DRAMA
+F|Phoenix Club (2025)|DRAMA
 F|O Doce Sal dos Seus Fadigosos Lábios (2025)|ROMANCE
 F|The Loud House: Um Natal Fora do Normal (2025)|ANIMAÇÃO
-F|A Garota no Porão (2025)|CINEMA TV
+F|A Garota no Porão (2025)|LANÇAMENTO
 F|O que se esconde no silêncio (2025)|CINEMA TV
 F|um campo aberto (2025)|DOCUMENTÁRIO
-F|Um Estranho Não Tão Perfeito (2025)|CINEMA TV
+F|Um Estranho Não Tão Perfeito (2025)|LANÇAMENTO
 F|PARAISO (2025)|VARIADOS
 F|A Lenda de Hei 2 (2025)|ANIMAÇÃO
 F|Corações em Chamas (2025)|COMÉDIA
@@ -83,7 +115,6 @@ F|A 14 Emenda (2026)|LANÇAMENTO
 F|Romance de Outro Mundo (2026)|LANÇAMENTO
 F|Cara de Barro (2026)|LANÇAMENTO
 F|O Diario de um Banana no Natal Apertem os Cintos (2026)|LANÇAMENTO
-F|A Garota no Porao (2026)|LANÇAMENTO
 F|A Plantacao (2026)|LANÇAMENTO
 F|Jao Memorias Postumas (2026)|LANÇAMENTO
 F|Marcos Outro Mundo E Possivel (2026)|LANÇAMENTO
@@ -823,7 +854,7 @@ F|Pig (2019)|TERROR
 F|La Siberia (2019)|DRAMA
 F|Pau pra Toda Obra: Miami (2020)|MÚSICA
 F|Vingança Maligna (2019)|TERROR
-F|Pacto de Sangue (2019)|TERROR
+F|Pacto de Sangue (2019)|THRILLER
 F|O Seu Pior Pesadelo (2020)|TERROR
 F|Meu Nome É Patrick Swayze (2019)|DOCUMENTÁRIO
 F|Torn Apart: Separados na Fronteira (2019)|DOCUMENTÁRIO
@@ -928,7 +959,6 @@ F|Vinganca Divina (2026)|LANÇAMENTO
 F|Muito Prazer (2026)|LANÇAMENTO
 F|O Menino (2026)|LANÇAMENTO
 F|Quasimodo A Alma de Paris (2026)|LANÇAMENTO
-F|Um Estranho Nao Tao Perfeito (2026)|LANÇAMENTO
 F|Um Desejo de Natal em Walt Disney World (2026)|LANÇAMENTO
 F|Corredora A Rena que Mudou o Natal (2026)|LANÇAMENTO
 F|Missao Resgate de Natal (2026)|LANÇAMENTO
@@ -20801,7 +20831,7 @@ F|The Channel (2023)|AÇÃO
 F|Vovo... Zona (2000)|CRIME
 F|Vinganca Redentora (2004)|THRILLER
 F|O Justiceiro 2 - Em Zona de Guerra (2008)|CRIME
-F|Crime Story (2021)|THRILLER
+F|Crime Story (2021)|CRIME
 F|Procura se Susan Desesperadamente (1985)|CRIME
 F|Monster - Desejo Assassino (2003)|CRIME
 F|Rejeitados pelo Diabo (2005)|CRIME
@@ -22715,7 +22745,7 @@ F|A Gangue Uma Noite de Terror (2020)|THRILLER
 F|Psicopata Americano 2 (2002)|TERROR
 F|Reze Depois de Ler (2022)|TERROR
 F|A Casa da Árvore (2023)|THRILLER
-F|Enjaulada (2016)|TERROR
+F|Enjaulada (2016)|THRILLER
 F|Todos os Meus Amigos Estão Mortos (2020)|THRILLER
 F|Lucy in the Sky (2019)|THRILLER
 F|O Hotel de um Milhão de Dólares (2000)|THRILLER
@@ -42853,7 +42883,7 @@ F|Arturo aos 30 (2023)|COMÉDIA
 F|Adventures in Success (2021)|COMÉDIA
 F|Desconectados 2 Reconectados (2025)|COMÉDIA
 F|220 Volts: Especial de Fim de Ano (2020)|COMÉDIA
-F|Scrapper (2023)|DRAMA
+F|Scrapper (2023)|COMÉDIA
 F|Lady Ballers (2023)|COMÉDIA
 F|Nao Espere Muito do Fim do Mundo (2023)|COMÉDIA
 F|Rodrigo Sant Anna Cheguei (2022)|COMÉDIA
@@ -42915,7 +42945,7 @@ F|Nota 10 em Confusão (2003)|COMÉDIA
 F|TPM! Meu amor (2023)|COMÉDIA
 F|Loucuras De Carnaval (2011)|COMÉDIA
 F|Luccas Neto em Um Natal Muito Atrapalhado (2020)|COMÉDIA
-F|Loucuras de Verão (2009)|COMÉDIA
+F|Loucuras de Verão (2009)|DRAMA
 F|Os Parças 2 (2019)|COMÉDIA
 F|Mais Uma Sexta-Feira em Apuros (2000)|COMÉDIA
 F|Terapia de Casais Para Amantes (2017)|COMÉDIA
@@ -43550,7 +43580,7 @@ F|Escorregando Para a Gloria (2007) (2007)|COMÉDIA
 F|Tudo que Quero (2018)|COMÉDIA
 F|Daddy cool (2009)|COMÉDIA
 F|Mulheres de Verdade Têm Curvas (2002)|COMÉDIA
-F|Hannah e Suas Irmãs (1986)|DRAMA
+F|Hannah e Suas Irmãs (1986)|COMÉDIA
 F|Solteira Quase Surtando (2020)|COMÉDIA
 F|Curvas Perigosas (1988)|COMÉDIA
 F|Dave Chappelle Sonhador (2023)|COMÉDIA
@@ -44394,6 +44424,586 @@ S|Fora de temporada (2024)|DRAMA
 S|Segredos de uma Novela (1991)|COMÉDIA
 S|Oitava Serie (2018)|COMÉDIA
 S|Quarta Série (2021)|COMÉDIA
+S|Yamishibai Japanese Ghost Stories S14E13|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E12|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E11|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E10|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E09|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E08|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E07|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E06|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E05|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E04|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E03|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E02|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S14E01|ANIMES | ANIMES
+S|Abbott Elementary S04E22|SERIES | DISNEY+
+S|Abbott Elementary S04E21|SERIES | DISNEY+
+S|Abbott Elementary S04E20|SERIES | DISNEY+
+S|Abbott Elementary S04E19|SERIES | DISNEY+
+S|Abbott Elementary S04E18|SERIES | DISNEY+
+S|Abbott Elementary S04E17|SERIES | DISNEY+
+S|Abbott Elementary S04E16|SERIES | DISNEY+
+S|Abbott Elementary S04E15|SERIES | DISNEY+
+S|Abbott Elementary S04E14|SERIES | DISNEY+
+S|Abbott Elementary S04E13|SERIES | DISNEY+
+S|Abbott Elementary S04E12|SERIES | DISNEY+
+S|Abbott Elementary S04E11|SERIES | DISNEY+
+S|Abbott Elementary S04E10|SERIES | DISNEY+
+S|Abbott Elementary S04E09|SERIES | DISNEY+
+S|Abbott Elementary S04E08|SERIES | DISNEY+
+S|Abbott Elementary S04E07|SERIES | DISNEY+
+S|Abbott Elementary S04E06|SERIES | DISNEY+
+S|Abbott Elementary S04E05|SERIES | DISNEY+
+S|Abbott Elementary S04E04|SERIES | DISNEY+
+S|Abbott Elementary S04E03|SERIES | DISNEY+
+S|BEASTARS - O Lobo Bom S03E12|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E11|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E10|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E09|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E08|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E07|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E06|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E05|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E04|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E03|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E02|ANIMES | ANIMES
+S|BEASTARS - O Lobo Bom S03E01|ANIMES | ANIMES
+S|Hudson & Rex S07E08|SERIES | VARIADOS
+S|Hudson & Rex S07E07|SERIES | VARIADOS
+S|Hudson & Rex S07E06|SERIES | VARIADOS
+S|Hudson & Rex S07E05|SERIES | VARIADOS
+S|Hudson & Rex S07E04|SERIES | VARIADOS
+S|Hudson & Rex S07E03|SERIES | VARIADOS
+S|Hudson & Rex S07E02|SERIES | VARIADOS
+S|Hudson & Rex S07E01|SERIES | VARIADOS
+S|Lei e Ordem Toronto Intencao Criminal S02E05|SERIES | PRIME VIDEO
+S|Lei e Ordem Toronto Intencao Criminal S02E04|SERIES | PRIME VIDEO
+S|Lei e Ordem Toronto Intencao Criminal S02E03|SERIES | PRIME VIDEO
+S|Lei e Ordem Toronto Intencao Criminal S02E02|SERIES | PRIME VIDEO
+S|Lei e Ordem Toronto Intencao Criminal S02E01|SERIES | PRIME VIDEO
+S|A Record of a Mortal’s Journey to Immortality S01E141|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E140|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E139|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E138|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E137|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E136|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E135|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E134|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E133|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E132|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E131|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E130|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E129|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E128|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E127|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E126|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E125|ANIMES | ANIMES
+S|YOUR FORMA S01E05|ANIMES | ANIMES
+S|YOUR FORMA S01E04|ANIMES | ANIMES
+S|YOUR FORMA S01E03|ANIMES | ANIMES
+S|YOUR FORMA S01E02|ANIMES | ANIMES
+S|YOUR FORMA S01E01|ANIMES | ANIMES
+S|Summer Pockets S01E05|ANIMES | ANIMES
+S|Summer Pockets S01E04|ANIMES | ANIMES
+S|Summer Pockets S01E03|ANIMES | ANIMES
+S|Summer Pockets S01E02|ANIMES | ANIMES
+S|Summer Pockets S01E01|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E13|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E12|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E11|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E10|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E09|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E08|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E07|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E06|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E05|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E04|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E03|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E02|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E01|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E149|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E148|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E147|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E146|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E145|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E144|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E143|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E142|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E141|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E140|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E139|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E138|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E137|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E136|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E135|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E134|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E133|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E132|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E131|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E130|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E05|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E04|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E03|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E02|ANIMES | ANIMES
+S|KOWLOON GENERIC ROMANCE S01E01|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E11|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E10|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E09|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E08|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E07|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E06|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E05|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E04|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E03|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E02|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E01|ANIMES | ANIMES
+S|Can Bagi S01E03|NOVELAS | TURCAS
+S|Can Bagi S01E02|NOVELAS | TURCAS
+S|Can Bagi S01E01|NOVELAS | TURCAS
+S|İnci Taneleri S02E26|NOVELAS | TURCAS
+S|İnci Taneleri S02E25|NOVELAS | TURCAS
+S|İnci Taneleri S02E24|NOVELAS | TURCAS
+S|İnci Taneleri S02E23|NOVELAS | TURCAS
+S|İnci Taneleri S02E22|NOVELAS | TURCAS
+S|İnci Taneleri S02E21|NOVELAS | TURCAS
+S|İnci Taneleri S02E20|NOVELAS | TURCAS
+S|İnci Taneleri S02E19|NOVELAS | TURCAS
+S|İnci Taneleri S02E18|NOVELAS | TURCAS
+S|O Gênio S01E30|NOVELAS | TURCAS
+S|O Gênio S01E29|NOVELAS | TURCAS
+S|O Gênio S01E28|NOVELAS | TURCAS
+S|O Gênio S01E27|NOVELAS | TURCAS
+S|O Gênio S01E26|NOVELAS | TURCAS
+S|O Gênio S01E25|NOVELAS | TURCAS
+S|O Gênio S01E24|NOVELAS | TURCAS
+S|O Gênio S01E23|NOVELAS | TURCAS
+S|O Gênio S01E22|NOVELAS | TURCAS
+S|O Gênio S01E21|NOVELAS | TURCAS
+S|O Gênio S01E20|NOVELAS | TURCAS
+S|O Gênio S01E19|NOVELAS | TURCAS
+S|O Gênio S01E18|NOVELAS | TURCAS
+S|O Gênio S01E17|NOVELAS | TURCAS
+S|O Gênio S01E16|NOVELAS | TURCAS
+S|O Gênio S01E15|NOVELAS | TURCAS
+S|O Gênio S01E14|NOVELAS | TURCAS
+S|O Gênio S01E13|NOVELAS | TURCAS
+S|O Gênio S01E12|NOVELAS | TURCAS
+S|O Gênio S01E11|NOVELAS | TURCAS
+S|O Gênio S01E10|NOVELAS | TURCAS
+S|O Gênio S01E09|NOVELAS | TURCAS
+S|O Gênio S01E08|NOVELAS | TURCAS
+S|O Gênio S01E07|NOVELAS | TURCAS
+S|O Gênio S01E06|NOVELAS | TURCAS
+S|Ameku M.D.: Doctor Detective S01E12|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E11|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E10|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E09|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E08|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E07|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E06|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E05|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E04|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E03|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E02|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E01|ANIMES | ANIMES
+S|Blue Box S01E25|ANIMES | ANIMES
+S|Blue Box S01E24|ANIMES | ANIMES
+S|Blue Box S01E23|ANIMES | ANIMES
+S|Blue Box S01E22|ANIMES | ANIMES
+S|Blue Box S01E21|ANIMES | ANIMES
+S|Blue Box S01E20|ANIMES | ANIMES
+S|Blue Box S01E19|ANIMES | ANIMES
+S|Blue Box S01E18|ANIMES | ANIMES
+S|Blue Box S01E17|ANIMES | ANIMES
+S|Blue Box S01E16|ANIMES | ANIMES
+S|Blue Box S01E15|ANIMES | ANIMES
+S|Blue Box S01E14|ANIMES | ANIMES
+S|Blue Box S01E13|ANIMES | ANIMES
+S|Blue Box S01E12|ANIMES | ANIMES
+S|Blue Box S01E11|ANIMES | ANIMES
+S|Blue Box S01E10|ANIMES | ANIMES
+S|Blue Box S01E09|ANIMES | ANIMES
+S|Blue Box S01E08|ANIMES | ANIMES
+S|Blue Box S01E07|ANIMES | ANIMES
+S|Blue Box S01E06|ANIMES | ANIMES
+S|Blue Box S01E05|ANIMES | ANIMES
+S|Blue Box S01E04|ANIMES | ANIMES
+S|The War of Cards S01E13|ANIMES | ANIMES
+S|The War of Cards S01E12|ANIMES | ANIMES
+S|The War of Cards S01E11|ANIMES | ANIMES
+S|The War of Cards S01E10|ANIMES | ANIMES
+S|The War of Cards S01E09|ANIMES | ANIMES
+S|The War of Cards S01E08|ANIMES | ANIMES
+S|The War of Cards S01E07|ANIMES | ANIMES
+S|The War of Cards S01E06|ANIMES | ANIMES
+S|The War of Cards S01E05|ANIMES | ANIMES
+S|The War of Cards S01E04|ANIMES | ANIMES
+S|The War of Cards S01E03|ANIMES | ANIMES
+S|The War of Cards S01E02|ANIMES | ANIMES
+S|The War of Cards S01E01|ANIMES | ANIMES
+S|Takamine-san S01E06|ANIMES | ANIMES
+S|Takamine-san S01E05|ANIMES | ANIMES
+S|Takamine-san S01E04|ANIMES | ANIMES
+S|Takamine-san S01E03|ANIMES | ANIMES
+S|Takamine-san S01E02|ANIMES | ANIMES
+S|Takamine-san S01E01|ANIMES | ANIMES
+S|Blue Miburo S01E24|ANIMES | ANIMES
+S|Blue Miburo S01E23|ANIMES | ANIMES
+S|Blue Miburo S01E22|ANIMES | ANIMES
+S|Blue Miburo S01E21|ANIMES | ANIMES
+S|Blue Miburo S01E20|ANIMES | ANIMES
+S|Blue Miburo S01E19|ANIMES | ANIMES
+S|Blue Miburo S01E18|ANIMES | ANIMES
+S|Blue Miburo S01E17|ANIMES | ANIMES
+S|Blue Miburo S01E16|ANIMES | ANIMES
+S|Blue Miburo S01E15|ANIMES | ANIMES
+S|Blue Miburo S01E14|ANIMES | ANIMES
+S|Blue Miburo S01E13|ANIMES | ANIMES
+S|Blue Miburo S01E12|ANIMES | ANIMES
+S|Blue Miburo S01E11|ANIMES | ANIMES
+S|Blue Miburo S01E10|ANIMES | ANIMES
+S|Blue Miburo S01E09|ANIMES | ANIMES
+S|Blue Miburo S01E08|ANIMES | ANIMES
+S|Blue Miburo S01E07|ANIMES | ANIMES
+S|Blue Miburo S01E06|ANIMES | ANIMES
+S|Blue Miburo S01E05|ANIMES | ANIMES
+S|Blue Miburo S01E04|ANIMES | ANIMES
+S|Blue Miburo S01E03|ANIMES | ANIMES
+S|Blue Miburo S01E02|ANIMES | ANIMES
+S|Viciado S01E06|SERIES | DISNEY+
+S|Viciado S01E05|SERIES | DISNEY+
+S|Viciado S01E04|SERIES | DISNEY+
+S|Viciado S01E03|SERIES | DISNEY+
+S|Viciado S01E02|SERIES | DISNEY+
+S|Viciado S01E01|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E02|SERIES | DISNEY+
+S|Assassinato Tem Duas Caras S01E01|SERIES | DISNEY+
+S|Deusa dos Golpes S01E06|SERIES | DISNEY+
+S|Deusa dos Golpes S01E05|SERIES | DISNEY+
+S|Deusa dos Golpes S01E04|SERIES | DISNEY+
+S|Deusa dos Golpes S01E03|SERIES | DISNEY+
+S|Deusa dos Golpes S01E02|SERIES | DISNEY+
+S|Deusa dos Golpes S01E01|SERIES | DISNEY+
+S|A Herança S01E74|NOVELAS | NOVELAS
+S|A Herança S01E73|NOVELAS | NOVELAS
+S|A Herança S01E72|NOVELAS | NOVELAS
+S|A Herança S01E71|NOVELAS | NOVELAS
+S|A Herança S01E70|NOVELAS | NOVELAS
+S|A Herança S01E69|NOVELAS | NOVELAS
+S|A Herança S01E68|NOVELAS | NOVELAS
+S|A Herança S01E67|NOVELAS | NOVELAS
+S|A Herança S01E66|NOVELAS | NOVELAS
+S|A Herança S01E65|NOVELAS | NOVELAS
+S|A Herança S01E64|NOVELAS | NOVELAS
+S|A Herança S01E63|NOVELAS | NOVELAS
+S|A Herança S01E62|NOVELAS | NOVELAS
+S|A Herança S01E61|NOVELAS | NOVELAS
+S|A Herança S01E60|NOVELAS | NOVELAS
+S|A Herança S01E59|NOVELAS | NOVELAS
+S|A Herança S01E58|NOVELAS | NOVELAS
+S|A Herança S01E57|NOVELAS | NOVELAS
+S|A Herança S01E56|NOVELAS | NOVELAS
+S|A Herança S01E55|NOVELAS | NOVELAS
+S|A Herança S01E54|NOVELAS | NOVELAS
+S|A Herança S01E53|NOVELAS | NOVELAS
+S|A Herança S01E52|NOVELAS | NOVELAS
+S|A Herança S01E51|NOVELAS | NOVELAS
+S|A Herança S01E50|NOVELAS | NOVELAS
+S|A Herança S01E49|NOVELAS | NOVELAS
+S|A Herança S01E48|NOVELAS | NOVELAS
+S|A Herança S01E47|NOVELAS | NOVELAS
+S|A Herança S01E46|NOVELAS | NOVELAS
+S|A Herança S01E45|NOVELAS | NOVELAS
+S|A Herança S01E44|NOVELAS | NOVELAS
+S|A Herança S01E43|NOVELAS | NOVELAS
+S|A Herança S01E42|NOVELAS | NOVELAS
+S|A Herança S01E41|NOVELAS | NOVELAS
+S|A Herança S01E40|NOVELAS | NOVELAS
+S|A Herança S01E39|NOVELAS | NOVELAS
+S|A Herança S01E38|NOVELAS | NOVELAS
+S|A Herança S01E37|NOVELAS | NOVELAS
+S|A Herança S01E36|NOVELAS | NOVELAS
+S|A Herança S01E35|NOVELAS | NOVELAS
+S|A Herança S01E34|NOVELAS | NOVELAS
+S|A Herança S01E33|NOVELAS | NOVELAS
+S|A Herança S01E32|NOVELAS | NOVELAS
+S|A Herança S01E31|NOVELAS | NOVELAS
+S|A Herança S01E30|NOVELAS | NOVELAS
+S|A Herança S01E29|NOVELAS | NOVELAS
+S|A Herança S01E28|NOVELAS | NOVELAS
+S|A Herança S01E27|NOVELAS | NOVELAS
+S|A Herança S01E26|NOVELAS | NOVELAS
+S|A Herança S01E25|NOVELAS | NOVELAS
+S|A Herança S01E24|NOVELAS | NOVELAS
+S|A Herança S01E23|NOVELAS | NOVELAS
+S|A Herança S01E22|NOVELAS | NOVELAS
+S|A Herança S01E21|NOVELAS | NOVELAS
+S|A Herança S01E20|NOVELAS | NOVELAS
+S|A Herança S01E19|NOVELAS | NOVELAS
+S|A Herança S01E18|NOVELAS | NOVELAS
+S|A Herança S01E17|NOVELAS | NOVELAS
+S|A Herança S01E16|NOVELAS | NOVELAS
+S|A Herança S01E15|NOVELAS | NOVELAS
+S|A Herança S01E14|NOVELAS | NOVELAS
+S|A Herança S01E13|NOVELAS | NOVELAS
+S|A Herança S01E12|NOVELAS | NOVELAS
+S|A Herança S01E11|NOVELAS | NOVELAS
+S|A Herança S01E10|NOVELAS | NOVELAS
+S|A Herança S01E09|NOVELAS | NOVELAS
+S|A Herança S01E08|NOVELAS | NOVELAS
+S|A Herança S01E07|NOVELAS | NOVELAS
+S|A Herança S01E06|NOVELAS | NOVELAS
+S|A Herança S01E05|NOVELAS | NOVELAS
+S|A Herança S01E04|NOVELAS | NOVELAS
+S|A Herança S01E03|NOVELAS | NOVELAS
+S|A Herança S01E02|NOVELAS | NOVELAS
+S|A Herança S01E01|NOVELAS | NOVELAS
+S|A Promessa S02E119|SERIES | VARIADOS
+S|Me atrevo a amarte S01E54|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E53|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E52|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E51|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E50|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E49|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E48|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E47|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E46|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E45|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E44|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E43|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E42|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E41|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E40|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E39|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E38|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E37|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E36|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E35|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E34|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E33|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E32|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E31|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E30|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E29|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E28|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E27|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E26|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E25|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E24|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E23|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E22|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E21|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E20|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E19|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E18|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E17|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E16|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E15|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E14|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E13|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E12|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E11|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E10|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E09|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E08|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E07|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E06|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E05|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E04|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E03|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E02|NOVELAS | MEXICANAS
+S|Me atrevo a amarte S01E01|NOVELAS | MEXICANAS
+S|#COMPASS2.0 ANIMATION PROJECT S01E05|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E04|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E03|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E02|ANIMES | ANIMES
+S|#COMPASS2.0 ANIMATION PROJECT S01E01|ANIMES | ANIMES
+S|The Beginning After the End S01E06|ANIMES | ANIMES
+S|The Beginning After the End S01E05|ANIMES | ANIMES
+S|The Beginning After the End S01E04|ANIMES | ANIMES
+S|The Beginning After the End S01E03|ANIMES | ANIMES
+S|The Beginning After the End S01E02|ANIMES | ANIMES
+S|The Beginning After the End S01E01|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E12|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E11|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E10|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E09|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E08|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E07|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E06|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E05|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E04|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E03|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E02|ANIMES | ANIMES
+S|I'm Falling in Love with You. S01E01|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E24|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E12|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E11|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E10|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E09|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E08|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E07|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E06|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E05|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E04|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E01|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E12|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E11|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E10|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E09|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E08|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E07|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E06|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E05|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E04|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E03|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E02|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E01|ANIMES | ANIMES
+S|Übel Blatt S01E12|ANIMES | ANIMES
+S|Übel Blatt S01E11|ANIMES | ANIMES
+S|Übel Blatt S01E10|ANIMES | ANIMES
+S|Übel Blatt S01E09|ANIMES | ANIMES
+S|Übel Blatt S01E08|ANIMES | ANIMES
+S|Übel Blatt S01E07|ANIMES | ANIMES
+S|Übel Blatt S01E06|ANIMES | ANIMES
+S|Übel Blatt S01E05|ANIMES | ANIMES
+S|Übel Blatt S01E04|ANIMES | ANIMES
+S|Übel Blatt S01E03|ANIMES | ANIMES
+S|Übel Blatt S01E02|ANIMES | ANIMES
+S|Übel Blatt S01E01|ANIMES | ANIMES
+S|O Nascer da Lua S01E18|ANIMES | ANIMES
+S|O Nascer da Lua S01E17|ANIMES | ANIMES
+S|O Nascer da Lua S01E16|ANIMES | ANIMES
+S|O Nascer da Lua S01E15|ANIMES | ANIMES
+S|O Nascer da Lua S01E14|ANIMES | ANIMES
+S|O Nascer da Lua S01E13|ANIMES | ANIMES
+S|O Nascer da Lua S01E12|ANIMES | ANIMES
+S|O Nascer da Lua S01E11|ANIMES | ANIMES
+S|O Nascer da Lua S01E10|ANIMES | ANIMES
+S|O Nascer da Lua S01E09|ANIMES | ANIMES
+S|O Nascer da Lua S01E08|ANIMES | ANIMES
+S|O Nascer da Lua S01E07|ANIMES | ANIMES
+S|O Nascer da Lua S01E06|ANIMES | ANIMES
+S|O Nascer da Lua S01E05|ANIMES | ANIMES
+S|O Nascer da Lua S01E04|ANIMES | ANIMES
+S|O Nascer da Lua S01E03|ANIMES | ANIMES
+S|O Nascer da Lua S01E02|ANIMES | ANIMES
+S|O Nascer da Lua S01E01|ANIMES | ANIMES
+S|Três Espiãs Demais! S07E26|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E25|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E24|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E23|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E22|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E21|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E20|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E19|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E18|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E17|ANIMAÇÃO | ANIMAÇÃO
+S|mas... S01E12|DORAMAS | DORAMAS
+S|mas... S01E11|DORAMAS | DORAMAS
+S|mas... S01E10|DORAMAS | DORAMAS
+S|mas... S01E09|DORAMAS | DORAMAS
+S|mas... S01E08|DORAMAS | DORAMAS
+S|mas... S01E07|DORAMAS | DORAMAS
+S|mas... S01E06|DORAMAS | DORAMAS
+S|mas... S01E05|DORAMAS | DORAMAS
+S|mas... S01E04|DORAMAS | DORAMAS
+S|mas... S01E03|DORAMAS | DORAMAS
+S|mas... S01E02|DORAMAS | DORAMAS
+S|mas... S01E01|DORAMAS | DORAMAS
+S|Midas do Ferro-Velho S06E08|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E07|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E06|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E05|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E04|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E03|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E02|SERIES | NETFLIX
+S|Midas do Ferro-Velho S06E01|SERIES | NETFLIX
+S|La Favorita 1922 S01E07|SERIES | VARIADOS
+S|La Favorita 1922 S01E06|SERIES | VARIADOS
+S|La Favorita 1922 S01E05|SERIES | VARIADOS
+S|La Favorita 1922 S01E04|SERIES | VARIADOS
+S|La Favorita 1922 S01E03|SERIES | VARIADOS
+S|La Favorita 1922 S01E02|SERIES | VARIADOS
+S|La Favorita 1922 S01E01|SERIES | VARIADOS
+S|Cosme & Damião: Quase Santos S01E10|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E09|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E08|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E07|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E06|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E05|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E04|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E03|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E02|SERIES | GLOBOPLAY
+S|Cosme & Damião: Quase Santos S01E01|SERIES | GLOBOPLAY
+S|The Wayfinders: Os Exploradores S01E01|SERIES | VARIADOS
+S|Crime da 113 Sul S01E04|SERIES | GLOBOPLAY
+S|Crime da 113 Sul S01E03|SERIES | GLOBOPLAY
+S|Crime da 113 Sul S01E02|SERIES | GLOBOPLAY
+S|Crime da 113 Sul S01E01|SERIES | GLOBOPLAY
+S|Prisma S01E05|SERIES | VARIADOS
+S|Prisma S01E04|SERIES | VARIADOS
+S|Prisma S01E03|SERIES | VARIADOS
+S|Prisma S01E02|SERIES | VARIADOS
+S|Prisma S01E01|SERIES | VARIADOS
+S|The Fable S01E25|ANIMES | ANIMES
+S|Esref - Sonho Perfeito S01E07|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E06|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E05|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E04|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E03|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E02|NOVELAS | TURCAS
+S|Esref - Sonho Perfeito S01E01|NOVELAS | TURCAS
+S|Seirei Gensouki Spirit Chronicles S02E12|ANIMES | ANIMES
+S|Murder in a Small Town S01E08|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E07|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E06|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E05|SERIES | PRIME VIDEO
+S|Passado S01E10|SERIES | APPLE TV+
+S|Passado S01E09|SERIES | APPLE TV+
+S|Passado S01E08|SERIES | APPLE TV+
+S|Passado S01E07|SERIES | APPLE TV+
+S|Passado S01E06|SERIES | APPLE TV+
+S|Passado S01E05|SERIES | APPLE TV+
+S|Passado S01E04|SERIES | APPLE TV+
+S|Passado S01E03|SERIES | APPLE TV+
+S|Passado S01E02|SERIES | APPLE TV+
+S|Passado S01E01|SERIES | APPLE TV+
+S|Bye Bye Earth S01E15|ANIMES | ANIMES
+S|Bye Bye Earth S01E14|ANIMES | ANIMES
+S|Bye Bye Earth S01E13|ANIMES | ANIMES
+S|Bye Bye Earth S01E12|ANIMES | ANIMES
+S|Bye Bye Earth S01E11|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E66|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E65|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E64|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E63|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E62|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E61|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E60|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E59|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E58|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E57|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E56|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E55|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E54|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E53|ANIMES | ANIMES
+S|Cilada S02E10|SERIES | GLOBOPLAY
+S|Cilada S02E09|SERIES | GLOBOPLAY
+S|Cilada S02E08|SERIES | GLOBOPLAY
+S|Cilada S02E07|SERIES | GLOBOPLAY
+S|Cilada S02E06|SERIES | GLOBOPLAY
+S|Cilada S02E05|SERIES | GLOBOPLAY
+S|Cilada S02E04|SERIES | GLOBOPLAY
+S|Cilada S02E03|SERIES | GLOBOPLAY
+S|Cilada S02E02|SERIES | GLOBOPLAY
+S|Cilada S02E01|SERIES | GLOBOPLAY
+S|Lockerbie: Uma Busca pela Verdade S01E05|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E04|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E03|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E02|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E01|SERIES | PRIME VIDEO
 S|MARRIAGETOXIN S01E08|SERIES | LANÇAMENTO
 S|MARRIAGETOXIN S01E07|SERIES | LANÇAMENTO
 S|Yamishibai Japanese Ghost Stories S15E05|ANIMES | ANIMES
@@ -113863,43 +114473,43 @@ S|Os Osbournes Investigacao Paranormal S01E04|SERIES | VARIADOS
 S|Os Osbournes Investigacao Paranormal S01E03|SERIES | VARIADOS
 S|Os Osbournes Investigacao Paranormal S01E02|SERIES | VARIADOS
 S|Os Osbournes Investigacao Paranormal S01E01|SERIES | VARIADOS
-S|Como Voce Se Atreve [L] S01E24|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E23|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E22|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E21|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E20|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E19|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E18|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E17|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E16|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E15|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E14|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E13|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E12|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E11|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E10|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E09|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E08|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E07|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E06|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E05|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E04|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E03|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E02|SERIES | LEGENDADO
-S|Como Voce Se Atreve [L] S01E01|SERIES | LEGENDADO
-S|The War of Cards [L] S01E13|SERIES | LEGENDADO
-S|The War of Cards [L] S01E12|SERIES | LEGENDADO
-S|The War of Cards [L] S01E11|SERIES | LEGENDADO
-S|The War of Cards [L] S01E10|SERIES | LEGENDADO
-S|The War of Cards [L] S01E09|SERIES | LEGENDADO
-S|The War of Cards [L] S01E08|SERIES | LEGENDADO
-S|The War of Cards [L] S01E07|SERIES | LEGENDADO
-S|The War of Cards [L] S01E06|SERIES | LEGENDADO
-S|The War of Cards [L] S01E05|SERIES | LEGENDADO
-S|The War of Cards [L] S01E04|SERIES | LEGENDADO
-S|The War of Cards [L] S01E03|SERIES | LEGENDADO
-S|The War of Cards [L] S01E02|SERIES | LEGENDADO
-S|The War of Cards [L] S01E01|SERIES | LEGENDADO
+S|Como Você Se Atreve? S01E24|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E23|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E22|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E21|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E20|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E19|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E18|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E17|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E16|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E15|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E14|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E13|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E12|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E11|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E10|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E09|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E08|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E07|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E06|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E05|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E04|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E03|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E02|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E01|ANIMES | ANIMES
+S|The War of Cards S01E13|ANIMES | ANIMES
+S|The War of Cards S01E12|ANIMES | ANIMES
+S|The War of Cards S01E11|ANIMES | ANIMES
+S|The War of Cards S01E10|ANIMES | ANIMES
+S|The War of Cards S01E09|ANIMES | ANIMES
+S|The War of Cards S01E08|ANIMES | ANIMES
+S|The War of Cards S01E07|ANIMES | ANIMES
+S|The War of Cards S01E06|ANIMES | ANIMES
+S|The War of Cards S01E05|ANIMES | ANIMES
+S|The War of Cards S01E04|ANIMES | ANIMES
+S|The War of Cards S01E03|ANIMES | ANIMES
+S|The War of Cards S01E02|ANIMES | ANIMES
+S|The War of Cards S01E01|ANIMES | ANIMES
 S|Spartacus House of Ashur S01E10|SERIES | VARIADOS
 S|Spartacus House of Ashur S01E09|SERIES | VARIADOS
 S|Spartacus House of Ashur S01E08|SERIES | VARIADOS
@@ -260045,155 +260655,155 @@ S|Robbie Williams [L] S01E04|SERIES | LEGENDADO
 S|Robbie Williams [L] S01E03|SERIES | LEGENDADO
 S|Robbie Williams [L] S01E02|SERIES | LEGENDADO
 S|Robbie Williams [L] S01E01|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E149|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E148|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E147|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E146|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E145|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E144|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E143|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E142|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E141|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E140|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E139|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E138|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E137|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E136|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E135|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E134|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E133|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E132|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E131|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E130|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E129|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E128|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E127|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E126|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E125|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E124|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E123|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E122|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E121|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E120|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E119|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E118|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E117|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E116|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E115|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E114|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E113|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E112|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E111|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E110|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E109|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E108|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E107|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E106|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E105|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E104|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E103|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E102|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E101|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E100|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E99|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E98|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E97|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E96|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E95|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E94|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E93|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E92|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E91|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E90|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E89|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E88|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E87|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E86|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E85|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E84|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E83|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E82|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E81|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E80|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E79|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E78|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E77|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E76|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E75|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E74|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E73|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E72|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E71|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E70|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E69|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E68|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E67|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E66|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E65|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E64|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E63|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E62|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E61|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E60|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E59|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E58|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E57|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E56|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E55|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E54|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E53|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E52|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E51|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E50|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E49|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E48|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E47|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E46|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E45|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E44|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E43|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E42|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E41|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E40|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E39|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E38|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E37|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E36|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E35|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E34|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E33|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E32|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E31|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E30|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E29|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E28|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E27|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E26|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E25|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E24|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E23|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E22|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E21|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E20|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E19|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E18|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E17|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E16|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E15|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E14|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E13|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E12|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E11|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E10|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E09|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E08|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E07|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E06|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E05|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E04|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E03|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E02|SERIES | LEGENDADO
-S|Yu Gi Oh Go Rush [L] S01E01|SERIES | LEGENDADO
+S|Yu-Gi-Oh! Go Rush!! S01E149|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E148|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E147|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E146|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E145|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E144|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E143|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E142|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E141|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E140|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E139|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E138|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E137|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E136|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E135|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E134|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E133|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E132|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E131|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E130|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E129|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E128|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E127|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E126|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E125|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E124|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E123|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E122|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E121|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E120|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E119|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E118|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E117|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E116|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E115|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E114|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E113|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E112|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E111|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E110|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E109|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E108|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E107|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E106|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E105|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E104|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E103|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E102|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E101|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E100|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E99|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E98|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E97|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E96|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E95|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E94|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E93|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E92|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E91|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E90|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E89|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E88|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E87|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E86|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E85|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E84|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E83|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E82|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E81|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E80|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E79|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E78|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E77|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E76|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E75|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E74|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E73|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E72|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E71|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E70|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E69|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E68|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E67|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E66|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E65|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E64|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E63|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E62|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E61|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E60|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E59|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E58|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E57|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E56|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E55|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E54|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E53|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E52|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E51|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E50|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E49|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E48|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E47|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E46|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E45|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E44|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E43|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E42|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E41|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E40|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E39|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E38|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E37|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E36|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E35|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E34|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E33|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E32|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E31|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E30|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E29|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E28|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E27|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E26|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E25|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E24|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E23|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E22|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E21|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E20|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E19|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E18|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E17|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E16|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E15|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E14|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E13|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E12|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E11|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E10|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E09|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E08|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E07|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E06|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E05|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E04|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E03|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E02|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E01|ANIMES | ANIMES
 S|1883 [L] S01E10|SERIES | LEGENDADO
 S|1883 [L] S01E09|SERIES | LEGENDADO
 S|1883 [L] S01E08|SERIES | LEGENDADO
@@ -265941,31 +266551,31 @@ S|The Kings Avatar [L] S01E04|SERIES | LEGENDADO
 S|The Kings Avatar [L] S01E03|SERIES | LEGENDADO
 S|The Kings Avatar [L] S01E02|SERIES | LEGENDADO
 S|The Kings Avatar [L] S01E01|SERIES | LEGENDADO
-S|The Fable [L] S01E25|SERIES | LEGENDADO
-S|The Fable [L] S01E24|SERIES | LEGENDADO
-S|The Fable [L] S01E23|SERIES | LEGENDADO
-S|The Fable [L] S01E22|SERIES | LEGENDADO
-S|The Fable [L] S01E21|SERIES | LEGENDADO
-S|The Fable [L] S01E20|SERIES | LEGENDADO
-S|The Fable [L] S01E19|SERIES | LEGENDADO
-S|The Fable [L] S01E18|SERIES | LEGENDADO
-S|The Fable [L] S01E17|SERIES | LEGENDADO
-S|The Fable [L] S01E16|SERIES | LEGENDADO
-S|The Fable [L] S01E15|SERIES | LEGENDADO
-S|The Fable [L] S01E14|SERIES | LEGENDADO
-S|The Fable [L] S01E13|SERIES | LEGENDADO
-S|The Fable [L] S01E12|SERIES | LEGENDADO
-S|The Fable [L] S01E11|SERIES | LEGENDADO
-S|The Fable [L] S01E10|SERIES | LEGENDADO
-S|The Fable [L] S01E09|SERIES | LEGENDADO
-S|The Fable [L] S01E08|SERIES | LEGENDADO
-S|The Fable [L] S01E07|SERIES | LEGENDADO
-S|The Fable [L] S01E06|SERIES | LEGENDADO
-S|The Fable [L] S01E05|SERIES | LEGENDADO
-S|The Fable [L] S01E04|SERIES | LEGENDADO
-S|The Fable [L] S01E03|SERIES | LEGENDADO
-S|The Fable [L] S01E02|SERIES | LEGENDADO
-S|The Fable [L] S01E01|SERIES | LEGENDADO
+S|The Fable S01E25|ANIMES | ANIMES
+S|The Fable S01E24|ANIMES | ANIMES
+S|The Fable S01E23|ANIMES | ANIMES
+S|The Fable S01E22|ANIMES | ANIMES
+S|The Fable S01E21|ANIMES | ANIMES
+S|The Fable S01E20|ANIMES | ANIMES
+S|The Fable S01E19|ANIMES | ANIMES
+S|The Fable S01E18|ANIMES | ANIMES
+S|The Fable S01E17|ANIMES | ANIMES
+S|The Fable S01E16|ANIMES | ANIMES
+S|The Fable S01E15|ANIMES | ANIMES
+S|The Fable S01E14|ANIMES | ANIMES
+S|The Fable S01E13|ANIMES | ANIMES
+S|The Fable S01E12|ANIMES | ANIMES
+S|The Fable S01E11|ANIMES | ANIMES
+S|The Fable S01E10|ANIMES | ANIMES
+S|The Fable S01E09|ANIMES | ANIMES
+S|The Fable S01E08|ANIMES | ANIMES
+S|The Fable S01E07|ANIMES | ANIMES
+S|The Fable S01E06|ANIMES | ANIMES
+S|The Fable S01E05|ANIMES | ANIMES
+S|The Fable S01E04|ANIMES | ANIMES
+S|The Fable S01E03|ANIMES | ANIMES
+S|The Fable S01E02|ANIMES | ANIMES
+S|The Fable S01E01|ANIMES | ANIMES
 S|Farming Life in Another World S01E12|ANIMES | ANIMES
 S|Farming Life in Another World S01E11|ANIMES | ANIMES
 S|Farming Life in Another World S01E10|ANIMES | ANIMES
@@ -268258,9 +268868,9 @@ S|Power S01E04|SERIES | VARIADOS
 S|Power S01E03|SERIES | VARIADOS
 S|Power S01E02|SERIES | VARIADOS
 S|Power S01E01|SERIES | VARIADOS
-S|Lockerbie Em Busca da Verdade [L] S01E03|SERIES | LEGENDADO
-S|Lockerbie Em Busca da Verdade [L] S01E02|SERIES | LEGENDADO
-S|Lockerbie Em Busca da Verdade [L] S01E01|SERIES | LEGENDADO
+S|Lockerbie: Uma Busca pela Verdade S01E03|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E02|SERIES | PRIME VIDEO
+S|Lockerbie: Uma Busca pela Verdade S01E01|SERIES | PRIME VIDEO
 S|Finders Keepers [L] S01E04|SERIES | LEGENDADO
 S|Finders Keepers [L] S01E03|SERIES | LEGENDADO
 S|Finders Keepers [L] S01E02|SERIES | LEGENDADO
@@ -268561,18 +269171,18 @@ S|Headhunted to Another World From Salaryman to Big Four [L] S01E04|SERIES | LEG
 S|Headhunted to Another World From Salaryman to Big Four [L] S01E03|SERIES | LEGENDADO
 S|Headhunted to Another World From Salaryman to Big Four [L] S01E02|SERIES | LEGENDADO
 S|Headhunted to Another World From Salaryman to Big Four [L] S01E01|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E12|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E11|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E10|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E09|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E08|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E07|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E06|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E05|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E04|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E03|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E02|SERIES | LEGENDADO
-S|Im a Noble on the Brink of Ruin So I Might as Well Try Mastering Magic [L] S01E01|SERIES | LEGENDADO
+S|So I Might as Well Try Mastering Magic S01E12|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E11|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E10|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E09|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E08|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E07|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E06|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E05|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E04|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E03|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E02|ANIMES | ANIMES
+S|So I Might as Well Try Mastering Magic S01E01|ANIMES | ANIMES
 S|Hiwou War Chronicles [L] S01E26|SERIES | LEGENDADO
 S|Hiwou War Chronicles [L] S01E25|SERIES | LEGENDADO
 S|Hiwou War Chronicles [L] S01E24|SERIES | LEGENDADO
@@ -269171,18 +269781,18 @@ S|I Have a Crush at Work [L] S01E04|SERIES | LEGENDADO
 S|I Have a Crush at Work [L] S01E03|SERIES | LEGENDADO
 S|I Have a Crush at Work [L] S01E02|SERIES | LEGENDADO
 S|I Have a Crush at Work [L] S01E01|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E12|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E11|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E10|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E09|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E08|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E07|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E06|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E05|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E04|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E03|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E02|SERIES | LEGENDADO
-S|I May Be a Guild Receptionist but Ill Solo Any Boss to Clock Out on Time [L] S01E01|SERIES | LEGENDADO
+S|but I'll Solo Any Boss to Clock Out on Time S01E12|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E11|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E10|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E09|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E08|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E07|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E06|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E05|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E04|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E03|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E02|ANIMES | ANIMES
+S|but I'll Solo Any Boss to Clock Out on Time S01E01|ANIMES | ANIMES
 S|Os Mãos de Vaca S01E06|SERIES | HBO MAX
 S|Os Mãos de Vaca S01E05|SERIES | HBO MAX
 S|Os Mãos de Vaca S01E04|SERIES | HBO MAX
@@ -269246,17 +269856,17 @@ S|The Red Ranger Becomes an Adventurer in Another World [L] S01E05|SERIES | LEGE
 S|The Red Ranger Becomes an Adventurer in Another World [L] S01E03|SERIES | LEGENDADO
 S|The Red Ranger Becomes an Adventurer in Another World [L] S01E02|SERIES | LEGENDADO
 S|The Red Ranger Becomes an Adventurer in Another World [L] S01E01|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E12|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E11|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E10|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E09|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E08|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E07|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E06|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E05|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E03|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E02|SERIES | LEGENDADO
-S|Ubel Blatt [L] S01E01|SERIES | LEGENDADO
+S|Übel Blatt S01E12|ANIMES | ANIMES
+S|Übel Blatt S01E11|ANIMES | ANIMES
+S|Übel Blatt S01E10|ANIMES | ANIMES
+S|Übel Blatt S01E09|ANIMES | ANIMES
+S|Übel Blatt S01E08|ANIMES | ANIMES
+S|Übel Blatt S01E07|ANIMES | ANIMES
+S|Übel Blatt S01E06|ANIMES | ANIMES
+S|Übel Blatt S01E05|ANIMES | ANIMES
+S|Übel Blatt S01E03|ANIMES | ANIMES
+S|Übel Blatt S01E02|ANIMES | ANIMES
+S|Übel Blatt S01E01|ANIMES | ANIMES
 S|Undercover High School [L] S01E12|SERIES | LEGENDADO
 S|Undercover High School [L] S01E11|SERIES | LEGENDADO
 S|Undercover High School [L] S01E10|SERIES | LEGENDADO
@@ -269281,18 +269891,18 @@ S|Welcome to Japan Ms Elf [L] S01E04|SERIES | LEGENDADO
 S|Welcome to Japan Ms Elf [L] S01E03|SERIES | LEGENDADO
 S|Welcome to Japan Ms Elf [L] S01E02|SERIES | LEGENDADO
 S|Welcome to Japan Ms Elf [L] S01E01|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E12|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E11|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E10|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E09|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E08|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E07|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E06|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E05|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E04|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E03|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E02|SERIES | LEGENDADO
-S|Ameku MD Doctor Detective [L] S01E01|SERIES | LEGENDADO
+S|Ameku M.D.: Doctor Detective S01E12|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E11|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E10|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E09|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E08|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E07|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E06|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E05|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E04|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E03|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E02|ANIMES | ANIMES
+S|Ameku M.D.: Doctor Detective S01E01|ANIMES | ANIMES
 S|De Rock Star a Assassino O Caso Cantat [L] S01E03|SERIES | LEGENDADO
 S|De Rock Star a Assassino O Caso Cantat [L] S01E02|SERIES | LEGENDADO
 S|De Rock Star a Assassino O Caso Cantat [L] S01E01|SERIES | LEGENDADO
@@ -269389,19 +269999,19 @@ S|Momentary Lily [L] S01E04|SERIES | LEGENDADO
 S|Momentary Lily [L] S01E03|SERIES | LEGENDADO
 S|Momentary Lily [L] S01E02|SERIES | LEGENDADO
 S|Momentary Lily [L] S01E01|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E13|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E12|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E11|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E10|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E09|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E08|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E07|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E06|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E05|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E04|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E03|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E02|SERIES | LEGENDADO
-S|The Daily Life of a Middle Aged Online Shopper in Another World [L] S01E01|SERIES | LEGENDADO
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E13|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E12|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E11|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E10|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E09|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E08|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E07|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E06|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E05|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E04|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E03|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E02|ANIMES | ANIMES
+S|The Daily Life of a Middle-Aged Online Shopper in Another World S01E01|ANIMES | ANIMES
 S|Momfluencer A Mae de Todas as Mentiras [L] S01E09|SERIES | LEGENDADO
 S|Momfluencer A Mae de Todas as Mentiras [L] S01E08|SERIES | LEGENDADO
 S|Momfluencer A Mae de Todas as Mentiras [L] S01E07|SERIES | LEGENDADO
@@ -270221,18 +270831,18 @@ S|Physical S01E01|SERIES | APPLE TV+
 S|Air Cocaine Traficantes nas Alturas [L] S01E03|SERIES | LEGENDADO
 S|Air Cocaine Traficantes nas Alturas [L] S01E02|SERIES | LEGENDADO
 S|Air Cocaine Traficantes nas Alturas [L] S01E01|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E06|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E05|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E04|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E03|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E02|SERIES | LEGENDADO
-S|Deusa dos Golpes [L] S01E01|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E06|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E05|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E04|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E03|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E02|SERIES | LEGENDADO
-S|Eu Viciado [L] S01E01|SERIES | LEGENDADO
+S|Deusa dos Golpes S01E06|SERIES | DISNEY+
+S|Deusa dos Golpes S01E05|SERIES | DISNEY+
+S|Deusa dos Golpes S01E04|SERIES | DISNEY+
+S|Deusa dos Golpes S01E03|SERIES | DISNEY+
+S|Deusa dos Golpes S01E02|SERIES | DISNEY+
+S|Deusa dos Golpes S01E01|SERIES | DISNEY+
+S|Viciado S01E06|SERIES | DISNEY+
+S|Viciado S01E05|SERIES | DISNEY+
+S|Viciado S01E04|SERIES | DISNEY+
+S|Viciado S01E03|SERIES | DISNEY+
+S|Viciado S01E02|SERIES | DISNEY+
+S|Viciado S01E01|SERIES | DISNEY+
 S|Grandes Jogadas com Shaquille O Neal [L] S01E06|SERIES | LEGENDADO
 S|Grandes Jogadas com Shaquille O Neal [L] S01E05|SERIES | LEGENDADO
 S|Grandes Jogadas com Shaquille O Neal [L] S01E04|SERIES | LEGENDADO
@@ -270478,19 +271088,19 @@ S|Apocalypse Hotel [L] S01E04|SERIES | LEGENDADO
 S|Apocalypse Hotel [L] S01E03|SERIES | LEGENDADO
 S|Apocalypse Hotel [L] S01E02|SERIES | LEGENDADO
 S|Apocalypse Hotel [L] S01E01|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E13|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E12|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E11|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E10|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E09|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E08|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E07|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E06|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E05|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E04|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E03|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E02|SERIES | LEGENDADO
-S|YOUR FORMA [L] S01E01|SERIES | LEGENDADO
+S|YOUR FORMA S01E13|ANIMES | ANIMES
+S|YOUR FORMA S01E12|ANIMES | ANIMES
+S|YOUR FORMA S01E11|ANIMES | ANIMES
+S|YOUR FORMA S01E10|ANIMES | ANIMES
+S|YOUR FORMA S01E09|ANIMES | ANIMES
+S|YOUR FORMA S01E08|ANIMES | ANIMES
+S|YOUR FORMA S01E07|ANIMES | ANIMES
+S|YOUR FORMA S01E06|ANIMES | ANIMES
+S|YOUR FORMA S01E05|ANIMES | ANIMES
+S|YOUR FORMA S01E04|ANIMES | ANIMES
+S|YOUR FORMA S01E03|ANIMES | ANIMES
+S|YOUR FORMA S01E02|ANIMES | ANIMES
+S|YOUR FORMA S01E01|ANIMES | ANIMES
 S|The Shiunji Family Children [L] S01E12|SERIES | LEGENDADO
 S|The Shiunji Family Children [L] S01E11|SERIES | LEGENDADO
 S|The Shiunji Family Children [L] S01E10|SERIES | LEGENDADO
@@ -286817,18 +287427,18 @@ S|Nodame Cantabile [L] S01E04|SERIES | LEGENDADO
 S|Nodame Cantabile [L] S01E03|SERIES | LEGENDADO
 S|Nodame Cantabile [L] S01E02|SERIES | LEGENDADO
 S|Nodame Cantabile [L] S01E01|SERIES | LEGENDADO
-S|Casada mas [L] S01E12|SERIES | LEGENDADO
-S|Casada mas [L] S01E11|SERIES | LEGENDADO
-S|Casada mas [L] S01E10|SERIES | LEGENDADO
-S|Casada mas [L] S01E09|SERIES | LEGENDADO
-S|Casada mas [L] S01E08|SERIES | LEGENDADO
-S|Casada mas [L] S01E07|SERIES | LEGENDADO
-S|Casada mas [L] S01E06|SERIES | LEGENDADO
-S|Casada mas [L] S01E05|SERIES | LEGENDADO
-S|Casada mas [L] S01E04|SERIES | LEGENDADO
-S|Casada mas [L] S01E03|SERIES | LEGENDADO
-S|Casada mas [L] S01E02|SERIES | LEGENDADO
-S|Casada mas [L] S01E01|SERIES | LEGENDADO
+S|mas... S01E12|DORAMAS | DORAMAS
+S|mas... S01E11|DORAMAS | DORAMAS
+S|mas... S01E10|DORAMAS | DORAMAS
+S|mas... S01E09|DORAMAS | DORAMAS
+S|mas... S01E08|DORAMAS | DORAMAS
+S|mas... S01E07|DORAMAS | DORAMAS
+S|mas... S01E06|DORAMAS | DORAMAS
+S|mas... S01E05|DORAMAS | DORAMAS
+S|mas... S01E04|DORAMAS | DORAMAS
+S|mas... S01E03|DORAMAS | DORAMAS
+S|mas... S01E02|DORAMAS | DORAMAS
+S|mas... S01E01|DORAMAS | DORAMAS
 S|Um Amor de Cinema S01E10|DORAMAS | DORAMAS
 S|Um Amor de Cinema S01E09|DORAMAS | DORAMAS
 S|Um Amor de Cinema S01E08|DORAMAS | DORAMAS

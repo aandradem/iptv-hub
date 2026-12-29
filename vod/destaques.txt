@@ -1,9 +1,41 @@
+F|Um Abraço (2025)|VARIADOS
+F|Natal no Alasca (2024)|CINEMA TV
+F|Trago Meu Amor de Volta (2025)|FANTASIA
+F|Aniversário Sangrento (2025)|TERROR
+F|Correndo em Família (2024)|ROMANCE
+F|A Espada da Vingança (2024)|FICÇÃO CIENTÍFICA
+F|Queda Livre (2024)|VARIADOS
+F|O Ouro do Mal (2024)|FAROESTE
+F|A Queda do Céu (2025)|DOCUMENTÁRIO
+F|Era Uma Vez Minha Mãe (2025)|COMÉDIA
+F|A Fada das Trevas (2025)|COMÉDIA
+F|Reconhecidos (2025)|DOCUMENTÁRIO
+F|Pau D'Arco (2025)|DOCUMENTÁRIO
+F|Detetive Chinatown: O Mistério de (1900)|MISTÉRIO
+F|Espírito Materno (2025)|TERROR
+F|O acordo (2025)|ROMANCE
+F|O Carnaval é de Pelé (2025)|MÚSICA
+F|Mexeu Comigo (2024)|MÚSICA
+F|Legends and Monsters (2024)|TERROR
+F|A Canção Que Me Salvou (2025)|DRAMA
+F|Sombras do Passado (2024)|MISTÉRIO
+F|Alegria (2024)|COMÉDIA
+F|A Febre (2024)|FANTASIA
+F|Marco: A Verdade Inventada (2024)|HISTÓRIA
+F|Inferno na Torre (2024)|DRAMA
+F|Kabuki (2024)|ANIMAÇÃO
+F|O Bebê Maldito (2025)|TERROR
+F|O Diabo Não Tem Descanso (2024)|DOCUMENTÁRIO
+F|Fight or Flight (2024)|VARIADOS
+F|Every Breath You Take (2025)|VARIADOS
+F|Fly (2025)|DRAMA
+F|Phoenix Club (2025)|DRAMA
 F|O Doce Sal dos Seus Fadigosos Lábios (2025)|ROMANCE
 F|The Loud House: Um Natal Fora do Normal (2025)|ANIMAÇÃO
-F|A Garota no Porão (2025)|CINEMA TV
+F|A Garota no Porão (2025)|LANÇAMENTO
 F|O que se esconde no silêncio (2025)|CINEMA TV
 F|um campo aberto (2025)|DOCUMENTÁRIO
-F|Um Estranho Não Tão Perfeito (2025)|CINEMA TV
+F|Um Estranho Não Tão Perfeito (2025)|LANÇAMENTO
 F|PARAISO (2025)|VARIADOS
 F|A Lenda de Hei 2 (2025)|ANIMAÇÃO
 F|Corações em Chamas (2025)|COMÉDIA
@@ -16,35 +48,3 @@ F|Quatro Paredes (2025)|COMÉDIA
 F|Goldau (2025)|HISTÓRIA
 F|Natal Sobre as Nuvens (2025)|FANTASIA
 F|Não Existem Anjos Negros (2026)|LANÇAMENTO
-F|Sobrevivênc.IA (2026)|LANÇAMENTO
-F|Pecados (2026)|LANÇAMENTO
-F|O menino (2026)|LANÇAMENTO
-F|México (1986)|LANÇAMENTO
-F|Digger (2026)|LANÇAMENTO
-F|Jogos Vorazes: Amanhecer na Colheita (2026)|LANÇAMENTO
-F|Os Portões (2026)|LANÇAMENTO
-F|The Hot Seat (2026)|VARIADOS
-F|Sing: Holiday Dance-Off (2026)|LANÇAMENTO
-F|Consequências Paralelas (2026)|LANÇAMENTO
-F|Ebenezer e os Fantasmas do Natal (2026)|LANÇAMENTO
-F|O Anjo da Liberdade (2026)|LANÇAMENTO
-F|A Magia do Natal (2026)|LANÇAMENTO
-F|Wedlock (1918)|DRAMA
-F|Retorno (2023)|DOCUMENTÁRIO
-F|The Vigilante (2023)|THRILLER
-F|Um de Nós Morrerá (1958)|FAROESTE
-F|Pistoleiro Sem Destino (1971)|FAROESTE
-F|Mais Forte que a Vingança (1972)|FAROESTE
-F|Inferno na torre (1974)|AÇÃO
-F|A Última Esperança da Terra (1971)|FICÇÃO CIENTÍFICA
-F|A Primeira Cobaia (2022)|TERROR
-F|Amor à Primeira Mentira (2023)|CINEMA TV
-F|Os Rebeldes (2020)|CRIME
-F|Projeto de Morte (2021)|THRILLER
-F|I Thought My Husband's Wife Was Dead (2024)|CINEMA TV
-F|O Descendente (2025)|FICÇÃO CIENTÍFICA
-F|Artes Marciais em Ação (2024)|CRIME
-F|Living with My Mother's Killer (2024)|CINEMA TV
-F|Escrito e Dirigido por Quentin Tarantino (2026)|LANÇAMENTO
-F|Incompletos (2026)|LANÇAMENTO
-F|Missão Cruzada 2 (2026)|LANÇAMENTO

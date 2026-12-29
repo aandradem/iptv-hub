@@ -1,14 +1,26 @@
 UNIVERSAL CHANNEL SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438228|https://img.onetv.plus/icones_channels/Universal_HD.png
 UNIVERSAL CHANNEL HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438226|https://img.onetv.plus/icones_channels/Universal_HD.png
 UNIVERSAL CHANNEL FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438224|https://img.onetv.plus/icones_channels/Universal_HD.png
-UNIVERSAL PREMIERE SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/809289|https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png
-UNIVERSAL PREMIERE HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438233|https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png
-UNIVERSAL PREMIERE FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438230|https://img.onetv.plus/icones_channels/PREMIERE_CLUBES_1_HD.png
+UNIVERSAL PREMIERE SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/809289|https://img.onetv.plus/icones_channels/3840px-Universal_Premiere.svg.png
+UNIVERSAL PREMIERE HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438233|https://img.onetv.plus/icones_channels/3840px-Universal_Premiere.svg.png
+UNIVERSAL PREMIERE FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438230|https://img.onetv.plus/icones_channels/3840px-Universal_Premiere.svg.png
 Um Espiao Infiltrado|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343016|https://image.tmdb.org/t/p/w500/qnprL58bwt2CswTZU5txlV5klCW.png
 Umamusume Cinderella Gray L|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343017|https://image.tmdb.org/t/p/w500/vE3FCvc9VEb9u3sImufmzXPiLEs.png
 Um Agente Fora de Série (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859897.mp4|https://image.tmdb.org/t/p/w500//5cEpO9Lia815GBazUE1znMVKumi.jpg
 Uma Noite Fora De Serie (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827260.mp4|https://image.tmdb.org/t/p/w500//9yu4WtYuHtjrDxfZZaY26xluktZ.jpg
 Um Homem Fora de Serie (1984)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/1814616.mp4|https://image.tmdb.org/t/p/w500//tDatmlOWle3gXnSN8rnob3PHKgL.jpg
+Übel Blatt S01E12|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433381.mp4|https://image.tmdb.org/t/p/w300/w7NVCzUh3iaUUyM0U6fERdpraW1.jpg
+Übel Blatt S01E11|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433380.mp4|https://image.tmdb.org/t/p/w300/gVMWvK4wG4XlaOQ4fwCUIEtOdLF.jpg
+Übel Blatt S01E10|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433379.mp4|https://image.tmdb.org/t/p/w300/3tRSdvp5G3lwEp7aBaIPxqgWyrQ.jpg
+Übel Blatt S01E09|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433378.mp4|https://image.tmdb.org/t/p/w300/zXG0DHz1rcfZJdgz3YglD1xhT9l.jpg
+Übel Blatt S01E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433377.mp4|https://image.tmdb.org/t/p/w300/694zNedCcB52AAX1cbkLAU8UujR.jpg
+Übel Blatt S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433376.mp4|https://image.tmdb.org/t/p/w300/biJbh2tmhm3tVt5q8RcJRgkXE4f.jpg
+Übel Blatt S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433375.mp4|https://image.tmdb.org/t/p/w300/zKUtZCxRFFFiCZMQ8hwkrlhnLkZ.jpg
+Übel Blatt S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433374.mp4|https://image.tmdb.org/t/p/w300/7wKDjl1NZvpmD5Oc7PZo12hKcjI.jpg
+Übel Blatt S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433373.mp4|https://image.tmdb.org/t/p/w300/yHL7iuei0kwgLAmEzzycazeICdd.jpg
+Übel Blatt S01E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433372.mp4|https://image.tmdb.org/t/p/w300/bVZ9NaF1ZpcDVTAXIc9kLlFNfNp.jpg
+Übel Blatt S01E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433371.mp4|https://image.tmdb.org/t/p/w300/xEcTQYdJzGhGR4LOPEIVETP3paj.jpg
+Übel Blatt S01E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433370.mp4|https://image.tmdb.org/t/p/w300/88KS3CmGGINIAGrE0LaV15JXgbB.jpg
 Utopia S01E08|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2430069.mp4|https://image.tmdb.org/t/p/w500//snOU6W5CU7aGVSVu29wBWzdzNzi.jpg
 Utopia S01E07|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2430068.mp4|https://image.tmdb.org/t/p/w500//snOU6W5CU7aGVSVu29wBWzdzNzi.jpg
 Um Genio Chamado Jo S01E05|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2424378.mp4|https://image.tmdb.org/t/p/w300/d0uRN6VV9la5UxEADVSegA4FiSi.jpg
@@ -3667,17 +3679,17 @@ Um Casamento Feliz [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/6568
 Um Diabo na Familia O Caso de Ruby Franke [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1893046.mp4|https://image.tmdb.org/t/p/w300/nETkwAvpvpGuIhaxO6xSj7LPofS.jpg
 Um Diabo na Familia O Caso de Ruby Franke [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1893045.mp4|https://image.tmdb.org/t/p/w300/pPfdyKBFvVYeUb5Ai1JIJfME3Xx.jpg
 Um Diabo na Familia O Caso de Ruby Franke [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1893044.mp4|https://image.tmdb.org/t/p/w300/wq3wfUXUkkIzoU0jvVpipsu6Xfz.jpg
-Ubel Blatt [L] S01E12|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892564.mp4|https://image.tmdb.org/t/p/w300/w7NVCzUh3iaUUyM0U6fERdpraW1.jpg
-Ubel Blatt [L] S01E11|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892563.mp4|https://image.tmdb.org/t/p/w300/gVMWvK4wG4XlaOQ4fwCUIEtOdLF.jpg
-Ubel Blatt [L] S01E10|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892562.mp4|https://image.tmdb.org/t/p/w300/3tRSdvp5G3lwEp7aBaIPxqgWyrQ.jpg
-Ubel Blatt [L] S01E09|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892561.mp4|https://image.tmdb.org/t/p/w300/zXG0DHz1rcfZJdgz3YglD1xhT9l.jpg
-Ubel Blatt [L] S01E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892560.mp4|https://image.tmdb.org/t/p/w300/694zNedCcB52AAX1cbkLAU8UujR.jpg
-Ubel Blatt [L] S01E07|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892559.mp4|https://image.tmdb.org/t/p/w300/biJbh2tmhm3tVt5q8RcJRgkXE4f.jpg
-Ubel Blatt [L] S01E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892558.mp4|https://image.tmdb.org/t/p/w300/zKUtZCxRFFFiCZMQ8hwkrlhnLkZ.jpg
-Ubel Blatt [L] S01E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892557.mp4|https://image.tmdb.org/t/p/w300/7wKDjl1NZvpmD5Oc7PZo12hKcjI.jpg
-Ubel Blatt [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892556.mp4|https://image.tmdb.org/t/p/w300/bVZ9NaF1ZpcDVTAXIc9kLlFNfNp.jpg
-Ubel Blatt [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892555.mp4|https://image.tmdb.org/t/p/w300/xEcTQYdJzGhGR4LOPEIVETP3paj.jpg
-Ubel Blatt [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892554.mp4|https://image.tmdb.org/t/p/w300/88KS3CmGGINIAGrE0LaV15JXgbB.jpg
+Übel Blatt S01E12|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892564.mp4|https://image.tmdb.org/t/p/w300/w7NVCzUh3iaUUyM0U6fERdpraW1.jpg
+Übel Blatt S01E11|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892563.mp4|https://image.tmdb.org/t/p/w300/gVMWvK4wG4XlaOQ4fwCUIEtOdLF.jpg
+Übel Blatt S01E10|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892562.mp4|https://image.tmdb.org/t/p/w300/3tRSdvp5G3lwEp7aBaIPxqgWyrQ.jpg
+Übel Blatt S01E09|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892561.mp4|https://image.tmdb.org/t/p/w300/zXG0DHz1rcfZJdgz3YglD1xhT9l.jpg
+Übel Blatt S01E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892560.mp4|https://image.tmdb.org/t/p/w300/694zNedCcB52AAX1cbkLAU8UujR.jpg
+Übel Blatt S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892559.mp4|https://image.tmdb.org/t/p/w300/biJbh2tmhm3tVt5q8RcJRgkXE4f.jpg
+Übel Blatt S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892558.mp4|https://image.tmdb.org/t/p/w300/zKUtZCxRFFFiCZMQ8hwkrlhnLkZ.jpg
+Übel Blatt S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892557.mp4|https://image.tmdb.org/t/p/w300/7wKDjl1NZvpmD5Oc7PZo12hKcjI.jpg
+Übel Blatt S01E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892556.mp4|https://image.tmdb.org/t/p/w300/bVZ9NaF1ZpcDVTAXIc9kLlFNfNp.jpg
+Übel Blatt S01E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892555.mp4|https://image.tmdb.org/t/p/w300/xEcTQYdJzGhGR4LOPEIVETP3paj.jpg
+Übel Blatt S01E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1892554.mp4|https://image.tmdb.org/t/p/w300/88KS3CmGGINIAGrE0LaV15JXgbB.jpg
 Undercover High School [L] S01E12|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892553.mp4|https://image.tmdb.org/t/p/w300/hZF8Y09uBRDSupPhlaril35LfAx.jpg
 Undercover High School [L] S01E11|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892552.mp4|https://image.tmdb.org/t/p/w300/v9L1Y57CM0Q0gtE1GhBmtlBmI3b.jpg
 Undercover High School [L] S01E10|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1892551.mp4|https://image.tmdb.org/t/p/w300/gtWD9w39BFF2FPCZVDPhEdxGbfu.jpg

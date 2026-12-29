@@ -1,3 +1,5 @@
+Pau D'Arco (2025)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2433757.mp4|https://image.tmdb.org/t/p/w500//iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg
+Phoenix Club (2025)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2433738.mp4|https://image.tmdb.org/t/p/w500//ESDCjtXnABrgjw7PQ58o26jtgt.jpg
 PARAISO (2025)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2433168.mp4|https://image.tmdb.org/t/p/w500//dnLAy6tBMacQVGV96LtTea2I6tB.jpg
 Pecados (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2432655.mp4|https://image.tmdb.org/t/p/w500//jaUEZi2kKNDfgeVQttsIRveH9y0.jpg
 Pistoleiro Sem Destino (1971)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2431697.mp4|https://image.tmdb.org/t/p/w500//qE1fgjbtQinQXvSA2ADnOj5SRdl.jpg
@@ -27,7 +29,7 @@ Predadores (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2403255.m
 Pesadelo (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2403254.mp4|https://image.tmdb.org/t/p/w500//3u0Gv8qXtZ5faIMBqjwvOZjWOiv.jpg
 Pig (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2402463.mp4|https://image.tmdb.org/t/p/w500//eaFLlAArUshFY88QQ6A8B4mTBMs.jpg
 Pau pra Toda Obra: Miami (2020)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2401572.mp4|https://image.tmdb.org/t/p/w500//sy8MmXSNmJButdK9N5D7CngJQCb.jpg
-Pacto de Sangue (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2401570.mp4|https://image.tmdb.org/t/p/w500//lgO2gzjYSKenJxWu4V4u1VhTQYX.jpg
+Pacto de Sangue (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2401570.mp4|https://image.tmdb.org/t/p/w500//lgO2gzjYSKenJxWu4V4u1VhTQYX.jpg
 Pesadelo em Malibu (2021)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2399750.mp4|https://image.tmdb.org/t/p/w500//nrs7xjq4iwZvk5bfOEGFLvr4B3v.jpg
 Presságio (2021)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2399201.mp4|https://image.tmdb.org/t/p/w500//rO0b17sp8UDdQFPo0E1tR7DxXTV.jpg
 Pai (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2398342.mp4|https://image.tmdb.org/t/p/w500//vaLFUD54PGHt83RtgrbrcSB9ZO0.jpg
