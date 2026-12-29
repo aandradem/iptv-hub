@@ -1,25 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="15:00 - MARÍTIMO X BRAGA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",15:00 - MARÍTIMO X BRAGA 1
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - HULL CITY X LEEDS 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",16H30 - HULL CITY X LEEDS 1
 http://zzzip.lat:80/65689527/29278256/2427878
-#EXTINF:-1 tvg-id="" tvg-name="15:00 - MARÍTIMO X BRAGA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",15:00 - MARÍTIMO X BRAGA 2
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - HULL CITY X LEEDS 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",16H30 - HULL CITY X LEEDS 2
 http://zzzip.lat:80/65689527/29278256/2427879
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:00 - MARÍTIMO X BRAGA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",15:00 - MARÍTIMO X BRAGA 3
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="16H30 - HULL CITY X LEEDS 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",16H30 - HULL CITY X LEEDS 3
 http://zzzip.lat:80/65689527/29278256/2427880
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="15:00 - MARÍTIMO X BRAGA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",15:00 - MARÍTIMO X BRAGA 4
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="16H30 - HULL CITY X LEEDS 4" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",16H30 - HULL CITY X LEEDS 4
 http://zzzip.lat:80/65689527/29278256/2427881
-#EXTINF:-1 tvg-id="" tvg-name="15:45 - GIL VICENTE X AROUCA 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",15:45 - GIL VICENTE X AROUCA 1
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - TOTTENHAM X BRIGHTON 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",16H30 - TOTTENHAM X BRIGHTON 1
 http://zzzip.lat:80/65689527/29278256/2431662
-#EXTINF:-1 tvg-id="" tvg-name="15:45 - GIL VICENTE X AROUCA 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",15:45 - GIL VICENTE X AROUCA 2
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - TOTTENHAM X BRIGHTON 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",16H30 - TOTTENHAM X BRIGHTON 2
 http://zzzip.lat:80/65689527/29278256/2431663
-#EXTINF:-1 tvg-id="" tvg-name="15:45 - GIL VICENTE X AROUCA 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",15:45 - GIL VICENTE X AROUCA 3
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - TOTTENHAM X BRIGHTON 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",16H30 - TOTTENHAM X BRIGHTON 3
 http://zzzip.lat:80/65689527/29278256/2431664
-#EXTINF:-1 tvg-id="" tvg-name="15:45 - GIL VICENTE X AROUCA 4" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",15:45 - GIL VICENTE X AROUCA 4
+#EXTINF:-1 tvg-id="" tvg-name="16H30 - TOTTENHAM X BRIGHTON 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",16H30 - TOTTENHAM X BRIGHTON 4
 http://zzzip.lat:80/65689527/29278256/2431665
-#EXTINF:-1 tvg-id="" tvg-name="17:45 - PORTO X NACIONAL 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:45 - PORTO X NACIONAL 1
+#EXTINF:-1 tvg-id="" tvg-name="17H15 - EVERTON X MANCHESTER CITY 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H15 - EVERTON X MANCHESTER CITY 1
 http://zzzip.lat:80/65689527/29278256/2431658
-#EXTINF:-1 tvg-id="" tvg-name="17:45 - PORTO X NACIONAL 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:45 - PORTO X NACIONAL 2
+#EXTINF:-1 tvg-id="" tvg-name="17H15 - EVERTON X MANCHESTER CITY 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H15 - EVERTON X MANCHESTER CITY 2
 http://zzzip.lat:80/65689527/29278256/2431659
-#EXTINF:-1 tvg-id="" tvg-name="17:45 - PORTO X NACIONAL 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:45 - PORTO X NACIONAL 3
+#EXTINF:-1 tvg-id="" tvg-name="17H15 - EVERTON X MANCHESTER CITY 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H15 - EVERTON X MANCHESTER CITY 3
 http://zzzip.lat:80/65689527/29278256/2431660
-#EXTINF:-1 tvg-id="" tvg-name="17:45 - PORTO X NACIONAL 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17:45 - PORTO X NACIONAL 4
+#EXTINF:-1 tvg-id="" tvg-name="17H15 - EVERTON X MANCHESTER CITY 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H15 - EVERTON X MANCHESTER CITY 4
 http://zzzip.lat:80/65689527/29278256/2431661
+#EXTINF:-1 tvg-id="" tvg-name="17H45 - BENFICA X SPORTING 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",17H45 - BENFICA X SPORTING 1
+http://zzzip.lat:80/65689527/29278256/2433850
+#EXTINF:-1 tvg-id="" tvg-name="17H45 - BENFICA X SPORTING 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",17H45 - BENFICA X SPORTING 2
+http://zzzip.lat:80/65689527/29278256/2433851
+#EXTINF:-1 tvg-id="" tvg-name="17H45 - BENFICA X SPORTING 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_3_HD.png" group-title="EVENTOS DO DIA",17H45 - BENFICA X SPORTING 3
+http://zzzip.lat:80/65689527/29278256/2433852

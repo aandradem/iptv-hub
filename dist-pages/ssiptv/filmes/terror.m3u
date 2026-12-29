@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Aniversário Sangrento (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//EgTrSbVPLFesQySBsEpGrrj7gn.jpg" group-title="TERROR",Aniversário Sangrento (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433766.mp4
+#EXTINF:-1 tvg-name="Espírito Materno (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dmvn3QAtcQleXMJOTy6pT86aHi4.jpg" group-title="TERROR",Espírito Materno (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433755.mp4
+#EXTINF:-1 tvg-name="Hammer: Heroes, Legends and Monsters (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//2qbS8CaSV4UNxg2JecAuiAozJRq.jpg" group-title="TERROR",Hammer: Heroes, Legends and Monsters (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433751.mp4
+#EXTINF:-1 tvg-name="O Bebê Maldito (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nLcst3alQSCQfEN6IPf0pZZdW8t.jpg" group-title="TERROR",O Bebê Maldito (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433743.mp4
 #EXTINF:-1 tvg-name="A Primeira Cobaia (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//8gA3ytywTmH3Wn2a02c19oXCacv.jpg" group-title="TERROR",A Primeira Cobaia (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2431693.mp4
 #EXTINF:-1 tvg-name="Recife Assombrado 2 - A Maldição De Branca Dias (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//zBfc3PNYO2nA982t7OBJKPhF58o.jpg" group-title="TERROR",Recife Assombrado 2 - A Maldição De Branca Dias (2025)
@@ -89,8 +97,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2402469.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2402463.mp4
 #EXTINF:-1 tvg-name="Vingança Maligna (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2yIvl6ce4MA1lKmFWgNbIQ2QS0Y.jpg" group-title="TERROR",Vingança Maligna (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2401571.mp4
-#EXTINF:-1 tvg-name="Pacto de Sangue (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//lgO2gzjYSKenJxWu4V4u1VhTQYX.jpg" group-title="TERROR",Pacto de Sangue (2019)
-http://zzzip.lat:80/movie/65689527/29278256/2401570.mp4
 #EXTINF:-1 tvg-name="O Seu Pior Pesadelo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//b4SWX1noGPLfs6L7knfz1vqJJXH.jpg" group-title="TERROR",O Seu Pior Pesadelo (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2401569.mp4
 #EXTINF:-1 tvg-name="Bad Hair (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//geUpSLHPYtyLKkYYtc5jv6Q1k8K.jpg" group-title="TERROR",Bad Hair (2020)
@@ -645,8 +651,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1871854.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871847.mp4
 #EXTINF:-1 tvg-name="Reze Depois de Ler (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//hwyqdxJeuRjxQOfV8aLWo9B7oUY.jpg" group-title="TERROR",Reze Depois de Ler (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1871844.mp4
-#EXTINF:-1 tvg-name="Enjaulada (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//cF3NwZvPwYNHcoErW5H5cuzzYaE.jpg" group-title="TERROR",Enjaulada (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1871837.mp4
 #EXTINF:-1 tvg-name="A Vingança de Charlie (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//9iSZAAIlvuKvvrGqKeCxAKeLfM5.jpg" group-title="TERROR",A Vingança de Charlie (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871824.mp4
 #EXTINF:-1 tvg-name="Engolidos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//lwyqG9gOYzFD7ZYOXnsp64yaJmp.jpg" group-title="TERROR",Engolidos (2022)

@@ -2865,13 +2865,13 @@
     "nome": "CANAL TV DIARIO HD",
     "grupo": "CANAIS ABERTOS",
     "logo": "https://img.onetv.plus/icones_channels/TV_Diario_HD.png",
-    "tvg_id": "br#tv-diario-1"
+    "tvg_id": "br#tv-diario-hd"
   },
   {
     "nome": "CANAL TV DIARIO FHD",
     "grupo": "CANAIS ABERTOS",
     "logo": "https://img.onetv.plus/icones_channels/TV_Diario_HD.png",
-    "tvg_id": "br#tv-diario-1"
+    "tvg_id": "TVDiario.br"
   },
   {
     "nome": "CANAL TV JUSTIÇA HD",
@@ -3462,24 +3462,6 @@
     "tvg_id": "br#studio-universal-hd"
   },
   {
-    "nome": "SYFY FHD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
-    "tvg_id": "Syfy.br"
-  },
-  {
-    "nome": "SYFY HD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
-    "tvg_id": "br#syfy-hd"
-  },
-  {
-    "nome": "SYFY SD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s104739_ll_h3_aa.png",
-    "tvg_id": "Syfy.br"
-  },
-  {
     "nome": "TELECINE ACTION FHD LEGENDADO",
     "grupo": "CANAIS LEGENDADOS",
     "logo": "https://img.onetv.plus/icones_channels/Telecine_Action_HD.png",
@@ -3756,7 +3738,7 @@
     "tvg_id": "Eurosport1.pt"
   },
   {
-    "nome": "EUROSPORT 2 HD²",
+    "nome": "EUROSPORT 2 HD",
     "grupo": "ESPORTES",
     "logo": "https://img.onetv.plus/icones_channels/EUROSPORT_2.png",
     "tvg_id": "Eurosport2.pt"
@@ -7644,75 +7626,93 @@
     "tvg_id": "24HMusicas"
   },
   {
-    "nome": "15:00 - MARÍTIMO X BRAGA 1",
+    "nome": "16H30 - HULL CITY X LEEDS 1",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15:00 - MARÍTIMO X BRAGA 2",
+    "nome": "16H30 - HULL CITY X LEEDS 2",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15:00 - MARÍTIMO X BRAGA 3",
+    "nome": "16H30 - HULL CITY X LEEDS 3",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": "ESPN4.br"
   },
   {
-    "nome": "15:00 - MARÍTIMO X BRAGA 4",
+    "nome": "16H30 - HULL CITY X LEEDS 4",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
     "tvg_id": "ESPN4.br"
   },
   {
-    "nome": "15:45 - GIL VICENTE X AROUCA 1",
+    "nome": "16H30 - TOTTENHAM X BRIGHTON 1",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15:45 - GIL VICENTE X AROUCA 2",
+    "nome": "16H30 - TOTTENHAM X BRIGHTON 2",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15:45 - GIL VICENTE X AROUCA 3",
+    "nome": "16H30 - TOTTENHAM X BRIGHTON 3",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "15:45 - GIL VICENTE X AROUCA 4",
+    "nome": "16H30 - TOTTENHAM X BRIGHTON 4",
     "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Disney+_HD.png",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_4_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17:45 - PORTO X NACIONAL 1",
+    "nome": "17H15 - EVERTON X MANCHESTER CITY 1",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17:45 - PORTO X NACIONAL 2",
+    "nome": "17H15 - EVERTON X MANCHESTER CITY 2",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17:45 - PORTO X NACIONAL 3",
+    "nome": "17H15 - EVERTON X MANCHESTER CITY 3",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17:45 - PORTO X NACIONAL 4",
+    "nome": "17H15 - EVERTON X MANCHESTER CITY 4",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H45 - BENFICA X SPORTING 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H45 - BENFICA X SPORTING 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "17H45 - BENFICA X SPORTING 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_3_HD.png",
     "tvg_id": ""
   }
 ]
