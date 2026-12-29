@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Atena (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//kgH8uEmzV3qt911gnptXQiz4jRz.jpg" group-title="MISTÉRIO",Atena (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433161.mp4
 #EXTINF:-1 tvg-name="Alguém Deixou Este Mundo (1950)" tvg-logo="https://image.tmdb.org/t/p/w500//2qPDrYCedMnhiuXNedlzAYd2pRK.jpg" group-title="MISTÉRIO",Alguém Deixou Este Mundo (1950)
 http://zzzip.lat:80/movie/65689527/29278256/2425833.mp4
 #EXTINF:-1 tvg-name="The Furies (1930)" tvg-logo="https://image.tmdb.org/t/p/w500//exm52ne5tPT2wE2VWui1Hdxre2G.jpg" group-title="MISTÉRIO",The Furies (1930)
@@ -2071,6 +2073,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1883613.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883610.mp4
 #EXTINF:-1 tvg-name="As Cores do Mal: Vermelho (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//s1h7CqxjZg3yreNVjXQaBdGMVaw.jpg" group-title="MISTÉRIO",As Cores do Mal: Vermelho (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1883609.mp4
+#EXTINF:-1 tvg-name="O Contador 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//qWCgzVymNRJo2RyukwDaDA0eK1c.jpg" group-title="MISTÉRIO",O Contador 2 (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1883605.mp4
 #EXTINF:-1 tvg-name="Encontros (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//7z2aUIV0Zy2fo5XQ14dKyFIgGRI.jpg" group-title="MISTÉRIO",Encontros (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1883602.mp4
 #EXTINF:-1 tvg-name="Rua do Medo: Rainha do Baile (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//skwydfnpaQdRQZfXMroh59FMJyY.jpg" group-title="MISTÉRIO",Rua do Medo: Rainha do Baile (2025)
@@ -2125,8 +2129,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1883523.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1883521.mp4
 #EXTINF:-1 tvg-name="Sorria 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//xLtHGv0FimxOe0FiQVPNgnQEKG2.jpg" group-title="MISTÉRIO",Sorria 2 (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1883517.mp4
-#EXTINF:-1 tvg-name="Cocoon - A Aventura dos Corais Perdidos (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//2XKV8VyX7TMhQdOSUfVMSrYI0zg.jpg" group-title="MISTÉRIO",Cocoon - A Aventura dos Corais Perdidos (1985)
-http://zzzip.lat:80/movie/65689527/29278256/1883347.mp4
 #EXTINF:-1 tvg-name="Deep (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cWfObtBUrBsEol35YmFC3LtGBoM.jpg" group-title="MISTÉRIO",Deep (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1882959.mp4
 #EXTINF:-1 tvg-name="Something in the Dirt (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//l0kUj5y1t6LDN9ssfYe7c1NVym1.jpg" group-title="MISTÉRIO",Something in the Dirt (2022)

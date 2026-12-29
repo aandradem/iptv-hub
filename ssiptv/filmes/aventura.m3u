@@ -71,6 +71,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2419357.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2412883.mp4
 #EXTINF:-1 tvg-name="A Escalada (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//tlNg2wOSuZOjgrbcLtbetOppUM5.jpg" group-title="AVENTURA",A Escalada (2017)
 http://zzzip.lat:80/movie/65689527/29278256/2405601.mp4
+#EXTINF:-1 tvg-name="Predadores (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//jxHWPPNXhegzZHCUSgjlPwnuQ2C.jpg" group-title="AVENTURA",Predadores (2018)
+http://zzzip.lat:80/movie/65689527/29278256/2403255.mp4
 #EXTINF:-1 tvg-name="TÁR (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gmfT9dZRhcZ4RpzhCQ1IXNKvGJt.jpg" group-title="AVENTURA",TÁR (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2400660.mp4
 #EXTINF:-1 tvg-name="A Joia do Nilo (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//6VjsIhnIcrz2XdQVHdsMj5DdSa1.jpg" group-title="AVENTURA",A Joia do Nilo (1985)
@@ -107,8 +109,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387721.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387718.mp4
 #EXTINF:-1 tvg-name="O Salário do Medo (1953) (1953)" tvg-logo="https://image.tmdb.org/t/p/w500//m1CwNYtoeAXmfmRXjYSoGbl6rVA.jpg" group-title="AVENTURA",O Salário do Medo (1953) (1953)
 http://zzzip.lat:80/movie/65689527/29278256/2387678.mp4
-#EXTINF:-1 tvg-name="Amigos para Sempre (2019) (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//vFZ7QQ1q0zqdjUHYzbz7Nn08K6h.jpg" group-title="AVENTURA",Amigos para Sempre (2019) (2019)
-http://zzzip.lat:80/movie/65689527/29278256/2387677.mp4
 #EXTINF:-1 tvg-name="A Cidadela dos Robinsons (1940)" tvg-logo="https://image.tmdb.org/t/p/w500//hKsYM5VWpYCD3RxGmwkQgt8dkvy.jpg" group-title="AVENTURA",A Cidadela dos Robinsons (1940)
 http://zzzip.lat:80/movie/65689527/29278256/2387675.mp4
 #EXTINF:-1 tvg-name="Jimmy Bolha (2001) (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//bPUZ83mxUipie3I0JCM7gfEy48m.jpg" group-title="AVENTURA",Jimmy Bolha (2001) (2001)
@@ -119,6 +119,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387654.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387625.mp4
 #EXTINF:-1 tvg-name="Shivaay (2016) (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//wYbDgJyLH7ZBJjagcrtGLURJBT1.jpg" group-title="AVENTURA",Shivaay (2016) (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2387615.mp4
+#EXTINF:-1 tvg-name="3 Ninjas Contra-Atacam (1994) (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//p0Sg52iqA6fAnWF35mmtUPxwOz5.jpg" group-title="AVENTURA",3 Ninjas Contra-Atacam (1994) (1994)
+http://zzzip.lat:80/movie/65689527/29278256/2387544.mp4
 #EXTINF:-1 tvg-name="Detetive Chinatown (2015) (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//9CfaPrA292lqfFzaFVxUMOBSXRT.jpg" group-title="AVENTURA",Detetive Chinatown (2015) (2015)
 http://zzzip.lat:80/movie/65689527/29278256/2387524.mp4
 #EXTINF:-1 tvg-name="A Caixa De Pandora (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//wIDDJ3FXPmVnNpxVoZOvjjcKVqj.jpg" group-title="AVENTURA",A Caixa De Pandora (1995)
@@ -175,18 +177,16 @@ http://zzzip.lat:80/movie/65689527/29278256/2386630.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386596.mp4
 #EXTINF:-1 tvg-name="Hurricane – Livre como o Vento (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//r3ch0DYa5cKdavne8bMZiR0Wq1S.jpg" group-title="AVENTURA",Hurricane – Livre como o Vento (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2385185.mp4
-#EXTINF:-1 tvg-name="重返侏罗纪 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ct5i2j09kAXK4NKjPYuSDRPphJr.jpg" group-title="AVENTURA",重返侏罗纪 (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2384413.mp4
 #EXTINF:-1 tvg-name="Cyborg 2 – (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//hYNJ4KNMVaVgR5JAqC5qlgbJEmJ.jpg" group-title="AVENTURA",Cyborg 2 – (1993)
 http://zzzip.lat:80/movie/65689527/29278256/2384396.mp4
 #EXTINF:-1 tvg-name="A Cacadora – Ruina dos Mortos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//oiQcXvOgw9HjlaEufrNEG7amK15.jpg" group-title="AVENTURA",A Cacadora – Ruina dos Mortos (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2384395.mp4
 #EXTINF:-1 tvg-name="Corrective Measures – Fuga da Prisão (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mIus2B83moSdfIkD4wD7tOaG5Y1.jpg" group-title="AVENTURA",Corrective Measures – Fuga da Prisão (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2384393.mp4
+#EXTINF:-1 tvg-name="Pororo - Aventuras no Castelo do Dragão (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//thtzHB72hdrsrKSm5kYVr3MMEM3.jpg" group-title="AVENTURA",Pororo - Aventuras no Castelo do Dragão (2022)
+http://zzzip.lat:80/movie/65689527/29278256/2384392.mp4
 #EXTINF:-1 tvg-name="Gran Turismo – De Jogador a Corredor (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//qU60nhBRbKU23gIGrZi2CvUj6MQ.jpg" group-title="AVENTURA",Gran Turismo – De Jogador a Corredor (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2384390.mp4
-#EXTINF:-1 tvg-name="Nanatsu no Taizai: Fúria de Edimburgo – Parte 1 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//9ItKNuIxKfLJkz1n7kf6yOARUbK.jpg" group-title="AVENTURA",Nanatsu no Taizai: Fúria de Edimburgo – Parte 1 (2022)
-http://zzzip.lat:80/movie/65689527/29278256/2384341.mp4
 #EXTINF:-1 tvg-name="Aracnideo (2001) (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//vvBZADXO4mJIAn5mlurR3cYGmH0.jpg" group-title="AVENTURA",Aracnideo (2001) (2001)
 http://zzzip.lat:80/movie/65689527/29278256/2383766.mp4
 #EXTINF:-1 tvg-name="O Senhor das Moscas (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//8aWPp8MAGwOCDUfBa7XzsdKlEtZ.jpg" group-title="AVENTURA",O Senhor das Moscas (1990)
@@ -227,6 +227,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2344918.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2342910.mp4
 #EXTINF:-1 tvg-name="O Centenário Que Saiu Pela Janela e Desapareceu (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//uJGumADQqsVdqrV93vSX20BUhk2.jpg" group-title="AVENTURA",O Centenário Que Saiu Pela Janela e Desapareceu (2013)
 http://zzzip.lat:80/movie/65689527/29278256/2341923.mp4
+#EXTINF:-1 tvg-name="Kiriku e a Feiticeira (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//fkKkuQpJAKebK7LS8ckhtBPuZWZ.jpg" group-title="AVENTURA",Kiriku e a Feiticeira (1998)
+http://zzzip.lat:80/movie/65689527/29278256/2335189.mp4
 #EXTINF:-1 tvg-name="Punhos de Aço: Um Lutador de Rua (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//80ZklXQdW17caBBXqfAuTy6mFhh.jpg" group-title="AVENTURA",Punhos de Aço: Um Lutador de Rua (1980)
 http://zzzip.lat:80/movie/65689527/29278256/2334978.mp4
 #EXTINF:-1 tvg-name="Operações Especiais (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//72M4edupGkkSfQUUx1OTax6iDQQ.jpg" group-title="AVENTURA",Operações Especiais (2012)
@@ -363,6 +365,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1881303.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1881233.mp4
 #EXTINF:-1 tvg-name="Thunderbolts* (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//eKD2p840nsRXLUR25ciVsNMJgOB.jpg" group-title="AVENTURA",Thunderbolts* (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1880947.mp4
+#EXTINF:-1 tvg-name="O Monstro da Lagoa Negra (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//h6piGwroDcJDLZpszm7g2LIcHqw.jpg" group-title="AVENTURA",O Monstro da Lagoa Negra (1954)
+http://zzzip.lat:80/movie/65689527/29278256/1880935.mp4
 #EXTINF:-1 tvg-name="Power Rangers (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//69Eheo6f01q9T5Af1498oIRPcEC.jpg" group-title="AVENTURA",Power Rangers (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1880918.mp4
 #EXTINF:-1 tvg-name="Jornada Nas Estrelas 13 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//z8Bs4x1IpYCY2RqMxviZKDOdzDa.jpg" group-title="AVENTURA",Jornada Nas Estrelas 13 (2016)
@@ -391,8 +395,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1880532.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880519.mp4
 #EXTINF:-1 tvg-name="Homem-Aranha: Sem Volta Para Casa (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//8qBccgSj0Ru9Odm1Mjv82cxDr7l.jpg" group-title="AVENTURA",Homem-Aranha: Sem Volta Para Casa (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1880515.mp4
-#EXTINF:-1 tvg-name="Círculo de Fogo - Pacific Rim (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//3TxCX0Vbk1m4IZg0eomIRUGyJT7.jpg" group-title="AVENTURA",Círculo de Fogo - Pacific Rim (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1880507.mp4
 #EXTINF:-1 tvg-name="Valerian e a Cidade dos Mil Planetas (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//Ar9Npj8l5SnxpwAGNkdmObv0VBd.jpg" group-title="AVENTURA",Valerian e a Cidade dos Mil Planetas (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1880503.mp4
 #EXTINF:-1 tvg-name="Venom: A Última Rodada (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//p8CHaGudwUzBSU7dTjzMd71Iv4M.jpg" group-title="AVENTURA",Venom: A Última Rodada (2024)
@@ -407,8 +409,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1880467.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880463.mp4
 #EXTINF:-1 tvg-name="As Marvels (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wpp5KIwjtrKoWj5H0TSsJdqsDx7.jpg" group-title="AVENTURA",As Marvels (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1880445.mp4
-#EXTINF:-1 tvg-name="X-Men: Apocalipse (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//w8D2AnlP7YutsiJ6WbpxWHAazSs.jpg" group-title="AVENTURA",X-Men: Apocalipse (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1880442.mp4
 #EXTINF:-1 tvg-name="Adão Negro (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//soHjr03YMSe5uUMaEQEe1lC145O.jpg" group-title="AVENTURA",Adão Negro (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1880432.mp4
 #EXTINF:-1 tvg-name="The Electric State (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//mUBxeBpI5xg66YhLJxg8Ppv0ArW.jpg" group-title="AVENTURA",The Electric State (2025)
@@ -429,6 +429,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1864379.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1864014.mp4
 #EXTINF:-1 tvg-name="O Voo do Navegador (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//b5JF37cP5Hj7AeNdBevDpjy1aOf.jpg" group-title="AVENTURA",O Voo do Navegador (1986)
 http://zzzip.lat:80/movie/65689527/29278256/1863993.mp4
+#EXTINF:-1 tvg-name="LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//rD9TiXPUvijZj7UEKp5PwZp5bAE.jpg" group-title="AVENTURA",LEGO Liga da Justica - O Ataque da Legiao do Mal (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1863956.mp4
 #EXTINF:-1 tvg-name="O Grande Mentiroso (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//hRfa79dwJkLtVJjYLnCoPNLPz5.jpg" group-title="AVENTURA",O Grande Mentiroso (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1863906.mp4
 #EXTINF:-1 tvg-name="The Adventures of Jurassic Pet 2  The Lost Secret (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wxDG3w316i5bQ4vw4qDAVE7tAR9.jpg" group-title="AVENTURA",The Adventures of Jurassic Pet 2  The Lost Secret (2023)
@@ -449,8 +451,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1863692.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863661.mp4
 #EXTINF:-1 tvg-name="Mogli - O Menino Lobo (1967)" tvg-logo="https://image.tmdb.org/t/p/w500//ikqAxUAEH4BloLjVgR8MWNX3qtU.jpg" group-title="AVENTURA",Mogli - O Menino Lobo (1967)
 http://zzzip.lat:80/movie/65689527/29278256/1863651.mp4
-#EXTINF:-1 tvg-name="O Filho do Máskara (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//dYiQoSOtnKqdlpIqNGr3JS7xKBx.jpg" group-title="AVENTURA",O Filho do Máskara (2005)
-http://zzzip.lat:80/movie/65689527/29278256/1863475.mp4
 #EXTINF:-1 tvg-name="Pachamama (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//9MP51jJ3ksNy0zXqkuhF8mgOPMJ.jpg" group-title="AVENTURA",Pachamama (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863393.mp4
 #EXTINF:-1 tvg-name="O Menino no Espelho (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//l3inJ0LKrccEK5mNqQzmJlGjLPy.jpg" group-title="AVENTURA",O Menino no Espelho (2014)
@@ -463,18 +463,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1863341.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1863339.mp4
 #EXTINF:-1 tvg-name="A Menina e o Leão (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//mU6uKlTEi00KG3TdRNeuHONHiZi.jpg" group-title="AVENTURA",A Menina e o Leão (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863309.mp4
+#EXTINF:-1 tvg-name="Nancy Drew e o Mistério de Hollywood (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//shYrJwp5hWHQjzmIX2U47H9nt8K.jpg" group-title="AVENTURA",Nancy Drew e o Mistério de Hollywood (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1863299.mp4
 #EXTINF:-1 tvg-name="Bernie, o Golfinho (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//lHqItazez95c6Ar1z4va6ngTQlD.jpg" group-title="AVENTURA",Bernie, o Golfinho (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1863239.mp4
-#EXTINF:-1 tvg-name="Tomorrowland - Um Lugar Onde Nada e impossivel (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//i7vf2ByJw8V7FLQNc2HYxHTNned.jpg" group-title="AVENTURA",Tomorrowland - Um Lugar Onde Nada e impossivel (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1863089.mp4
-#EXTINF:-1 tvg-name="Uma Viagem Extraordinária (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//1Wh07S9BnTV6QxaSCT1Nj4uQSwJ.jpg" group-title="AVENTURA",Uma Viagem Extraordinária (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1863085.mp4
 #EXTINF:-1 tvg-name="Ponte para Terabitia (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//oWGPG1i9mUEyeQ01KJMQBt6KrhC.jpg" group-title="AVENTURA",Ponte para Terabitia (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1863041.mp4
 #EXTINF:-1 tvg-name="Meu Amigo, O Dragão (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//gozblxrP4IhkEWXNjsRWpFmny04.jpg" group-title="AVENTURA",Meu Amigo, O Dragão (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1863035.mp4
-#EXTINF:-1 tvg-name="O Rei Leao 2 (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//9GB2FntD6nBGx1EsKKOtR7v4Tza.jpg" group-title="AVENTURA",O Rei Leao 2 (1998)
-http://zzzip.lat:80/movie/65689527/29278256/1862968.mp4
 #EXTINF:-1 tvg-name="Tom e Huck: Em Busca do Grande Tesouro (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//rl9dOgbCgVzRf8azMtnom7M11D4.jpg" group-title="AVENTURA",Tom e Huck: Em Busca do Grande Tesouro (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1862954.mp4
 #EXTINF:-1 tvg-name="Amigos para Sempre (1995) (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//kXJHQFNLqTLhQvjRMq7u1A3cMXe.jpg" group-title="AVENTURA",Amigos para Sempre (1995) (1995)
@@ -485,8 +481,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862904.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862850.mp4
 #EXTINF:-1 tvg-name="O Bicho Vai Pegar 1 (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//t6n81JDmbKnjjdagHmPx3gSGVNr.jpg" group-title="AVENTURA",O Bicho Vai Pegar 1 (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1862736.mp4
-#EXTINF:-1 tvg-name="Os Heróis Trapalhões: Uma Aventura na Selva (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//453yiNegbpWSsQQLNUCs1McIIS7.jpg" group-title="AVENTURA",Os Heróis Trapalhões: Uma Aventura na Selva (1988)
-http://zzzip.lat:80/movie/65689527/29278256/1862732.mp4
 #EXTINF:-1 tvg-name="Turma da Mônica: Laços (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4TbHNFN6Ez4JB9AoiRYVoJosd7D.jpg" group-title="AVENTURA",Turma da Mônica: Laços (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1862729.mp4
 #EXTINF:-1 tvg-name="Luccas Neto em: Dia das Crianças (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2X72qzoUWB92tdtZfFNn7e3ARkA.jpg" group-title="AVENTURA",Luccas Neto em: Dia das Crianças (2019)
@@ -497,8 +491,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1862664.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862645.mp4
 #EXTINF:-1 tvg-name="Wallace & Gromit - Avengança (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//9kzs6gPSOWqqjZz1eHWEvNTW9Dx.jpg" group-title="AVENTURA",Wallace & Gromit - Avengança (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1862509.mp4
-#EXTINF:-1 tvg-name="Irmã de Neve (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ljS93csJXgVP35RpDQgaT03y3LY.jpg" group-title="AVENTURA",Irmã de Neve (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1862471.mp4
 #EXTINF:-1 tvg-name="Os Piratas da Rua Debaixo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9p0uScG0xssIrANgcYLcDiNSLCK.jpg" group-title="AVENTURA",Os Piratas da Rua Debaixo (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1862468.mp4
 #EXTINF:-1 tvg-name="A Estrela Guia (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//fTYiHftB3G8YkBiQMHF4jw5ZPnT.jpg" group-title="AVENTURA",A Estrela Guia (2017)
@@ -509,14 +501,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1862416.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1862250.mp4
 #EXTINF:-1 tvg-name="Mee-Shee: O Gigante das Aguas (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//c2WO2PbiPPAbWwH2Yhbw0fASB0T.jpg" group-title="AVENTURA",Mee-Shee: O Gigante das Aguas (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1862114.mp4
-#EXTINF:-1 tvg-name="A Incrivel Jornada II Perdidos em Sao Francisco (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//jLXVbePFwsDthEFRmmThUV4A9R0.jpg" group-title="AVENTURA",A Incrivel Jornada II Perdidos em Sao Francisco (1996)
-http://zzzip.lat:80/movie/65689527/29278256/1862008.mp4
 #EXTINF:-1 tvg-name="A Ultima Cruzada do Fusca (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//4HizgXDEUCdihhSXnsBJbM6Nc92.jpg" group-title="AVENTURA",A Ultima Cruzada do Fusca (1980)
 http://zzzip.lat:80/movie/65689527/29278256/1861986.mp4
 #EXTINF:-1 tvg-name="A Bússola Mágica (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//29aWzjCPOTvhglqLtSVf3MdJ81d.jpg" group-title="AVENTURA",A Bússola Mágica (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1861838.mp4
-#EXTINF:-1 tvg-name="Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//e8hmNAAcRCUa1jJBLl5J10oBTBf.jpg" group-title="AVENTURA",Como Cães e Gatos 2: A Vingança de Kitty Galore (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1861763.mp4
 #EXTINF:-1 tvg-name="Jim Knopf e Lucas: O Maquinista (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//aaLmU8t6gxF44DhNgr5SpRGVE3P.jpg" group-title="AVENTURA",Jim Knopf e Lucas: O Maquinista (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1861682.mp4
 #EXTINF:-1 tvg-name="Blankman: Um Super-Herói Muito Atrapalhado (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//4cVBvVVxLuTl9odPr0iytV7C4Jc.jpg" group-title="AVENTURA",Blankman: Um Super-Herói Muito Atrapalhado (1994)
@@ -535,8 +523,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1861134.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1861098.mp4
 #EXTINF:-1 tvg-name="Togo (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//tCCgIgIqNHZCxKgZKTqv1LzxuwI.jpg" group-title="AVENTURA",Togo (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1861077.mp4
-#EXTINF:-1 tvg-name="Wish: O Poder dos Desejos (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//temIXpcua7j5v4FipOxmzTfrB06.jpg" group-title="AVENTURA",Wish: O Poder dos Desejos (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1861072.mp4
 #EXTINF:-1 tvg-name="Artemis Fowl: O Mundo Secreto (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//avb3THg1FTxBc79h2QECsuwjujY.jpg" group-title="AVENTURA",Artemis Fowl: O Mundo Secreto (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1857722.mp4
 #EXTINF:-1 tvg-name="Beowulf, o Guerreiro das Sombras (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//ajNUvzgzSYb4JKcfjcCgJl1r5dH.jpg" group-title="AVENTURA",Beowulf, o Guerreiro das Sombras (1999)
@@ -553,8 +539,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1857442.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857391.mp4
 #EXTINF:-1 tvg-name="Conan 1 - o Barbaro (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//7pXoGVgYSLQpc4N3fGBcDzJHiL.jpg" group-title="AVENTURA",Conan 1 - o Barbaro (1982)
 http://zzzip.lat:80/movie/65689527/29278256/1857352.mp4
-#EXTINF:-1 tvg-name="Iceman A Roda do Tempo (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//gMA0oDfPEWyNkwxRQi6QrlXNwUT.jpg" group-title="AVENTURA",Iceman A Roda do Tempo (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1857334.mp4
 #EXTINF:-1 tvg-name="Piratas do Caribe: No Fim do Mundo (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//2vgdFnsThB3acNVSUN9TzpUwLg5.jpg" group-title="AVENTURA",Piratas do Caribe: No Fim do Mundo (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1857279.mp4
 #EXTINF:-1 tvg-name="Era uma Vez: Anastasia (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//h106wFGiYoqasneT0L1OnIgV20c.jpg" group-title="AVENTURA",Era uma Vez: Anastasia (2020)
@@ -575,10 +559,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1856735.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856705.mp4
 #EXTINF:-1 tvg-name="Branca de Neve e o Cacador (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//jlXNRuDfoCRLvnVwU41DLO0p3ze.jpg" group-title="AVENTURA",Branca de Neve e o Cacador (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1856659.mp4
+#EXTINF:-1 tvg-name="Viagem Sem Destino (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//fttL2ZL2KA0XB34ONNkLMyIIWdU.jpg" group-title="AVENTURA",Viagem Sem Destino (2002)
+http://zzzip.lat:80/movie/65689527/29278256/1856645.mp4
 #EXTINF:-1 tvg-name="A Espada do Imortal (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//cjFObrOXLc4kOMktboywpsJZFTp.jpg" group-title="AVENTURA",A Espada do Imortal (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1856492.mp4
 #EXTINF:-1 tvg-name="As Múmias do Faraó (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//rHps2s8XFQYtyP0lUvF7682ExWo.jpg" group-title="AVENTURA",As Múmias do Faraó (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1856428.mp4
+#EXTINF:-1 tvg-name="Nelly Rapp e o Espelho da Morte (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vvVs7Oy4NgyOtQ6bz9081xhzjQx.jpg" group-title="AVENTURA",Nelly Rapp e o Espelho da Morte (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1856380.mp4
+#EXTINF:-1 tvg-name="Feitiçaria (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//99wdStgFDTnrPbgpBt29lI87vai.jpg" group-title="AVENTURA",Feitiçaria (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1856245.mp4
 #EXTINF:-1 tvg-name="O Senhor dos Anéis: O Retorno do Rei (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//egSO4klmc9pnI1CNnHoYKV70XKI.jpg" group-title="AVENTURA",O Senhor dos Anéis: O Retorno do Rei (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1856217.mp4
 #EXTINF:-1 tvg-name="Liga da Justica de Zack Snyder [CROP] (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lsZ5dmMuvZVNMBrkozvJedujbgU.jpg" group-title="AVENTURA",Liga da Justica de Zack Snyder [CROP] (2021)
@@ -591,8 +581,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1856072.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1856070.mp4
 #EXTINF:-1 tvg-name="Deu a Louca no Aladin (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//eLEV9gEKQaR2qso3d3QRydlOrLf.jpg" group-title="AVENTURA",Deu a Louca no Aladin (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1856029.mp4
-#EXTINF:-1 tvg-name="Bibi, A Bruxinha (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//9r7epbLqqtjtlkvRpCwVHIiGkB.jpg" group-title="AVENTURA",Bibi, A Bruxinha (2002)
-http://zzzip.lat:80/movie/65689527/29278256/1856014.mp4
 #EXTINF:-1 tvg-name="One Piece 3D2Y (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//8nYx5d5svGibvuPQfV4GVy8IhmS.jpg" group-title="AVENTURA",One Piece 3D2Y (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1855925.mp4
 #EXTINF:-1 tvg-name="Sheena a Rainha das Selvas (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//9ez0sgkoxa5ILRE4UeDYLJjkqEb.jpg" group-title="AVENTURA",Sheena a Rainha das Selvas (1984)
@@ -609,10 +597,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1855534.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1855499.mp4
 #EXTINF:-1 tvg-name="Jungle Cruise (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9E76j2DcQv8LdbX1Wa9jpbDBfw1.jpg" group-title="AVENTURA",Jungle Cruise (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1855407.mp4
-#EXTINF:-1 tvg-name="Tinker Bell 2 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//bKTfGR1ksZGusE1fsqr7WqzUGuw.jpg" group-title="AVENTURA",Tinker Bell 2 (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1855374.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo! e a Maldição do Monstro do Lago (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//13anKM1yMz5cSUKZ214dSJzUlVf.jpg" group-title="AVENTURA",Scooby-Doo! e a Maldição do Monstro do Lago (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1855054.mp4
+#EXTINF:-1 tvg-name="Harry Potter e as Relíquias da Morte - Parte 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//cx33TCxiNGcqIPjARGE7qkTxwMq.jpg" group-title="AVENTURA",Harry Potter e as Relíquias da Morte - Parte 1 (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1855040.mp4
 #EXTINF:-1 tvg-name="A Serpente Verde (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kKrdS3he8ckFWa0wySI8kfYHWw6.jpg" group-title="AVENTURA",A Serpente Verde (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1855021.mp4
 #EXTINF:-1 tvg-name="O Troll da Montanha (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//n9qC2hL61IcVYEGyRonx6qakJWw.jpg" group-title="AVENTURA",O Troll da Montanha (2022)
@@ -621,10 +609,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1855008.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1854978.mp4
 #EXTINF:-1 tvg-name="Mulan (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//72I82eKXCadZWEYygV9GkJOQNEq.jpg" group-title="AVENTURA",Mulan (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1854938.mp4
-#EXTINF:-1 tvg-name="A Origem (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//aGkgDTOfgiXUIWC52tjFUZnzrWZ.jpg" group-title="AVENTURA",A Origem (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1854879.mp4
-#EXTINF:-1 tvg-name="A Lenda de Ochi (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//WqxyyacuNBonVEm3VVh01BK1a3.jpg" group-title="AVENTURA",A Lenda de Ochi (2025)
-http://zzzip.lat:80/movie/65689527/29278256/1854866.mp4
 #EXTINF:-1 tvg-name="A Incrível História de Henry Sugar (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nfbHWkyrNKFGkOS0FtjiFNgnFS2.jpg" group-title="AVENTURA",A Incrível História de Henry Sugar (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1854856.mp4
 #EXTINF:-1 tvg-name="Fora de Alcance (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//vhjIndW3ukB8tTegjUCYV8j4WBr.jpg" group-title="AVENTURA",Fora de Alcance (2004)
@@ -659,6 +643,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1827687.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1827684.mp4
 #EXTINF:-1 tvg-name="A Estrada (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//8r0Kam2NyRD4s3QztRfjNssAjVy.jpg" group-title="AVENTURA",A Estrada (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1827675.mp4
+#EXTINF:-1 tvg-name="Batman 4 - Batman & Robin (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//6KbcLXpbV7GeblzB4lJCGkXPJni.jpg" group-title="AVENTURA",Batman 4 - Batman & Robin (1997)
+http://zzzip.lat:80/movie/65689527/29278256/1827672.mp4
 #EXTINF:-1 tvg-name="O Comboio do Medo (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//2b7oexm173SF1FSEq0DdgxZZNRH.jpg" group-title="AVENTURA",O Comboio do Medo (1977)
 http://zzzip.lat:80/movie/65689527/29278256/1827669.mp4
 #EXTINF:-1 tvg-name="Sou Espiao (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//amRZr5dkCEW8NWCXjyh537Cy9SV.jpg" group-title="AVENTURA",Sou Espiao (2002)
@@ -717,6 +703,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1827582.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1827576.mp4
 #EXTINF:-1 tvg-name="Triplo X 2 - Estado de Emergencia (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//eCXmQTNfnDehgjDsyLT1sDQ3qi.jpg" group-title="AVENTURA",Triplo X 2 - Estado de Emergencia (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1827570.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//eTdEaRjtVnFbd5KVhxLRfbYW46e.jpg" group-title="AVENTURA",Flash Gordon (1980)
+http://zzzip.lat:80/movie/65689527/29278256/1827567.mp4
 #EXTINF:-1 tvg-name="Ferias Frustradas (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//tnt6zhUzarBNgO49KJDodbeSkhl.jpg" group-title="AVENTURA",Ferias Frustradas (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1827564.mp4
 #EXTINF:-1 tvg-name="Robin Hood: O Principe dos Ladroes (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//e7iNpwTsxKGnKHdxPVWghD0Av7j.jpg" group-title="AVENTURA",Robin Hood: O Principe dos Ladroes (1991)
@@ -743,6 +731,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1827495.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1827489.mp4
 #EXTINF:-1 tvg-name="Survive (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//901kRttzfLScns7ss7RyKqG6d2A.jpg" group-title="AVENTURA",Survive (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1827479.mp4
+#EXTINF:-1 tvg-name="Skyline - Alem do Horizonte (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//3NGzheDMGkKN3G0INcAqVkQOMBn.jpg" group-title="AVENTURA",Skyline - Alem do Horizonte (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1827476.mp4
 #EXTINF:-1 tvg-name="Hero Dog: The Journey Home (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ybWtSFLVakBIVeAviZ6SsQKIuSv.jpg" group-title="AVENTURA",Hero Dog: The Journey Home (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1827473.mp4
 #EXTINF:-1 tvg-name="16 Quadras (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//tbWd6N4ORhDJxlMVO4vxRNEZtib.jpg" group-title="AVENTURA",16 Quadras (2006)
@@ -867,8 +857,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1827275.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1827273.mp4
 #EXTINF:-1 tvg-name="Comando Para Matar (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//vT77wA9hjpXcZk1EHFQZp6A1bdG.jpg" group-title="AVENTURA",Comando Para Matar (1985)
 http://zzzip.lat:80/movie/65689527/29278256/1827272.mp4
-#EXTINF:-1 tvg-name="Okja (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//qUQ7niG9S0cGr1DlMZqlgVBObWG.jpg" group-title="AVENTURA",Okja (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1827269.mp4
 #EXTINF:-1 tvg-name="Operação Zodíaco (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//tobYv4VtrbTO6BQ8a1MU88ndUuT.jpg" group-title="AVENTURA",Operação Zodíaco (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1827266.mp4
 #EXTINF:-1 tvg-name="A Lagoa Azul (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//44NpOB3zKwSKzu6mEDQY235rRxP.jpg" group-title="AVENTURA",A Lagoa Azul (1980)
@@ -1097,8 +1085,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1826906.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826903.mp4
 #EXTINF:-1 tvg-name="Gato Galáctico e O Feitiço do Tempo (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//iSoanhLW3APZ8O1FRinDP3a2Fax.jpg" group-title="AVENTURA",Gato Galáctico e O Feitiço do Tempo (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1826900.mp4
-#EXTINF:-1 tvg-name="X-Men 2 (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//tRDvoi7z7B6YdzoRcRQ8LwLA47q.jpg" group-title="AVENTURA",X-Men 2 (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1826896.mp4
 #EXTINF:-1 tvg-name="O Reino das Espadas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//1s7iFKwIJ1Skk9poFBZf4P0yQ9U.jpg" group-title="AVENTURA",O Reino das Espadas (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1826893.mp4
 #EXTINF:-1 tvg-name="Furia em Alto Mar (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ral7cnZBQZGFmGaJUxrpcY8Xj3l.jpg" group-title="AVENTURA",Furia em Alto Mar (2018)
@@ -1163,6 +1149,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826802.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826799.mp4
 #EXTINF:-1 tvg-name="Limite Da Honra (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//2KkljikwCjVVEAUJOw7n35Auo06.jpg" group-title="AVENTURA",Limite Da Honra (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1826793.mp4
+#EXTINF:-1 tvg-name="Paul: O Alien Fugitivo (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//yR9WqTWubNbCG58EjHObNui9COr.jpg" group-title="AVENTURA",Paul: O Alien Fugitivo (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1826790.mp4
 #EXTINF:-1 tvg-name="Naufrago (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//3w1YazNuAVFf4NF2XWxmOEPBwIZ.jpg" group-title="AVENTURA",Naufrago (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1826784.mp4
 #EXTINF:-1 tvg-name="Todos a Bordo (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//64btkEt7doxPzqtDsasn1Vi6P7J.jpg" group-title="AVENTURA",Todos a Bordo (1996)
@@ -1223,6 +1211,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826697.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826685.mp4
 #EXTINF:-1 tvg-name="Guerra dos Mundos (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//aU42RNFpLgXsg0Tsgo8g8RPji0N.jpg" group-title="AVENTURA",Guerra dos Mundos (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1826679.mp4
+#EXTINF:-1 tvg-name="Acampamento Intergaláctico (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bm77tBJy28DA1DzP7qExKOPWsEL.jpg" group-title="AVENTURA",Acampamento Intergaláctico (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1826676.mp4
 #EXTINF:-1 tvg-name="O Duelista (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//hgVcvfqhoulYlS47AsZdntvomCx.jpg" group-title="AVENTURA",O Duelista (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1826673.mp4
 #EXTINF:-1 tvg-name="Big Bad (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//wkOhKoHvOTpWj466njqyxfNw7Uk.jpg" group-title="AVENTURA",Big Bad (2016)
@@ -1343,8 +1333,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826502.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826501.mp4
 #EXTINF:-1 tvg-name="Dois Loucos com Sorte (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//g4FTVUnz6FYMX9dTjo3Y4S2p6O8.jpg" group-title="AVENTURA",Dois Loucos com Sorte (1983)
 http://zzzip.lat:80/movie/65689527/29278256/1826498.mp4
-#EXTINF:-1 tvg-name="Ivy e Bean (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//622G9bcbZWFT61ZUhPfZhhMKilq.jpg" group-title="AVENTURA",Ivy e Bean (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1826491.mp4
+#EXTINF:-1 tvg-name="Luccas Neto em: O Meu Aniversário (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jYvm8UD5ETdiUJ4rFGgfFdedgcS.jpg" group-title="AVENTURA",Luccas Neto em: O Meu Aniversário (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1826492.mp4
 #EXTINF:-1 tvg-name="Amor à Venda (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9NKPk1hk27BUWprS6PLAYJjfDMF.jpg" group-title="AVENTURA",Amor à Venda (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1826486.mp4
 #EXTINF:-1 tvg-name="Attack on Titan: O Último Ataque (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rSeFqgr6RibIxonuTHUeaj44shq.jpg" group-title="AVENTURA",Attack on Titan: O Último Ataque (2024)
@@ -1443,8 +1433,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1826316.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826314.mp4
 #EXTINF:-1 tvg-name="Pantera Negra (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ubXNpxL2ASSzY0f8Hxv08pOsV2L.jpg" group-title="AVENTURA",Pantera Negra (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1826312.mp4
-#EXTINF:-1 tvg-name="Hardcore: Missão Extrema (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//hWhH3rD0rzh9L1S9FMeHZkiChU9.jpg" group-title="AVENTURA",Hardcore: Missão Extrema (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1826310.mp4
 #EXTINF:-1 tvg-name="Strain 100 (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//7fZcnnokke1x5egp8vc5LPgzJvo.jpg" group-title="AVENTURA",Strain 100 (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1826307.mp4
 #EXTINF:-1 tvg-name="CaboBlanco (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//6hlsR7NmgNzqvwOKGIw0YjQz8HY.jpg" group-title="AVENTURA",CaboBlanco (1980)
@@ -1507,6 +1495,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826197.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826191.mp4
 #EXTINF:-1 tvg-name="Ayalaan (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//8nryykQqfU7yqTz4FD7uEBjseZp.jpg" group-title="AVENTURA",Ayalaan (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1826188.mp4
+#EXTINF:-1 tvg-name="O Ataque dos Dinossauros (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//nxmOSShhyLfy6HzfrxxHYOv8rly.jpg" group-title="AVENTURA",O Ataque dos Dinossauros (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1826185.mp4
 #EXTINF:-1 tvg-name="El Halcon Sed de Venganza (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nUCkSoWsL9L77HdLFLCTiEyJlO7.jpg" group-title="AVENTURA",El Halcon Sed de Venganza (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1826182.mp4
 #EXTINF:-1 tvg-name="Kamen Rider Gotchard The Future Daybreak (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//tC4qJ5WD5qS2hHNadZiV6niy59b.jpg" group-title="AVENTURA",Kamen Rider Gotchard The Future Daybreak (2024)
@@ -1577,6 +1567,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1826063.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1826060.mp4
 #EXTINF:-1 tvg-name="Vida de Cabra (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//7SxKUVCH0Ayd2hszViZYy6ct0ls.jpg" group-title="AVENTURA",Vida de Cabra (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1826057.mp4
+#EXTINF:-1 tvg-name="Surpresas da Vida (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//dbLyWQPdiGGBWWbxYvS3dMl5KGq.jpg" group-title="AVENTURA",Surpresas da Vida (2004)
+http://zzzip.lat:80/movie/65689527/29278256/1826050.mp4
 #EXTINF:-1 tvg-name="Anaconda - 2025 - 2025" tvg-logo="https://image.tmdb.org/t/p/w780/kmCobLPanFiLs2Klzjv37Ryh2vl.jpg" group-title="AVENTURA",Anaconda - 2025 - 2025
 http://zzzip.lat:80/movie/65689527/29278256/1826037.mp4
 #EXTINF:-1 tvg-name="Lost Horizon - (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//sBeKHgOtjDRNMHeF9oMR8gpx3k8.jpg" group-title="AVENTURA",Lost Horizon - (2025)
@@ -1769,6 +1761,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1825636.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825633.mp4
 #EXTINF:-1 tvg-name="Conexões Perigosas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cDrH885aF4cWcFvW4bYO5phBitd.jpg" group-title="AVENTURA",Conexões Perigosas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1825632.mp4
+#EXTINF:-1 tvg-name="Ressurreição (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//s94MQfIpOx2cqhbTBLBXEmjs5LL.jpg" group-title="AVENTURA",Ressurreição (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1825629.mp4
 #EXTINF:-1 tvg-name="Barbie (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yRRuLt7sMBEQkHsd1S3KaaofZn7.jpg" group-title="AVENTURA",Barbie (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1825627.mp4
 #EXTINF:-1 tvg-name="Desafio Mortal (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//iKYvaAj73SVuxDvhuDVqF9FUvVW.jpg" group-title="AVENTURA",Desafio Mortal (1996)
@@ -1893,10 +1887,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1825409.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825400.mp4
 #EXTINF:-1 tvg-name="Guardiões da Galáxia: Especial de Festas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uXuSnbuS215XeFnOkAdWMrADfDX.jpg" group-title="AVENTURA",Guardiões da Galáxia: Especial de Festas (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1825391.mp4
+#EXTINF:-1 tvg-name="Batman: A Alma do Dragão (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//ydnDIq7NLIzBb2dThiFaR5MAdKb.jpg" group-title="AVENTURA",Batman: A Alma do Dragão (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1825382.mp4
 #EXTINF:-1 tvg-name="Vale das Sombras (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//neC5rCxsdavveEkEaOiTWLSA39x.jpg" group-title="AVENTURA",Vale das Sombras (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1825379.mp4
-#EXTINF:-1 tvg-name="A Elefanta do Mágico (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//g7weieVLynnkcFqOWA5WAmjffNB.jpg" group-title="AVENTURA",A Elefanta do Mágico (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1825376.mp4
 #EXTINF:-1 tvg-name="007 - Permissão para Matar (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//cTRASi09SKtyzWrjmakEW3196IB.jpg" group-title="AVENTURA",007 - Permissão para Matar (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1825364.mp4
 #EXTINF:-1 tvg-name="Esquadrao Trovao (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//Aej7rR73kpAKce6XXBLeqijAwPD.jpg" group-title="AVENTURA",Esquadrao Trovao (2021)
@@ -1909,6 +1903,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1825348.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825345.mp4
 #EXTINF:-1 tvg-name="Team America - Detonando o Mundo (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//hMbrzhqknE9cxwNQW9FqFLOW49U.jpg" group-title="AVENTURA",Team America - Detonando o Mundo (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1825339.mp4
+#EXTINF:-1 tvg-name="Lara Croft: Tomb Raider - A Origem da Vida (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//hEt3GTGknWBtfnWQAlUS3vqMKE2.jpg" group-title="AVENTURA",Lara Croft: Tomb Raider - A Origem da Vida (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1825332.mp4
 #EXTINF:-1 tvg-name="Indiana Jones e a Última Cruzada (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//9H79Cq97WwiY7FB51jPH65sX3hp.jpg" group-title="AVENTURA",Indiana Jones e a Última Cruzada (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1825326.mp4
 #EXTINF:-1 tvg-name="As Fantásticas Aventuras de Spirou e Fantasio (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//oiAbUWmxH6C5o9pvhBSbkwOnhnu.jpg" group-title="AVENTURA",As Fantásticas Aventuras de Spirou e Fantasio (2018)
@@ -1943,8 +1939,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1825284.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825281.mp4
 #EXTINF:-1 tvg-name="Capitão América: O Primeiro Vingador (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//19wxfSXHhuJBRbbfUweCsfXFhpv.jpg" group-title="AVENTURA",Capitão América: O Primeiro Vingador (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1825278.mp4
-#EXTINF:-1 tvg-name="Aladim e a Lâmpada Maravilhosa (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//qLSJZGAABk04NgdPzWWy8dm1Oj8.jpg" group-title="AVENTURA",Aladim e a Lâmpada Maravilhosa (1973)
-http://zzzip.lat:80/movie/65689527/29278256/1825276.mp4
 #EXTINF:-1 tvg-name="DOA: Vivo ou Morto (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//d9QRrN4v4oDQJQ9xPSnHFyg4VY0.jpg" group-title="AVENTURA",DOA: Vivo ou Morto (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1825271.mp4
 #EXTINF:-1 tvg-name="Conexão Jamaica (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//hYTJI6uGhCg6mDTHNOdHkKVr7At.jpg" group-title="AVENTURA",Conexão Jamaica (2002)
@@ -2053,26 +2047,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1825064.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1825063.mp4
 #EXTINF:-1 tvg-name="Godzilla: O Devorador de Planetas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2F2rxcQJT9OXqsnWt5TcE2fe6Fw.jpg" group-title="AVENTURA",Godzilla: O Devorador de Planetas (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1825044.mp4
-#EXTINF:-1 tvg-name="O Gato de Botas: Os Tres Diabos (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//ptvbHUWpU8Nh6vrmSvjx4ESDgfC.jpg" group-title="AVENTURA",O Gato de Botas: Os Tres Diabos (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1825038.mp4
-#EXTINF:-1 tvg-name="Berserk - A Era de Ouro, Ato 2: A Batalha de Doldrey (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//6ytPHimWtZDVObGcSmazMo4noRc.jpg" group-title="AVENTURA",Berserk - A Era de Ouro, Ato 2: A Batalha de Doldrey (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1824856.mp4
 #EXTINF:-1 tvg-name="Fullmetal Alchemist o Filme  O Conquistador de Shamballa (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//t8VeWYzNDvaCAf74Imkg3kaXvwc.jpg" group-title="AVENTURA",Fullmetal Alchemist o Filme  O Conquistador de Shamballa (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1824853.mp4
 #EXTINF:-1 tvg-name="LEGO Super Herois DC: O Flash (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//eCGkQ9PNrr93qklsj3wh9C8Ni1M.jpg" group-title="AVENTURA",LEGO Super Herois DC: O Flash (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1824812.mp4
 #EXTINF:-1 tvg-name="Balto 3: Nas Asas do Destino (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//3tKVHAMFTajrSLfU6gUgdubiXBG.jpg" group-title="AVENTURA",Balto 3: Nas Asas do Destino (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1824786.mp4
-#EXTINF:-1 tvg-name="Lupin III: O Castelo de Cagliostro (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//ljUAzMUhEVf2qXKgCBm61WJmV0J.jpg" group-title="AVENTURA",Lupin III: O Castelo de Cagliostro (1979)
-http://zzzip.lat:80/movie/65689527/29278256/1824764.mp4
 #EXTINF:-1 tvg-name="Sakura Card Captor O Filme (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//xeqiNcEKOXMwpdr2y9xJDIaXWlM.jpg" group-title="AVENTURA",Sakura Card Captor O Filme (1999)
 http://zzzip.lat:80/movie/65689527/29278256/1824757.mp4
 #EXTINF:-1 tvg-name="Arthur e a Guerra dos Dois Mundos (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//fu7luWwrs8uKiOjTv9aCvJ9pYrB.jpg" group-title="AVENTURA",Arthur e a Guerra dos Dois Mundos (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1824606.mp4
 #EXTINF:-1 tvg-name="Carros (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//d3a9nafpB6rUWckVptwpTJ0Sy0l.jpg" group-title="AVENTURA",Carros (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1824594.mp4
-#EXTINF:-1 tvg-name="Octonautas e o Circulo de Fogo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//aGFtQaLlhpQ2zmmx9dcx8dNYLuI.jpg" group-title="AVENTURA",Octonautas e o Circulo de Fogo (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1824568.mp4
+#EXTINF:-1 tvg-name="Shrek 3 (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//4qVzBuD2ZbOZChMSnVlMGgT7xhS.jpg" group-title="AVENTURA",Shrek 3 (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1824590.mp4
 #EXTINF:-1 tvg-name="Sakura Card Captors: A Carta Selada (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//eYzuGrMJUoEHqzYOW6hZUwlj41h.jpg" group-title="AVENTURA",Sakura Card Captors: A Carta Selada (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1824522.mp4
 #EXTINF:-1 tvg-name="A Abelhinha Maya: O Filme (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//68ot38BwgfZjkIYRiuvXCtKDxCL.jpg" group-title="AVENTURA",A Abelhinha Maya: O Filme (2018)
@@ -2087,26 +2075,36 @@ http://zzzip.lat:80/movie/65689527/29278256/1824323.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1824319.mp4
 #EXTINF:-1 tvg-name="Alice no Pais das Maravilhas (1951)" tvg-logo="https://image.tmdb.org/t/p/w500//lgnBkVe1PNLgFRgaeBeB2Vgb63M.jpg" group-title="AVENTURA",Alice no Pais das Maravilhas (1951)
 http://zzzip.lat:80/movie/65689527/29278256/1824263.mp4
-#EXTINF:-1 tvg-name="Kung Fu Panda 3 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//veg496jJXgEgdYV8avk3m6ZjOEg.jpg" group-title="AVENTURA",Kung Fu Panda 3 (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1824174.mp4
 #EXTINF:-1 tvg-name="Racetime - Hora da Corrida (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ql1LTDbfa5InwtvIdkzORxUZdTL.jpg" group-title="AVENTURA",Racetime - Hora da Corrida (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1824151.mp4
 #EXTINF:-1 tvg-name="Um Time Show de Bola (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//9JexevmMkDLaRTa8JalJt7UIlue.jpg" group-title="AVENTURA",Um Time Show de Bola (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1824059.mp4
+#EXTINF:-1 tvg-name="Voando Alto (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//in8pqzzRf7FzLtpU9FvPrznDtjU.jpg" group-title="AVENTURA",Voando Alto (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1823878.mp4
 #EXTINF:-1 tvg-name="Tico e Teco: Defensores da Lei (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bOYRRVe9jhlwU8hAZ53Kg0vhIH4.jpg" group-title="AVENTURA",Tico e Teco: Defensores da Lei (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1823806.mp4
 #EXTINF:-1 tvg-name="Princesa por Acidente (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//bzl8Z3PdFQscUI568ZvGb0y5d9U.jpg" group-title="AVENTURA",Princesa por Acidente (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823790.mp4
+#EXTINF:-1 tvg-name="Bernardo e Bianca (1977)" tvg-logo="https://image.tmdb.org/t/p/w500//wQzrtMYlWgiirWSx9Sf19UUtkV0.jpg" group-title="AVENTURA",Bernardo e Bianca (1977)
+http://zzzip.lat:80/movie/65689527/29278256/1823710.mp4
+#EXTINF:-1 tvg-name="Homem-Aranha: Através do Aranhaverso (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4CwKj1fw33BXYzxvrpM3GlAhK4L.jpg" group-title="AVENTURA",Homem-Aranha: Através do Aranhaverso (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1823619.mp4
 #EXTINF:-1 tvg-name="A Família Mitchell e a Revolta das Máquinas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//k1p10mLm1uM1jqR7RlzB0SalD00.jpg" group-title="AVENTURA",A Família Mitchell e a Revolta das Máquinas (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1823562.mp4
-#EXTINF:-1 tvg-name="OFilho de Batman 3 - Sangue Ruim - (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//ngM7Ht2Tt5sEr8CgEPAbrk4vxSp.jpg" group-title="AVENTURA",OFilho de Batman 3 - Sangue Ruim - (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1823447.mp4
+#EXTINF:-1 tvg-name="Super Mario Bros.: O Filme (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ktU3MIeZtuEVRlMftgp0HMX2WR7.jpg" group-title="AVENTURA",Super Mario Bros.: O Filme (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1823532.mp4
+#EXTINF:-1 tvg-name="SK8 the Infinity EXTRA PART (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//onKVHe85Jcgj4oS8BTwEsBXeXHr.jpg" group-title="AVENTURA",SK8 the Infinity EXTRA PART (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1823505.mp4
+#EXTINF:-1 tvg-name="Viagem para Agartha (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//hgjyoE10IrjpkQ34qWNN1mWmNCT.jpg" group-title="AVENTURA",Viagem para Agartha (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1823487.mp4
 #EXTINF:-1 tvg-name="James e o Pessego Gigante (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//nojnXRyJzw7vRR8zXIDlkjCoIcX.jpg" group-title="AVENTURA",James e o Pessego Gigante (1996)
 http://zzzip.lat:80/movie/65689527/29278256/1823395.mp4
 #EXTINF:-1 tvg-name="Mosley (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//xRWDliPINkVz5IRl4mCbJFCsQf4.jpg" group-title="AVENTURA",Mosley (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823391.mp4
 #EXTINF:-1 tvg-name="A Morte e o Retorno do Superman (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//wSyRR0OyYg9i1dHrdelmM64Y3Yw.jpg" group-title="AVENTURA",A Morte e o Retorno do Superman (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1823259.mp4
+#EXTINF:-1 tvg-name="Ranma 1 2 Filme 2  Nihao My Concubine (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//wmYWCVWCM81XiQTI0I7EWG5y5ur.jpg" group-title="AVENTURA",Ranma 1 2 Filme 2  Nihao My Concubine (1992)
+http://zzzip.lat:80/movie/65689527/29278256/1823130.mp4
 #EXTINF:-1 tvg-name="Atlantis - O Reino Perdido (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//w1vzOcucm5O2SrIQZDmhb0RCioh.jpg" group-title="AVENTURA",Atlantis - O Reino Perdido (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1823127.mp4
 #EXTINF:-1 tvg-name="Liga da Justiça: Mundo Bélico (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yxXOMGosmqgjFicfmde61wnwQQ4.jpg" group-title="AVENTURA",Liga da Justiça: Mundo Bélico (2023)
@@ -2115,20 +2113,24 @@ http://zzzip.lat:80/movie/65689527/29278256/1823055.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1823022.mp4
 #EXTINF:-1 tvg-name="Scooby-Doo e o Fantasma Gourmet (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//izIxXz7oWmqZagyp5PHEhfinp1V.jpg" group-title="AVENTURA",Scooby-Doo e o Fantasma Gourmet (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1822994.mp4
-#EXTINF:-1 tvg-name="A Era do Gelo: As Aventuras de Buck (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//1iVjKCGHPVNj7IQVB1DdpL8U7Y8.jpg" group-title="AVENTURA",A Era do Gelo: As Aventuras de Buck (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1822940.mp4
+#EXTINF:-1 tvg-name="My Hero Academia: Agora é a Sua Vez (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//lA1ph3BIWgQq0asDYxAxFLtxzx1.jpg" group-title="AVENTURA",My Hero Academia: Agora é a Sua Vez (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1822922.mp4
 #EXTINF:-1 tvg-name="Dragões: O Presente do Fúria da Noite (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//4t0fdGGLEg94AFGlBHATqSb8OGy.jpg" group-title="AVENTURA",Dragões: O Presente do Fúria da Noite (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1822862.mp4
 #EXTINF:-1 tvg-name="Divertida Mente (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//4Kg34KTlnoHvjLzD7ji2jUSouvD.jpg" group-title="AVENTURA",Divertida Mente (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1822829.mp4
 #EXTINF:-1 tvg-name="O Peixe Grande & Begonia (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//5XoJpNKo3N7M7wV76q8t3bXhskn.jpg" group-title="AVENTURA",O Peixe Grande & Begonia (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1822802.mp4
+#EXTINF:-1 tvg-name="Pets em Ação! (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//15qZcDm6v9QB8Wcx8su3KNOPKH2.jpg" group-title="AVENTURA",Pets em Ação! (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1822754.mp4
 #EXTINF:-1 tvg-name="Missão Antena: Uma Aventura Intergaláctica (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ishu8UT71z7YNWCRuYvdKcDhf9r.jpg" group-title="AVENTURA",Missão Antena: Uma Aventura Intergaláctica (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1822751.mp4
 #EXTINF:-1 tvg-name="SPY x FAMILY CÓDIGO: Branco (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//thGaW3UXecNJAEdB6rs8sC45JWv.jpg" group-title="AVENTURA",SPY x FAMILY CÓDIGO: Branco (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1822709.mp4
-#EXTINF:-1 tvg-name="BoBoiBoy Movie 2 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//9Pg0W8imUq8ISQEdmIFCTaP9XUS.jpg" group-title="AVENTURA",BoBoiBoy Movie 2 (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1822601.mp4
+#EXTINF:-1 tvg-name="Ze Colmeia - O Filme (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg" group-title="AVENTURA",Ze Colmeia - O Filme (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1822679.mp4
+#EXTINF:-1 tvg-name="Bee Movie: A História de uma Abelha (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//nr057R7XSUfee19fhxmumsh0Yps.jpg" group-title="AVENTURA",Bee Movie: A História de uma Abelha (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1822595.mp4
 #EXTINF:-1 tvg-name="Cinderela e o Principe Secreto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//caMtietnPdDz8EHSgH3nzijhEws.jpg" group-title="AVENTURA",Cinderela e o Principe Secreto (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1822550.mp4
 #EXTINF:-1 tvg-name="A Fuga das Galinhas: A Ameaça dos Nuggets (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8O7qM2ue5VHPsu1FFbZSRMpCqwY.jpg" group-title="AVENTURA",A Fuga das Galinhas: A Ameaça dos Nuggets (2023)
