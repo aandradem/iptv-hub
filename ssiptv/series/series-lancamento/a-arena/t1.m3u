@@ -1,8 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A Arena S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/vX7ExSksCP8wD1ma8DfhjQitxN7.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E01
+http://zzzip.lat:80/series/65689527/29278256/2432096.mp4
 #EXTINF:-1 tvg-name="A Arena S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/2PAn7ieLREWkteynCqV5haHqpTd.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E02
 http://zzzip.lat:80/series/65689527/29278256/2431729.mp4
+#EXTINF:-1 tvg-name="A Arena S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/fKf0DL56QJLHC52kkBDLdIOfmSM.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E03
+http://zzzip.lat:80/series/65689527/29278256/2432097.mp4
 #EXTINF:-1 tvg-name="A Arena S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/t3gxd06eQM6ZHSvoF3SYfJQNUIS.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E04
 http://zzzip.lat:80/series/65689527/29278256/2431730.mp4
+#EXTINF:-1 tvg-name="A Arena S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/eybKvrU5WCYcYb3hHw7DTUYvHvx.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E05
+http://zzzip.lat:80/series/65689527/29278256/2432098.mp4
 #EXTINF:-1 tvg-name="A Arena S01E06" tvg-logo="https://image.tmdb.org/t/p/w300/iFQJeLxUz6nQHqlhgVJ1cKLPyqU.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E06
 http://zzzip.lat:80/series/65689527/29278256/2394653.mp4
 #EXTINF:-1 tvg-name="A Arena S01E07" tvg-logo="https://image.tmdb.org/t/p/w300/tGuL8IdYLJJC8ovHKfhgK8BLel7.jpg" group-title="SERIES | LANÇAMENTO",A Arena S01E07
