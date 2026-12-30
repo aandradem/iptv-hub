@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Em Outras Dimensões (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gOlMgD9k9d34kQbWEDXVlM31gPA.jpg" group-title="FICÇÃO CIENTÍFICA",Em Outras Dimensões (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433884.mp4
+#EXTINF:-1 tvg-name="Ano 10 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//8pqRxtI9IthGmJCZ1i1y2RWkAch.jpg" group-title="FICÇÃO CIENTÍFICA",Ano 10 (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433877.mp4
 #EXTINF:-1 tvg-name="A Espada da Vingança (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gfLdd7DC1zVSDdcb2TgZumTjJLK.jpg" group-title="FICÇÃO CIENTÍFICA",A Espada da Vingança (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2433764.mp4
 #EXTINF:-1 tvg-name="A Última Esperança da Terra (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//qlt65C43HeoDm5K5gYBtT20OeA1.jpg" group-title="FICÇÃO CIENTÍFICA",A Última Esperança da Terra (1971)

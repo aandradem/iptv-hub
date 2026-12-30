@@ -1,6 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Inferno na torre (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//mFM1GbrRrT3DWUFFo8koSITFnYe.jpg" group-title="AÇÃO",Inferno na torre (1974)
-http://zzzip.lat:80/movie/65689527/29278256/2431695.mp4
+#EXTINF:-1 tvg-name="Um Novo Dia para Lutar (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//xtHHVT0yhF30UtVM6m7gmZqda7V.jpg" group-title="AÇÃO",Um Novo Dia para Lutar (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433873.mp4
+#EXTINF:-1 tvg-name="Silencioso e Mortal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rb4uF0XpLJ4ZXI6Zh5HR7siIow5.jpg" group-title="AÇÃO",Silencioso e Mortal (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433861.mp4
+#EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mefkaNjQdM4pSKN79Rp3se28OQn.jpg" group-title="AÇÃO",Ninguém Mexe com a Vovó (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433857.mp4
 #EXTINF:-1 tvg-name="Tornado de Fogo (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//22KdiH4B6VuFyTuDMaUcRDtqHsW.jpg" group-title="AÇÃO",Tornado de Fogo (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2427677.mp4
 #EXTINF:-1 tvg-name="Na Mão do Palhaço (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//uXJaDCNVBGM4yBsyIZvlg6zzJYd.jpg" group-title="AÇÃO",Na Mão do Palhaço (2024)
@@ -17,10 +21,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2424755.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2421605.mp4
 #EXTINF:-1 tvg-name="Cidade em Chamas (1979)" tvg-logo="https://image.tmdb.org/t/p/w500//AlSaxV84P4yEU4kuYBEQAFmtbB5.jpg" group-title="AÇÃO",Cidade em Chamas (1979)
 http://zzzip.lat:80/movie/65689527/29278256/2421597.mp4
-#EXTINF:-1 tvg-name="Fúria de Vingança (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//ltJD95v3n6nwgxyueNrpVXCScDp.jpg" group-title="AÇÃO",Fúria de Vingança (1982)
-http://zzzip.lat:80/movie/65689527/29278256/2421592.mp4
 #EXTINF:-1 tvg-name="Desta Vez Te Agarro (1980)" tvg-logo="https://image.tmdb.org/t/p/w500//cYNZM1xdhOH6NybMcX9E1LPOl3l.jpg" group-title="AÇÃO",Desta Vez Te Agarro (1980)
 http://zzzip.lat:80/movie/65689527/29278256/2421587.mp4
+#EXTINF:-1 tvg-name="Agora Você Não Escapa (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//ec6qP3Mn2u2XUqHnkxoZYbM33iF.jpg" group-title="AÇÃO",Agora Você Não Escapa (1983)
+http://zzzip.lat:80/movie/65689527/29278256/2421570.mp4
 #EXTINF:-1 tvg-name="O Templo do Dragão (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//5NwhAvXqaVDacl3fvXlfsYXt8Dw.jpg" group-title="AÇÃO",O Templo do Dragão (1978)
 http://zzzip.lat:80/movie/65689527/29278256/2421564.mp4
 #EXTINF:-1 tvg-name="O Alvo de Quatro Estrelas (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//r0y6ALbeGCYzBbQot3LIj5WpEfp.jpg" group-title="AÇÃO",O Alvo de Quatro Estrelas (1978)
@@ -45,8 +49,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2420204.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2420199.mp4
 #EXTINF:-1 tvg-name="Era Uma Vez na China 2 (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//jvrQXnpgSpKXQ3fkz5p6RV8jZJa.jpg" group-title="AÇÃO",Era Uma Vez na China 2 (1992)
 http://zzzip.lat:80/movie/65689527/29278256/2420190.mp4
-#EXTINF:-1 tvg-name="Payback (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//zUP4zb2XeGOEE6TKJjLMsq8lYBq.jpg" group-title="AÇÃO",Payback (1991)
-http://zzzip.lat:80/movie/65689527/29278256/2420184.mp4
+#EXTINF:-1 tvg-name="Uma Cilada Implacável (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//9JGsiUlDcopSuCcd1CCaKSyQaeB.jpg" group-title="AÇÃO",Uma Cilada Implacável (1994)
+http://zzzip.lat:80/movie/65689527/29278256/2420187.mp4
 #EXTINF:-1 tvg-name="Era Uma Vez na China e na América (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//6hSNNOwJIYkNXYjn6yhJPCd9oio.jpg" group-title="AÇÃO",Era Uma Vez na China e na América (1997)
 http://zzzip.lat:80/movie/65689527/29278256/2419355.mp4
 #EXTINF:-1 tvg-name="Lutar ou Morrer (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//fgn7eFNxaE05jYIaFWoNaLZyfBn.jpg" group-title="AÇÃO",Lutar ou Morrer (1994)
@@ -59,8 +63,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2418478.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2417893.mp4
 #EXTINF:-1 tvg-name="Rede de Intrigas (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//qXdHumJpMh8p7r0urhzfZyq44An.jpg" group-title="AÇÃO",Rede de Intrigas (2009)
 http://zzzip.lat:80/movie/65689527/29278256/2413663.mp4
-#EXTINF:-1 tvg-name="Cidade do Crime (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//dQ7Fr2amTUigFLH55eTRlzVJL9y.jpg" group-title="AÇÃO",Cidade do Crime (2009)
-http://zzzip.lat:80/movie/65689527/29278256/2413662.mp4
 #EXTINF:-1 tvg-name="O infiltrado (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//AoUVvVDnOzhkE3xZD9kv6HDrrf2.jpg" group-title="AÇÃO",O infiltrado (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2412873.mp4
 #EXTINF:-1 tvg-name="Quatro Homens e um Destino (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//7FJg0lEtMlpEXkjymbVVvvWjwEk.jpg" group-title="AÇÃO",Quatro Homens e um Destino (2025)
@@ -77,12 +79,14 @@ http://zzzip.lat:80/movie/65689527/29278256/2399747.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2398346.mp4
 #EXTINF:-1 tvg-name="O Destruidor (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5JHPHQxcE1b0W2Spbncq5uJKW7i.jpg" group-title="AÇÃO",O Destruidor (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2397835.mp4
+#EXTINF:-1 tvg-name="Fogo Contra Fogo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//kziBJGQFo9f0Vkj9s37qI0G9I0I.jpg" group-title="AÇÃO",Fogo Contra Fogo (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2394187.mp4
 #EXTINF:-1 tvg-name="Shootfighter 2 (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//s7NTQD72ZV5Y5hTPdNjBnhqJR1o.jpg" group-title="AÇÃO",Shootfighter 2 (1996)
 http://zzzip.lat:80/movie/65689527/29278256/2394183.mp4
-#EXTINF:-1 tvg-name="Suando Frio (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//fgPC0xS3o6J5eWFwetssfSD2SEK.jpg" group-title="AÇÃO",Suando Frio (1999)
-http://zzzip.lat:80/movie/65689527/29278256/2394181.mp4
 #EXTINF:-1 tvg-name="Vingança Sem Limites (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//yWIIlDEij3CSDoDR7qws6mNKzQS.jpg" group-title="AÇÃO",Vingança Sem Limites (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2394177.mp4
+#EXTINF:-1 tvg-name="Operação Kickbox 3 - Sem Retorno (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//kUZ2Hbj2Gjpou5uQVzgqh2ELZiK.jpg" group-title="AÇÃO",Operação Kickbox 3 - Sem Retorno (1995)
+http://zzzip.lat:80/movie/65689527/29278256/2394175.mp4
 #EXTINF:-1 tvg-name="Balas de Sangue (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//xkdFa5Efmk029FGs8p6R7ACm9W7.jpg" group-title="AÇÃO",Balas de Sangue (2006)
 http://zzzip.lat:80/movie/65689527/29278256/2394173.mp4
 #EXTINF:-1 tvg-name="Caça ao Terrorista (1997) (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//cVUdI7GvuWdx9KDLr4LJsV6PepJ.jpg" group-title="AÇÃO",Caça ao Terrorista (1997) (1997)
@@ -123,8 +127,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2387864.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387860.mp4
 #EXTINF:-1 tvg-name="Soldier Boyz (1995) (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//8FhrAIxW1uqab1Km7GnWNq5MY91.jpg" group-title="AÇÃO",Soldier Boyz (1995) (1995)
 http://zzzip.lat:80/movie/65689527/29278256/2387845.mp4
-#EXTINF:-1 tvg-name="Vampiros - Os Mortos (2002) (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//bxcw88tJpbWGHTiRkOuHV4xzXRS.jpg" group-title="AÇÃO",Vampiros - Os Mortos (2002) (2002)
-http://zzzip.lat:80/movie/65689527/29278256/2387838.mp4
 #EXTINF:-1 tvg-name="A Luta da Minha Vida (2019) (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//p48nL4Hus5NxRkM1cyN85Aha8jq.jpg" group-title="AÇÃO",A Luta da Minha Vida (2019) (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2387775.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 249: Dern vs. Ribas 2 [Card Completo] (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//yhRcGVGkxhyqRz0BQZfdQQE5sE1.jpg" group-title="AÇÃO",UFC Fight Night 249: Dern vs. Ribas 2 [Card Completo] (2025) (2025)
@@ -137,6 +139,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2387727.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387711.mp4
 #EXTINF:-1 tvg-name="Arábia (1922)" tvg-logo="https://image.tmdb.org/t/p/w500//spNLBwakqMnzxc5WigqCzT59G17.jpg" group-title="AÇÃO",Arábia (1922)
 http://zzzip.lat:80/movie/65689527/29278256/2387672.mp4
+#EXTINF:-1 tvg-name="Anjos da Morte (2006) (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//ibnEmQBkRamIj4NcnFdU0sYNzMk.jpg" group-title="AÇÃO",Anjos da Morte (2006) (2006)
+http://zzzip.lat:80/movie/65689527/29278256/2387665.mp4
 #EXTINF:-1 tvg-name="Assalto! - 0" tvg-logo="https://image.tmdb.org/t/p/w500//qau4xA1zi1pooxG7hItZSQDZymI.jpg" group-title="AÇÃO",Assalto! - 0
 http://zzzip.lat:80/movie/65689527/29278256/2387568.mp4
 #EXTINF:-1 tvg-name="A Batalha de Seattle (2007) (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//p64oKvnAZBghDXDxGZiq1B0rXJa.jpg" group-title="AÇÃO",A Batalha de Seattle (2007) (2007)
@@ -145,20 +149,14 @@ http://zzzip.lat:80/movie/65689527/29278256/2387554.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387552.mp4
 #EXTINF:-1 tvg-name="Fuga Mortal (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//gdgFBqn22rTxsZV4fiomg9yt8xU.jpg" group-title="AÇÃO",Fuga Mortal (1993)
 http://zzzip.lat:80/movie/65689527/29278256/2387540.mp4
-#EXTINF:-1 tvg-name="Resgate em Alta Velocidade (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//rDfAnAM4eT460LtKpuYyuMx6a6a.jpg" group-title="AÇÃO",Resgate em Alta Velocidade (2020)
-http://zzzip.lat:80/movie/65689527/29278256/2387529.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 255: Edwards vs. Brady [Card Completo] (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//AxsKPUehJJXdRDWmM16AbULP21.jpg" group-title="AÇÃO",UFC Fight Night 255: Edwards vs. Brady [Card Completo] (2025) (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2387514.mp4
 #EXTINF:-1 tvg-name="Código 3 (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//gIAYMDb5mIAeCAj76q1sRsKjkzo.jpg" group-title="AÇÃO",Código 3 (2025) (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2387513.mp4
-#EXTINF:-1 tvg-name="Sequestro em Hollywood (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vfWrde6F4uO62vDnAVF5yn3hjUZ.jpg" group-title="AÇÃO",Sequestro em Hollywood (2025) (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2387488.mp4
-#EXTINF:-1 tvg-name="Império dos Lobos (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//l1swPpW5XucfzLTEkYfp7D4Aj22.jpg" group-title="AÇÃO",Império dos Lobos (2005) (2005)
-http://zzzip.lat:80/movie/65689527/29278256/2387473.mp4
-#EXTINF:-1 tvg-name="Velozes e Furiosos (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//731NMB4a85McIYcftPtbH4D3l5x.jpg" group-title="AÇÃO",Velozes e Furiosos (1954)
-http://zzzip.lat:80/movie/65689527/29278256/2387431.mp4
 #EXTINF:-1 tvg-name="Hardflip (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//At3R00Jvpf3W03oWSYmplKjyWGZ.jpg" group-title="AÇÃO",Hardflip (2012) (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2387415.mp4
+#EXTINF:-1 tvg-name="Rampage 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//6R7xF3a3GO3h0NqxJMJeVgWzKWA.jpg" group-title="AÇÃO",Rampage 2 (2014)
+http://zzzip.lat:80/movie/65689527/29278256/2387413.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 248: Yan vs. Figueiredo [Card Principal] (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//jEN2w7RzcSh5tyRANwZWciYFZl5.jpg" group-title="AÇÃO",UFC Fight Night 248: Yan vs. Figueiredo [Card Principal] (2024) (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2387335.mp4
 #EXTINF:-1 tvg-name="Agente 86: Bruce E Lloyd - Fora De Controle (2008) (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//trazfJKPyhC6PVSFnzHmegYzw4i.jpg" group-title="AÇÃO",Agente 86: Bruce E Lloyd - Fora De Controle (2008) (2008)
@@ -171,12 +169,12 @@ http://zzzip.lat:80/movie/65689527/29278256/2387271.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2387266.mp4
 #EXTINF:-1 tvg-name="Operação Kickbox (1989) (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//nwSYrDWuU7aqvz6x00yzerLaKiD.jpg" group-title="AÇÃO",Operação Kickbox (1989) (1989)
 http://zzzip.lat:80/movie/65689527/29278256/2387249.mp4
+#EXTINF:-1 tvg-name="88 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//fXJgvXGj1kkiLQd3qcntZFzIx2B.jpg" group-title="AÇÃO",88 (2015)
+http://zzzip.lat:80/movie/65689527/29278256/2387235.mp4
 #EXTINF:-1 tvg-name="A Última Bala (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//ynH8MV6qUCg4wBQpjx7rlJ1VaeM.jpg" group-title="AÇÃO",A Última Bala (2012) (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2387228.mp4
-#EXTINF:-1 tvg-name="Brincando com a Morte (1997) (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//zvsHx3BXi0Mlm4s9C3dA4k5OLzF.jpg" group-title="AÇÃO",Brincando com a Morte (1997) (1997)
-http://zzzip.lat:80/movie/65689527/29278256/2387215.mp4
-#EXTINF:-1 tvg-name="A Noite dos Demônios (2009) (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//3OlNfFL0tNUh2SbXI6Qn6Mhbc2M.jpg" group-title="AÇÃO",A Noite dos Demônios (2009) (2009)
-http://zzzip.lat:80/movie/65689527/29278256/2387191.mp4
+#EXTINF:-1 tvg-name="O Grande Golpe (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//jty9uFw9LOmE7jz5WLe2NNSXqOy.jpg" group-title="AÇÃO",O Grande Golpe (2012) (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2387211.mp4
 #EXTINF:-1 tvg-name="Conspiração Terrorista (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//a7LmukJhbVkcHuDQtgWkcKqs9Sz.jpg" group-title="AÇÃO",Conspiração Terrorista (2017) (2017)
 http://zzzip.lat:80/movie/65689527/29278256/2387185.mp4
 #EXTINF:-1 tvg-name="Tempos de Violência (2005) (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//oqZj7WOAJSj0Lvp5cotjV4JIP25.jpg" group-title="AÇÃO",Tempos de Violência (2005) (2005)
@@ -221,10 +219,14 @@ http://zzzip.lat:80/movie/65689527/29278256/2386665.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2386636.mp4
 #EXTINF:-1 tvg-name="Entrevista com Hitman (2012) (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//tTMRZ9Ten5jdUTmGtZKq0xT8aMw.jpg" group-title="AÇÃO",Entrevista com Hitman (2012) (2012)
 http://zzzip.lat:80/movie/65689527/29278256/2386608.mp4
+#EXTINF:-1 tvg-name="Territorio Hostil (2025) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//A3jjECLQCFdg6yCnots7iKsk9Fu.jpg" group-title="AÇÃO",Territorio Hostil (2025) (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2385611.mp4
 #EXTINF:-1 tvg-name="పుష్పా 2 - The Rule (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//759mIIerY4Njb8uPoj7AIXGSNh3.jpg" group-title="AÇÃO",పుష్పా 2 - The Rule (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2385214.mp4
 #EXTINF:-1 tvg-name="O Novato (2003) (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//mmdSe4CesT9Qcv42ecTn1TIjB1M.jpg" group-title="AÇÃO",O Novato (2003) (2003)
 http://zzzip.lat:80/movie/65689527/29278256/2384125.mp4
+#EXTINF:-1 tvg-name="Rota Mortal (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//HcEocHjjJ1O0iZ4cNOJSgU2AHM.jpg" group-title="AÇÃO",Rota Mortal (2024) (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2384124.mp4
 #EXTINF:-1 tvg-name="Resgate Final (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//1PTqDXXvmqlQxgbHePuB96GI72t.jpg" group-title="AÇÃO",Resgate Final (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2383764.mp4
 #EXTINF:-1 tvg-name="O Retorno de Davy Crockett (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//r3eg88OcnLcCihQdaW3IAOlui4F.jpg" group-title="AÇÃO",O Retorno de Davy Crockett (2024)
@@ -235,8 +237,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2382157.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2382031.mp4
 #EXTINF:-1 tvg-name="O Detonador (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//QTM1kdNzoPlu1yGLUYyiKZwSG.jpg" group-title="AÇÃO",O Detonador (2006)
 http://zzzip.lat:80/movie/65689527/29278256/2381092.mp4
-#EXTINF:-1 tvg-name="Pandora (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1qezEuwiVS4Q5YSFcCDI4BjSRM0.jpg" group-title="AÇÃO",Pandora (2016)
-http://zzzip.lat:80/movie/65689527/29278256/2381090.mp4
+#EXTINF:-1 tvg-name="A Garota Final (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//rPrmyjLt0qRb1FlDZen6RCfsfwl.jpg" group-title="AÇÃO",A Garota Final (2015)
+http://zzzip.lat:80/movie/65689527/29278256/2381091.mp4
 #EXTINF:-1 tvg-name="A Revanche (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//maUErDOCo9fccqiHzvjJoQ8sXxh.jpg" group-title="AÇÃO",A Revanche (2014)
 http://zzzip.lat:80/movie/65689527/29278256/2367801.mp4
 #EXTINF:-1 tvg-name="GWF Women's Wrestling Revolution 5 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//cBzEe0yYVeAw8ZngVdesKqdNxaQ.jpg" group-title="AÇÃO",GWF Women's Wrestling Revolution 5 (2017)
@@ -245,10 +247,10 @@ http://zzzip.lat:80/movie/65689527/29278256/2367545.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2367544.mp4
 #EXTINF:-1 tvg-name="C.I.C. - Central de Inteligência Cearense (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//x3Tdt3yawUlNQfoBq8JIYxuNPpd.jpg" group-title="AÇÃO",C.I.C. - Central de Inteligência Cearense (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2367543.mp4
-#EXTINF:-1 tvg-name="96 Minutos [L] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5HefFZDvzHAR4qWEMExLfyM0qLs.jpg" group-title="AÇÃO",96 Minutos [L] (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2367542.mp4
 #EXTINF:-1 tvg-name="A Lei da Noite (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//wgpO1htXAHbjNTapIL3UpDKZBOv.jpg" group-title="AÇÃO",A Lei da Noite (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2367117.mp4
+#EXTINF:-1 tvg-name="Mecânica das Sombras (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1fvGVddff72w8r5v08rMzmMuX2n.jpg" group-title="AÇÃO",Mecânica das Sombras (2016)
+http://zzzip.lat:80/movie/65689527/29278256/2365339.mp4
 #EXTINF:-1 tvg-name="An Enemy Within (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//r7IaQDH6kbeVKxtJjH25QgSnh1U.jpg" group-title="AÇÃO",An Enemy Within (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2365338.mp4
 #EXTINF:-1 tvg-name="O Substituto (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//2jSs5AFMhFWCWnbU555LYL2gGDx.jpg" group-title="AÇÃO",O Substituto (2004)
@@ -259,12 +261,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2365336.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2365335.mp4
 #EXTINF:-1 tvg-name="Vingança em Bangkok (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//edZ8I1hW0TPAhnYF1fWU0AlUyFp.jpg" group-title="AÇÃO",Vingança em Bangkok (2011)
 http://zzzip.lat:80/movie/65689527/29278256/2365334.mp4
-#EXTINF:-1 tvg-name="Nascido para Lutar (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//4aQLOBLdqrvzjDQIGppj4biMsbR.jpg" group-title="AÇÃO",Nascido para Lutar (2004)
-http://zzzip.lat:80/movie/65689527/29278256/2365333.mp4
 #EXTINF:-1 tvg-name="County Line: No Fear (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ckdp577N5M9qSU5hIAz5HDsg0QI.jpg" group-title="AÇÃO",County Line: No Fear (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2348252.mp4
-#EXTINF:-1 tvg-name="Tempo Esgotado (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//h0VTxYDBoY23DqPyq7xxG4z0h0c.jpg" group-title="AÇÃO",Tempo Esgotado (1995)
-http://zzzip.lat:80/movie/65689527/29278256/2348080.mp4
 #EXTINF:-1 tvg-name="American Fighter - QUALIDADE CINEMA (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//a90uavKBXjpjsiQNuc0qVVuAaC6.jpg" group-title="AÇÃO",American Fighter - QUALIDADE CINEMA (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2347162.mp4
 #EXTINF:-1 tvg-name="Mensageiro da Morte (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//fuIaTHhsG71hwaYP2iBqBATNUjo.jpg" group-title="AÇÃO",Mensageiro da Morte (1988)
@@ -303,14 +301,18 @@ http://zzzip.lat:80/movie/65689527/29278256/2333849.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2333082.mp4
 #EXTINF:-1 tvg-name="Código de Honra (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//pwWTkjLz5J0iYuHydyEvY70eUMV.jpg" group-title="AÇÃO",Código de Honra (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2332169.mp4
+#EXTINF:-1 tvg-name="McQuade: O Lobo Solitário (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//ddsKrcL7iiK66cJyj3JVyZKdm2q.jpg" group-title="AÇÃO",McQuade: O Lobo Solitário (1983)
+http://zzzip.lat:80/movie/65689527/29278256/2332159.mp4
 #EXTINF:-1 tvg-name="Espumas ao Vento (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//tlSQ0pI3AhgmsI2sLSbrtHKvCet.jpg" group-title="AÇÃO",Espumas ao Vento (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2330713.mp4
 #EXTINF:-1 tvg-name="Mercador de Guerra (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//hgXswtZKD6kf1zVQBRKAl5JKIqq.jpg" group-title="AÇÃO",Mercador de Guerra (1989)
 http://zzzip.lat:80/movie/65689527/29278256/2330712.mp4
 #EXTINF:-1 tvg-name="Busca Sem Limites (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//opPaqh192oZ3mMslWFJApu9gFep.jpg" group-title="AÇÃO",Busca Sem Limites (2016)
 http://zzzip.lat:80/movie/65689527/29278256/2330711.mp4
-#EXTINF:-1 tvg-name="Celular: Um Grito de Socorro (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//dGuEWEfHJydS4AfkcfPLDVADYI0.jpg" group-title="AÇÃO",Celular: Um Grito de Socorro (2004)
-http://zzzip.lat:80/movie/65689527/29278256/2328615.mp4
+#EXTINF:-1 tvg-name="Imunidade Diplomática (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//bxmTYXRYXHH3b75VJz3AZKAqfQX.jpg" group-title="AÇÃO",Imunidade Diplomática (1991)
+http://zzzip.lat:80/movie/65689527/29278256/2330710.mp4
+#EXTINF:-1 tvg-name="Acerto de Contas (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//qOBaU0NKpQTLoN161od9t7E50Up.jpg" group-title="AÇÃO",Acerto de Contas (2012)
+http://zzzip.lat:80/movie/65689527/29278256/2328635.mp4
 #EXTINF:-1 tvg-name="Um Lutador Lendário (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//18jITPyoE7GF6wPRMpvbslYZn5b.jpg" group-title="AÇÃO",Um Lutador Lendário (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2328614.mp4
 #EXTINF:-1 tvg-name="O Último Voo (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//5NiQDczfxh8jYmEufD4gm1CrbnV.jpg" group-title="AÇÃO",O Último Voo (2004)
@@ -325,6 +327,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2325240.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2325238.mp4
 #EXTINF:-1 tvg-name="No Rastro do Perigo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//y08wfeMlfXr1VkKwl3CvyXWB5C3.jpg" group-title="AÇÃO",No Rastro do Perigo (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2071039.mp4
+#EXTINF:-1 tvg-name="Covil de Ladrões (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//8SNJ1Y0j6ARfwl1h9ek1XixXz0G.jpg" group-title="AÇÃO",Covil de Ladrões (2018)
+http://zzzip.lat:80/movie/65689527/29278256/2070896.mp4
 #EXTINF:-1 tvg-name="Invasao Ao Servico Secreto (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8LfvpWS7bLUtyOzs3KsdxRflHSu.jpg" group-title="AÇÃO",Invasao Ao Servico Secreto (2019)
 http://zzzip.lat:80/movie/65689527/29278256/2070876.mp4
 #EXTINF:-1 tvg-name="John Wick 3 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//bE6XutmB6tcvzTHBx4JGJLlzouM.jpg" group-title="AÇÃO",John Wick 3 (2019)
@@ -333,30 +337,24 @@ http://zzzip.lat:80/movie/65689527/29278256/2070875.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2070874.mp4
 #EXTINF:-1 tvg-name="O Atirador: Sem Nação (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//gGhjs14pomQA6N8parCw5Bl3qoh.jpg" group-title="AÇÃO",O Atirador: Sem Nação (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2069365.mp4
+#EXTINF:-1 tvg-name="Icefall: Saque no Gelo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5Byv6nznAb2Izd0gHpODOXnuSbo.jpg" group-title="AÇÃO",Icefall: Saque no Gelo (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2068701.mp4
 #EXTINF:-1 tvg-name="Uma Emboscada para o Rei (2022) (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//bhU6KbZYR7cxvX9IXq2iwRznQOv.jpg" group-title="AÇÃO",Uma Emboscada para o Rei (2022) (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2068402.mp4
 #EXTINF:-1 tvg-name="Missao Refugio (2026) (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//hSvhZRkbYD9crC4nqy8uCk9EdFH.jpg" group-title="AÇÃO",Missao Refugio (2026) (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2068401.mp4
 #EXTINF:-1 tvg-name="Cabana da Morte (2017) (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//eZZAKXgGlhaFoiQAsDgwOxrvUKc.jpg" group-title="AÇÃO",Cabana da Morte (2017) (2017)
 http://zzzip.lat:80/movie/65689527/29278256/2068400.mp4
-#EXTINF:-1 tvg-name="Dinheiro Sujo (2024) (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//xTZixn2a9kwlO3BH2kyY1UnP484.jpg" group-title="AÇÃO",Dinheiro Sujo (2024) (2024)
-http://zzzip.lat:80/movie/65689527/29278256/2068399.mp4
 #EXTINF:-1 tvg-name="Operacao 49 (2023) (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//pP7pwzsXnqCy6VbnsZJE5b2BJ1v.jpg" group-title="AÇÃO",Operacao 49 (2023) (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2068283.mp4
-#EXTINF:-1 tvg-name="Olhos Frios (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7UjwV9QvXV3OYq044yjHUIASYDb.jpg" group-title="AÇÃO",Olhos Frios (2013)
-http://zzzip.lat:80/movie/65689527/29278256/2055292.mp4
 #EXTINF:-1 tvg-name="Os Meninos Super Poderosos (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//8jJBOq36SMQOb6Bs1NxRkEmNPzK.jpg" group-title="AÇÃO",Os Meninos Super Poderosos (2009)
 http://zzzip.lat:80/movie/65689527/29278256/2054325.mp4
 #EXTINF:-1 tvg-name="Caça Explosiva (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//wy8A7Lsh5WLXi99VeJa47l8MC5l.jpg" group-title="AÇÃO",Caça Explosiva (2021)
 http://zzzip.lat:80/movie/65689527/29278256/2054324.mp4
-#EXTINF:-1 tvg-name="Ichi, o Assassino (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg" group-title="AÇÃO",Ichi, o Assassino (2001)
-http://zzzip.lat:80/movie/65689527/29278256/2053312.mp4
 #EXTINF:-1 tvg-name="Invasão U.S.A. (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//n38Da1K9TfjzcPgMKIgky0HNBzF.jpg" group-title="AÇÃO",Invasão U.S.A. (1985)
 http://zzzip.lat:80/movie/65689527/29278256/2053311.mp4
 #EXTINF:-1 tvg-name="Il legionario (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yexTlYjjtn2uSpOmTk7vt7zNhA0.jpg" group-title="AÇÃO",Il legionario (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2053310.mp4
-#EXTINF:-1 tvg-name="Treinada para Matar (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qxzn5xrGtIuSO5E3g4O6KiwetA8.jpg" group-title="AÇÃO",Treinada para Matar (2024)
-http://zzzip.lat:80/movie/65689527/29278256/2053309.mp4
 #EXTINF:-1 tvg-name="Sem Escalas (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//mZMXCmoDwZpyXi0bnRxJVWui7VC.jpg" group-title="AÇÃO",Sem Escalas (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1885670.mp4
 #EXTINF:-1 tvg-name="Sentinel (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mbz1Pn6ZFPl6WHFFEaYu4XhkR2t.jpg" group-title="AÇÃO",Sentinel (2024)
@@ -367,40 +365,44 @@ http://zzzip.lat:80/movie/65689527/29278256/1880367.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1880345.mp4
 #EXTINF:-1 tvg-name="Santos e Pecadores (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//laDzqt5WbsyAXzNupjR0TRCLuIt.jpg" group-title="AÇÃO",Santos e Pecadores (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1880303.mp4
-#EXTINF:-1 tvg-name="Jallikattu (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8pEsTp9bS6yjr9P9K43vPP8mw1v.jpg" group-title="AÇÃO",Jallikattu (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1880296.mp4
 #EXTINF:-1 tvg-name="O Vigilante Mascarado (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//pi6vhBfckUQutfqIDweu1qlKGc3.jpg" group-title="AÇÃO",O Vigilante Mascarado (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1880278.mp4
-#EXTINF:-1 tvg-name="In Youth We Trust (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//61yVjebE5yBBJJvmtbnt8dVO6Ib.jpg" group-title="AÇÃO",In Youth We Trust (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1880261.mp4
 #EXTINF:-1 tvg-name="Operacao Resgate (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vA90gPM2rueydorwv6jrZg150kr.jpg" group-title="AÇÃO",Operacao Resgate (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1880243.mp4
+#EXTINF:-1 tvg-name="FIST (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//yiqQHB0vZg9O6z7VvAefV3fSPqX.jpg" group-title="AÇÃO",FIST (1978)
+http://zzzip.lat:80/movie/65689527/29278256/1880208.mp4
 #EXTINF:-1 tvg-name="Propriedade do Estado 2 (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//plp9AHFlFghfmMESJyPmsJnhQao.jpg" group-title="AÇÃO",Propriedade do Estado 2 (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1880181.mp4
 #EXTINF:-1 tvg-name="Esquadrao de Elite Home Run (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7bnCL8glvDjjjHFkTX9luz1AHzp.jpg" group-title="AÇÃO",Esquadrao de Elite Home Run (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1880158.mp4
-#EXTINF:-1 tvg-name="No Corredor da Morte (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//qJPAmzQ86gr0MEAMyuQYhG54m6Q.jpg" group-title="AÇÃO",No Corredor da Morte (2002)
-http://zzzip.lat:80/movie/65689527/29278256/1880151.mp4
 #EXTINF:-1 tvg-name="Ouro Branco (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//7twT85kO030XB5lPntvmwD9Ah1O.jpg" group-title="AÇÃO",Ouro Branco (2002)
 http://zzzip.lat:80/movie/65689527/29278256/1880135.mp4
+#EXTINF:-1 tvg-name="Snatch Up (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2gouU561RPpxuRuKhgK6vxU7ZlQ.jpg" group-title="AÇÃO",Snatch Up (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1880114.mp4
 #EXTINF:-1 tvg-name="Os Irmaos Kickboxers (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//qctS1uJducsN5nhWIeM1JlUkrGp.jpg" group-title="AÇÃO",Os Irmaos Kickboxers (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1880069.mp4
+#EXTINF:-1 tvg-name="Ladroes (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//zlMlXCzoehhc7fSYJWepUBZFdTW.jpg" group-title="AÇÃO",Ladroes (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1880007.mp4
 #EXTINF:-1 tvg-name="Entrega Especial (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//6v1N2SBhaF8lTBgsjfTAgVmS5q9.jpg" group-title="AÇÃO",Entrega Especial (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1879989.mp4
+#EXTINF:-1 tvg-name="Chumbo Grosso (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//bqT6jMz8J7vhZo7lMd6q5d8ijjd.jpg" group-title="AÇÃO",Chumbo Grosso (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1879986.mp4
+#EXTINF:-1 tvg-name="Respite (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//dvXQ0Q0Tx4S8326yACe9GkZRsXm.jpg" group-title="AÇÃO",Respite (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1879976.mp4
 #EXTINF:-1 tvg-name="Assalto sobre Trilhos (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//g0ZcQL4stFhW7fAJrEaEYTxLEdE.jpg" group-title="AÇÃO",Assalto sobre Trilhos (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1879937.mp4
 #EXTINF:-1 tvg-name="Bullitt (1968)" tvg-logo="https://image.tmdb.org/t/p/w500//2ffzF1WmeXtH420fSUoCrecFvDA.jpg" group-title="AÇÃO",Bullitt (1968)
 http://zzzip.lat:80/movie/65689527/29278256/1879906.mp4
 #EXTINF:-1 tvg-name="Demonios (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//19EAWSOy3GTWM7dROiPfetkInEz.jpg" group-title="AÇÃO",Demonios (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1879899.mp4
+#EXTINF:-1 tvg-name="Cao de Briga (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hSYO4omSzrx2UvKYJCDKd31Pmkk.jpg" group-title="AÇÃO",Cao de Briga (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1879885.mp4
 #EXTINF:-1 tvg-name="High Ground (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//cqF7xuZWbBYXWHsp1I1H5PwujPs.jpg" group-title="AÇÃO",High Ground (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1879875.mp4
 #EXTINF:-1 tvg-name="Contrabando (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//bk39VBQJC1fPoN33wBeAtziYa0h.jpg" group-title="AÇÃO",Contrabando (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1879872.mp4
 #EXTINF:-1 tvg-name="O Grande Tiro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//yHAyXJFHt8cccUZDji3jruzlgv2.jpg" group-title="AÇÃO",O Grande Tiro (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879854.mp4
-#EXTINF:-1 tvg-name="Boyka: O Imbatível 1 (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//3g7GhbBStlvuoacVO01T0YuozET.jpg" group-title="AÇÃO",Boyka: O Imbatível 1 (2002)
-http://zzzip.lat:80/movie/65689527/29278256/1879830.mp4
 #EXTINF:-1 tvg-name="Dirty Harry na Lista Negra (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//3HZ1C8W0n9zLG2iznlbBpq5hHyG.jpg" group-title="AÇÃO",Dirty Harry na Lista Negra (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1879816.mp4
 #EXTINF:-1 tvg-name="A Última Cartada (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//7ojzfj02r27uwqN6HAZpq69amzy.jpg" group-title="AÇÃO",A Última Cartada (2006)
@@ -411,12 +413,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1879802.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879795.mp4
 #EXTINF:-1 tvg-name="Sin City: A Cidade do Pecado (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//sN6Fluw4uOslV6lkTd4mZNVUQcB.jpg" group-title="AÇÃO",Sin City: A Cidade do Pecado (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1879778.mp4
-#EXTINF:-1 tvg-name="Jogo Bruto (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//1s5yAP5Se4FKO2tvNzgo0gCgJ7P.jpg" group-title="AÇÃO",Jogo Bruto (1986)
-http://zzzip.lat:80/movie/65689527/29278256/1879768.mp4
 #EXTINF:-1 tvg-name="Jack Reacher o Ultimo Tiro (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//14Wj4HZOdPmN2DXNbXXvJH2DwIf.jpg" group-title="AÇÃO",Jack Reacher o Ultimo Tiro (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1879764.mp4
-#EXTINF:-1 tvg-name="2 Coelhos (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//iVX3VNB4Zi0kS1Zw24BKQhiuBtl.jpg" group-title="AÇÃO",2 Coelhos (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1879758.mp4
 #EXTINF:-1 tvg-name="Cortina de Fogo 2 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//vf3GHorBRTCLie2umkAtVkPKlkJ.jpg" group-title="AÇÃO",Cortina de Fogo 2 (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879713.mp4
 #EXTINF:-1 tvg-name="Fúria Mortal (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//dnWTFNmb8JNfJGseBrHQudvys88.jpg" group-title="AÇÃO",Fúria Mortal (1991)
@@ -425,22 +423,22 @@ http://zzzip.lat:80/movie/65689527/29278256/1879696.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879685.mp4
 #EXTINF:-1 tvg-name="Um Tira da Pesada 3 (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//klHTsxwfKLSzqonMkimvZ4KfuH7.jpg" group-title="AÇÃO",Um Tira da Pesada 3 (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1879678.mp4
-#EXTINF:-1 tvg-name="Bala Perdida (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//7RWwkWraLdonauosvAgq1K67p1V.jpg" group-title="AÇÃO",Bala Perdida (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1879668.mp4
+#EXTINF:-1 tvg-name="The Last Days of American Crime (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ygCQnDEqUEIamBpdQdDYnFfxvgM.jpg" group-title="AÇÃO",The Last Days of American Crime (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1879657.mp4
 #EXTINF:-1 tvg-name="Equipe Anticorrupção (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//yTz2qg7Ks76x7Coo3jSPASEqWfJ.jpg" group-title="AÇÃO",Equipe Anticorrupção (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879640.mp4
+#EXTINF:-1 tvg-name="Esquadrão Sem Limites (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//qmWJMk1UfL44oCNfBX4nWsb9WqV.jpg" group-title="AÇÃO",Esquadrão Sem Limites (2012)
+http://zzzip.lat:80/movie/65689527/29278256/1879626.mp4
 #EXTINF:-1 tvg-name="Operação França 2 (1975)" tvg-logo="https://image.tmdb.org/t/p/w500//vu5WRkO8HMg5SP9n4Ntklce0dye.jpg" group-title="AÇÃO",Operação França 2 (1975)
 http://zzzip.lat:80/movie/65689527/29278256/1879609.mp4
 #EXTINF:-1 tvg-name="Um Drink no Inferno (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//e94hzzORbyNlCObOR6nd8XneAuf.jpg" group-title="AÇÃO",Um Drink no Inferno (1996)
 http://zzzip.lat:80/movie/65689527/29278256/1879598.mp4
 #EXTINF:-1 tvg-name="Vingança à Queima-Roupa (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//A8fkEjvxU81YUJuoF69yF9arl9x.jpg" group-title="AÇÃO",Vingança à Queima-Roupa (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1879564.mp4
-#EXTINF:-1 tvg-name="Dragon Fight (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//1miB6DDMlVAWoPwYOqJFZzCxCm4.jpg" group-title="AÇÃO",Dragon Fight (1989)
-http://zzzip.lat:80/movie/65689527/29278256/1879519.mp4
+#EXTINF:-1 tvg-name="Mafia contra Mafia (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//6s7ThpkgswqzJtHtDhqcFwoL7WL.jpg" group-title="AÇÃO",Mafia contra Mafia (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1879491.mp4
 #EXTINF:-1 tvg-name="Implacavel (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//kgbDomQPeLpgl6vB6Ehi8dYhQGQ.jpg" group-title="AÇÃO",Implacavel (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1879481.mp4
-#EXTINF:-1 tvg-name="Alvo Duplo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//4REs05LHFynRfJaj5Ee7rdeAPLy.jpg" group-title="AÇÃO",Alvo Duplo (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1879464.mp4
 #EXTINF:-1 tvg-name="Ferry (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//w6n1pu9thpCVHILejsuhKf3tNCV.jpg" group-title="AÇÃO",Ferry (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1879453.mp4
 #EXTINF:-1 tvg-name="O Voo Do Dragao (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//ntoWVqH3ZRa5XW2U1PpmjaLBb76.jpg" group-title="AÇÃO",O Voo Do Dragao (1972)
@@ -453,12 +451,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1879320.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879285.mp4
 #EXTINF:-1 tvg-name="O Protetor 2 (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//q8BiYs0DjyCuqmcUYsembVbjwKT.jpg" group-title="AÇÃO",O Protetor 2 (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1879258.mp4
-#EXTINF:-1 tvg-name="O Roubo dos Diamantes (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cYD8XNHL11t85b5DrsAzp3kJqCk.jpg" group-title="AÇÃO",O Roubo dos Diamantes (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1879251.mp4
 #EXTINF:-1 tvg-name="Corrida Selvagem (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//cbEPW9aEfDAkfwgMLpn4JzqqpOL.jpg" group-title="AÇÃO",Corrida Selvagem (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1879244.mp4
 #EXTINF:-1 tvg-name="Contra o Tempo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//dJXWkUhijc1C6MPXlhzqFva9cmO.jpg" group-title="AÇÃO",Contra o Tempo (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1879227.mp4
+#EXTINF:-1 tvg-name="Operacao Invasao 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//7wubJeBNod3z4UTG30XvEhXA7Xr.jpg" group-title="AÇÃO",Operacao Invasao 2 (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1879220.mp4
 #EXTINF:-1 tvg-name="Defendor (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//a1ce5xYYkwSCqIHh0nGKnh7Zs7Q.jpg" group-title="AÇÃO",Defendor (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1879210.mp4
 #EXTINF:-1 tvg-name="Tropa de Elite (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//atl4a9VFVP7JYvk4GeSgqhLOfjC.jpg" group-title="AÇÃO",Tropa de Elite (2007)
@@ -467,18 +465,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1879206.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1879199.mp4
 #EXTINF:-1 tvg-name="Caçada em Atlanta (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//lZi8aIIsYreofQ9IR6H7joJkNky.jpg" group-title="AÇÃO",Caçada em Atlanta (1981)
 http://zzzip.lat:80/movie/65689527/29278256/1879189.mp4
-#EXTINF:-1 tvg-name="Ladrão de Diamantes (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//xboAsy9Cywvt40qq5jxlUOPaHsh.jpg" group-title="AÇÃO",Ladrão de Diamantes (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1879185.mp4
 #EXTINF:-1 tvg-name="Velozes e Furiosos 4 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//7sjbAOmNFtfTyZ6KFC9t9FDDOcK.jpg" group-title="AÇÃO",Velozes e Furiosos 4 (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1879182.mp4
-#EXTINF:-1 tvg-name="O Vingador (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//eNCtX8fnHq17lkHG3ZVqVMtTtQT.jpg" group-title="AÇÃO",O Vingador (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1879150.mp4
 #EXTINF:-1 tvg-name="Batman: O Cavaleiro das Trevas Ressurge (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//w7KDOBOKoZNzZkiKInFBlqo7Cbg.jpg" group-title="AÇÃO",Batman: O Cavaleiro das Trevas Ressurge (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1879147.mp4
 #EXTINF:-1 tvg-name="O Beijo do Dragao (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//hpGBqX4SG7xNJx4wqLv075KQoQl.jpg" group-title="AÇÃO",O Beijo do Dragao (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1879109.mp4
 #EXTINF:-1 tvg-name="A Caca (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//iflWidOc9ARNLQKLnMmWQrXimLd.jpg" group-title="AÇÃO",A Caca (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1879098.mp4
+#EXTINF:-1 tvg-name="Cano Serrado (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//reK8Tr0YmJs9MMEJuyAvs8iXGVb.jpg" group-title="AÇÃO",Cano Serrado (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1879078.mp4
 #EXTINF:-1 tvg-name="Sicario Terra de Ninguem (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//iz8j7Cii58IzvYq4YQeMNXiwE7B.jpg" group-title="AÇÃO",Sicario Terra de Ninguem (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1879036.mp4
 #EXTINF:-1 tvg-name="Cut Throat City (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gKIpwnl3KOoKuTPjHdvWTSZzeF0.jpg" group-title="AÇÃO",Cut Throat City (2020)
@@ -487,18 +483,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1879029.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878930.mp4
 #EXTINF:-1 tvg-name="Perseguição Mortal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//7YVqp9ozp3SJP4rEm8Wn3gxqFVR.jpg" group-title="AÇÃO",Perseguição Mortal (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1878884.mp4
-#EXTINF:-1 tvg-name="Pitbull - Força Bruta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//hwbw4Ng7dV9EBA136a3sNiFwVZw.jpg" group-title="AÇÃO",Pitbull - Força Bruta (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1878877.mp4
 #EXTINF:-1 tvg-name="Sem Suspeitas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yVxIcpqxhW0F21O1jzcB4304NjD.jpg" group-title="AÇÃO",Sem Suspeitas (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1878832.mp4
 #EXTINF:-1 tvg-name="O Sequestro de Eden (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//z2BurR1duynNPt3Dt7KUgQvhEHW.jpg" group-title="AÇÃO",O Sequestro de Eden (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1878818.mp4
 #EXTINF:-1 tvg-name="Operação Pizzagate (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//4MRYyz3CAzXsuUNDgt6L04GxP8H.jpg" group-title="AÇÃO",Operação Pizzagate (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1878801.mp4
+#EXTINF:-1 tvg-name="Sem Rastros (2020) (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//iPhFQbVoCpJorKooYVAUHzKr3Os.jpg" group-title="AÇÃO",Sem Rastros (2020) (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1878797.mp4
 #EXTINF:-1 tvg-name="Difícil de Matar (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//ytZk9AnveQLkDyOTv5tihQzhrcg.jpg" group-title="AÇÃO",Difícil de Matar (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1878784.mp4
-#EXTINF:-1 tvg-name="Fogo Cruzado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5tKdjKZT1oUG16n5jefPD4XObZw.jpg" group-title="AÇÃO",Fogo Cruzado (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1878735.mp4
 #EXTINF:-1 tvg-name="Hackers no Controle (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//k3gGPN3TCXQCbnWY6SwxSE0LCxo.jpg" group-title="AÇÃO",Hackers no Controle (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1878721.mp4
 #EXTINF:-1 tvg-name="Assalto Aéreo (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hRvWo6hPCElFBkZwhHPrHLzFTgH.jpg" group-title="AÇÃO",Assalto Aéreo (2020)
@@ -507,24 +501,24 @@ http://zzzip.lat:80/movie/65689527/29278256/1878702.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878699.mp4
 #EXTINF:-1 tvg-name="Silverton: Cerco Fechado (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mp2GAIoW9czkSlyZHlqii9Bc6i6.jpg" group-title="AÇÃO",Silverton: Cerco Fechado (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1878680.mp4
-#EXTINF:-1 tvg-name="Ligação Explosiva (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//xR5FcfJ2fyKhuucWy2DmZJfVlHm.jpg" group-title="AÇÃO",Ligação Explosiva (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1878611.mp4
+#EXTINF:-1 tvg-name="O Comando (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//gZuWBZVRJFvczvLUtdh9auGV1Nb.jpg" group-title="AÇÃO",O Comando (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1878670.mp4
 #EXTINF:-1 tvg-name="Atirador Implacável (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zvd8ziOz5atIb0mM55Am7wcKWK4.jpg" group-title="AÇÃO",Atirador Implacável (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1878555.mp4
+#EXTINF:-1 tvg-name="Contra o Tempo (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//nMslq3j5MLF1KKClHj883Tw1GOX.jpg" group-title="AÇÃO",Contra o Tempo (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1878546.mp4
 #EXTINF:-1 tvg-name="Texas Twister (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pB5WKqPFiWL9imateENXRzd9GoD.jpg" group-title="AÇÃO",Texas Twister (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1878532.mp4
+#EXTINF:-1 tvg-name="Atraidos Pelo Perigo (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//aQspqvY9H9hMnRiapSMsEXGEQXM.jpg" group-title="AÇÃO",Atraidos Pelo Perigo (1987)
+http://zzzip.lat:80/movie/65689527/29278256/1878528.mp4
 #EXTINF:-1 tvg-name="Sem Saída (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//zgDnj8JODmMTfTDzJXfOS5QfFvG.jpg" group-title="AÇÃO",Sem Saída (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1878525.mp4
 #EXTINF:-1 tvg-name="O Sequestro do Metrô 1 2 3 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//pvXIIjl6ZmqfDn1BFZ7EAHocwp7.jpg" group-title="AÇÃO",O Sequestro do Metrô 1 2 3 (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1878514.mp4
 #EXTINF:-1 tvg-name="8 Mulheres e 1 Segredo (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//mymTjvZeg9hkSSofg78nH0GOtLS.jpg" group-title="AÇÃO",8 Mulheres e 1 Segredo (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1878493.mp4
-#EXTINF:-1 tvg-name="O Vingador da Iugoslávia 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg" group-title="AÇÃO",O Vingador da Iugoslávia 2 (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1878479.mp4
 #EXTINF:-1 tvg-name="A Última Missão (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//d6Dxr0Euzh8cGzkJ8h7unBX3A8l.jpg" group-title="AÇÃO",A Última Missão (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1878417.mp4
-#EXTINF:-1 tvg-name="Zona de Confronto (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//m9acLluSUQRFriTHA6V6CNvXouL.jpg" group-title="AÇÃO",Zona de Confronto (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1878400.mp4
 #EXTINF:-1 tvg-name="Dupla em Fúria (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//3oiFevn4lSptX1O2c88QC5NFlHx.jpg" group-title="AÇÃO",Dupla em Fúria (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1878393.mp4
 #EXTINF:-1 tvg-name="Hackers - Piratas de Computador (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//mIlCgd51B5Ssms0Q95FjPPQqM7P.jpg" group-title="AÇÃO",Hackers - Piratas de Computador (1995)
@@ -543,8 +537,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878309.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878283.mp4
 #EXTINF:-1 tvg-name="Retro (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//yGv62UIUfjrEUlItYPJXb1zU0lB.jpg" group-title="AÇÃO",Retro (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1878279.mp4
-#EXTINF:-1 tvg-name="O Rei das Armas (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//jH5vHXoHn3LICtxV7S3VKri1t7C.jpg" group-title="AÇÃO",O Rei das Armas (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1878265.mp4
 #EXTINF:-1 tvg-name="Rookie: Um Profissional do Perigo (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//abnGPeBcYxoV1HVBETFaf9Kq0vr.jpg" group-title="AÇÃO",Rookie: Um Profissional do Perigo (1990)
 http://zzzip.lat:80/movie/65689527/29278256/1878238.mp4
 #EXTINF:-1 tvg-name="Salaar Part 1  Ceasefire (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nlu9WbcetNFRGXXPWITr30ob7W6.jpg" group-title="AÇÃO",Salaar Part 1  Ceasefire (2023)
@@ -555,8 +547,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878168.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878161.mp4
 #EXTINF:-1 tvg-name="Operações Especiais (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//nq7iMDsMGhctGWYdA5SUCOZdNOl.jpg" group-title="AÇÃO",Operações Especiais (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1878154.mp4
-#EXTINF:-1 tvg-name="Ronin (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg" group-title="AÇÃO",Ronin (1998)
-http://zzzip.lat:80/movie/65689527/29278256/1878151.mp4
 #EXTINF:-1 tvg-name="Uma Nova Tocaia (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//1kuWgZoHUXvqWbuF9ucB0Dwtb88.jpg" group-title="AÇÃO",Uma Nova Tocaia (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1878143.mp4
 #EXTINF:-1 tvg-name="Unstoppable (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//b5aOR1x0OuWpFE6uFIgX6RQsani.jpg" group-title="AÇÃO",Unstoppable (2018)
@@ -567,6 +557,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1878126.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878109.mp4
 #EXTINF:-1 tvg-name="Sacada de Ouro (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//s2C6i3Zoifudi6L6W2k1su42xbv.jpg" group-title="AÇÃO",Sacada de Ouro (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1878102.mp4
+#EXTINF:-1 tvg-name="Detonando em Barcelona (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//eirxMZCtRMLEo7jNSpY4OnX5mpk.jpg" group-title="AÇÃO",Detonando em Barcelona (1984)
+http://zzzip.lat:80/movie/65689527/29278256/1878018.mp4
 #EXTINF:-1 tvg-name="The Channel (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//9Z7TzgY3qcBX7VHaNG3E3t8YP1v.jpg" group-title="AÇÃO",The Channel (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1877997.mp4
 #EXTINF:-1 tvg-name="Filhos do Verão (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kZpy37Ia38WoMKwtWKr3TFqvUzE.jpg" group-title="AÇÃO",Filhos do Verão (2023)
@@ -577,16 +569,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1877951.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877948.mp4
 #EXTINF:-1 tvg-name="Carta Selvagem (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//mNCBOnQITpRkaMRyq8KyfyDFQEx.jpg" group-title="AÇÃO",Carta Selvagem (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1877937.mp4
+#EXTINF:-1 tvg-name="Território Inimigo (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//4q5GrSzoNEvlJ9hXKd6VDpfDDGS.jpg" group-title="AÇÃO",Território Inimigo (1987)
+http://zzzip.lat:80/movie/65689527/29278256/1877836.mp4
 #EXTINF:-1 tvg-name="Dose Dupla (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//u5X9qjUfIZDmlVJXJ7xJVyyHZFa.jpg" group-title="AÇÃO",Dose Dupla (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1877787.mp4
 #EXTINF:-1 tvg-name="Gênios do Crime (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//oeGZwp0XPmtM08gA4ObdUT9OrGq.jpg" group-title="AÇÃO",Gênios do Crime (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1877783.mp4
-#EXTINF:-1 tvg-name="Kick-Ass: Quebrando Tudo (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//Lw92onUVD9eg04JltAas5KWkSy.jpg" group-title="AÇÃO",Kick-Ass: Quebrando Tudo (2010)
-http://zzzip.lat:80/movie/65689527/29278256/1877769.mp4
-#EXTINF:-1 tvg-name="O Sequestro do Ônibus 657 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//88MF5TO8GdpIqRJqTH4N9hnaVtY.jpg" group-title="AÇÃO",O Sequestro do Ônibus 657 (2015)
-http://zzzip.lat:80/movie/65689527/29278256/1877748.mp4
 #EXTINF:-1 tvg-name="O Padeiro (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//2deqSt3Z3OXgBfLvUn9jASrKa1c.jpg" group-title="AÇÃO",O Padeiro (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1877745.mp4
+#EXTINF:-1 tvg-name="Guerra Contra o Terror (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6lRSF044qVHUg2ZpQhv2QThLwS3.jpg" group-title="AÇÃO",Guerra Contra o Terror (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1877731.mp4
 #EXTINF:-1 tvg-name="Sequestro: Inocência Roubada (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//tzVpukXgB0BwLu1Rr14o9q1495p.jpg" group-title="AÇÃO",Sequestro: Inocência Roubada (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1877727.mp4
 #EXTINF:-1 tvg-name="Jolt: Fúria Fatal (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//3NxiSG1nt9d4Ewf4MHxVbmlUpY9.jpg" group-title="AÇÃO",Jolt: Fúria Fatal (2021)
@@ -605,6 +597,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1877609.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877584.mp4
 #EXTINF:-1 tvg-name="Parceiros do Crime (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//h6NwCLfzQodvD7BvK7Oo4XaU2VF.jpg" group-title="AÇÃO",Parceiros do Crime (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1877570.mp4
+#EXTINF:-1 tvg-name="Bilhete de Fuga (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ihss7lYlG9xON9RnOIy2pwLbdLX.jpg" group-title="AÇÃO",Bilhete de Fuga (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1877563.mp4
+#EXTINF:-1 tvg-name="Carter (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//fIegCsrsGmxOV7tSFAQOdru9EuD.jpg" group-title="AÇÃO",Carter (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1877554.mp4
 #EXTINF:-1 tvg-name="O Homem Sem Medo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jILHhjChpQgKwMMPxKEhK1YzDnx.jpg" group-title="AÇÃO",O Homem Sem Medo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1877536.mp4
 #EXTINF:-1 tvg-name="Beekeeper: Rede de Vingança (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//6Gw8MMtwE87W7rbrlmL2GnajFc5.jpg" group-title="AÇÃO",Beekeeper: Rede de Vingança (2024)
@@ -613,86 +609,80 @@ http://zzzip.lat:80/movie/65689527/29278256/1877523.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1877518.mp4
 #EXTINF:-1 tvg-name="One Day as a Lion (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kEPvwX3lBNENDYpJjNJ3l0BwXvl.jpg" group-title="AÇÃO",One Day as a Lion (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1877496.mp4
+#EXTINF:-1 tvg-name="Vingança Acima da Lei (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ymZ3MewWInM78zSIwW9l1m4M5cQ.jpg" group-title="AÇÃO",Vingança Acima da Lei (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1877486.mp4
+#EXTINF:-1 tvg-name="Explosão no Trem-Bala (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dkmuktrqxdxO8ncGnpezrHdFYYa.jpg" group-title="AÇÃO",Explosão no Trem-Bala (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1877483.mp4
 #EXTINF:-1 tvg-name="Assassino a Preco Fixo (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//AbO2OzFiWt9cEjgZfSOnp75ihGE.jpg" group-title="AÇÃO",Assassino a Preco Fixo (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1877409.mp4
-#EXTINF:-1 tvg-name="Sequestro (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//9lrTeBZkgiaEBtCNysaR265PcIG.jpg" group-title="AÇÃO",Sequestro (1971)
-http://zzzip.lat:80/movie/65689527/29278256/1877366.mp4
 #EXTINF:-1 tvg-name="Um Looop Eterno (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//b0cR03jYbO2hTrKnLVKQNRP8r6y.jpg" group-title="AÇÃO",Um Looop Eterno (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1877361.mp4
-#EXTINF:-1 tvg-name="Inferno no Bronx (1981)" tvg-logo="https://image.tmdb.org/t/p/w500//w6fpOWwPPXYR6xUg6dUnIWED1ao.jpg" group-title="AÇÃO",Inferno no Bronx (1981)
-http://zzzip.lat:80/movie/65689527/29278256/1877358.mp4
 #EXTINF:-1 tvg-name="Irmãos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3cA9T9Gt9oinyNWGeOX8qjPFtcc.jpg" group-title="AÇÃO",Irmãos (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1877325.mp4
 #EXTINF:-1 tvg-name="O Vingador da Iugoslávia (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//k6UePQE4PStlu6TkcV1HCX1Rd4F.jpg" group-title="AÇÃO",O Vingador da Iugoslávia (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1877269.mp4
-#EXTINF:-1 tvg-name="Romeu Tem Que Morrer (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//wwCuBA58NukJIqx81sD785RGh0i.jpg" group-title="AÇÃO",Romeu Tem Que Morrer (2000)
-http://zzzip.lat:80/movie/65689527/29278256/1877237.mp4
+#EXTINF:-1 tvg-name="Um Dia para Morrer (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dzDEob3PyiGY25TxmeDx1yfifEP.jpg" group-title="AÇÃO",Um Dia para Morrer (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1877252.mp4
+#EXTINF:-1 tvg-name="A Furia do Protetor (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//jrzmVVykTypiK2SmfjhhTnCIdl8.jpg" group-title="AÇÃO",A Furia do Protetor (1985)
+http://zzzip.lat:80/movie/65689527/29278256/1877244.mp4
 #EXTINF:-1 tvg-name="Justiça Brutal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//fbZi8jRG0tZTdXx3GH6CZthkFzc.jpg" group-title="AÇÃO",Justiça Brutal (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1877234.mp4
 #EXTINF:-1 tvg-name="Como Me Apaixonei por um Gângster (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//y0XvEUqkLiaiwlq9XovN3p4dkKi.jpg" group-title="AÇÃO",Como Me Apaixonei por um Gângster (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1877183.mp4
+#EXTINF:-1 tvg-name="O Dragão Invencível (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//6ZrNAMpwNOBISooQDQtTOlb1oSM.jpg" group-title="AÇÃO",O Dragão Invencível (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1877160.mp4
 #EXTINF:-1 tvg-name="Tango & Cash: Os Vingadores (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//7e5rVCCtZZ8DkgxewDbKDS5Y4Qx.jpg" group-title="AÇÃO",Tango & Cash: Os Vingadores (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1877155.mp4
-#EXTINF:-1 tvg-name="Perseguição na Neve (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//oT35GfMeRGZzhfdCrztpdkMi4OG.jpg" group-title="AÇÃO",Perseguição na Neve (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1877141.mp4
 #EXTINF:-1 tvg-name="O Agente Faixa-Preta (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//Amy9rY0rR5y6fHNYlLVXVmFEGUi.jpg" group-title="AÇÃO",O Agente Faixa-Preta (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1877126.mp4
 #EXTINF:-1 tvg-name="Dogman (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//3L91Cmz5lhfPR5ppsmkGT2IC2lJ.jpg" group-title="AÇÃO",Dogman (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1877116.mp4
-#EXTINF:-1 tvg-name="Desejo De Matar 2 (1982)" tvg-logo="https://image.tmdb.org/t/p/w500//357EWbyESrXogZb4OiPva3yTLmy.jpg" group-title="AÇÃO",Desejo De Matar 2 (1982)
-http://zzzip.lat:80/movie/65689527/29278256/1877101.mp4
 #EXTINF:-1 tvg-name="O Retorno de Johnny English (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//nM0r4uUi1K3cIebwB9gfbohtSo5.jpg" group-title="AÇÃO",O Retorno de Johnny English (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1877092.mp4
 #EXTINF:-1 tvg-name="O Ultimo Assalto (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//cKiXZzivhatd0pawUeybv4kumaC.jpg" group-title="AÇÃO",O Ultimo Assalto (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1877089.mp4
-#EXTINF:-1 tvg-name="Anjo da Morte (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//14sZ1J3bPbSJpjjd9TJ5W5rEmz4.jpg" group-title="AÇÃO",Anjo da Morte (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1877077.mp4
+#EXTINF:-1 tvg-name="Redenção (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//2Fksv8RJwVMoCsVcNxnElbVIKbS.jpg" group-title="AÇÃO",Redenção (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1877083.mp4
 #EXTINF:-1 tvg-name="Fora dos Muros da Escola II (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//vA5klcvvxpRDBG3zBW3Nh8UHcWQ.jpg" group-title="AÇÃO",Fora dos Muros da Escola II (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1877074.mp4
 #EXTINF:-1 tvg-name="Yaksha: Operação Implacável (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//wRt4ZJYcbTThbG5p2He48m2P4M9.jpg" group-title="AÇÃO",Yaksha: Operação Implacável (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1877060.mp4
 #EXTINF:-1 tvg-name="Na Mira Dos Assassinos (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//gyz4sBxx4V6Ja0s8WJ1fSLIdQFx.jpg" group-title="AÇÃO",Na Mira Dos Assassinos (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1877021.mp4
-#EXTINF:-1 tvg-name="Velozes e Furiosos 5: Operação Rio (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//5BKmQMUPOEtDFDCBW8jrUCI9ZbI.jpg" group-title="AÇÃO",Velozes e Furiosos 5: Operação Rio (2011)
-http://zzzip.lat:80/movie/65689527/29278256/1877014.mp4
-#EXTINF:-1 tvg-name="Desejo de Matar (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//hp2UoNtftbFqwUWym3McsLcjZdP.jpg" group-title="AÇÃO",Desejo de Matar (1974)
-http://zzzip.lat:80/movie/65689527/29278256/1876990.mp4
+#EXTINF:-1 tvg-name="48 Horas, Parte 2 (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//3HORahsyRhkxUx3HF6N3sR1j4c6.jpg" group-title="AÇÃO",48 Horas, Parte 2 (1990)
+http://zzzip.lat:80/movie/65689527/29278256/1877007.mp4
+#EXTINF:-1 tvg-name="Velozes e Furiosos: Desafio em Tóquio (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//1kzW2GImY1YVmLRx3NLhXFBfLLO.jpg" group-title="AÇÃO",Velozes e Furiosos: Desafio em Tóquio (2006)
+http://zzzip.lat:80/movie/65689527/29278256/1876977.mp4
+#EXTINF:-1 tvg-name="Abaixo de Zero (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//rofFkTuMwwIJpWJVQaTRYqfQuoN.jpg" group-title="AÇÃO",Abaixo de Zero (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1876971.mp4
 #EXTINF:-1 tvg-name="O Herói e o Terror (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//eEOLxVXmpD0JJxuRu92O5wBWke9.jpg" group-title="AÇÃO",O Herói e o Terror (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1876969.mp4
 #EXTINF:-1 tvg-name="400 Contra 1: Uma História do Crime Organizado (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//vYjpX0uLBCtjJBf42zJk4OxepPx.jpg" group-title="AÇÃO",400 Contra 1: Uma História do Crime Organizado (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1876958.mp4
-#EXTINF:-1 tvg-name="Inimigo Público nº 1 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//nuvpc0J5AJlqovCyADlRvEYdOHO.jpg" group-title="AÇÃO",Inimigo Público nº 1 (2008)
-http://zzzip.lat:80/movie/65689527/29278256/1876952.mp4
-#EXTINF:-1 tvg-name="Need for Speed: O Filme (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//yJh2piyBmY5BvfNBl8EsDNxaFh4.jpg" group-title="AÇÃO",Need for Speed: O Filme (2014)
-http://zzzip.lat:80/movie/65689527/29278256/1876951.mp4
 #EXTINF:-1 tvg-name="Sentinela (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//sLEqmesyaQWTgJcg9HYqzTB6kqq.jpg" group-title="AÇÃO",Sentinela (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1876948.mp4
 #EXTINF:-1 tvg-name="O Besouro Verde (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//9A8qgDY8LI55IsvbmG6veN1JPPn.jpg" group-title="AÇÃO",O Besouro Verde (2011)
 http://zzzip.lat:80/movie/65689527/29278256/1876945.mp4
+#EXTINF:-1 tvg-name="Bangkok no Limite: Entre o Inferno e o Paraíso (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//dpcWDfyval6VfOUacRBFS0gNDVO.jpg" group-title="AÇÃO",Bangkok no Limite: Entre o Inferno e o Paraíso (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1876934.mp4
 #EXTINF:-1 tvg-name="Cores da Justiça (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8O76234aBjceZCEOWmpnj7hnhtv.jpg" group-title="AÇÃO",Cores da Justiça (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1876926.mp4
 #EXTINF:-1 tvg-name="Um Homem Morto Não Pode Viver (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//osIrZDonx2oQw1xfok2hiPXh7f7.jpg" group-title="AÇÃO",Um Homem Morto Não Pode Viver (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1876893.mp4
-#EXTINF:-1 tvg-name="Assassino Sem Rastro (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//reugPYZl9HFJbPVlOPLdmUxoGIn.jpg" group-title="AÇÃO",Assassino Sem Rastro (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1876864.mp4
 #EXTINF:-1 tvg-name="O Protetor: Capitulo Final (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//hoUy4y7JULoSyWryStY9XKpB3XY.jpg" group-title="AÇÃO",O Protetor: Capitulo Final (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1876853.mp4
 #EXTINF:-1 tvg-name="The Killer (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//6PCnxKZZIVRanWb710pNpYVkCSw.jpg" group-title="AÇÃO",The Killer (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1876839.mp4
+#EXTINF:-1 tvg-name="KILL: O Massacre no Trem (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mxgrtJvngNhppjCwu2AvdCtvSXa.jpg" group-title="AÇÃO",KILL: O Massacre no Trem (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1876822.mp4
 #EXTINF:-1 tvg-name="Lift: Roubo nas Alturas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ca74jjIYRVDdsnlWk8JzyVY49dE.jpg" group-title="AÇÃO",Lift: Roubo nas Alturas (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1876815.mp4
 #EXTINF:-1 tvg-name="Caos e Destruição (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//8TcTdvMOZvZ6kDLEm0SZlkNm9Vu.jpg" group-title="AÇÃO",Caos e Destruição (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1876797.mp4
-#EXTINF:-1 tvg-name="John Wick 4: Baba Yaga (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//dHQEM7aqsvBQnPmjdyTgb5fUG5q.jpg" group-title="AÇÃO",John Wick 4: Baba Yaga (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1876794.mp4
-#EXTINF:-1 tvg-name="Pacto de Sangue (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vfEG79SQIg3p6B8rBLVeIo2BBhb.jpg" group-title="AÇÃO",Pacto de Sangue (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1876780.mp4
 #EXTINF:-1 tvg-name="O Assassino Perfeito (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//62DJXEJbCazNo1woUU6Jr7l7rgQ.jpg" group-title="AÇÃO",O Assassino Perfeito (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1876769.mp4
 #EXTINF:-1 tvg-name="Bad Boys Para Sempre (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//u3S3p3j0vL8lHrxTsgGzRQMCdzh.jpg" group-title="AÇÃO",Bad Boys Para Sempre (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1876762.mp4
-#EXTINF:-1 tvg-name="O Silêncio da Vingança (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//7W2fdpbWV2MiaCpjYakbudP3Ywx.jpg" group-title="AÇÃO",O Silêncio da Vingança (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1876758.mp4
 #EXTINF:-1 tvg-name="Snag (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nhj4Q39qMSk6X5Ly9j9Yqyjrg5A.jpg" group-title="AÇÃO",Snag (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1876746.mp4
 #EXTINF:-1 tvg-name="Assassino a Preco Fixo (1972)" tvg-logo="https://image.tmdb.org/t/p/w500//pI8PJMrvwBvG5t7kAhoinz9Kdld.jpg" group-title="AÇÃO",Assassino a Preco Fixo (1972)
@@ -707,16 +697,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1874246.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1874234.mp4
 #EXTINF:-1 tvg-name="O Forasteiro (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//v2b9FhXcmY2GhpFg0Y3dAcdiRUx.jpg" group-title="AÇÃO",O Forasteiro (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1874231.mp4
-#EXTINF:-1 tvg-name="À Prova de Morte (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//spNMRChBZoRS9thsMEjYfM68icY.jpg" group-title="AÇÃO",À Prova de Morte (2007)
-http://zzzip.lat:80/movie/65689527/29278256/1874209.mp4
-#EXTINF:-1 tvg-name="Resgate Sem Limites (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//9yFA8RvOUwst1yMf0iIxmL4uGdX.jpg" group-title="AÇÃO",Resgate Sem Limites (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1874193.mp4
+#EXTINF:-1 tvg-name="Uma Cidade Sem Lei (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//AszMrQlR11YhWliYgSqbN83Prni.jpg" group-title="AÇÃO",Uma Cidade Sem Lei (2010)
+http://zzzip.lat:80/movie/65689527/29278256/1874221.mp4
+#EXTINF:-1 tvg-name="A Queima Roupa (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//zFN9c739JHBoLXr3MBjGwrsR7ys.jpg" group-title="AÇÃO",A Queima Roupa (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1874161.mp4
+#EXTINF:-1 tvg-name="Cela 211 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//kJ3vywEavJJsPLayOR6YVtmtbQI.jpg" group-title="AÇÃO",Cela 211 (2009)
+http://zzzip.lat:80/movie/65689527/29278256/1874157.mp4
 #EXTINF:-1 tvg-name="A Força em Alerta (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//soir64J6K4uXjHuY2i5Un4cCoo4.jpg" group-title="AÇÃO",A Força em Alerta (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1874150.mp4
 #EXTINF:-1 tvg-name="Tempestade Branca (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//grpwmRPKURr7kr7Oi880xNlURTP.jpg" group-title="AÇÃO",Tempestade Branca (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1874143.mp4
 #EXTINF:-1 tvg-name="Duro de Matar (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//jcAU1PXB4Dg0NP3uY2XEwO9rNsi.jpg" group-title="AÇÃO",Duro de Matar (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1874140.mp4
+#EXTINF:-1 tvg-name="Carga Explosiva 2 (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//4Vo1KYTe0LWakRxTwp3scw8Ti6u.jpg" group-title="AÇÃO",Carga Explosiva 2 (2005)
+http://zzzip.lat:80/movie/65689527/29278256/1874128.mp4
 #EXTINF:-1 tvg-name="Aliança Mortal (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//AhDJFm4pZ3Wdlq7IKmvpRXEWqbf.jpg" group-title="AÇÃO",Aliança Mortal (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1874122.mp4
 #EXTINF:-1 tvg-name="Con Air - A Rota da Fuga (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//5PKm5WG7cBGFmnfmPqZjOEyw0lp.jpg" group-title="AÇÃO",Con Air - A Rota da Fuga (1997)
@@ -727,18 +721,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1874040.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873960.mp4
 #EXTINF:-1 tvg-name="O Declínio (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//99Chy9sKuDqbav6rcjecCQI4Mzq.jpg" group-title="AÇÃO",O Declínio (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1873958.mp4
-#EXTINF:-1 tvg-name="Inimigo do Estado (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//rP2GmnXqZHZHbM4HTbuHVA3i6DZ.jpg" group-title="AÇÃO",Inimigo do Estado (1998)
-http://zzzip.lat:80/movie/65689527/29278256/1873931.mp4
 #EXTINF:-1 tvg-name="Duro de Matar 4.0 (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//jjWBSZFDjWMhagwzznNyoGR9Ksu.jpg" group-title="AÇÃO",Duro de Matar 4.0 (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1873927.mp4
 #EXTINF:-1 tvg-name="Agente 86 (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//cXSsrlaR5nEtnO86TaOjBrF0A5K.jpg" group-title="AÇÃO",Agente 86 (2008)
 http://zzzip.lat:80/movie/65689527/29278256/1873884.mp4
 #EXTINF:-1 tvg-name="Bartkowiak (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//kOVko9u2CSwpU8zGj14Pzei6Eco.jpg" group-title="AÇÃO",Bartkowiak (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873872.mp4
-#EXTINF:-1 tvg-name="O Plano Perfeito 2 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mQg74asUFsfANQwlSKzxSg2YrZJ.jpg" group-title="AÇÃO",O Plano Perfeito 2 (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1873862.mp4
-#EXTINF:-1 tvg-name="Códigos de Defesa (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//cR4z9vBQqkjP3ho5OWCosTvF6vJ.jpg" group-title="AÇÃO",Códigos de Defesa (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1873855.mp4
 #EXTINF:-1 tvg-name="Perseguidor Implacável (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//bzci5jvKHxUAjD7YDuWiU6nVgc3.jpg" group-title="AÇÃO",Perseguidor Implacável (1971)
 http://zzzip.lat:80/movie/65689527/29278256/1873830.mp4
 #EXTINF:-1 tvg-name="22 Milhas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//qgiU6AvEoyuLMnt7KnoubXrKsC.jpg" group-title="AÇÃO",22 Milhas (2018)
@@ -771,14 +759,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1873555.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873552.mp4
 #EXTINF:-1 tvg-name="Duro de Matar 3: A Vingança (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//rujGZSxMjAXFSwbikMycrJNCMeW.jpg" group-title="AÇÃO",Duro de Matar 3: A Vingança (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1873549.mp4
-#EXTINF:-1 tvg-name="211 - O Grande Assalto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//igeyazOK26e0RSG0uiOYiDWHi1.jpg" group-title="AÇÃO",211 - O Grande Assalto (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1873523.mp4
+#EXTINF:-1 tvg-name="Tempo de Caça (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//4Wjb8RqoCgB0OjHwBI9zXQcn8TL.jpg" group-title="AÇÃO",Tempo de Caça (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1873534.mp4
 #EXTINF:-1 tvg-name="A Supremacia Bourne (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//h8Rr4ZMeSTNbCpgK5CNV3SZmFjA.jpg" group-title="AÇÃO",A Supremacia Bourne (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1873486.mp4
 #EXTINF:-1 tvg-name="Tokyo Ghoul (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//nmTztGsJIToPkdWbvTgQ4EY6SrR.jpg" group-title="AÇÃO",Tokyo Ghoul (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1873477.mp4
-#EXTINF:-1 tvg-name="Sicario 2 - Dia do Soldado (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//3xqVzb9L8XS5bLPPC8VHwZo7ymS.jpg" group-title="AÇÃO",Sicario 2 - Dia do Soldado (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1873470.mp4
 #EXTINF:-1 tvg-name="Uma Noite Violenta em New York (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//6pPCAe99rExWGnSE9mLNwAgVH7q.jpg" group-title="AÇÃO",Uma Noite Violenta em New York (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873338.mp4
 #EXTINF:-1 tvg-name="Calor Mortal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//yadBGd39zQSBGBY6qjlPr5q1btI.jpg" group-title="AÇÃO",Calor Mortal (2022)
@@ -787,12 +773,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1873333.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1873297.mp4
 #EXTINF:-1 tvg-name="Instinto Assassino (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//4Mynv1TcKx5AwCsv1wr5Y2hnm6S.jpg" group-title="AÇÃO",Instinto Assassino (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1873091.mp4
-#EXTINF:-1 tvg-name="Gotcha  Uma Arma do Barulho (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg" group-title="AÇÃO",Gotcha  Uma Arma do Barulho (1985)
-http://zzzip.lat:80/movie/65689527/29278256/1872531.mp4
 #EXTINF:-1 tvg-name="Terremoto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//oujtI4p0lolCnjBt2kvkPvmm0qK.jpg" group-title="AÇÃO",Terremoto (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1872518.mp4
-#EXTINF:-1 tvg-name="Eraser  Reborn (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//5F5ZRXiyEuDLN0IZgAb082SErhw.jpg" group-title="AÇÃO",Eraser  Reborn (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1872351.mp4
+#EXTINF:-1 tvg-name="Ilha do Renascimento (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ubzMoVPMJyLvaRm1NxxlsayIfat.jpg" group-title="AÇÃO",Ilha do Renascimento (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1872369.mp4
 #EXTINF:-1 tvg-name="Vingança à Sangue Frio (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mOCg1AURsjnZWlUBm282y3zvjzn.jpg" group-title="AÇÃO",Vingança à Sangue Frio (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1872338.mp4
 #EXTINF:-1 tvg-name="Emboscada (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//x20yNBoQ0l7r5v86eBlTB6WtxtJ.jpg" group-title="AÇÃO",Emboscada (2023)
@@ -807,14 +791,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1872140.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1872137.mp4
 #EXTINF:-1 tvg-name="A Porteira (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lh9jmB0FVXjjs4z9ehX6O5wN915.jpg" group-title="AÇÃO",A Porteira (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1872127.mp4
-#EXTINF:-1 tvg-name="Vingança e Redenção (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//6hLaPB3OFcRZMFQT6skxLnnErpF.jpg" group-title="AÇÃO",Vingança e Redenção (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1872105.mp4
 #EXTINF:-1 tvg-name="Impasse (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//9lYAj14i5SDY0HvZ21EhXVi8A4E.jpg" group-title="AÇÃO",Impasse (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1872045.mp4
 #EXTINF:-1 tvg-name="Caçando Ava Bravo (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//i2Hy3c0CZsyltiZVs5UdTNhUYlv.jpg" group-title="AÇÃO",Caçando Ava Bravo (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1871731.mp4
 #EXTINF:-1 tvg-name="The White Storm 2 Drug Lords (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//8bpW6da6cYTlKDTGJSJVqIkv5Zc.jpg" group-title="AÇÃO",The White Storm 2 Drug Lords (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1871666.mp4
+#EXTINF:-1 tvg-name="Farejando Vingança (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//dZ15pAnP1cp54S0HHcozjJKaH1D.jpg" group-title="AÇÃO",Farejando Vingança (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1871635.mp4
 #EXTINF:-1 tvg-name="Sem Culpa (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uPrMoy75cIBQSnIX947CakeZ6Nx.jpg" group-title="AÇÃO",Sem Culpa (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1871617.mp4
 #EXTINF:-1 tvg-name="O Ataque (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//kNAF5z4W5NqV8hfkX5CfgPCX2Ur.jpg" group-title="AÇÃO",O Ataque (2013)
@@ -827,8 +811,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1871541.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871538.mp4
 #EXTINF:-1 tvg-name="Guerreiro da Escuridão (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//fYYmrNoy0BkgcYUoEHgg75BwtHU.jpg" group-title="AÇÃO",Guerreiro da Escuridão (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1871536.mp4
-#EXTINF:-1 tvg-name="Invasao a Casa Branca (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//tBoRmqFbbWhNn0ySe7W4RbiIZ54.jpg" group-title="AÇÃO",Invasao a Casa Branca (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1871451.mp4
 #EXTINF:-1 tvg-name="Um Grito Silencioso (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gnYKApC4xHy2B3cH1gMMneE1BcK.jpg" group-title="AÇÃO",Um Grito Silencioso (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1871441.mp4
 #EXTINF:-1 tvg-name="Rebel Ridge (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//xEt2GSz9z5rSVpIHMiGdtf0czyf.jpg" group-title="AÇÃO",Rebel Ridge (2024)
@@ -927,8 +909,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1860960.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860957.mp4
 #EXTINF:-1 tvg-name="Counterintelligence (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//a708RHR8w1U5lOs00nSzwRmUHnH.jpg" group-title="AÇÃO",Counterintelligence (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1860953.mp4
-#EXTINF:-1 tvg-name="Um Romance do Alem (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//aqbHiqyusCA3UzEBcRk2qIXwxgL.jpg" group-title="AÇÃO",Um Romance do Alem (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1860949.mp4
 #EXTINF:-1 tvg-name="O Homem Mais Procurado do Mundo (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//bhqK6fAizFwCqTS6wGFL8Bg8ww8.jpg" group-title="AÇÃO",O Homem Mais Procurado do Mundo (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1860946.mp4
 #EXTINF:-1 tvg-name="Oyama  O Lutador Lendario (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//2Awx56ZdXZKFL9XYdwMcJIBibtt.jpg" group-title="AÇÃO",Oyama  O Lutador Lendario (2004)
@@ -997,10 +977,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1860836.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860832.mp4
 #EXTINF:-1 tvg-name="Aadikeshava (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tkiuOF79jXjKXziVg7IYoM5XlE0.jpg" group-title="AÇÃO",Aadikeshava (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1860829.mp4
+#EXTINF:-1 tvg-name="Conducao Perigosa (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//96zAP3LAKFy4nMBuvARqewzSNke.jpg" group-title="AÇÃO",Conducao Perigosa (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1860826.mp4
 #EXTINF:-1 tvg-name="4/20 Massacre (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//iCxcpHW6suXvpB6oHejSMk7bK3m.jpg" group-title="AÇÃO",4/20 Massacre (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1860822.mp4
-#EXTINF:-1 tvg-name="Ceu em Chamas (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//63mTxkeY9hsb9nFIUEiR2yBopuz.jpg" group-title="AÇÃO",Ceu em Chamas (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1860820.mp4
+#EXTINF:-1 tvg-name="Presas do Abismo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//v8mu9g8yEt0o1Z211scCK1VBte2.jpg" group-title="AÇÃO",Presas do Abismo (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1860818.mp4
 #EXTINF:-1 tvg-name="Perigo Real e Imediato (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//dvxAt42VKN5faLPMF9HO5XJdYk2.jpg" group-title="AÇÃO",Perigo Real e Imediato (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1860815.mp4
 #EXTINF:-1 tvg-name="Sikandar (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//41s42CRXafa3OuRGvCtfYPEBmse.jpg" group-title="AÇÃO",Sikandar (2025)
@@ -1053,8 +1035,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1860739.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860737.mp4
 #EXTINF:-1 tvg-name="Arisaka (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//otj6cxt1ho0KG6nmpQaBxjL6Ocz.jpg" group-title="AÇÃO",Arisaka (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1860734.mp4
-#EXTINF:-1 tvg-name="A Vida Por um Fio (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//p1tSJyejbxKWujWMnRXS3XkGRVP.jpg" group-title="AÇÃO",A Vida Por um Fio (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1860731.mp4
 #EXTINF:-1 tvg-name="Ventos do Mar (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zcXfPm69Y4do0A54qwBNVDjaegk.jpg" group-title="AÇÃO",Ventos do Mar (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1860724.mp4
 #EXTINF:-1 tvg-name="Um Festival de Vinganca (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1KBsvvgCquWTEvaBg2mkNQvkzUy.jpg" group-title="AÇÃO",Um Festival de Vinganca (2023)
@@ -1069,10 +1049,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1860711.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860709.mp4
 #EXTINF:-1 tvg-name="A Origem do Dragao (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//89PrfqYkqafUrSK8YhWqyMt4E3M.jpg" group-title="AÇÃO",A Origem do Dragao (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1860707.mp4
-#EXTINF:-1 tvg-name="Assalto ao Poder (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//1Fzgw1hpW9WeZgF19Ho4RiJp8cz.jpg" group-title="AÇÃO",Assalto ao Poder (2016)
-http://zzzip.lat:80/movie/65689527/29278256/1860697.mp4
-#EXTINF:-1 tvg-name="Invasao (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//6unu6OcZhaGP2RbTtfCT8cjgdUE.jpg" group-title="AÇÃO",Invasao (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1860695.mp4
 #EXTINF:-1 tvg-name="The Convert (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//44frNIZUfL8kYhxOGHeBJsyXUbW.jpg" group-title="AÇÃO",The Convert (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1860692.mp4
 #EXTINF:-1 tvg-name="A Tribo (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//zuGOxhG6eqYzCeauUg1rW7pQpmo.jpg" group-title="AÇÃO",A Tribo (2008)
@@ -1103,6 +1079,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1860657.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860654.mp4
 #EXTINF:-1 tvg-name="Hunting Grounds (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//cgZjpqRQt9sk6XMCwZ3B1NPAaoy.jpg" group-title="AÇÃO",Hunting Grounds (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1860650.mp4
+#EXTINF:-1 tvg-name="Crime Story (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//6rK0xhMQ04muMKRY1m2GBkmHd47.jpg" group-title="AÇÃO",Crime Story (1993)
+http://zzzip.lat:80/movie/65689527/29278256/1860647.mp4
 #EXTINF:-1 tvg-name="The Paper Tigers (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//x54tAgLfS51fO5EcipNJJ9tfSRK.jpg" group-title="AÇÃO",The Paper Tigers (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1860644.mp4
 #EXTINF:-1 tvg-name="O Falcao (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//yGyBGBrOwZlCu94Hq47bCEFDsnB.jpg" group-title="AÇÃO",O Falcao (2024)
@@ -1243,14 +1221,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1860428.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860423.mp4
 #EXTINF:-1 tvg-name="Matando Gunther (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1XDIAYXiN5WDIM5TElF6a5ejU93.jpg" group-title="AÇÃO",Matando Gunther (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1860419.mp4
-#EXTINF:-1 tvg-name="Os Bad Boys (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//8fkDLt6Fbr2yyBqt3MEwiumnsar.jpg" group-title="AÇÃO",Os Bad Boys (1995)
-http://zzzip.lat:80/movie/65689527/29278256/1860416.mp4
 #EXTINF:-1 tvg-name="Tropa de Elite 2: O Inimigo Agora é Outro (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ldCCmRdBPk5FR13W975zXAM1dGi.jpg" group-title="AÇÃO",Tropa de Elite 2: O Inimigo Agora é Outro (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1860413.mp4
 #EXTINF:-1 tvg-name="UFC on ESPN 71: Taira vs. Park (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//pxLnN5ZnVLn3DOM9jLxU3OGw53M.jpg" group-title="AÇÃO",UFC on ESPN 71: Taira vs. Park (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1860408.mp4
 #EXTINF:-1 tvg-name="O Despertar da Lenda (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//oyli2Yv4OFCbcvcNHIxkmpbQmGB.jpg" group-title="AÇÃO",O Despertar da Lenda (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1860405.mp4
+#EXTINF:-1 tvg-name="Alemão (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//h21n3HgNnqtRyujwiFcdDnJUDP8.jpg" group-title="AÇÃO",Alemão (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1860401.mp4
 #EXTINF:-1 tvg-name="Ameaça Subterrânea (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//4LWkjdX2dZPrapA5LpTbK5pAZ0t.jpg" group-title="AÇÃO",Ameaça Subterrânea (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1860400.mp4
 #EXTINF:-1 tvg-name="Kung Pow - O Mestre da Kung Fu Sao (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//diSXwwNfePB5AX6fxfpzA8uDYLt.jpg" group-title="AÇÃO",Kung Pow - O Mestre da Kung Fu Sao (2002)
@@ -1281,18 +1259,26 @@ http://zzzip.lat:80/movie/65689527/29278256/1860363.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860360.mp4
 #EXTINF:-1 tvg-name="Vencer ou Morrer (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//oJ7aU09UTWSSaoSrdY255kshzAk.jpg" group-title="AÇÃO",Vencer ou Morrer (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1860357.mp4
+#EXTINF:-1 tvg-name="Nunca Morra Sozinho (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//oSWAVKMj9KDCowQpK5cYIR17T7Q.jpg" group-title="AÇÃO",Nunca Morra Sozinho (2004)
+http://zzzip.lat:80/movie/65689527/29278256/1860355.mp4
 #EXTINF:-1 tvg-name="Olhos de Dragão (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//iOU8xDtY4dcuPnvsefWcuiPoTNn.jpg" group-title="AÇÃO",Olhos de Dragão (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1860352.mp4
 #EXTINF:-1 tvg-name="Corram Que O Agente Voltou (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//4WrSz0dRfq6XwJUQlYvzuhJq8hR.jpg" group-title="AÇÃO",Corram Que O Agente Voltou (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1860349.mp4
+#EXTINF:-1 tvg-name="O Estrangeiro (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//c0k6pnGCNPJHmTHyRzY6tbgVZvl.jpg" group-title="AÇÃO",O Estrangeiro (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1860346.mp4
 #EXTINF:-1 tvg-name="UFC on ESPN 69: Usman vs. Buckley (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//izxUQUR7IBUBYZaavFcbsRVFX66.jpg" group-title="AÇÃO",UFC on ESPN 69: Usman vs. Buckley (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1860342.mp4
 #EXTINF:-1 tvg-name="Dia de Treinamento (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//Ava1NZ5cfg52StRsD7lfTTROsuI.jpg" group-title="AÇÃO",Dia de Treinamento (2001)
 http://zzzip.lat:80/movie/65689527/29278256/1860339.mp4
+#EXTINF:-1 tvg-name="Mr. Nice Guy: Bom de Briga (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//lRCQ9zm7SDQc1zWCjurmeWLNuEn.jpg" group-title="AÇÃO",Mr. Nice Guy: Bom de Briga (1997)
+http://zzzip.lat:80/movie/65689527/29278256/1860336.mp4
 #EXTINF:-1 tvg-name="Um Tira Acima Da Media (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//kyS58pd3rjrvgD1R7NLDMf14JAU.jpg" group-title="AÇÃO",Um Tira Acima Da Media (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1860332.mp4
 #EXTINF:-1 tvg-name="O Protetor 2 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//shptMCGxgD78ReBeFPmRvezIa6G.jpg" group-title="AÇÃO",O Protetor 2 (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1860331.mp4
+#EXTINF:-1 tvg-name="Velozes & Furiosos 8 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//1wcMoiMZ2VxrrWswuarI7g9m9nN.jpg" group-title="AÇÃO",Velozes & Furiosos 8 (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1860317.mp4
 #EXTINF:-1 tvg-name="Nos Calcanhares da Máfia (1984)" tvg-logo="https://image.tmdb.org/t/p/w500//acHWKICofdm9zeo6B1QS8YPB6vG.jpg" group-title="AÇÃO",Nos Calcanhares da Máfia (1984)
 http://zzzip.lat:80/movie/65689527/29278256/1860314.mp4
 #EXTINF:-1 tvg-name="A Escalada (2002) (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//swOexPWujYsroCcWh6CdiS6i63J.jpg" group-title="AÇÃO",A Escalada (2002) (2002)
@@ -1365,6 +1351,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1860188.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860185.mp4
 #EXTINF:-1 tvg-name="John Wick 1 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//4A9KmccvMqJA8MQzIes0G9Uobh5.jpg" group-title="AÇÃO",John Wick 1 (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1860182.mp4
+#EXTINF:-1 tvg-name="Atos de Violência (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//5BFwjwDyoAkulZjKtUZpVLZ5DFa.jpg" group-title="AÇÃO",Atos de Violência (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1860178.mp4
 #EXTINF:-1 tvg-name="A Hora do Rush (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//sdzr7YU2fPoTwjfsO4gN7ri0S5e.jpg" group-title="AÇÃO",A Hora do Rush (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1860175.mp4
 #EXTINF:-1 tvg-name="Noite No Paraiso (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hIv5gxbSnNt9VfXy58APhUukp6E.jpg" group-title="AÇÃO",Noite No Paraiso (2020)
@@ -1395,6 +1383,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1860129.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860127.mp4
 #EXTINF:-1 tvg-name="Dois Caras Legais (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//68Qf8DZ6mJFlA6aBaxVrEzUhJgu.jpg" group-title="AÇÃO",Dois Caras Legais (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1860124.mp4
+#EXTINF:-1 tvg-name="Bala Sem Nome (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//m87NGIBMVdqqYDdFdklPwK6VvUr.jpg" group-title="AÇÃO",Bala Sem Nome (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1860121.mp4
 #EXTINF:-1 tvg-name="Os Condenados 2 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//xeSqpHnvqOQACOodVI8O8MvLgkg.jpg" group-title="AÇÃO",Os Condenados 2 (2015)
 http://zzzip.lat:80/movie/65689527/29278256/1860117.mp4
 #EXTINF:-1 tvg-name="O Jogo da Morte (1978)" tvg-logo="https://image.tmdb.org/t/p/w500//z6Le2lNTx8ySBd311RlOxkFaTsI.jpg" group-title="AÇÃO",O Jogo da Morte (1978)
@@ -1419,12 +1409,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1860092.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860089.mp4
 #EXTINF:-1 tvg-name="Velocidade Máxima (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//d30AWcDezR0qM6OgXovulfA4z8N.jpg" group-title="AÇÃO",Velocidade Máxima (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1860087.mp4
-#EXTINF:-1 tvg-name="A Marca da Corrupção (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//w46kS0OyjVS9IqWiWVJyra2Rd5O.jpg" group-title="AÇÃO",A Marca da Corrupção (1987)
-http://zzzip.lat:80/movie/65689527/29278256/1860084.mp4
 #EXTINF:-1 tvg-name="Busca Implacável 2 (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//yVLPwrBJ5c4vL6xepoLysuy8pdT.jpg" group-title="AÇÃO",Busca Implacável 2 (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1860077.mp4
+#EXTINF:-1 tvg-name="União do Mal (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//m6ZvVWYqFC92ANcfwVhK6jJYKr3.jpg" group-title="AÇÃO",União do Mal (2002)
+http://zzzip.lat:80/movie/65689527/29278256/1860073.mp4
 #EXTINF:-1 tvg-name="Cao de Briga (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//l0yMxpDDqs1WdDfMrG3ZZK34UTi.jpg" group-title="AÇÃO",Cao de Briga (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1860070.mp4
+#EXTINF:-1 tvg-name="U.S. Marshals - Os Federais (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//eb7E3Ak4DIpsknAQsDhWIHGi7Gi.jpg" group-title="AÇÃO",U.S. Marshals - Os Federais (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1860066.mp4
 #EXTINF:-1 tvg-name="Luna: Em Busca da Verdade (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//u8EAqDfUXzWsrx2QkHskuWjfL1Z.jpg" group-title="AÇÃO",Luna: Em Busca da Verdade (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1860063.mp4
 #EXTINF:-1 tvg-name="Assassinos Substitutos (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//tOzTFeBUzIwgQiULcdhCgHHgdnJ.jpg" group-title="AÇÃO",Assassinos Substitutos (1998)
@@ -1451,8 +1443,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1860023.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1860020.mp4
 #EXTINF:-1 tvg-name="Busca Implacável 3 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//77R53qgvACrQJeYpfJf00d9ffHa.jpg" group-title="AÇÃO",Busca Implacável 3 (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1860017.mp4
-#EXTINF:-1 tvg-name="Atração de Risco (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//eJdAfGYCPLhxYRLWHmG51uV9aYR.jpg" group-title="AÇÃO",Atração de Risco (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1860007.mp4
+#EXTINF:-1 tvg-name="3 Dias para Matar (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//kW6zkRGYiwHViMRUy0wJkbXIFBv.jpg" group-title="AÇÃO",3 Dias para Matar (2014)
+http://zzzip.lat:80/movie/65689527/29278256/1860010.mp4
 #EXTINF:-1 tvg-name="Kickboxer: O Desafio do Dragão (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//bIgP4t0DPc67hBxNioKt6HbdmV2.jpg" group-title="AÇÃO",Kickboxer: O Desafio do Dragão (1989)
 http://zzzip.lat:80/movie/65689527/29278256/1860002.mp4
 #EXTINF:-1 tvg-name="Hitman: Agente 47 (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//haw5Uz30g5nUJfHlzpJIhMQQE7q.jpg" group-title="AÇÃO",Hitman: Agente 47 (2015)
@@ -1469,8 +1461,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859985.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859982.mp4
 #EXTINF:-1 tvg-name="Planeta Terror (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//eUurSJBte2VdwkAEiogZf2ZUrm0.jpg" group-title="AÇÃO",Planeta Terror (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1859977.mp4
-#EXTINF:-1 tvg-name="Determinado a Matar (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//cyZO0NEDSi0b1IatGGU8GGTy8Go.jpg" group-title="AÇÃO",Determinado a Matar (2003)
-http://zzzip.lat:80/movie/65689527/29278256/1859974.mp4
 #EXTINF:-1 tvg-name="Adrenalina (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//ku4KBdSrqiZIsVDpsH3yvrhTWkB.jpg" group-title="AÇÃO",Adrenalina (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1859972.mp4
 #EXTINF:-1 tvg-name="Rush No Limite da Emocao (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//ipPMqcd08yBnYxAbnFy1GvRXHDc.jpg" group-title="AÇÃO",Rush No Limite da Emocao (2013)
@@ -1481,14 +1471,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1859963.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859955.mp4
 #EXTINF:-1 tvg-name="Homens de Coragem (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//y3OcMCrk798XBdF88theBRJUVj0.jpg" group-title="AÇÃO",Homens de Coragem (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859952.mp4
-#EXTINF:-1 tvg-name="O Alvo (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//eHASAVtGAblqJ5yk3jgccDLjYwa.jpg" group-title="AÇÃO",O Alvo (1993)
-http://zzzip.lat:80/movie/65689527/29278256/1859948.mp4
 #EXTINF:-1 tvg-name="A Noite nos Persegue (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//eh2e6feFLOmlQDcKSDCJCwXVsUd.jpg" group-title="AÇÃO",A Noite nos Persegue (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1859945.mp4
 #EXTINF:-1 tvg-name="O Dia Do Chacal (1973)" tvg-logo="https://image.tmdb.org/t/p/w500//gV2TBSkuNC8nKSgv2awbjaQSM1g.jpg" group-title="AÇÃO",O Dia Do Chacal (1973)
 http://zzzip.lat:80/movie/65689527/29278256/1859942.mp4
 #EXTINF:-1 tvg-name="Preso no Tempo (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//t3gtmladqzynRyyDIHtEaSNPoz4.jpg" group-title="AÇÃO",Preso no Tempo (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859941.mp4
+#EXTINF:-1 tvg-name="Impacto Fulminante (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//9J8lyyHdZQQtiRGtabCwHVeLMLz.jpg" group-title="AÇÃO",Impacto Fulminante (1983)
+http://zzzip.lat:80/movie/65689527/29278256/1859937.mp4
 #EXTINF:-1 tvg-name="Predadores Assassinos (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//zjy40Ia8RusC6tKxOSkx32071oi.jpg" group-title="AÇÃO",Predadores Assassinos (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859934.mp4
 #EXTINF:-1 tvg-name="Atentado em Paris (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//qIDP5eT4azlanpUJFQJq2ZYWw4Y.jpg" group-title="AÇÃO",Atentado em Paris (2016)
@@ -1497,6 +1487,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1859931.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859927.mp4
 #EXTINF:-1 tvg-name="S.W.A.T. (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7ogq803jI1m0uMKGzCXyVVA6Xps.jpg" group-title="AÇÃO",S.W.A.T. (2013)
 http://zzzip.lat:80/movie/65689527/29278256/1859924.mp4
+#EXTINF:-1 tvg-name="Amado (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//niRzmV9YdeJvNTQxeEXfSFPm1Sr.jpg" group-title="AÇÃO",Amado (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1859921.mp4
 #EXTINF:-1 tvg-name="Em Busca da Vitória (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//2p51SWGxClRioRVTJum8ldf365W.jpg" group-title="AÇÃO",Em Busca da Vitória (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859917.mp4
 #EXTINF:-1 tvg-name="UFC 317: Topuria vs. Oliveira (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//nMdjudaUKePXVSaCaqYFTTGZIik.jpg" group-title="AÇÃO",UFC 317: Topuria vs. Oliveira (2025)
@@ -1509,10 +1501,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1859907.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859900.mp4
 #EXTINF:-1 tvg-name="Caçadores de Tesouros (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//qy4InCePFe5HHLx5l2OFvZf4ui8.jpg" group-title="AÇÃO",Caçadores de Tesouros (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859890.mp4
+#EXTINF:-1 tvg-name="Felon (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//1eYGh6DETJFXQt5PWjV8lp8YZvx.jpg" group-title="AÇÃO",Felon (2008)
+http://zzzip.lat:80/movie/65689527/29278256/1859884.mp4
+#EXTINF:-1 tvg-name="Batman Begins (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//7kZTOqogz4Q8kXPsza9slUpcYMW.jpg" group-title="AÇÃO",Batman Begins (2005)
+http://zzzip.lat:80/movie/65689527/29278256/1859880.mp4
 #EXTINF:-1 tvg-name="Fora da Trilha (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//rxzv8AG98NsBZh8qwDL0RZnE4br.jpg" group-title="AÇÃO",Fora da Trilha (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859877.mp4
 #EXTINF:-1 tvg-name="Annapolis (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//hH6YeqFcihbZsz7iWl6MzQVzL8O.jpg" group-title="AÇÃO",Annapolis (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1859874.mp4
+#EXTINF:-1 tvg-name="A Onda (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//1y2F6xuKuSpXd7OaMa6K4vetzGb.jpg" group-title="AÇÃO",A Onda (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1859870.mp4
 #EXTINF:-1 tvg-name="Falcão - O Campeão dos Campeões (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//uEf1CrF8sH3vSXbYIggoinf48ch.jpg" group-title="AÇÃO",Falcão - O Campeão dos Campeões (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1859867.mp4
 #EXTINF:-1 tvg-name="A Última Fortaleza (2001)" tvg-logo="https://image.tmdb.org/t/p/w500//mHx7GUXpycO2sBuG8rjXRpmz9Zy.jpg" group-title="AÇÃO",A Última Fortaleza (2001)
@@ -1521,6 +1519,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1859864.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859861.mp4
 #EXTINF:-1 tvg-name="007: Os Diamantes São Eternos (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//n0UhYapEWDcrgDgKvRKHZMyv4z6.jpg" group-title="AÇÃO",007: Os Diamantes São Eternos (1971)
 http://zzzip.lat:80/movie/65689527/29278256/1859857.mp4
+#EXTINF:-1 tvg-name="Perigo Extremo (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//kIhj1QIrQgIJlnqZCe5PHhTOhyS.jpg" group-title="AÇÃO",Perigo Extremo (2015)
+http://zzzip.lat:80/movie/65689527/29278256/1859848.mp4
+#EXTINF:-1 tvg-name="Inferno Branco (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//m6Lsf1Xj7LCX6lbLzWCncfvZV90.jpg" group-title="AÇÃO",Inferno Branco (1994)
+http://zzzip.lat:80/movie/65689527/29278256/1859846.mp4
 #EXTINF:-1 tvg-name="O Peso do Passado (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//lDm6v0rwjetPCa1t5qJnetUh2K4.jpg" group-title="AÇÃO",O Peso do Passado (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1859843.mp4
 #EXTINF:-1 tvg-name="Rainhas do Crime (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//bKzfFe8Mer5ZvSMGU7WBzg07TrY.jpg" group-title="AÇÃO",Rainhas do Crime (2019)
@@ -1537,8 +1539,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859828.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859825.mp4
 #EXTINF:-1 tvg-name="O Preço de um Resgate (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//9rBlJZaV6N9cR6KSlmG7DKkPzew.jpg" group-title="AÇÃO",O Preço de um Resgate (1996)
 http://zzzip.lat:80/movie/65689527/29278256/1859821.mp4
-#EXTINF:-1 tvg-name="Faça Sua Jogada (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//8ZXpPPlLy1K5GAoPry0YBoC4tFu.jpg" group-title="AÇÃO",Faça Sua Jogada (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1859817.mp4
 #EXTINF:-1 tvg-name="UFC on ESPN 66: Machado Garry vs. Prates (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1QwNcc1FS8GzVbno8KzxCE5XbVw.jpg" group-title="AÇÃO",UFC on ESPN 66: Machado Garry vs. Prates (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859814.mp4
 #EXTINF:-1 tvg-name="Segurando As Pontas (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//k2c5I6tYPLpZA1CT7uTsSw3w7hS.jpg" group-title="AÇÃO",Segurando As Pontas (2008)
@@ -1551,22 +1551,20 @@ http://zzzip.lat:80/movie/65689527/29278256/1859799.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859796.mp4
 #EXTINF:-1 tvg-name="Esporte Sangrento (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//uTQ42xQ0dWMtppI1AvvNLSFrHMD.jpg" group-title="AÇÃO",Esporte Sangrento (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1859791.mp4
+#EXTINF:-1 tvg-name="Um Tira da Pesada 2 (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//6GNeRazaEV0TrfnIgaMOrLYrjfx.jpg" group-title="AÇÃO",Um Tira da Pesada 2 (1987)
+http://zzzip.lat:80/movie/65689527/29278256/1859788.mp4
 #EXTINF:-1 tvg-name="Rumble Through the Dark (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//csi6ebds9MZiKvckUfrImdY6ucw.jpg" group-title="AÇÃO",Rumble Through the Dark (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859775.mp4
-#EXTINF:-1 tvg-name="Confronto no Deserto (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4rHdr2apDbnlHuzDfSg5L4uEuji.jpg" group-title="AÇÃO",Confronto no Deserto (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1859771.mp4
 #EXTINF:-1 tvg-name="O Troco (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//tqRHMGDFUB7PoLfvMf8FRpcsbnw.jpg" group-title="AÇÃO",O Troco (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859768.mp4
 #EXTINF:-1 tvg-name="YOLO: O Destino de Le Ying (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//533BcRVd8zMbPvK0HT7vn2IhlTB.jpg" group-title="AÇÃO",YOLO: O Destino de Le Ying (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859765.mp4
+#EXTINF:-1 tvg-name="De Volta ao Crime (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jbwGX0S31kJ0y42SojjoD2pN6D7.jpg" group-title="AÇÃO",De Volta ao Crime (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1859761.mp4
 #EXTINF:-1 tvg-name="Reféns na Ponte (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cehRo1Z46ZicdMmt2TGHORg4GqH.jpg" group-title="AÇÃO",Reféns na Ponte (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859758.mp4
 #EXTINF:-1 tvg-name="Noite Sangrenta (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kgND5yAax4aT4UXEXrEsZavlHDx.jpg" group-title="AÇÃO",Noite Sangrenta (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859755.mp4
-#EXTINF:-1 tvg-name="Mumbai Saga (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//4xTtLkGEmUD5Oqjsv3lrkeLr2NW.jpg" group-title="AÇÃO",Mumbai Saga (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1859744.mp4
-#EXTINF:-1 tvg-name="Police Story 3 Supercop (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//otSgNspRhEFKLS5CuD4AzWg5sOM.jpg" group-title="AÇÃO",Police Story 3 Supercop (1992)
-http://zzzip.lat:80/movie/65689527/29278256/1859740.mp4
 #EXTINF:-1 tvg-name="Veloz Como o Vento (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//tEX9zAKzOLyeAlwjfYTFp0uTkhj.jpg" group-title="AÇÃO",Veloz Como o Vento (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859737.mp4
 #EXTINF:-1 tvg-name="Perseguição (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//iEmwNY1s9BUJ2KguAkMuAhlq3cE.jpg" group-title="AÇÃO",Perseguição (2022)
@@ -1599,8 +1597,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859685.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859682.mp4
 #EXTINF:-1 tvg-name="Rastro Mortal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//xXAAjwA6xlYx8GwaMu1qRHDjt9n.jpg" group-title="AÇÃO",Rastro Mortal (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859678.mp4
-#EXTINF:-1 tvg-name="Tripla Ameaça (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//dgdLSEBm5IrcmquZDKA0ZowsWbd.jpg" group-title="AÇÃO",Tripla Ameaça (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1859675.mp4
 #EXTINF:-1 tvg-name="Missão Cruzada (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//aJee3ZpITDSS1EB0HfLM5SSHWr7.jpg" group-title="AÇÃO",Missão Cruzada (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859671.mp4
 #EXTINF:-1 tvg-name="Dinheiro Fácil (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//gUaNDUTQ3sVlcRMBpJDEdu4aDsj.jpg" group-title="AÇÃO",Dinheiro Fácil (2019)
@@ -1627,8 +1623,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859635.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859632.mp4
 #EXTINF:-1 tvg-name="Um Pedido Descolado (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//2dyZfjuq1lhBsqGtBTC20y9XhJf.jpg" group-title="AÇÃO",Um Pedido Descolado (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859629.mp4
-#EXTINF:-1 tvg-name="Fugindo do Passado (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//jQ6zRAyHpWregwuELVTLsu3P3Gn.jpg" group-title="AÇÃO",Fugindo do Passado (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1859625.mp4
 #EXTINF:-1 tvg-name="A Redenção (2019) (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//epbyGz8drJMTL2f8absrO1RHH6G.jpg" group-title="AÇÃO",A Redenção (2019) (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859624.mp4
 #EXTINF:-1 tvg-name="Agente Infiltrado (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//mOP3FjJuOe38grWMgdtuVGNMFzZ.jpg" group-title="AÇÃO",Agente Infiltrado (2023)
@@ -1639,6 +1633,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1859617.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859614.mp4
 #EXTINF:-1 tvg-name="Rebeldes (1996)" tvg-logo="https://image.tmdb.org/t/p/w500//dh8XuifohsLD2OJA5QtcpCyXZUZ.jpg" group-title="AÇÃO",Rebeldes (1996)
 http://zzzip.lat:80/movie/65689527/29278256/1859612.mp4
+#EXTINF:-1 tvg-name="Sobrevivendo ao Jogo (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//o3QnhGeG4Kx9dkSRTbDx4OSw6cr.jpg" group-title="AÇÃO",Sobrevivendo ao Jogo (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1859606.mp4
 #EXTINF:-1 tvg-name="Invasão Terrorista (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//x1rT6tRdDsSjSIvY86X9uHMTTrA.jpg" group-title="AÇÃO",Invasão Terrorista (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859603.mp4
 #EXTINF:-1 tvg-name="Jackpot: Loteria Mortal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//elzEsnRrrhvsPgY0xVbWzhF9mun.jpg" group-title="AÇÃO",Jackpot: Loteria Mortal (2024)
@@ -1669,34 +1665,28 @@ http://zzzip.lat:80/movie/65689527/29278256/1859561.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859557.mp4
 #EXTINF:-1 tvg-name="Ligação Sombria (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//fQ8CQlejkIzbd26W5NQEjaG1syB.jpg" group-title="AÇÃO",Ligação Sombria (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859554.mp4
-#EXTINF:-1 tvg-name="Plano de Aula (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//akK0REohti8YWwGZGD1MHPZvBRh.jpg" group-title="AÇÃO",Plano de Aula (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1859553.mp4
 #EXTINF:-1 tvg-name="Bem-Vindo à Morte Súbita (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//zEH83sQE1aPk55wqCTLOlqYbvrB.jpg" group-title="AÇÃO",Bem-Vindo à Morte Súbita (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859546.mp4
 #EXTINF:-1 tvg-name="Kickboxer 4 (1994)" tvg-logo="https://image.tmdb.org/t/p/w500//zkkZ0exLO4cZWWfRQYB4OgImg47.jpg" group-title="AÇÃO",Kickboxer 4 (1994)
 http://zzzip.lat:80/movie/65689527/29278256/1859536.mp4
+#EXTINF:-1 tvg-name="Freestyle (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//x6HrGmmpVUX8XBI9Vg4hbSsdBCX.jpg" group-title="AÇÃO",Freestyle (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1859534.mp4
 #EXTINF:-1 tvg-name="O Crime Não Tira Férias (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//uRusSJ8Fu1vy9tgACbvGeo9AUQd.jpg" group-title="AÇÃO",O Crime Não Tira Férias (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859532.mp4
 #EXTINF:-1 tvg-name="Vingança Solitária (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pz5ZrXSymSrVybrKnTwiPQ4Cg1U.jpg" group-title="AÇÃO",Vingança Solitária (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859526.mp4
-#EXTINF:-1 tvg-name="Bang! Bang! - Vivendo sem Regras (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//lQj9fsm0ODeq64eZL8bGq1cFOji.jpg" group-title="AÇÃO",Bang! Bang! - Vivendo sem Regras (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1859521.mp4
 #EXTINF:-1 tvg-name="REV: Adrenalina Total (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//biZyn1Hwg8O6dSrukPhxNi6EFJG.jpg" group-title="AÇÃO",REV: Adrenalina Total (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859518.mp4
-#EXTINF:-1 tvg-name="Machete Mata (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//4zyIttMBPUzwaD7CoBLxmNsPBF9.jpg" group-title="AÇÃO",Machete Mata (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1859510.mp4
 #EXTINF:-1 tvg-name="Os Renegados (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//vrYpppKn5UimPMwsuL8cM2aoFXL.jpg" group-title="AÇÃO",Os Renegados (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859507.mp4
-#EXTINF:-1 tvg-name="O Último Sol (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//t9X1KTfm09AJj4r6lQJkfNccPP2.jpg" group-title="AÇÃO",O Último Sol (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1859504.mp4
 #EXTINF:-1 tvg-name="Becky (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg" group-title="AÇÃO",Becky (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859500.mp4
-#EXTINF:-1 tvg-name="A Mãe (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5OeWHBMifiRPMz6eS23miS5ttED.jpg" group-title="AÇÃO",A Mãe (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1859497.mp4
 #EXTINF:-1 tvg-name="Missão Resgate (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5JRkb2C0kvtlSySZZd73Cle43gU.jpg" group-title="AÇÃO",Missão Resgate (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859494.mp4
 #EXTINF:-1 tvg-name="Adrenalina Máxima (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nPxslVHIse0DNIbUHpHbFAnJ9Gd.jpg" group-title="AÇÃO",Adrenalina Máxima (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859490.mp4
+#EXTINF:-1 tvg-name="No Rastro do Tráfico (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//dB5vP9rfJqhM8lGreEABbqIKTMD.jpg" group-title="AÇÃO",No Rastro do Tráfico (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1859487.mp4
 #EXTINF:-1 tvg-name="13 Minutos de Tormenta (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//c0Y2aNGSPlF7y926n2uHvPfo5TF.jpg" group-title="AÇÃO",13 Minutos de Tormenta (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859484.mp4
 #EXTINF:-1 tvg-name="Praga Zumbi: Invasão Americana (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//5fLyxYUmERnEqKYBTdOuQ3uaLID.jpg" group-title="AÇÃO",Praga Zumbi: Invasão Americana (2021)
@@ -1705,22 +1695,22 @@ http://zzzip.lat:80/movie/65689527/29278256/1859482.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859479.mp4
 #EXTINF:-1 tvg-name="Os Opostos Sempre Se Atraem (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//o1KfmIKXZb3zXYWFKWt31G3w8DI.jpg" group-title="AÇÃO",Os Opostos Sempre Se Atraem (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859476.mp4
-#EXTINF:-1 tvg-name="Lua de Sangue (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//cWk95aq4dn3mJdfbMlAMLR7bbJU.jpg" group-title="AÇÃO",Lua de Sangue (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1859474.mp4
 #EXTINF:-1 tvg-name="Magnum 578 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//96RTCoAC86dusyBhwoBzZUS8OzF.jpg" group-title="AÇÃO",Magnum 578 (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859471.mp4
 #EXTINF:-1 tvg-name="O Último Mercenário (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//iT9k4FyhjLcfMRH8Qzk3wR99pDC.jpg" group-title="AÇÃO",O Último Mercenário (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859468.mp4
 #EXTINF:-1 tvg-name="Um Homem Implacável (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//woL8DLY4NLJCg8qKiSrOF4QfMkz.jpg" group-title="AÇÃO",Um Homem Implacável (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1859465.mp4
-#EXTINF:-1 tvg-name="Como Virei Gângster (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//soBP2LIL5JPL2tIAFYrhQAau23Q.jpg" group-title="AÇÃO",Como Virei Gângster (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1859463.mp4
 #EXTINF:-1 tvg-name="Ataque dos Zumbis (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ul37MfUQQ9GLHvbu456SedOnLNb.jpg" group-title="AÇÃO",Ataque dos Zumbis (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1859457.mp4
 #EXTINF:-1 tvg-name="Acima da Lei (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//4d1pvFqLEBpqz83eyzBeDno6YZc.jpg" group-title="AÇÃO",Acima da Lei (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859450.mp4
 #EXTINF:-1 tvg-name="GTMAX (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//bx92hl70NUhojjO3eV6LqKllj4L.jpg" group-title="AÇÃO",GTMAX (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859447.mp4
+#EXTINF:-1 tvg-name="O Último Destino (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//rq5cNezZ1M74uysOsNdWIn7pGH.jpg" group-title="AÇÃO",O Último Destino (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1859443.mp4
+#EXTINF:-1 tvg-name="Alerta Vermelho (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//pe17f8VDfzbvbHSAKAlcORtBHmW.jpg" group-title="AÇÃO",Alerta Vermelho (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1859440.mp4
 #EXTINF:-1 tvg-name="Busca Explosiva (2006)" tvg-logo="https://image.tmdb.org/t/p/w500//ngRBNPSSeQ3aga7I51B2gN6jUaJ.jpg" group-title="AÇÃO",Busca Explosiva (2006)
 http://zzzip.lat:80/movie/65689527/29278256/1859437.mp4
 #EXTINF:-1 tvg-name="Presa (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//gjoDv3uhQtbDiqt2AOYL7qZSI92.jpg" group-title="AÇÃO",Presa (2024)
@@ -1749,8 +1739,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859392.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859389.mp4
 #EXTINF:-1 tvg-name="I Am Vengeance: Retaliation (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//pfXuic95vNLsoBEtjYGrmQ5AAPL.jpg" group-title="AÇÃO",I Am Vengeance: Retaliation (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859388.mp4
-#EXTINF:-1 tvg-name="Em Fuga (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dkZAsGX4xXsy6rhTnvi5EdbB0Qx.jpg" group-title="AÇÃO",Em Fuga (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1859385.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 258: Imavov vs. Borralho (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//mj3S0pMp5kHccFmyVZ1L49c2Xtp.jpg" group-title="AÇÃO",UFC Fight Night 258: Imavov vs. Borralho (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859381.mp4
 #EXTINF:-1 tvg-name="O Legado (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fhU40W8ryuDAPKTbUgxIwOCKJbZ.jpg" group-title="AÇÃO",O Legado (2020)
@@ -1761,16 +1749,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1859371.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859369.mp4
 #EXTINF:-1 tvg-name="Contrato Perigoso (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//dq9r4v9yWkSmMvffTMiNy3heTZ6.jpg" group-title="AÇÃO",Contrato Perigoso (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859359.mp4
-#EXTINF:-1 tvg-name="Bronx (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hSpm2mMbkd0hLTRWBz0zolnLAyK.jpg" group-title="AÇÃO",Bronx (2020)
-http://zzzip.lat:80/movie/65689527/29278256/1859353.mp4
 #EXTINF:-1 tvg-name="O Carma de um Assassino 2 (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//vzvcglIL6e5tMlOxU8pwSWaOqXL.jpg" group-title="AÇÃO",O Carma de um Assassino 2 (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1859349.mp4
-#EXTINF:-1 tvg-name="Assalto ao Banco da Espanha (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//AhRSv4npEaE8ZvuJh4CmQpsXDZg.jpg" group-title="AÇÃO",Assalto ao Banco da Espanha (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1859343.mp4
+#EXTINF:-1 tvg-name="Impiedoso (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//u7OmLo3OQp8fpG4uRHl1PZ8yPTh.jpg" group-title="AÇÃO",Impiedoso (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1859346.mp4
 #EXTINF:-1 tvg-name="A Queda e a Ascensão do Lutador Vampiro (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//7DlkMtc6tCDeYxJSkBn06PKv88I.jpg" group-title="AÇÃO",A Queda e a Ascensão do Lutador Vampiro (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859333.mp4
-#EXTINF:-1 tvg-name="Chamado Noturno (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//3yavtkwWRbq0bJ4fRIV4dEyQAC7.jpg" group-title="AÇÃO",Chamado Noturno (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1859330.mp4
+#EXTINF:-1 tvg-name="Seja Meus Olhos (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//mN7oRic97VQ98Vp7GQdIS0063gK.jpg" group-title="AÇÃO",Seja Meus Olhos (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1859328.mp4
 #EXTINF:-1 tvg-name="Luta Por Sobrevivência (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//gJbV4A1NNAysDfNbiUo4biapSY0.jpg" group-title="AÇÃO",Luta Por Sobrevivência (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859326.mp4
 #EXTINF:-1 tvg-name="Eu Sou a Vingança (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//puQ7lGc7QYwhrPknhIO3yftzCaX.jpg" group-title="AÇÃO",Eu Sou a Vingança (2018)
@@ -1789,8 +1775,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859307.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859306.mp4
 #EXTINF:-1 tvg-name="O Assassino Americano (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yApYYf92j8OgCQyMQNTFbxRrTbU.jpg" group-title="AÇÃO",O Assassino Americano (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859302.mp4
-#EXTINF:-1 tvg-name="Luta pela Sobrevivência (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//x6JEK2rD0emPpk1N0MxoNuyoVdp.jpg" group-title="AÇÃO",Luta pela Sobrevivência (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1859298.mp4
 #EXTINF:-1 tvg-name="Perseguição Radical (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//gQXkJmlv9PhNLFK5HELT2MUW51k.jpg" group-title="AÇÃO",Perseguição Radical (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859295.mp4
 #EXTINF:-1 tvg-name="Resgate em 12 Horas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//m19SDzdaCwcO6p7S5q0YP335x1Z.jpg" group-title="AÇÃO",Resgate em 12 Horas (2022)
@@ -1801,6 +1785,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1859289.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859286.mp4
 #EXTINF:-1 tvg-name="O Carma De Um Assassino (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//8K5bTpTaCwSvmLo1KiSlw8Md2zP.jpg" group-title="AÇÃO",O Carma De Um Assassino (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1859283.mp4
+#EXTINF:-1 tvg-name="O Corruptor (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//m02qOBHBu0JEVh9oDkWBw0qIxTe.jpg" group-title="AÇÃO",O Corruptor (1999)
+http://zzzip.lat:80/movie/65689527/29278256/1859277.mp4
 #EXTINF:-1 tvg-name="Gatillero (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2l1om8E5zoHCm9cjLR1Zyr1UHUj.jpg" group-title="AÇÃO",Gatillero (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859270.mp4
 #EXTINF:-1 tvg-name="Detetive Knight: Independência (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wfFE22EpiBOtN4qpTpxRDTXNodb.jpg" group-title="AÇÃO",Detetive Knight: Independência (2023)
@@ -1811,24 +1797,24 @@ http://zzzip.lat:80/movie/65689527/29278256/1859260.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859257.mp4
 #EXTINF:-1 tvg-name="Xeque Mate (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//h0cp9DMcP9MFvt3FQlrr4RAwzIX.jpg" group-title="AÇÃO",Xeque Mate (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859254.mp4
+#EXTINF:-1 tvg-name="Hitman O Rei dos Assassinos (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//dil5UbG1RGJuAVzgKcV1Y9fHNk5.jpg" group-title="AÇÃO",Hitman O Rei dos Assassinos (1998)
+http://zzzip.lat:80/movie/65689527/29278256/1859247.mp4
 #EXTINF:-1 tvg-name="Block Z (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//n6jAasaOFvg0LNEpx7tLr5gVAEP.jpg" group-title="AÇÃO",Block Z (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1859243.mp4
 #EXTINF:-1 tvg-name="Uma Corrida Pela Vida (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//gZ3K1xXE4QnlEKnhWXFHTFVkKWc.jpg" group-title="AÇÃO",Uma Corrida Pela Vida (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859240.mp4
 #EXTINF:-1 tvg-name="Predadores (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//tqrOHGWLPB47FWO32gYQnjRMF9t.jpg" group-title="AÇÃO",Predadores (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1859237.mp4
-#EXTINF:-1 tvg-name="Jacob Tyler (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//siHAzsSr7tbvEy0w6jyx6dAgOao.jpg" group-title="AÇÃO",Jacob Tyler (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1859233.mp4
 #EXTINF:-1 tvg-name="Dange (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qyR4Axt25Ayee1luJgYnY1hE4M8.jpg" group-title="AÇÃO",Dange (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1859230.mp4
 #EXTINF:-1 tvg-name="Terremoto (1974)" tvg-logo="https://image.tmdb.org/t/p/w500//vvyYQVoejZhDUSQ0djHbP0kMkbu.jpg" group-title="AÇÃO",Terremoto (1974)
 http://zzzip.lat:80/movie/65689527/29278256/1859227.mp4
-#EXTINF:-1 tvg-name="American Ninja 5 - O Pequeno Ninja (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//1rpgZLSclQYO2CacduMlYajmbCg.jpg" group-title="AÇÃO",American Ninja 5 - O Pequeno Ninja (1993)
-http://zzzip.lat:80/movie/65689527/29278256/1859223.mp4
 #EXTINF:-1 tvg-name="Motorista de Fuga (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5y6tiGVEEcasVfIJKzT0VVTj9Yq.jpg" group-title="AÇÃO",Motorista de Fuga (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859220.mp4
 #EXTINF:-1 tvg-name="Panico na Torre (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//2Lm6kwcE5buIYAiphirGbEBeORS.jpg" group-title="AÇÃO",Panico na Torre (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1859217.mp4
+#EXTINF:-1 tvg-name="O Troco (1999)" tvg-logo="https://image.tmdb.org/t/p/w500//m50snGbX9dzc4csq4xtuCa4C8To.jpg" group-title="AÇÃO",O Troco (1999)
+http://zzzip.lat:80/movie/65689527/29278256/1859213.mp4
 #EXTINF:-1 tvg-name="Start Up (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//mEvrvob06K2ceqn3AvWfYiSWulh.jpg" group-title="AÇÃO",Start Up (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1859210.mp4
 #EXTINF:-1 tvg-name="Sunray Soldado Caido - 2025" tvg-logo="https://image.tmdb.org/t/p/w780/qcSJHAVNZSbqaoOHduKesZ01Wfj.jpg" group-title="AÇÃO",Sunray Soldado Caido - 2025
@@ -1837,8 +1823,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1859207.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859204.mp4
 #EXTINF:-1 tvg-name="Banquete no Inferno (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//mmDTzpkU3JBXonavwcym093xR7M.jpg" group-title="AÇÃO",Banquete no Inferno (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1859200.mp4
-#EXTINF:-1 tvg-name="Marcado Para a Morte (1990)" tvg-logo="https://image.tmdb.org/t/p/w500//ie6RaQukwDVjhpDQRsQRh8ZBvXA.jpg" group-title="AÇÃO",Marcado Para a Morte (1990)
-http://zzzip.lat:80/movie/65689527/29278256/1859197.mp4
 #EXTINF:-1 tvg-name="The Fable: The Killer Who Doesn't Kil (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//zjiiMbbQiPLnma3dLQFrGX02hu6.jpg" group-title="AÇÃO",The Fable: The Killer Who Doesn't Kil (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1859194.mp4
 #EXTINF:-1 tvg-name="Night Train (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gZFSc3BqUyAvuakHSs7qaWJZnGN.jpg" group-title="AÇÃO",Night Train (2023)
@@ -1851,14 +1835,18 @@ http://zzzip.lat:80/movie/65689527/29278256/1859184.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859174.mp4
 #EXTINF:-1 tvg-name="Gladiadores (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//2oqQoRFpqZNyZDChD6ZSnuOWwwC.jpg" group-title="AÇÃO",Gladiadores (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859171.mp4
+#EXTINF:-1 tvg-name="Hierarquia do Crime (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//vMVnLjbHy5yxJL5Pr0dikIUmG34.jpg" group-title="AÇÃO",Hierarquia do Crime (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1859167.mp4
+#EXTINF:-1 tvg-name="Corra, Baby, Corra (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//w5wGJiZ2CUJ5lfqBmu8gZ5Zniny.jpg" group-title="AÇÃO",Corra, Baby, Corra (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1859164.mp4
 #EXTINF:-1 tvg-name="Corrida Contra o Destino (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//lGrPx436SIFBs4aPH4PEDG5LGEE.jpg" group-title="AÇÃO",Corrida Contra o Destino (1971)
 http://zzzip.lat:80/movie/65689527/29278256/1859162.mp4
-#EXTINF:-1 tvg-name="Placa de Acero (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//deiJ0Z1Jzu0octbBp07y8Ku7cSx.jpg" group-title="AÇÃO",Placa de Acero (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1859157.mp4
 #EXTINF:-1 tvg-name="Irmãos de Orfanato (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//q7KtsPpZqohK4QptNA2Yaa77WIn.jpg" group-title="AÇÃO",Irmãos de Orfanato (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859153.mp4
 #EXTINF:-1 tvg-name="Shootfighter: O Combate Mortal (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//77FwxEOXJOmGBVs8XKkwmk35tm8.jpg" group-title="AÇÃO",Shootfighter: O Combate Mortal (1993)
 http://zzzip.lat:80/movie/65689527/29278256/1859149.mp4
+#EXTINF:-1 tvg-name="Quatro Irmãos (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//frQfuCgFq0enioeku24KMG2gvlo.jpg" group-title="AÇÃO",Quatro Irmãos (2005)
+http://zzzip.lat:80/movie/65689527/29278256/1859146.mp4
 #EXTINF:-1 tvg-name="I Am a Hero (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//fro3ipm2FVUmbedORv0aDTfSt6A.jpg" group-title="AÇÃO",I Am a Hero (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1859140.mp4
 #EXTINF:-1 tvg-name="Hotel Inferno (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//h6uT2GISxo8jlQkpjqH6WY61z5G.jpg" group-title="AÇÃO",Hotel Inferno (2013)
@@ -1901,6 +1889,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1859064.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859061.mp4
 #EXTINF:-1 tvg-name="Tocaia (1987)" tvg-logo="https://image.tmdb.org/t/p/w500//ix3v2xrKg1ZXYdcd7ybhI001dsz.jpg" group-title="AÇÃO",Tocaia (1987)
 http://zzzip.lat:80/movie/65689527/29278256/1859058.mp4
+#EXTINF:-1 tvg-name="Soldado de Chumbo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//f4OfhMRWjmuf7kFUYBZS9lVebSf.jpg" group-title="AÇÃO",Soldado de Chumbo (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1859054.mp4
 #EXTINF:-1 tvg-name="Temporada de Sangue (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//fDXOdFhBoUNyY7GsM11z7EfKk68.jpg" group-title="AÇÃO",Temporada de Sangue (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859051.mp4
 #EXTINF:-1 tvg-name="A História Real de um Assassino Falso (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//q2OngfPuEE70GhoOPxrAJWBCvPT.jpg" group-title="AÇÃO",A História Real de um Assassino Falso (2016)
@@ -1913,26 +1903,32 @@ http://zzzip.lat:80/movie/65689527/29278256/1859039.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1859037.mp4
 #EXTINF:-1 tvg-name="The Final Run (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//umBTqmDFpXhSbmxL0ghM3pu0lJt.jpg" group-title="AÇÃO",The Final Run (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1859034.mp4
-#EXTINF:-1 tvg-name="6 Balas (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//sMSYOBClCr8cQDxbYQaikqi5YG7.jpg" group-title="AÇÃO",6 Balas (2012)
-http://zzzip.lat:80/movie/65689527/29278256/1859027.mp4
 #EXTINF:-1 tvg-name="Como Agarrar Meu Ex-Namorado (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//au8CiS0UEO23hPMwXbjPIvwvGcK.jpg" group-title="AÇÃO",Como Agarrar Meu Ex-Namorado (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1859024.mp4
 #EXTINF:-1 tvg-name="Busca Explosiva 2 (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//6eGlig64s1MCv4GkaXeEDczEkRQ.jpg" group-title="AÇÃO",Busca Explosiva 2 (2009)
 http://zzzip.lat:80/movie/65689527/29278256/1859017.mp4
-#EXTINF:-1 tvg-name="Sentinelle  Desafinando em Dobro (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//wrFg0Q1kqfOhxlRvb8Dle7WF58F.jpg" group-title="AÇÃO",Sentinelle  Desafinando em Dobro (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1859009.mp4
+#EXTINF:-1 tvg-name="Ninja 2: A Vingança (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//bdPk58U7rNYzXfvvvm3buVhMRIx.jpg" group-title="AÇÃO",Ninja 2: A Vingança (2013)
+http://zzzip.lat:80/movie/65689527/29278256/1859014.mp4
+#EXTINF:-1 tvg-name="Jawan (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg" group-title="AÇÃO",Jawan (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1859011.mp4
 #EXTINF:-1 tvg-name="Sob Fogo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//eswk5Bv76dKxaCsblZ08A0PgT0l.jpg" group-title="AÇÃO",Sob Fogo (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1858999.mp4
 #EXTINF:-1 tvg-name="O Despertar de Um Assassino -2022 (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//txABuWsMwUuhJ0lwkPxQroWsN7Z.jpg" group-title="AÇÃO",O Despertar de Um Assassino -2022 (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1858996.mp4
+#EXTINF:-1 tvg-name="Detetive Knight 2 Redencao (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//3orh0EZQ10ea87vGDOylrvBV6HC.jpg" group-title="AÇÃO",Detetive Knight 2 Redencao (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1858993.mp4
 #EXTINF:-1 tvg-name="Elyas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zuwf11mv6ju9Kf8PtlUjB0OzrBg.jpg" group-title="AÇÃO",Elyas (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858990.mp4
 #EXTINF:-1 tvg-name="Na Mira dos Mercenários (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//1Pak3gqLpv4JjadaEqnn37Q2XdL.jpg" group-title="AÇÃO",Na Mira dos Mercenários (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858988.mp4
 #EXTINF:-1 tvg-name="Night Cops (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//kRvEMccKGT0jEOsrqiC30edGojj.jpg" group-title="AÇÃO",Night Cops (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858982.mp4
+#EXTINF:-1 tvg-name="O Reino (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//nAUtkD6Qd7JhJ5kAxotUpS0KZQd.jpg" group-title="AÇÃO",O Reino (2007)
+http://zzzip.lat:80/movie/65689527/29278256/1858979.mp4
 #EXTINF:-1 tvg-name="Batalha Real (2000)" tvg-logo="https://image.tmdb.org/t/p/w500//vb9uxz4bnrIESHOPfNYohq9wKNw.jpg" group-title="AÇÃO",Batalha Real (2000)
 http://zzzip.lat:80/movie/65689527/29278256/1858976.mp4
+#EXTINF:-1 tvg-name="Risque - 2025 (L) (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//h6OsRrDwbspLnKMvlFl57QFDP7d.jpg" group-title="AÇÃO",Risque - 2025 (L) (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1858970.mp4
 #EXTINF:-1 tvg-name="684: Unidade de Combate (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//ncDikQpraKhZa6mEMzOZtyynf8D.jpg" group-title="AÇÃO",684: Unidade de Combate (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1858968.mp4
 #EXTINF:-1 tvg-name="Faster: No Limite da Velocidade (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aZjK5o8ygFUV1BFSE8nRcwbuva8.jpg" group-title="AÇÃO",Faster: No Limite da Velocidade (2025)
@@ -1943,6 +1939,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858961.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858959.mp4
 #EXTINF:-1 tvg-name="Thunivu (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5Cdi9MFxEGsfphvDxV4TyY4znP6.jpg" group-title="AÇÃO",Thunivu (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858954.mp4
+#EXTINF:-1 tvg-name="Arrebentando em Nova York (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//9Sk5pnCdu2Mm1SeaczRj0yEVH9I.jpg" group-title="AÇÃO",Arrebentando em Nova York (1995)
+http://zzzip.lat:80/movie/65689527/29278256/1858951.mp4
 #EXTINF:-1 tvg-name="Shehzada (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zyAHBSGEhiQMtE822NFkNKapMYi.jpg" group-title="AÇÃO",Shehzada (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858947.mp4
 #EXTINF:-1 tvg-name="A Lista (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//XWl4RT8LzX9l7DfMNXbnwXRxjX.jpg" group-title="AÇÃO",A Lista (2011)
@@ -2011,18 +2009,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1858849.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858847.mp4
 #EXTINF:-1 tvg-name="A Furia de Dracula (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zOThazY5PDAjhYftw43nv17Gb57.jpg" group-title="AÇÃO",A Furia de Dracula (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858844.mp4
+#EXTINF:-1 tvg-name="Espiral de Violência (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pJaZoEXO7UECELw98Amm8sbuG9W.jpg" group-title="AÇÃO",Espiral de Violência (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1858838.mp4
 #EXTINF:-1 tvg-name="Cortina de Fogo (1991)" tvg-logo="https://image.tmdb.org/t/p/w500//2CwjDztPws8TM9ly9KIzpFZbwCT.jpg" group-title="AÇÃO",Cortina de Fogo (1991)
 http://zzzip.lat:80/movie/65689527/29278256/1858833.mp4
 #EXTINF:-1 tvg-name="Plano em Família 2 (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aLgvLNWETZ2wtPzU3E7lavEpCJw.jpg" group-title="AÇÃO",Plano em Família 2 (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1858827.mp4
 #EXTINF:-1 tvg-name="Caçada Final (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cFpu6SQXH3kQA7AOKZWOVYeJJ3o.jpg" group-title="AÇÃO",Caçada Final (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858823.mp4
-#EXTINF:-1 tvg-name="Força Bruta: Punição (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//fd9cQmvXFfrIKDZYovFZQg0Q1x7.jpg" group-title="AÇÃO",Força Bruta: Punição (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1858820.mp4
 #EXTINF:-1 tvg-name="Secao 8  Organizacao Secreta (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//lauPrBuLjSjk6SmhEQTEfJFNrg2.jpg" group-title="AÇÃO",Secao 8  Organizacao Secreta (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1858814.mp4
-#EXTINF:-1 tvg-name="A Arte das Oito Armas (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//iFbaWOqD6f3wdNfSdHA22dru0kL.jpg" group-title="AÇÃO",A Arte das Oito Armas (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1858810.mp4
 #EXTINF:-1 tvg-name="UFC on ESPN 73: Royval vs. Kape (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ruecaJTlopSfXQ6WvXnbbL6eSIK.jpg" group-title="AÇÃO",UFC on ESPN 73: Royval vs. Kape (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1858808.mp4
 #EXTINF:-1 tvg-name="Police Story A Guerra das Drogas (1985)" tvg-logo="https://image.tmdb.org/t/p/w500//7xT1ukY1zDksLbSX2eeguXi7TRK.jpg" group-title="AÇÃO",Police Story A Guerra das Drogas (1985)
@@ -2037,8 +2033,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1858796.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858793.mp4
 #EXTINF:-1 tvg-name="RIQUINHO DE PAPAI (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//CF9or2174WFbBbXb5SvREau02H.jpg" group-title="AÇÃO",RIQUINHO DE PAPAI (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858790.mp4
-#EXTINF:-1 tvg-name="Fuga à Meia-Noite (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//blkFzzbn4Z3by49dzUnupAu10CI.jpg" group-title="AÇÃO",Fuga à Meia-Noite (1988)
-http://zzzip.lat:80/movie/65689527/29278256/1858787.mp4
 #EXTINF:-1 tvg-name="Exorcist Vengeance (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//kwEUYNwsRzZMLvgcC7978GhDlUE.jpg" group-title="AÇÃO",Exorcist Vengeance (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1858783.mp4
 #EXTINF:-1 tvg-name="Meu Nome é Coogan (1968)" tvg-logo="https://image.tmdb.org/t/p/w500//cBKhAlp6gdL8oKrT7CeTbH6zOnA.jpg" group-title="AÇÃO",Meu Nome é Coogan (1968)
@@ -2093,8 +2087,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1858696.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858694.mp4
 #EXTINF:-1 tvg-name="Double Crosses [Dublagem Nao Oficial] (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//5EYpLae6jaxYIovxgYNaZqbXlGY.jpg" group-title="AÇÃO",Double Crosses [Dublagem Nao Oficial] (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1858691.mp4
-#EXTINF:-1 tvg-name="Guaxinins Assassinos: Armados Até os Dentes (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//22WbzLmJw7doQy8QnfwH8oWG0uc.jpg" group-title="AÇÃO",Guaxinins Assassinos: Armados Até os Dentes (2019)
-http://zzzip.lat:80/movie/65689527/29278256/1858688.mp4
 #EXTINF:-1 tvg-name="Vingança Pelo Passado (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//nO8cPPQOVN2D1kQG26tdNfgrPay.jpg" group-title="AÇÃO",Vingança Pelo Passado (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1858685.mp4
 #EXTINF:-1 tvg-name="Danificado (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//2cXxEXhVGDMTMXspbAhHs2RXEA9.jpg" group-title="AÇÃO",Danificado (2024)
@@ -2111,14 +2103,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1858665.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858664.mp4
 #EXTINF:-1 tvg-name="Jogo de Risco (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//2wiDZ8phnCQbUfh3luPJ0vntvbU.jpg" group-title="AÇÃO",Jogo de Risco (2003)
 http://zzzip.lat:80/movie/65689527/29278256/1858661.mp4
-#EXTINF:-1 tvg-name="O Jogo da Espionagem (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rGjCKq4yXSecw0zpadWsVIFjyF6.jpg" group-title="AÇÃO",O Jogo da Espionagem (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858657.mp4
 #EXTINF:-1 tvg-name="A Noite dos Lobisomens (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//qC7kejOLqMtY2Y2uoeAQuYsesnW.jpg" group-title="AÇÃO",A Noite dos Lobisomens (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858654.mp4
 #EXTINF:-1 tvg-name="Uma Noite de Crime:  A Fronteira (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//v9d5RN9j9BbqBQm4L7oTLIM3qu2.jpg" group-title="AÇÃO",Uma Noite de Crime:  A Fronteira (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1858651.mp4
-#EXTINF:-1 tvg-name="Lou (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//djM2s4wSaATn4jVB33cV05PEbV7.jpg" group-title="AÇÃO",Lou (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858647.mp4
 #EXTINF:-1 tvg-name="Jade Black, a Agente Secreta (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hJiRnGm1m20u8lLhWiNVbVDsoKv.jpg" group-title="AÇÃO",Jade Black, a Agente Secreta (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1858641.mp4
 #EXTINF:-1 tvg-name="Alerta de Risco (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cQLJT6hTXio0md94oBsSWADOECf.jpg" group-title="AÇÃO",Alerta de Risco (2024)
@@ -2145,6 +2133,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858604.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858597.mp4
 #EXTINF:-1 tvg-name="Miyamoto Musashi e os 400 Samurais (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6K0LhZglkxZ1SwKXKNyOjTAzuMx.jpg" group-title="AÇÃO",Miyamoto Musashi e os 400 Samurais (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1858594.mp4
+#EXTINF:-1 tvg-name="Legacy of Lies (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//cDDNF6ccdyUKQOOAlMVcHEc8UJk.jpg" group-title="AÇÃO",Legacy of Lies (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1858591.mp4
 #EXTINF:-1 tvg-name="Minha Vingança (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//yCc3nAORSMTOpIk2qAKLQA7gAVg.jpg" group-title="AÇÃO",Minha Vingança (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1858588.mp4
 #EXTINF:-1 tvg-name="Punhos da Vingança (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//8vRdCB9nzZaYqh6nZ9HUFFSxKIW.jpg" group-title="AÇÃO",Punhos da Vingança (2021)
@@ -2157,6 +2147,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858580.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858576.mp4
 #EXTINF:-1 tvg-name="Lights Out (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//7x801yu8OjB16DRxIiEZS7W8yY.jpg" group-title="AÇÃO",Lights Out (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858573.mp4
+#EXTINF:-1 tvg-name="Estrada do Crime (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//getO89cEumcc5Yl4ttJ0A40HqAi.jpg" group-title="AÇÃO",Estrada do Crime (2018)
+http://zzzip.lat:80/movie/65689527/29278256/1858569.mp4
 #EXTINF:-1 tvg-name="A Negociadora (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//w6ffHjnN1XYgLYb5VNTnmOLUUY1.jpg" group-title="AÇÃO",A Negociadora (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1858566.mp4
 #EXTINF:-1 tvg-name="A Confissão (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//r1mLAAqWCMaO3sclKfEh3IRbyfd.jpg" group-title="AÇÃO",A Confissão (2005)
@@ -2167,6 +2159,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858558.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858555.mp4
 #EXTINF:-1 tvg-name="Linha de Fogo (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//tR72QtCpWFyATitQhY4EmAgfEt4.jpg" group-title="AÇÃO",Linha de Fogo (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1858552.mp4
+#EXTINF:-1 tvg-name="O Jardineiro (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//rhJYhUm7YMGEfUaWzfAeK2M4tYO.jpg" group-title="AÇÃO",O Jardineiro (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1858550.mp4
 #EXTINF:-1 tvg-name="Caçador de Tormentas (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//g0UOstAfVWAK5FazCMfdWdkM38i.jpg" group-title="AÇÃO",Caçador de Tormentas (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858547.mp4
 #EXTINF:-1 tvg-name="Ameaça Mutante (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//vRluTwuJH0H4oEKZkCtoBISRL6e.jpg" group-title="AÇÃO",Ameaça Mutante (2021)
@@ -2179,10 +2173,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1858537.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858534.mp4
 #EXTINF:-1 tvg-name="Professor Peso Pesado (2012)" tvg-logo="https://image.tmdb.org/t/p/w500//2YlfMvheZcM1l28peRHQzaJsT0d.jpg" group-title="AÇÃO",Professor Peso Pesado (2012)
 http://zzzip.lat:80/movie/65689527/29278256/1858531.mp4
+#EXTINF:-1 tvg-name="Códigos Ocultos (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//o4AB50JHI2S0wd0wlZgP9pdkvb6.jpg" group-title="AÇÃO",Códigos Ocultos (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1858527.mp4
 #EXTINF:-1 tvg-name="O Jogo do Disfarce (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//d9O2dIxU1X8Qc8s8kf9RFiiDMMB.jpg" group-title="AÇÃO",O Jogo do Disfarce (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858524.mp4
-#EXTINF:-1 tvg-name="Uma Criança Por Testemunha (1989)" tvg-logo="https://image.tmdb.org/t/p/w500//iy6kAr4ldXX7kqtdsG5L6uIZAMy.jpg" group-title="AÇÃO",Uma Criança Por Testemunha (1989)
-http://zzzip.lat:80/movie/65689527/29278256/1858510.mp4
+#EXTINF:-1 tvg-name="Plano de Aposentadoria (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//r0r8YkebXaFGpMfs2xNZXN2MzMP.jpg" group-title="AÇÃO",Plano de Aposentadoria (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1858521.mp4
 #EXTINF:-1 tvg-name="O Peste (1997)" tvg-logo="https://image.tmdb.org/t/p/w500//2k3Z7iNfxdXeHO70aHL6ozUUlZO.jpg" group-title="AÇÃO",O Peste (1997)
 http://zzzip.lat:80/movie/65689527/29278256/1858507.mp4
 #EXTINF:-1 tvg-name="Alma de Caçador (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vFcKla48r8OUTKiSMXnSwKNSTsn.jpg" group-title="AÇÃO",Alma de Caçador (2024)
@@ -2191,12 +2187,16 @@ http://zzzip.lat:80/movie/65689527/29278256/1858504.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858500.mp4
 #EXTINF:-1 tvg-name="Voto de Coragem (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//uJE094SXJpgw57Ds3ID0clqS99i.jpg" group-title="AÇÃO",Voto de Coragem (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1858497.mp4
+#EXTINF:-1 tvg-name="Quando a Morte Sussurra 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//5Vl2YhdDrI1ytY67tN9zjTpHKeQ.jpg" group-title="AÇÃO",Quando a Morte Sussurra 2 (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1858494.mp4
 #EXTINF:-1 tvg-name="Triggered (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//hitZTgYwqGwKB7GsWDKOSJooNXw.jpg" group-title="AÇÃO",Triggered (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1858491.mp4
 #EXTINF:-1 tvg-name="A Caçada (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//mDt3GkephI5yrRsEgLfdo3MYxyj.jpg" group-title="AÇÃO",A Caçada (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1858487.mp4
 #EXTINF:-1 tvg-name="Manobra Arriscada (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//7oxk7Qic7F6iISvNG5rt8DGbrWV.jpg" group-title="AÇÃO",Manobra Arriscada (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858484.mp4
+#EXTINF:-1 tvg-name="A Viúva Negra (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//tGkpjxJ96EV0T7HiFkEt7C5h3ds.jpg" group-title="AÇÃO",A Viúva Negra (2019)
+http://zzzip.lat:80/movie/65689527/29278256/1858481.mp4
 #EXTINF:-1 tvg-name="Agente Stone (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//9EpaPaKozP2b8L1hJekBFI75gCm.jpg" group-title="AÇÃO",Agente Stone (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858476.mp4
 #EXTINF:-1 tvg-name="Code Name Banshee (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//6TorGOesc3vEj05eu33u6T5SAtm.jpg" group-title="AÇÃO",Code Name Banshee (2022)
@@ -2237,8 +2237,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858404.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858401.mp4
 #EXTINF:-1 tvg-name="Medidas Extremas (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//xQbqD0CYQ7fuaeCRwJ5FUluoiIQ.jpg" group-title="AÇÃO",Medidas Extremas (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1858398.mp4
-#EXTINF:-1 tvg-name="O Sistema (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//nP4kUNBCYBCDPBtTZEfjllu7048.jpg" group-title="AÇÃO",O Sistema (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858394.mp4
+#EXTINF:-1 tvg-name="Bailarina - Do Universo de John Wick (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//by5hjYJp3OJ8GW118kPeURp1rFo.jpg" group-title="AÇÃO",Bailarina - Do Universo de John Wick (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1858391.mp4
 #EXTINF:-1 tvg-name="Jade: Guerreira Solitária (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hTjVhegRP6fruQHWuC0sL9zsqQz.jpg" group-title="AÇÃO",Jade: Guerreira Solitária (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858388.mp4
 #EXTINF:-1 tvg-name="Fight or Flight (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//x4nWnfgJvL045rcUCSJzfgIIY9i.jpg" group-title="AÇÃO",Fight or Flight (2025)
@@ -2257,6 +2257,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858370.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858367.mp4
 #EXTINF:-1 tvg-name="Fora dos Muros da Escola (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//41RJIRfin1D5bQZk2tYvFGslYJ0.jpg" group-title="AÇÃO",Fora dos Muros da Escola (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1858363.mp4
+#EXTINF:-1 tvg-name="Sob Ataque (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//u4nVnXdrDMRqzTb8jDEfzeH5H9X.jpg" group-title="AÇÃO",Sob Ataque (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1858360.mp4
 #EXTINF:-1 tvg-name="Vingança em Duas Rodas (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//essd7DICfIsaE5iJgwdDr03vygy.jpg" group-title="AÇÃO",Vingança em Duas Rodas (2021)
 http://zzzip.lat:80/movie/65689527/29278256/1858358.mp4
 #EXTINF:-1 tvg-name="Darc (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//bBxHNF0risAugpPJeAgLkiUW0P1.jpg" group-title="AÇÃO",Darc (2018)
@@ -2281,6 +2283,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858327.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858323.mp4
 #EXTINF:-1 tvg-name="Um Homem sem Passado (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1lrPXPE6MFmjj2Anfv9aIDz9FnA.jpg" group-title="AÇÃO",Um Homem sem Passado (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1858320.mp4
+#EXTINF:-1 tvg-name="Hex - Salto Mortal (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//qQ5lZboPw8gI0UdVuk7oifLXpeg.jpg" group-title="AÇÃO",Hex - Salto Mortal (2022)
+http://zzzip.lat:80/movie/65689527/29278256/1858317.mp4
 #EXTINF:-1 tvg-name="Blindado (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//cuZ6rE4yYVdzG4L2rtnEZEt3fvR.jpg" group-title="AÇÃO",Blindado (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858313.mp4
 #EXTINF:-1 tvg-name="Viva os Noivos! (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//4AvT0zWGUcxVkEylAtKEjvY8brc.jpg" group-title="AÇÃO",Viva os Noivos! (2025)
@@ -2295,14 +2299,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1858299.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858296.mp4
 #EXTINF:-1 tvg-name="A Justiceira (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//hXJek3Z6aOpT3c0ssPEmtnZhxLq.jpg" group-title="AÇÃO",A Justiceira (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1858294.mp4
-#EXTINF:-1 tvg-name="Kill Bill: Volume 2 (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//e4yFdkNBjVX0D09UksbDEBdmynl.jpg" group-title="AÇÃO",Kill Bill: Volume 2 (2004)
-http://zzzip.lat:80/movie/65689527/29278256/1858291.mp4
 #EXTINF:-1 tvg-name="Anjos Da Lei 2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//x6WSL1FmxCswB08Vkz19yoXs56l.jpg" group-title="AÇÃO",Anjos Da Lei 2 (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1858287.mp4
 #EXTINF:-1 tvg-name="A Saga do Dragao A Luta Final (1983)" tvg-logo="https://image.tmdb.org/t/p/w500//e0P4LF9XWqp41RcKdu7h0NgJ4KV.jpg" group-title="AÇÃO",A Saga do Dragao A Luta Final (1983)
 http://zzzip.lat:80/movie/65689527/29278256/1858284.mp4
-#EXTINF:-1 tvg-name="Verônica (2009)" tvg-logo="https://image.tmdb.org/t/p/w500//zd6Sv86uSrKPbGJaOvlJPcIUyKg.jpg" group-title="AÇÃO",Verônica (2009)
-http://zzzip.lat:80/movie/65689527/29278256/1858281.mp4
 #EXTINF:-1 tvg-name="Velozes e Mortais (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//eKSkYxwrv4rQLIeDlLBzvHxbEDF.jpg" group-title="AÇÃO",Velozes e Mortais (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1858279.mp4
 #EXTINF:-1 tvg-name="Veículo 19 (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//9fXYQVA2xMfSIC3usc4wMKvoSVb.jpg" group-title="AÇÃO",Veículo 19 (2013)
@@ -2321,6 +2321,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1858255.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858252.mp4
 #EXTINF:-1 tvg-name="O Dragao Chines (1971)" tvg-logo="https://image.tmdb.org/t/p/w500//lHJNefejNktGY7onhed4y3V65mT.jpg" group-title="AÇÃO",O Dragao Chines (1971)
 http://zzzip.lat:80/movie/65689527/29278256/1858248.mp4
+#EXTINF:-1 tvg-name="Uma Saida de Mestre (2003)" tvg-logo="https://image.tmdb.org/t/p/w500//rxEQJrBn0swmqZyXiHDYzPNEion.jpg" group-title="AÇÃO",Uma Saida de Mestre (2003)
+http://zzzip.lat:80/movie/65689527/29278256/1858245.mp4
+#EXTINF:-1 tvg-name="O Pacto (2011) (2011)" tvg-logo="https://image.tmdb.org/t/p/w500//Ala7fREE1zkHpHLs2aqWvZI6Gcq.jpg" group-title="AÇÃO",O Pacto (2011) (2011)
+http://zzzip.lat:80/movie/65689527/29278256/1858238.mp4
 #EXTINF:-1 tvg-name="Assassinos Multiplos (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//uvcsAfWEbtO85YvzJ7N2c9ghuOn.jpg" group-title="AÇÃO",Assassinos Multiplos (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1858235.mp4
 #EXTINF:-1 tvg-name="Busca Implacável (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//q5Lr8E4HSK7Lc4zqWtgtYsM1iJA.jpg" group-title="AÇÃO",Busca Implacável (2008)
@@ -2337,12 +2341,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858213.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858209.mp4
 #EXTINF:-1 tvg-name="Confronto no Pavilhão 99 (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//xY9KVsJf8mmrefdmaRZ9pJl2dpd.jpg" group-title="AÇÃO",Confronto no Pavilhão 99 (2017)
 http://zzzip.lat:80/movie/65689527/29278256/1858206.mp4
-#EXTINF:-1 tvg-name="Correr Atirando (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//j252tH00eMyANiqhaLkemlkO16v.jpg" group-title="AÇÃO",Correr Atirando (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858199.mp4
 #EXTINF:-1 tvg-name="Ferry 2 (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//oIeHeuhxUpU7wWDqqo769s8D91s.jpg" group-title="AÇÃO",Ferry 2 (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1858196.mp4
-#EXTINF:-1 tvg-name="Johnny & Clyde - Parceiros no Crime (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//h3luJ9fz6IuqBSMuafRgkGf2nvW.jpg" group-title="AÇÃO",Johnny & Clyde - Parceiros no Crime (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1858193.mp4
 #EXTINF:-1 tvg-name="Rápidos e Perigosos (2014)" tvg-logo="https://image.tmdb.org/t/p/w500//8RaoK2PVUWucLXpsE3FGzR81Z4g.jpg" group-title="AÇÃO",Rápidos e Perigosos (2014)
 http://zzzip.lat:80/movie/65689527/29278256/1858189.mp4
 #EXTINF:-1 tvg-name="O Atirador O Exterminio Final (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//l7p6KKU4JlmPndHtAoN4s6QbPML.jpg" group-title="AÇÃO",O Atirador O Exterminio Final (2017)
@@ -2363,8 +2363,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858156.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858153.mp4
 #EXTINF:-1 tvg-name="Luz, Câmera, Ação (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//iBFDnNVH0fLKU3SS93J88xN9J0c.jpg" group-title="AÇÃO",Luz, Câmera, Ação (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858150.mp4
-#EXTINF:-1 tvg-name="Um Paraíso Perigoso (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//izNJQM0DVSuzl8bx6euJtHaLbYT.jpg" group-title="AÇÃO",Um Paraíso Perigoso (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1858143.mp4
+#EXTINF:-1 tvg-name="O Jogo do Assassino (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pPmxLP2eMJEFiY7KZ3WkSFQ1b20.jpg" group-title="AÇÃO",O Jogo do Assassino (2024)
+http://zzzip.lat:80/movie/65689527/29278256/1858147.mp4
 #EXTINF:-1 tvg-name="O Rei dos Assassinos (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//tHA2wltMBWuaTzOzSf7P2bzhmIy.jpg" group-title="AÇÃO",O Rei dos Assassinos (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858140.mp4
 #EXTINF:-1 tvg-name="Belas e Perseguidas (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//yXvfvw7tdnEyFLkyKlBz3OIqDqa.jpg" group-title="AÇÃO",Belas e Perseguidas (2015)
@@ -2375,6 +2375,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1858126.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858115.mp4
 #EXTINF:-1 tvg-name="Inferno Vermelho (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//6cDFRPabBNYZBYx1BQKyuj38aMS.jpg" group-title="AÇÃO",Inferno Vermelho (1988)
 http://zzzip.lat:80/movie/65689527/29278256/1858109.mp4
+#EXTINF:-1 tvg-name="O Cobrador de Impostos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//43fdO16uhawDtpVvNXnUNhlzOEt.jpg" group-title="AÇÃO",O Cobrador de Impostos (2020)
+http://zzzip.lat:80/movie/65689527/29278256/1858105.mp4
 #EXTINF:-1 tvg-name="Não Tem Volta (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//8g1or9dR9KYRJy0lFXQpZ0kAqtC.jpg" group-title="AÇÃO",Não Tem Volta (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1858102.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 253: Kape vs. Almabayev [Card Completo] (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//8m51y7cfcwotQMtsUoKKBI1THdo.jpg" group-title="AÇÃO",UFC Fight Night 253: Kape vs. Almabayev [Card Completo] (2025)
@@ -2413,8 +2415,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1858043.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858037.mp4
 #EXTINF:-1 tvg-name="Matador em Perigo (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//cgkguw7sDbGdUAXx7iqwlq46XLJ.jpg" group-title="AÇÃO",Matador em Perigo (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1858029.mp4
-#EXTINF:-1 tvg-name="As Bem-Armadas (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//2SMBBtsVYCTIDpJPSw4oFzXkQy6.jpg" group-title="AÇÃO",As Bem-Armadas (2013)
-http://zzzip.lat:80/movie/65689527/29278256/1858026.mp4
 #EXTINF:-1 tvg-name="Sr. & Sra. Smith (2005)" tvg-logo="https://image.tmdb.org/t/p/w500//xpBYICwTOy67ne4fT3rHvtVBtCe.jpg" group-title="AÇÃO",Sr. & Sra. Smith (2005)
 http://zzzip.lat:80/movie/65689527/29278256/1858022.mp4
 #EXTINF:-1 tvg-name="UFC Fight Night 257: Walker vs. Zhang (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ccmc8OMG9jH13IKhOJS8FUZMiYz.jpg" group-title="AÇÃO",UFC Fight Night 257: Walker vs. Zhang (2025)
@@ -2427,10 +2427,14 @@ http://zzzip.lat:80/movie/65689527/29278256/1858015.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1858011.mp4
 #EXTINF:-1 tvg-name="O Cobrador de Dividas (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//cJORC8qf0ttyVRBOWMgMq1IdCNU.jpg" group-title="AÇÃO",O Cobrador de Dividas (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1858008.mp4
+#EXTINF:-1 tvg-name="Espiões Sem Rosto (1988)" tvg-logo="https://image.tmdb.org/t/p/w500//j1oS0hE1uD19yTvNffDjc0QEKHU.jpg" group-title="AÇÃO",Espiões Sem Rosto (1988)
+http://zzzip.lat:80/movie/65689527/29278256/1858003.mp4
 #EXTINF:-1 tvg-name="Blade - O Caçador de Vampiros (1998)" tvg-logo="https://image.tmdb.org/t/p/w500//u6PrOGJwwQuvhoIaJL25INbS3Z8.jpg" group-title="AÇÃO",Blade - O Caçador de Vampiros (1998)
 http://zzzip.lat:80/movie/65689527/29278256/1858000.mp4
 #EXTINF:-1 tvg-name="Atirador (2007)" tvg-logo="https://image.tmdb.org/t/p/w500//qluvMxXA2p15s7egazJn9vhX5Gi.jpg" group-title="AÇÃO",Atirador (2007)
 http://zzzip.lat:80/movie/65689527/29278256/1857997.mp4
+#EXTINF:-1 tvg-name="Cabras da Peste (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//lTwOhXPVsfv6dJsOcmMEiZceXxP.jpg" group-title="AÇÃO",Cabras da Peste (2021)
+http://zzzip.lat:80/movie/65689527/29278256/1857994.mp4
 #EXTINF:-1 tvg-name="A Força em Alerta 2 (1995)" tvg-logo="https://image.tmdb.org/t/p/w500//26UzkVf3N9oXEPp73FJiMf1qTqG.jpg" group-title="AÇÃO",A Força em Alerta 2 (1995)
 http://zzzip.lat:80/movie/65689527/29278256/1857989.mp4
 #EXTINF:-1 tvg-name="S.W.A.T.: Força Letal (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//lr7fU8UsJio5sYFPeWy5OLgYsHT.jpg" group-title="AÇÃO",S.W.A.T.: Força Letal (2019)
@@ -2443,18 +2447,12 @@ http://zzzip.lat:80/movie/65689527/29278256/1857966.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857963.mp4
 #EXTINF:-1 tvg-name="Te Peguei! (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//gI6zwlVk1Bu3FnkcDkCYYHsBhTz.jpg" group-title="AÇÃO",Te Peguei! (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1857960.mp4
-#EXTINF:-1 tvg-name="K-9: D.P.: Um Policial Bom pra Cachorro (2002)" tvg-logo="https://image.tmdb.org/t/p/w500//AvfWX5HMqrbol6i0Td57rv0XXis.jpg" group-title="AÇÃO",K-9: D.P.: Um Policial Bom pra Cachorro (2002)
-http://zzzip.lat:80/movie/65689527/29278256/1857953.mp4
-#EXTINF:-1 tvg-name="S.W.A.T.: Operação: Escorpião (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//wCf4uN3P6udlgAsNLCAf0605SEQ.jpg" group-title="AÇÃO",S.W.A.T.: Operação: Escorpião (2017)
-http://zzzip.lat:80/movie/65689527/29278256/1857946.mp4
 #EXTINF:-1 tvg-name="Buffy, a Caça Vampiros (1992)" tvg-logo="https://image.tmdb.org/t/p/w500//hokzY8zEyYhUDhqr6H7jyY1C3i4.jpg" group-title="AÇÃO",Buffy, a Caça Vampiros (1992)
 http://zzzip.lat:80/movie/65689527/29278256/1857943.mp4
 #EXTINF:-1 tvg-name="Invasao a Londres (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//zR1JAiCplsizue3WqDn8hw7P8Bj.jpg" group-title="AÇÃO",Invasao a Londres (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1857937.mp4
 #EXTINF:-1 tvg-name="Encontro Explosivo (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ovgL7y93qKZpOWLlmYsZPf8HzYM.jpg" group-title="AÇÃO",Encontro Explosivo (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1857930.mp4
-#EXTINF:-1 tvg-name="O Ataque dos Tubarões (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//oEkB4NcjO7qFZKzjqWmUOuKmdQl.jpg" group-title="AÇÃO",O Ataque dos Tubarões (2022)
-http://zzzip.lat:80/movie/65689527/29278256/1857927.mp4
 #EXTINF:-1 tvg-name="Rápidos e Perigosos 2 (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//oFKltxozxKLegd6NSX0fp0G2g0L.jpg" group-title="AÇÃO",Rápidos e Perigosos 2 (2016)
 http://zzzip.lat:80/movie/65689527/29278256/1857923.mp4
 #EXTINF:-1 tvg-name="Furioza (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//sSIo1vG0IILxzHkLKmtFEoTbVE9.jpg" group-title="AÇÃO",Furioza (2021)
@@ -2465,6 +2463,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1857917.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857913.mp4
 #EXTINF:-1 tvg-name="Guerra ao Cartel (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nCyMLMXmjRJgR7GCXryntHZvkIH.jpg" group-title="AÇÃO",Guerra ao Cartel (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1857911.mp4
+#EXTINF:-1 tvg-name="Do Céu ao Inferno (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//yGfLZSEjg9Yw70qo7hJcxyyqvuC.jpg" group-title="AÇÃO",Do Céu ao Inferno (2023)
+http://zzzip.lat:80/movie/65689527/29278256/1857909.mp4
 #EXTINF:-1 tvg-name="Gringo: Vivo ou Morto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//8EXWz4TM3FRuxuJ5j0SBkQ1dR0P.jpg" group-title="AÇÃO",Gringo: Vivo ou Morto (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1857907.mp4
 #EXTINF:-1 tvg-name="Era Uma Vez na China 3 (1993)" tvg-logo="https://image.tmdb.org/t/p/w500//apACOjJwGpGUb5GHmoooxvs7DOW.jpg" group-title="AÇÃO",Era Uma Vez na China 3 (1993)
@@ -2493,8 +2493,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1857865.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857862.mp4
 #EXTINF:-1 tvg-name="Destinos Opostos (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//nwEnFfGog2PjaJNJci0EMPWdFOX.jpg" group-title="AÇÃO",Destinos Opostos (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1857858.mp4
-#EXTINF:-1 tvg-name="Lobos (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//5LvefZZsapIsOIckLZHbYlwCAkm.jpg" group-title="AÇÃO",Lobos (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1857854.mp4
 #EXTINF:-1 tvg-name="Casamento Armado (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//i3OgPuen3vi7UkAQCMZou2NkPUm.jpg" group-title="AÇÃO",Casamento Armado (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1857850.mp4
 #EXTINF:-1 tvg-name="Fúria Primitiva (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//hYjfNfHW1bfZBCjRU62geQIb2Ud.jpg" group-title="AÇÃO",Fúria Primitiva (2024)
@@ -2527,10 +2525,10 @@ http://zzzip.lat:80/movie/65689527/29278256/1857809.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857808.mp4
 #EXTINF:-1 tvg-name="Overdose (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//jHh0hkCjIAEicS1vMaOu4fdHpuP.jpg" group-title="AÇÃO",Overdose (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1857805.mp4
+#EXTINF:-1 tvg-name="Ameaça no Ar (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//bXFAQ5fM3BkFb1y6Gz85m4UmwfP.jpg" group-title="AÇÃO",Ameaça no Ar (2025)
+http://zzzip.lat:80/movie/65689527/29278256/1857802.mp4
 #EXTINF:-1 tvg-name="Cassino in Ischia (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//bQlT58ClG3YPUXj2QuQSAUvxNTS.jpg" group-title="AÇÃO",Cassino in Ischia (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1857800.mp4
-#EXTINF:-1 tvg-name="Nice Girls (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//zdoqqR2OtQ0b1gnFQkGIsY5rDuF.jpg" group-title="AÇÃO",Nice Girls (2024)
-http://zzzip.lat:80/movie/65689527/29278256/1857797.mp4
 #EXTINF:-1 tvg-name="Os Infalíveis (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mmaz2IESTJkKf77tSOKZ3PxV7NN.jpg" group-title="AÇÃO",Os Infalíveis (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1857791.mp4
 #EXTINF:-1 tvg-name="Transfusão (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//5N9ErU8bpfRRuJQFzDc4FRgdOD4.jpg" group-title="AÇÃO",Transfusão (2023)
@@ -2549,8 +2547,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1857768.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1857765.mp4
 #EXTINF:-1 tvg-name="Trem-Bala (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//cXMeF0FUFe9n3Om9GzMqwYMQCgw.jpg" group-title="AÇÃO",Trem-Bala (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1857761.mp4
-#EXTINF:-1 tvg-name="Justiça em Família (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//cygRJp2OQKsiGbJxKq5TbvzW9QR.jpg" group-title="AÇÃO",Justiça em Família (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1857760.mp4
 #EXTINF:-1 tvg-name="Pecadores (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//a9kYEboW1TQaeilGYUAx1MO0DUp.jpg" group-title="AÇÃO",Pecadores (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1857754.mp4
 #EXTINF:-1 tvg-name="A Sentinela (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//56Z9eh4k9pzR6Yhy201nq2Qoa0n.jpg" group-title="AÇÃO",A Sentinela (2021)

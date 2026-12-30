@@ -3210,24 +3210,6 @@
     "tvg_id": "SonyChannel.br"
   },
   {
-    "nome": "CINE CANAL FHD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s105609_ll_h3_aa.png",
-    "tvg_id": "CanalEdu.br"
-  },
-  {
-    "nome": "CINE CANAL HD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s105609_ll_h3_aa.png",
-    "tvg_id": "CanalEdu.br"
-  },
-  {
-    "nome": "CINE CANAL SD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s105609_ll_h3_aa.png",
-    "tvg_id": "CanalEdu.br"
-  },
-  {
     "nome": "CINEMAX FHD LEGENDADO",
     "grupo": "CANAIS LEGENDADOS",
     "logo": "https://img.onetv.plus/icones_channels/CineMax_HD.png",
@@ -3262,24 +3244,6 @@
     "grupo": "CANAIS LEGENDADOS",
     "logo": "https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png",
     "tvg_id": "br#film-arts-hd"
-  },
-  {
-    "nome": "FX FHD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
-    "tvg_id": "TVSenado.br"
-  },
-  {
-    "nome": "FX SD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
-    "tvg_id": "TVSenado.br"
-  },
-  {
-    "nome": "FX HD LEGENDADO",
-    "grupo": "CANAIS LEGENDADOS",
-    "logo": "http://www.tmsimg.com/assets/s98922_ll_h3_aa.png",
-    "tvg_id": "TVSenado.br"
   },
   {
     "nome": "HBO + FHD LEGENDADO",
@@ -3460,6 +3424,24 @@
     "grupo": "CANAIS LEGENDADOS",
     "logo": "https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png",
     "tvg_id": "br#studio-universal-hd"
+  },
+  {
+    "nome": "USA FHD LEGENDADO",
+    "grupo": "CANAIS LEGENDADOS",
+    "logo": "https://img.onetv.plus/icones_channels/USA_Network.webp",
+    "tvg_id": "Syfy.br"
+  },
+  {
+    "nome": "USA HD LEGENDADO",
+    "grupo": "CANAIS LEGENDADOS",
+    "logo": "https://img.onetv.plus/icones_channels/USA_Network.webp",
+    "tvg_id": "br#syfy-hd"
+  },
+  {
+    "nome": "USA SD LEGENDADO",
+    "grupo": "CANAIS LEGENDADOS",
+    "logo": "https://img.onetv.plus/icones_channels/USA_Network.webp",
+    "tvg_id": "Syfy.br"
   },
   {
     "nome": "TELECINE ACTION FHD LEGENDADO",
