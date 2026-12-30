@@ -1,50 +1,50 @@
+F|Quando a Vida Vira Nada (2022)|THRILLER
+F|Polaris (2022)|FICÇÃO CIENTÍFICA
+F|O Elevador (2022)|ANIMAÇÃO
+F|Preto do Meio-Dia Azul da Meia-Noite (2022)|DRAMA
+F|De Volta à Armênia (2022)|COMÉDIA
+F|As Histórias das Histórias do Porchat (2026)|LANÇAMENTO
+F|Primetime (2026)|LANÇAMENTO
+F|Paixão & Vingança (2022)|THRILLER
+F|Meu Casulo de Drywall (2024)|DRAMA
+F|Laços que se Rompem (2024)|CINEMA TV
+F|Raízes (2024)|DRAMA
+F|Em Outras Dimensões (2024)|FICÇÃO CIENTÍFICA
+F|Duelo de Psicopatas (2022)|TERROR
+F|Na Companhia do Medo (2022)|TERROR
+F|Arda Turan: Confronto (2024)|DOCUMENTÁRIO
+F|We Will Dance Again (2024)|DOCUMENTÁRIO
+F|Burial (2022)|GUERRA
+F|the Exit of Goodbyes (2022)|ANIMAÇÃO
+F|Ano 10 (2024)|FICÇÃO CIENTÍFICA
+F|A Magia do Natal (2024)|FAMÍLIA
+F|Fureru (2024)|ANIMAÇÃO
+F|Borboletas em Chamas (2024)|MISTÉRIO
+F|Um Novo Dia para Lutar (2024)|AÇÃO
+F|Sofia Foi (2024)|DRAMA
+F|Beyond After (2024)|DOCUMENTÁRIO
+F|Duty of Care: The Climate Trials (2022)|DOCUMENTÁRIO
+F|O Jogo Mais Perigoso (2022)|THRILLER
+F|Em nome do Pai (2022)|DRAMA
+F|39 (2022)|DRAMA
+F|O Trajeto (2022)|TERROR
+F|Você Não Dormirá Esta Noite (2024)|TERROR
+F|Procura-se: Lucy (2022)|FAMÍLIA
+F|Boot Camp (2024)|ROMANCE
+F|O Despertar dos Poderes (2022)|ANIMAÇÃO
+F|Silencioso e Mortal (2024)|AÇÃO
+F|Um Vislumbre Repentino de Coisas Mais Profundas (2024)|DOCUMENTÁRIO
+F|The Tutoring (2022)|VARIADOS
+F|19 (2022)|DRAMA
+F|Ninguém Mexe com a Vovó (2024)|LANÇAMENTO
+F|O 4º Rei Mago (2026)|VARIADOS
+F|Não Tem Ninguém em Casa (2024)|THRILLER
+F|Ainda Não é Amanhã (2025)|DRAMA
+F|Batman: A Queda do Morcego - Parte 2 (2026)|LANÇAMENTO
 F|Um Abraço (2025)|VARIADOS
 F|Natal no Alasca (2024)|CINEMA TV
 F|Trago Meu Amor de Volta (2025)|FANTASIA
 F|Aniversário Sangrento (2025)|TERROR
 F|Correndo em Família (2024)|ROMANCE
-F|A Espada da Vingança (2024)|FICÇÃO CIENTÍFICA
+F|A Espada da Vingança (2024)|AVENTURA
 F|Queda Livre (2024)|VARIADOS
-F|O Ouro do Mal (2024)|FAROESTE
-F|A Queda do Céu (2025)|DOCUMENTÁRIO
-F|Era Uma Vez Minha Mãe (2025)|COMÉDIA
-F|A Fada das Trevas (2025)|COMÉDIA
-F|Reconhecidos (2025)|DOCUMENTÁRIO
-F|Pau D'Arco (2025)|DOCUMENTÁRIO
-F|Detetive Chinatown: O Mistério de (1900)|MISTÉRIO
-F|Espírito Materno (2025)|TERROR
-F|O acordo (2025)|ROMANCE
-F|O Carnaval é de Pelé (2025)|MÚSICA
-F|Mexeu Comigo (2024)|MÚSICA
-F|Legends and Monsters (2024)|TERROR
-F|A Canção Que Me Salvou (2025)|DRAMA
-F|Sombras do Passado (2024)|MISTÉRIO
-F|Alegria (2024)|COMÉDIA
-F|A Febre (2024)|FANTASIA
-F|Marco: A Verdade Inventada (2024)|HISTÓRIA
-F|Inferno na Torre (2024)|DRAMA
-F|Kabuki (2024)|ANIMAÇÃO
-F|O Bebê Maldito (2025)|TERROR
-F|O Diabo Não Tem Descanso (2024)|DOCUMENTÁRIO
-F|Fight or Flight (2024)|VARIADOS
-F|Every Breath You Take (2025)|VARIADOS
-F|Fly (2025)|DRAMA
-F|Phoenix Club (2025)|DRAMA
-F|O Doce Sal dos Seus Fadigosos Lábios (2025)|ROMANCE
-F|The Loud House: Um Natal Fora do Normal (2025)|ANIMAÇÃO
-F|A Garota no Porão (2025)|LANÇAMENTO
-F|O que se esconde no silêncio (2025)|CINEMA TV
-F|um campo aberto (2025)|DOCUMENTÁRIO
-F|Um Estranho Não Tão Perfeito (2025)|LANÇAMENTO
-F|PARAISO (2025)|VARIADOS
-F|A Lenda de Hei 2 (2025)|ANIMAÇÃO
-F|Corações em Chamas (2025)|COMÉDIA
-F|Uma Dragão Carente (2025)|ANIMAÇÃO
-F|A Solidão dos Lagartos (2025)|DRAMA
-F|O Silêncio das Ostras (2025)|DRAMA
-F|3 Obás de Xangô (2025)|DOCUMENTÁRIO
-F|Atena (2025)|MISTÉRIO
-F|Quatro Paredes (2025)|COMÉDIA
-F|Goldau (2025)|HISTÓRIA
-F|Natal Sobre as Nuvens (2025)|FANTASIA
-F|Não Existem Anjos Negros (2026)|LANÇAMENTO

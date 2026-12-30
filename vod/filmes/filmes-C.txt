@@ -41,7 +41,7 @@ Cyborg Cop 3: Resgate Espetacular (1995)|FICÇÃO CIENTÍFICA|http://zzzip.lat:8
 Câmera Oculta (1994)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2419344.mp4|https://image.tmdb.org/t/p/w500//A0ClZVdo3cNZy2b3x3CbWv4ueQs.jpg
 Cidade Fantasma (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2416840.mp4|https://image.tmdb.org/t/p/w500//1nZbFdgEjJELfbZeXWLjXx5evHa.jpg
 Crimes Obscuros (2007)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2415219.mp4|https://image.tmdb.org/t/p/w500//sAFaKQv2tgGffy4y4cpxPzPmcYH.jpg
-Cidade do Crime (2009)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2413662.mp4|https://image.tmdb.org/t/p/w500//dQ7Fr2amTUigFLH55eTRlzVJL9y.jpg
+Cidade do Crime (2009)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2413662.mp4|https://image.tmdb.org/t/p/w500//dQ7Fr2amTUigFLH55eTRlzVJL9y.jpg
 Chick Flick (2023)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2408795.mp4|https://image.tmdb.org/t/p/w500//zqBx3vOcFuNn4lgwuW5d4vcO5O7.jpg
 Chao (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2404068.mp4|https://image.tmdb.org/t/p/w500//k7VU21CWsNRbb6FcuVZL3o7ecct.jpg
 Can Feda (2018)|GUERRA|http://zzzip.lat:80/movie/65689527/29278256/2404066.mp4|https://image.tmdb.org/t/p/w500//oRPY8FJtA7XllfnSKyZHlpGZlM5.jpg
@@ -277,7 +277,7 @@ Coka Chicas [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/232
 Companhia Assassina (2024)|GUERRA|http://zzzip.lat:80/movie/65689527/29278256/2328649.mp4|https://image.tmdb.org/t/p/w500//WeVazQDp2gYmrsGxZ5gK0gVrVJ.jpg
 Crianças da Noite (2016)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2328645.mp4|https://image.tmdb.org/t/p/w500//h1bg5dDXem2VfUFoo7J6zRdgJUr.jpg
 Catacumbas (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2328626.mp4|https://image.tmdb.org/t/p/w500//m21rL1VZ7vPUqybsRI92h0ZZ4gC.jpg
-Celular: Um Grito de Socorro (2004)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2328615.mp4|https://image.tmdb.org/t/p/w500//dGuEWEfHJydS4AfkcfPLDVADYI0.jpg
+Celular: Um Grito de Socorro (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2328615.mp4|https://image.tmdb.org/t/p/w500//dGuEWEfHJydS4AfkcfPLDVADYI0.jpg
 Covil 4K (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2328604.mp4|https://image.tmdb.org/t/p/w500//yYXv9dF3hfb6xvXJkSdENf6h6Qf.jpg
 Com as Próprias Mãos [L] (2004)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2328593.mp4|https://image.tmdb.org/t/p/w500//nC9rh9kG839WlElEH7FQIDHrKri.jpg
 Companhia Assassina [L] (2024)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2328588.mp4|https://image.tmdb.org/t/p/w500//WeVazQDp2gYmrsGxZ5gK0gVrVJ.jpg
@@ -310,7 +310,7 @@ Com Amor [L] (2026)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/232393
 Criaturas Extraordinariamente Brilhantes [L] (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2323937.mp4|https://image.tmdb.org/t/p/w500//iMJaRPY4xx4lScIaIWd67yWJuqc.jpg
 Casamento Sangrento: A Viúva (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2071040.mp4|https://image.tmdb.org/t/p/w500//l08o8b3NAPxDzJca9ZF0fdQvbaz.jpg
 Com Amor (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2071036.mp4|https://image.tmdb.org/t/p/w500//iKBCQUw8c6l3MOOI0OzLpP649du.jpg
-Covil de Ladrões (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2070896.mp4|https://image.tmdb.org/t/p/w500//8SNJ1Y0j6ARfwl1h9ek1XixXz0G.jpg
+Covil de Ladrões (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2070896.mp4|https://image.tmdb.org/t/p/w500//8SNJ1Y0j6ARfwl1h9ek1XixXz0G.jpg
 Cemiterio Maldito (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2070884.mp4|https://image.tmdb.org/t/p/w500//7PQD7f5vGYlk79JipIMGUaBQOgA.jpg
 Casamento Sangrento (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2070883.mp4|https://image.tmdb.org/t/p/w500//vWMXRFvpxxs5p0IKZdqWph10jIn.jpg
 Can You Ever Forgive Me? [L] (2018)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2070860.mp4|https://image.tmdb.org/t/p/w500//5FcFLK1Cb4x3KDCjjpBPJuRWb7T.jpg
@@ -587,10 +587,10 @@ Contra a Parede (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880173
 Contaminacao A Verdade Sobre o que Comemos (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880129.mp4|https://image.tmdb.org/t/p/w500//u1GSA2uzJvLRBvBwUdWkeqcFqq0.jpg
 Caos (2005)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880017.mp4|https://image.tmdb.org/t/p/w500//uAJq8Qv6clyDVnMl8tnMFI9nnRQ.jpg
 Craving (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879996.mp4|https://image.tmdb.org/t/p/w500//oEWi555lKs4cplwt7Vu0yXnhUk8.jpg
-Chumbo Grosso (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879986.mp4|https://image.tmdb.org/t/p/w500//bqT6jMz8J7vhZo7lMd6q5d8ijjd.jpg
+Chumbo Grosso (2007)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879986.mp4|https://image.tmdb.org/t/p/w500//bqT6jMz8J7vhZo7lMd6q5d8ijjd.jpg
 Crimes na Madrugada (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879955.mp4|https://image.tmdb.org/t/p/w500//slwKFpQPCnBpq1gMAyp2LC1VpNb.jpg
 Centauro (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879927.mp4|https://image.tmdb.org/t/p/w500//8iJdU5o9NUMbvDGJ8amHWEV7RoI.jpg
-Cao de Briga (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879885.mp4|https://image.tmdb.org/t/p/w500//hSYO4omSzrx2UvKYJCDKd31Pmkk.jpg
+Cao de Briga (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879885.mp4|https://image.tmdb.org/t/p/w500//hSYO4omSzrx2UvKYJCDKd31Pmkk.jpg
 Contrabando (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879872.mp4|https://image.tmdb.org/t/p/w500//bk39VBQJC1fPoN33wBeAtziYa0h.jpg
 Chicago (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879847.mp4|https://image.tmdb.org/t/p/w500//3ED8cWCXY9zkx77Sd0N5qMbsdDP.jpg
 Cães de Aluguel (1992)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879844.mp4|https://image.tmdb.org/t/p/w500//lSQXAShjVMnc5Z5JumYfHP23djx.jpg
@@ -610,7 +610,7 @@ Contra o Tempo (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879227
 Capital Humano (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879196.mp4|https://image.tmdb.org/t/p/w500//i7357OJlUUKs936Ur6HfQ4vvMMJ.jpg
 Caçada em Atlanta (1981)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879189.mp4|https://image.tmdb.org/t/p/w500//lZi8aIIsYreofQ9IR6H7joJkNky.jpg
 Cidade de Deus (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879161.mp4|https://image.tmdb.org/t/p/w500//gfnXixcGC060QcG6JPxN6AMdVsq.jpg
-Cano Serrado (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879078.mp4|https://image.tmdb.org/t/p/w500//reK8Tr0YmJs9MMEJuyAvs8iXGVb.jpg
+Cano Serrado (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879078.mp4|https://image.tmdb.org/t/p/w500//reK8Tr0YmJs9MMEJuyAvs8iXGVb.jpg
 Cut Throat City (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879029.mp4|https://image.tmdb.org/t/p/w500//gKIpwnl3KOoKuTPjHdvWTSZzeF0.jpg
 Carga Preciosa (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879019.mp4|https://image.tmdb.org/t/p/w500//2g2aMEBadb125q1jdhnTZRoCiZy.jpg
 Carga Mortal (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879015.mp4|https://image.tmdb.org/t/p/w500//cjxMMKnuULfVyQ5EE0PbBYiMtuB.jpg
@@ -624,12 +624,12 @@ Cop Land (1997)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878808.mp4|ht
 Crime na Rodovia Paraíso (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878745.mp4|https://image.tmdb.org/t/p/w500//dvORIgcnRclbvGQ7jtcyDqPLKju.jpg
 Crime Imperfeito (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878687.mp4|https://image.tmdb.org/t/p/w500//fdaGFN94V9VSfmP0AzFcRN1Sqly.jpg
 Crime E Desejo (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878635.mp4|https://image.tmdb.org/t/p/w500//h41DZREsYkm9Nq0HZ9YMP2pWlJg.jpg
-Caminhos de Sangue (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878632.mp4|https://image.tmdb.org/t/p/w500//eiNweqQOYbspQYCF7hhjPQvd7Fg.jpg
-Crise (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878604.mp4|https://image.tmdb.org/t/p/w500//19P8n5FdYT3iUMrcQDXZ5KjkxTJ.jpg
+Caminhos de Sangue (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878632.mp4|https://image.tmdb.org/t/p/w500//eiNweqQOYbspQYCF7hhjPQvd7Fg.jpg
+Crise (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878604.mp4|https://image.tmdb.org/t/p/w500//19P8n5FdYT3iUMrcQDXZ5KjkxTJ.jpg
 Criptofraude (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878580.mp4|https://image.tmdb.org/t/p/w500//5HHMl8k7cugjUUXQYx85eD0A0tf.jpg
-Contra o Tempo (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878546.mp4|https://image.tmdb.org/t/p/w500//nMslq3j5MLF1KKClHj883Tw1GOX.jpg
+Contra o Tempo (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878546.mp4|https://image.tmdb.org/t/p/w500//nMslq3j5MLF1KKClHj883Tw1GOX.jpg
 Confissões (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878448.mp4|https://image.tmdb.org/t/p/w500//i7tkwHYyNNK5WF2lIeVUKdGUzv1.jpg
-Corações Roubados (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878431.mp4|https://image.tmdb.org/t/p/w500//51tnCO86oG2LYwaUdtKXY5XbLaT.jpg
+Corações Roubados (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878431.mp4|https://image.tmdb.org/t/p/w500//51tnCO86oG2LYwaUdtKXY5XbLaT.jpg
 Coracoes Partidos (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878298.mp4|https://image.tmdb.org/t/p/w500//6akNNv4KyrguZUiG4uemfV6toVq.jpg
 Chevrolet Azul (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878269.mp4|https://image.tmdb.org/t/p/w500//cb26MlJHJkgXXsBMYTURhrJ0vB2.jpg
 Coming Home in the Dark (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1878140.mp4|https://image.tmdb.org/t/p/w500//uuZr3QWULCxsNQOO3FxUZUKtyID.jpg
@@ -646,7 +646,7 @@ Cherry Inocencia Perdida (2021)|CRIME|http://zzzip.lat:80/movie/65689527/2927825
 Corra que a Policia Vem Ai 1 (1988)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877801.mp4|https://image.tmdb.org/t/p/w500//iYCWSKbC4fwzaKEJ9QFx8MsH7bJ.jpg
 Caminhos Perigosos (1973)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877776.mp4|https://image.tmdb.org/t/p/w500//yNsh9hqjawnvAXWATmsy8pkNWdM.jpg
 Custe o Que Custar (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877577.mp4|https://image.tmdb.org/t/p/w500//3y7LbJsCbyp99A7UgoLfDQ7wmm4.jpg
-Carter (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877554.mp4|https://image.tmdb.org/t/p/w500//fIegCsrsGmxOV7tSFAQOdru9EuD.jpg
+Carter (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877554.mp4|https://image.tmdb.org/t/p/w500//fIegCsrsGmxOV7tSFAQOdru9EuD.jpg
 Charlie em Ação (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877527.mp4|https://image.tmdb.org/t/p/w500//5ZVU2LwkJ46weQwke71jGcky6Rt.jpg
 Caçadores de Mentes (2004)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/1877457.mp4|https://image.tmdb.org/t/p/w500//y4HQbN7jAbbu7hkHNxOJ1sgM9j6.jpg
 Cães de Guerra (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877447.mp4|https://image.tmdb.org/t/p/w500//39Wqg43QEm1DYptJoZPCK1R7OWJ.jpg
@@ -659,7 +659,7 @@ Cúmplice em Fuga (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 Como Me Apaixonei por um Gângster (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877183.mp4|https://image.tmdb.org/t/p/w500//y0XvEUqkLiaiwlq9XovN3p4dkKi.jpg
 Carga Explosiva 3 (2008)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877095.mp4|https://image.tmdb.org/t/p/w500//t6ayrfuhmKl6VUOByP7RJL047X1.jpg
 Corra que a Policia Vem Ai 3 (1994)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877051.mp4|https://image.tmdb.org/t/p/w500//1xW2Wx2PcWwVcWT9XuWiDBlrT0F.jpg
-Colateral (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876994.mp4|https://image.tmdb.org/t/p/w500//xJ6dDSQYDZeEGgSu2b0NMif3UMX.jpg
+Colateral (2004)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1876994.mp4|https://image.tmdb.org/t/p/w500//xJ6dDSQYDZeEGgSu2b0NMif3UMX.jpg
 Cores da Justiça (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876926.mp4|https://image.tmdb.org/t/p/w500//8O76234aBjceZCEOWmpnj7hnhtv.jpg
 Corra Que a Polícia Vem Aí! (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876896.mp4|https://image.tmdb.org/t/p/w500//b84ieQvr9hG7E8rdvQCtk2P8hhF.jpg
 Chacina de Sangue (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876874.mp4|https://image.tmdb.org/t/p/w500//zncEK9BEHLceTB9Uwyo1Az4ZEtC.jpg
@@ -709,15 +709,15 @@ Coracoes Toxicos (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/187
 Carrie A Estranha (1976)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874466.mp4|https://image.tmdb.org/t/p/w500//bDgI10ARAA8xgeIOtEnQpYeYymA.jpg
 Casa Do Medo (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874418.mp4|https://image.tmdb.org/t/p/w500//xjZa1WejtaTzokIEWqvEuAFAGWI.jpg
 Cronos (1993)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874341.mp4|https://image.tmdb.org/t/p/w500//nlY7rRCPpVAjWXHu75PkSIhITdD.jpg
-Creep (2014)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874315.mp4|https://image.tmdb.org/t/p/w500//7naidArFmZM7WcOTvkdsf0NJNDr.jpg
+Creep (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874315.mp4|https://image.tmdb.org/t/p/w500//7naidArFmZM7WcOTvkdsf0NJNDr.jpg
 Cortina Rasgada (1966)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874301.mp4|https://image.tmdb.org/t/p/w500//lkabwrrYb5xbOjDkYa2YE7hdN4R.jpg
 Capital (2012)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874169.mp4|https://image.tmdb.org/t/p/w500//8EYZasusqIk6Z0eYqFdqntW7sIl.jpg
-Cela 211 (2009)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874157.mp4|https://image.tmdb.org/t/p/w500//kJ3vywEavJJsPLayOR6YVtmtbQI.jpg
-Carga Explosiva 2 (2005)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874128.mp4|https://image.tmdb.org/t/p/w500//4Vo1KYTe0LWakRxTwp3scw8Ti6u.jpg
+Cela 211 (2009)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874157.mp4|https://image.tmdb.org/t/p/w500//kJ3vywEavJJsPLayOR6YVtmtbQI.jpg
+Carga Explosiva 2 (2005)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874128.mp4|https://image.tmdb.org/t/p/w500//4Vo1KYTe0LWakRxTwp3scw8Ti6u.jpg
 Código para o Inferno (1998)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874125.mp4|https://image.tmdb.org/t/p/w500//7bdxWXFf3x0zWk8DDtw5FqT3zwe.jpg
 Culpa (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874096.mp4|https://image.tmdb.org/t/p/w500//wYDk06rt8WAKnhBZX30LVFTh6A3.jpg
 Crimes Obscuros (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874082.mp4|https://image.tmdb.org/t/p/w500//n9iKgDtt8Q6DHkj0xTIycKwoFfj.jpg
-Caçadores de Emoção (1991)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874072.mp4|https://image.tmdb.org/t/p/w500//rf6yJ3Z4hXaDJvs8NX0BTHN5fp8.jpg
+Caçadores de Emoção (1991)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874072.mp4|https://image.tmdb.org/t/p/w500//rf6yJ3Z4hXaDJvs8NX0BTHN5fp8.jpg
 Con Air - A Rota da Fuga (1997)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874069.mp4|https://image.tmdb.org/t/p/w500//5PKm5WG7cBGFmnfmPqZjOEyw0lp.jpg
 Carcaça (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874025.mp4|https://image.tmdb.org/t/p/w500//iBaYd6mZiZ9h3dHfQT0hxUsDK1P.jpg
 Carvão (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874019.mp4|https://image.tmdb.org/t/p/w500//jZxU25ChBdFaativuXWY5AGzEBF.jpg
@@ -725,20 +725,20 @@ Conexao Escobar (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873998
 Carga Explosiva (2002)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873994.mp4|https://image.tmdb.org/t/p/w500//iajTcyco5MEscLp0ue59lVY2WtH.jpg
 Código de Conduta (2009)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873881.mp4|https://image.tmdb.org/t/p/w500//o6QL0gaDeFub0sbG7sUwmfCCFux.jpg
 Cartas Para Quem Ficou (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873859.mp4|https://image.tmdb.org/t/p/w500//40WWr3PqtuVE0gwguSs4orc39P4.jpg
-Códigos de Defesa (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873855.mp4|https://image.tmdb.org/t/p/w500//cR4z9vBQqkjP3ho5OWCosTvF6vJ.jpg
+Códigos de Defesa (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873855.mp4|https://image.tmdb.org/t/p/w500//cR4z9vBQqkjP3ho5OWCosTvF6vJ.jpg
 Crimes Na Escola (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873841.mp4|https://image.tmdb.org/t/p/w500//x0fSsTZpeNjMmjI2uFV69nYuwHW.jpg
-Chamada de Emergência (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873805.mp4|https://image.tmdb.org/t/p/w500//nEbXurcoi0u1bp1ZgR4PfXuBpPL.jpg
+Chamada de Emergência (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873805.mp4|https://image.tmdb.org/t/p/w500//nEbXurcoi0u1bp1ZgR4PfXuBpPL.jpg
 Cucuy O Bicho-Papao (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873798.mp4|https://image.tmdb.org/t/p/w500//9Xiqmm4cUZQwmZfGfhzZ34Z2OAs.jpg
 Crash: Estranhos Prazeres (1996)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873794.mp4|https://image.tmdb.org/t/p/w500//e6fWwKUqMWO4Bqj4Nky019UO4tK.jpg
-Cisne Negro (2010)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873790.mp4|https://image.tmdb.org/t/p/w500//tqlmLBt2i5SHNpXEj2nqk10Crwa.jpg
-Cabo do Medo (1991)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873723.mp4|https://image.tmdb.org/t/p/w500//AfUtnysJQGFH5mZsoQNjle9Nibg.jpg
+Cisne Negro (2010)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873790.mp4|https://image.tmdb.org/t/p/w500//tqlmLBt2i5SHNpXEj2nqk10Crwa.jpg
+Cabo do Medo (1991)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873723.mp4|https://image.tmdb.org/t/p/w500//AfUtnysJQGFH5mZsoQNjle9Nibg.jpg
 Crimes Ocultos (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873667.mp4|https://image.tmdb.org/t/p/w500//4SLbUr8qlbODbiuuyixpy8rytTb.jpg
 Caçada Sangrenta (2006)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873618.mp4|https://image.tmdb.org/t/p/w500//8FJAoe1fTZzXDMcdkGhZWmtOH5M.jpg
 Chamas da Vingança (2004) (2004)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873557.mp4|https://image.tmdb.org/t/p/w500//venNgwou4re3PhbMRbvJRHs6Uji.jpg
 Conspiracao Tequila (1988)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873541.mp4|https://image.tmdb.org/t/p/w500//r6lrMFTlkadRIzPVsL3ZXvGOh3A.jpg
 Cinquenta Tons de Cinza (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873507.mp4|https://image.tmdb.org/t/p/w500//t4kR6H71anOV85qzjOLlr9uVdFJ.jpg
 Carga Bruta (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873500.mp4|https://image.tmdb.org/t/p/w500//m0xQiEkgYvGxxPU3IKkYSg9aaew.jpg
-Colega de Quarto (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873401.mp4|https://image.tmdb.org/t/p/w500//9rUeTD5NP0WTBaPDK3RMyi36Cef.jpg
+Colega de Quarto (2011)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873401.mp4|https://image.tmdb.org/t/p/w500//9rUeTD5NP0WTBaPDK3RMyi36Cef.jpg
 Convite Maldito (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873395.mp4|https://image.tmdb.org/t/p/w500//2JdYO1vmuDcqVgZD3nPEpdX7GvI.jpg
 Contos Sombrios (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873367.mp4|https://image.tmdb.org/t/p/w500//2hXLV4PMgu8blPtvGEDlIVumwul.jpg
 Calor Mortal (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873333.mp4|https://image.tmdb.org/t/p/w500//yadBGd39zQSBGBY6qjlPr5q1btI.jpg
@@ -784,10 +784,10 @@ Conexão Perigosa (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 Criaturas do Farol (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871497.mp4|https://image.tmdb.org/t/p/w500//4AB3bHhsNBpnhMDThJP6RI0tery.jpg
 Cálculo Mortal (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871473.mp4|https://image.tmdb.org/t/p/w500//iXK1TENVetufzQluhgLGPCDk0Gm.jpg
 Crypto: A Aposta Final (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871456.mp4|https://image.tmdb.org/t/p/w500//bQBAMA5NV17wPvitbg2SJSRZ79m.jpg
-Coringa (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1871380.mp4|https://image.tmdb.org/t/p/w500//miFPa7bgu2wEcJYLjB4hrg2PG4E.jpg
+Coringa (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871380.mp4|https://image.tmdb.org/t/p/w500//miFPa7bgu2wEcJYLjB4hrg2PG4E.jpg
 CTRL (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871377.mp4|https://image.tmdb.org/t/p/w500//bhRmmTsIsPlhcJjRM6aG3ezzAZm.jpg
-Caixa de Passaros (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871363.mp4|https://image.tmdb.org/t/p/w500//fiqsYTrNpo9MNuWHu7Bb9Tjrv2V.jpg
-Campo do Medo (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871346.mp4|https://image.tmdb.org/t/p/w500//iANNk5aJZecfESjS7CJGgZ49YtI.jpg
+Caixa de Passaros (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871363.mp4|https://image.tmdb.org/t/p/w500//fiqsYTrNpo9MNuWHu7Bb9Tjrv2V.jpg
+Campo do Medo (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871346.mp4|https://image.tmdb.org/t/p/w500//iANNk5aJZecfESjS7CJGgZ49YtI.jpg
 Canário Negro (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871342.mp4|https://image.tmdb.org/t/p/w500//pEtIDCyvzKRn8VxtMjqfrRsLjRz.jpg
 Código: Imperador (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871316.mp4|https://image.tmdb.org/t/p/w500//74HVV4JR2rT01S9NDZie4YWBLUD.jpg
 Climax (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871241.mp4|https://image.tmdb.org/t/p/w500//8JUxLPRMVBt0JWMh7HXRDEUlgyR.jpg
@@ -802,7 +802,7 @@ Clownery (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870974.mp4|h
 Croc (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870929.mp4|https://image.tmdb.org/t/p/w500//u4Xq3M0NMAimB95tgGLblTeVThn.jpg
 Crow Valley (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870910.mp4|https://image.tmdb.org/t/p/w500//vL2BC3NE7U76ktoHRKAmA7meRoz.jpg
 Chandramukhi 2 (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870821.mp4|https://image.tmdb.org/t/p/w500//5J8J6NRVUWnu52guqZRbgYzosJ.jpg
-Curse of the Seven Seas (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870788.mp4|https://image.tmdb.org/t/p/w500//Aocg0wAqM3XEwRPpL4L4rjkOYJJ.jpg
+Curse of the Seven Seas (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870788.mp4|https://image.tmdb.org/t/p/w500//Aocg0wAqM3XEwRPpL4L4rjkOYJJ.jpg
 Cemiterio Maldito II (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870750.mp4|https://image.tmdb.org/t/p/w500//cVRrez1rnE0WU34KsnY1PQ1yeyl.jpg
 Cerdita (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870694.mp4|https://image.tmdb.org/t/p/w500//1CMIhLkwNLnYJKY9MbHH1Scyxn5.jpg
 Cacador de Assassinos (1986)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1870658.mp4|https://image.tmdb.org/t/p/w500//sg9lS8hb7JHjv24LDLyPjYLZ3Ab.jpg
@@ -856,10 +856,10 @@ Ceia Macabra (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868182
 Contos do Além Túmulo: O Ritual (2002)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868169.mp4|https://image.tmdb.org/t/p/w500//72xykM9QNjcDhU9YZf6yEZuvvdJ.jpg
 Contos Macabros 2 (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868022.mp4|https://image.tmdb.org/t/p/w500//jhOWgadxFxEwCSpA0263tJwRN9x.jpg
 Céu Vermelho-Sangue (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1867804.mp4|https://image.tmdb.org/t/p/w500//zacyfceQWlgA1PbL7PCs8bRTPsI.jpg
-Confinado (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867776.mp4|https://image.tmdb.org/t/p/w500//vDpjYWzMTQg5lQ53hlck7NX9TJB.jpg
+Confinado (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867776.mp4|https://image.tmdb.org/t/p/w500//vDpjYWzMTQg5lQ53hlck7NX9TJB.jpg
 Criatura Voraz (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867723.mp4|https://image.tmdb.org/t/p/w500//Ahq9wbcwKdZyaJgzeZg4lazqqkx.jpg
 Conferência Mortal (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867719.mp4|https://image.tmdb.org/t/p/w500//nGaXnZmSpEKlg16e6PNxWga3UJL.jpg
-Carona Aterrorizante (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867684.mp4|https://image.tmdb.org/t/p/w500//2fyv8VPNOMZRoL239rJZqBgycSu.jpg
+Carona Aterrorizante (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867684.mp4|https://image.tmdb.org/t/p/w500//2fyv8VPNOMZRoL239rJZqBgycSu.jpg
 Casa Bonita Mi Amor (2024)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867613.mp4|https://image.tmdb.org/t/p/w500//nEktirdxkXk42NuM8WGlUcP9D28.jpg
 Cora Coralina: Todas as Vidas (2017)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867557.mp4|https://image.tmdb.org/t/p/w500//gabn6tCOyUf6Yz8k6bathiuxLgh.jpg
 Cow (2022)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867502.mp4|https://image.tmdb.org/t/p/w500//faszRX0wSzGqjIzDXt79H9ibsXa.jpg
@@ -1010,12 +1010,12 @@ Counterintelligence (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/18
 Cleaner (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860909.mp4|https://image.tmdb.org/t/p/w500//x5AakXuniWrSC26XE9LxAlzlNn0.jpg
 Com a Cor e a Coragem 2 (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860864.mp4|https://image.tmdb.org/t/p/w500//tNxNpXrOYJSHRKQ9M0yJkXKK2ed.jpg
 Catch 44 (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860832.mp4|https://image.tmdb.org/t/p/w500//3vwPbWC4UTuPHggUVuvdFhxAyVp.jpg
-Conducao Perigosa (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860826.mp4|https://image.tmdb.org/t/p/w500//96zAP3LAKFy4nMBuvARqewzSNke.jpg
-Ceu em Chamas (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860820.mp4|https://image.tmdb.org/t/p/w500//63mTxkeY9hsb9nFIUEiR2yBopuz.jpg
+Conducao Perigosa (2014)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860826.mp4|https://image.tmdb.org/t/p/w500//96zAP3LAKFy4nMBuvARqewzSNke.jpg
+Ceu em Chamas (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860820.mp4|https://image.tmdb.org/t/p/w500//63mTxkeY9hsb9nFIUEiR2yBopuz.jpg
 Codigo Mortal (2005)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860778.mp4|https://image.tmdb.org/t/p/w500//tzql9Qo3BOi24yBnL5Nhpofzafo.jpg
 Colateral (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860742.mp4|https://image.tmdb.org/t/p/w500//fbtkwCWA0hk2zTZLuj6Jf99yvVE.jpg
 Codinome Tiranga (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860667.mp4|https://image.tmdb.org/t/p/w500//mAcdxgmbLvflTz9cASmsURO09N2.jpg
-Crime Story (1993)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860647.mp4|https://image.tmdb.org/t/p/w500//6rK0xhMQ04muMKRY1m2GBkmHd47.jpg
+Crime Story (1993)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860647.mp4|https://image.tmdb.org/t/p/w500//6rK0xhMQ04muMKRY1m2GBkmHd47.jpg
 Chasing Raine (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860627.mp4|https://image.tmdb.org/t/p/w500//jutM6ClbCdMuKEwBLtAhUIK2q0R.jpg
 CIC Central de Inteligencia Cearense - 2025|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860625.mp4|https://image.tmdb.org/t/p/w780/x3Tdt3yawUlNQfoBq8JIYxuNPpd.jpg
 Contagem Regressiva (1994)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860618.mp4|https://image.tmdb.org/t/p/w500//uyouwLnTIGx1FKifjdIKq3SRyNB.jpg
@@ -1036,21 +1036,21 @@ Crazy Beggar So [Dublagem Nao Oficial] (2020)|AÇÃO|http://zzzip.lat:80/movie/6
 Contravenção (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860037.mp4|https://image.tmdb.org/t/p/w500//oKtiqyCR6H6smMmxQjYT7uuHTna.jpg
 Caçadores de Tesouros (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859890.mp4|https://image.tmdb.org/t/p/w500//qy4InCePFe5HHLx5l2OFvZf4ui8.jpg
 Carga Explosiva O Legado (2015)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859801.mp4|https://image.tmdb.org/t/p/w500//iti0ub1R6JBCfwJarLktNL47HC.jpg
-Colombiana - Em Busca de Vinganca (2011)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859792.mp4|https://image.tmdb.org/t/p/w500//yfocdCwsdaJQNOpXacHet1S3QEN.jpg
+Colombiana - Em Busca de Vinganca (2011)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859792.mp4|https://image.tmdb.org/t/p/w500//yfocdCwsdaJQNOpXacHet1S3QEN.jpg
 Caçada Brutal (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859785.mp4|https://image.tmdb.org/t/p/w500//klEP85yIRJmZo85jVg2ntb5KVB5.jpg
 Centauro (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859781.mp4|https://image.tmdb.org/t/p/w500//uMYROfsn2lm1P8wzOsq3c6TuRxF.jpg
-Confronto no Deserto (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859771.mp4|https://image.tmdb.org/t/p/w500//4rHdr2apDbnlHuzDfSg5L4uEuji.jpg
+Confronto no Deserto (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859771.mp4|https://image.tmdb.org/t/p/w500//4rHdr2apDbnlHuzDfSg5L4uEuji.jpg
 Código de Lei (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859701.mp4|https://image.tmdb.org/t/p/w500//mGIaY2PRpw0xdYHZfPNBK2bC41L.jpg
 Covil de Lutadores (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859697.mp4|https://image.tmdb.org/t/p/w500//rXCNxTJbvryGAUdR0cuEvGhiphS.jpg
 Cães de Guerra (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859689.mp4|https://image.tmdb.org/t/p/w500//wGk3nQeatNW9qyFfkfPSzFKuLZi.jpg
 City Hunter (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859632.mp4|https://image.tmdb.org/t/p/w500//rKqlOqoJVUh29K9V7wSFlRVumAW.jpg
 Caranguejo Negro (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859582.mp4|https://image.tmdb.org/t/p/w500//sw644BbNIxSGRqjwAC50uskDBHg.jpg
-Como Virei Gângster (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859463.mp4|https://image.tmdb.org/t/p/w500//soBP2LIL5JPL2tIAFYrhQAau23Q.jpg
+Como Virei Gângster (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859463.mp4|https://image.tmdb.org/t/p/w500//soBP2LIL5JPL2tIAFYrhQAau23Q.jpg
 Contragolpe (1999)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859407.mp4|https://image.tmdb.org/t/p/w500//A7vEMHwHkpoZmDNRcGYk4P2CWsB.jpg
 Contrato Perigoso (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859359.mp4|https://image.tmdb.org/t/p/w500//dq9r4v9yWkSmMvffTMiNy3heTZ6.jpg
-Chamado Noturno (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859330.mp4|https://image.tmdb.org/t/p/w500//3yavtkwWRbq0bJ4fRIV4dEyQAC7.jpg
+Chamado Noturno (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859330.mp4|https://image.tmdb.org/t/p/w500//3yavtkwWRbq0bJ4fRIV4dEyQAC7.jpg
 Chasing the Dragon [Dublagem Nao Oficial] (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859260.mp4|https://image.tmdb.org/t/p/w500//tZvXCBLEtiMj3UZ5SI0Hau13DET.jpg
-Corra (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859164.mp4|https://image.tmdb.org/t/p/w500//w5wGJiZ2CUJ5lfqBmu8gZ5Zniny.jpg
+Corra (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859164.mp4|https://image.tmdb.org/t/p/w500//w5wGJiZ2CUJ5lfqBmu8gZ5Zniny.jpg
 Corrida Contra o Destino (1971)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859162.mp4|https://image.tmdb.org/t/p/w500//lGrPx436SIFBs4aPH4PEDG5LGEE.jpg
 Cacador de Recompensas (2010)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859117.mp4|https://image.tmdb.org/t/p/w500//wyIANaZeJC1PXaSe9DrT3C0Hv8H.jpg
 Com Unhas e Dentes (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859064.mp4|https://image.tmdb.org/t/p/w500//1RupRaRI3hrfT4iE5sRiD4i76WG.jpg
@@ -1067,19 +1067,19 @@ Clube de Caça (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858633
 Caçada Sem Regras (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858627.mp4|https://image.tmdb.org/t/p/w500//lbp5pTCgcbq59vfZVb6PgBqCMcU.jpg
 Caça Implacável (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858555.mp4|https://image.tmdb.org/t/p/w500//56mBlJ55Z1O9oIOhRTAGIHZHXP7.jpg
 Caçador de Tormentas (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858547.mp4|https://image.tmdb.org/t/p/w500//g0UOstAfVWAK5FazCMfdWdkM38i.jpg
-Códigos Ocultos (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858527.mp4|https://image.tmdb.org/t/p/w500//o4AB50JHI2S0wd0wlZgP9pdkvb6.jpg
+Códigos Ocultos (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858527.mp4|https://image.tmdb.org/t/p/w500//o4AB50JHI2S0wd0wlZgP9pdkvb6.jpg
 Code Name Banshee (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858473.mp4|https://image.tmdb.org/t/p/w500//6TorGOesc3vEj05eu33u6T5SAtm.jpg
 Calibre 9 (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858443.mp4|https://image.tmdb.org/t/p/w500//fUaoRndWmWuaV900ec4MK8I0Mms.jpg
-Coquetel Explosivo (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858433.mp4|https://image.tmdb.org/t/p/w500//fOo0jPG6FICGA7mzoKgYNCFzNaU.jpg
+Coquetel Explosivo (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858433.mp4|https://image.tmdb.org/t/p/w500//fOo0jPG6FICGA7mzoKgYNCFzNaU.jpg
 Creed II (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858412.mp4|https://image.tmdb.org/t/p/w500//4eVe0XEmkxNPNzLWNw7D7f0Q6pt.jpg
 Carniceiro (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858404.mp4|https://image.tmdb.org/t/p/w500//AnCMJdg3QbUR7uHcniZGT83dVbq.jpg
 Caçada Selvagem (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858367.mp4|https://image.tmdb.org/t/p/w500//paclnjtBlAcEh1ddUbCbT1azPIc.jpg
 Capitao Phillips (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858222.mp4|https://image.tmdb.org/t/p/w500//q3YN8twLWhKW4EmUw2JGRJc4xfH.jpg
 Confronto no Pavilhão 99 (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858206.mp4|https://image.tmdb.org/t/p/w500//xY9KVsJf8mmrefdmaRZ9pJl2dpd.jpg
-Correr Atirando (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858199.mp4|https://image.tmdb.org/t/p/w500//j252tH00eMyANiqhaLkemlkO16v.jpg
+Correr Atirando (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858199.mp4|https://image.tmdb.org/t/p/w500//j252tH00eMyANiqhaLkemlkO16v.jpg
 Cerco ao Terror: Ataque ao Templo (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858126.mp4|https://image.tmdb.org/t/p/w500//9AS9OYkGzJzU1o8Gt6rjeT1MkmA.jpg
 Como Assaltar Um Banco (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858115.mp4|https://image.tmdb.org/t/p/w500//5qElteE5duGiTNeGZIRRjIHGY5p.jpg
-Cabras da Peste (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1857994.mp4|https://image.tmdb.org/t/p/w500//lTwOhXPVsfv6dJsOcmMEiZceXxP.jpg
+Cabras da Peste (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857994.mp4|https://image.tmdb.org/t/p/w500//lTwOhXPVsfv6dJsOcmMEiZceXxP.jpg
 Chefes de Estado (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1857876.mp4|https://image.tmdb.org/t/p/w500//kSWYR3yqlbOIJdqRop970ce5mBS.jpg
 Casamento Armado (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857850.mp4|https://image.tmdb.org/t/p/w500//i3OgPuen3vi7UkAQCMZou2NkPUm.jpg
 Carga Máxima (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857827.mp4|https://image.tmdb.org/t/p/w500//ocKoEvCPX809gWsyEXRP2zTViY5.jpg

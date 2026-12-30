@@ -190,7 +190,7 @@ Homem-Formiga e a Vespa: Quantumania (2023)|FICÇÃO CIENTÍFICA|http://zzzip.la
 Habit (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880300.mp4|https://image.tmdb.org/t/p/w500//piDplaWgc73jAuOohiFhTucBSYN.jpg
 Horas de Desespero (1990)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880238.mp4|https://image.tmdb.org/t/p/w500//2Dihgk4DtWWJ92BItYrrgKM4d3e.jpg
 Holy Spider (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880185.mp4|https://image.tmdb.org/t/p/w500//6ObJ4x7m1F5QRY06WzOxNJQHwGb.jpg
-Horror (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1880090.mp4|https://image.tmdb.org/t/p/w500//v9pTHwhpSWmPHU8i1pEt9VIG9Kg.jpg
+Horror (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880090.mp4|https://image.tmdb.org/t/p/w500//v9pTHwhpSWmPHU8i1pEt9VIG9Kg.jpg
 Heranca Roubada (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880087.mp4|https://image.tmdb.org/t/p/w500//bZLo7tbOfbZWiSBsWz2tKWdSKmj.jpg
 Homens Perigosos (1997)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879903.mp4|https://image.tmdb.org/t/p/w500//7sveli98dNp9ZMWIFUj4Itf5hyW.jpg
 High Ground (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879875.mp4|https://image.tmdb.org/t/p/w500//cqF7xuZWbBYXWHsp1I1H5PwujPs.jpg
@@ -252,13 +252,13 @@ Hauntology (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870936.mp4
 House of Sayur (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870792.mp4|https://image.tmdb.org/t/p/w500//6GDikJ9SWEn7wE1WqruTdzoLS1G.jpg
 Halloween - A Lenda De Jack (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870661.mp4|https://image.tmdb.org/t/p/w500//fgfGkXaz5WhccjX6SsqR5f5kXHf.jpg
 Horas de Agonia (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870573.mp4|https://image.tmdb.org/t/p/w500//3LYCChnqe07ir4ET3URnQn6iU4Y.jpg
-Hospedagem Mortal (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870553.mp4|https://image.tmdb.org/t/p/w500//71utG6eQWDkvVm07d0m3afBpeeT.jpg
+Hospedagem Mortal (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870553.mp4|https://image.tmdb.org/t/p/w500//71utG6eQWDkvVm07d0m3afBpeeT.jpg
 Halloween 7 (1998)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870381.mp4|https://image.tmdb.org/t/p/w500//jLWjQASwYGghD7gWxvt9BYwSwgW.jpg
 H2 Halloween 2 (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870235.mp4|https://image.tmdb.org/t/p/w500//vCr2zC3s8rFycFYLoOVzX8Dm5qB.jpg
-Halloween 6 (1995)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870157.mp4|https://image.tmdb.org/t/p/w500//dIPn1ohodFg87zsZYCbdcx02RBQ.jpg
+Halloween 6 (1995)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870157.mp4|https://image.tmdb.org/t/p/w500//dIPn1ohodFg87zsZYCbdcx02RBQ.jpg
 Halloween: Ressurreição (2002)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870110.mp4|https://image.tmdb.org/t/p/w500//xb1AAGHoajOIx2h1DK4IPp3TxzV.jpg
 Hannibal - A Origem do Mal (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1870106.mp4|https://image.tmdb.org/t/p/w500//jWKqCIbsIazwClatV58ESuqNtf3.jpg
-Halloween 4 (1988)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870032.mp4|https://image.tmdb.org/t/p/w500//cAjDJf4OsPUWbB8rg3b5v7XTyb6.jpg
+Halloween 4 (1988)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870032.mp4|https://image.tmdb.org/t/p/w500//cAjDJf4OsPUWbB8rg3b5v7XTyb6.jpg
 Helldose (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869951.mp4|https://image.tmdb.org/t/p/w500//21IxtKTgAjUvGUTlfZo4iuopzxj.jpg
 Hotel Dunsmuir (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869403.mp4|https://image.tmdb.org/t/p/w500//qtFnBCvCldbN0R9JFMF83Kv5uPY.jpg
 Hellraiser: O Julgamento (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869372.mp4|https://image.tmdb.org/t/p/w500//bPw85zUzRazUPFRtGbmTMccgNHX.jpg
@@ -272,7 +272,7 @@ Herdeiro (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868978.mp4|h
 Hipocondriaco (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868780.mp4|https://image.tmdb.org/t/p/w500//a8TKaOI0lKzgbQUPtGYofqtkhgf.jpg
 Heks (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868738.mp4|https://image.tmdb.org/t/p/w500//2b2d6i3LZHRaGUwIGcw4h1Wecz6.jpg
 Hotel do Medo (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868533.mp4|https://image.tmdb.org/t/p/w500//tQTUHmnB2l8YRgO8qE8V6aqyMOC.jpg
-Hipnose (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868493.mp4|https://image.tmdb.org/t/p/w500//doNw8DOOIatMR7voYWIOO2R15zC.jpg
+Hipnose (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868493.mp4|https://image.tmdb.org/t/p/w500//doNw8DOOIatMR7voYWIOO2R15zC.jpg
 Horror Sangrento (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868294.mp4|https://image.tmdb.org/t/p/w500//oijfCGUjtLogKpcOyK7KZnxaKXi.jpg
 Herança Maldita (2020) (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868256.mp4|https://image.tmdb.org/t/p/w500//5DvLfZRW1uvjHiL9XQnA85HZ3j4.jpg
 Hellraiser III - Inferno na Terra (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868172.mp4|https://image.tmdb.org/t/p/w500//6qgAaP6jzGW3cCkEWqbBkGpWrUo.jpg
@@ -284,7 +284,7 @@ Honeydew (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867954.mp4|h
 Halloween O Inicio (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867923.mp4|https://image.tmdb.org/t/p/w500//aIoDPmYR9xSkQIUjqmjmu290lLW.jpg
 Histórias de Terror Para Quem Odeia o Natal (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867849.mp4|https://image.tmdb.org/t/p/w500//1Ns7KU0NLJ80VioTeCYqERhuOgU.jpg
 Halloween Kills: O Terror Continua (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867757.mp4|https://image.tmdb.org/t/p/w500//4NphuHmnuROLqCjAEr5LS7Aage6.jpg
-Halloween Ends (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867754.mp4|https://image.tmdb.org/t/p/w500//fD2YiqLp5vXq7l2V3iYC7usWYXD.jpg
+Halloween Ends (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867754.mp4|https://image.tmdb.org/t/p/w500//fD2YiqLp5vXq7l2V3iYC7usWYXD.jpg
 Huck e Zelensky  Nao Esta Tudo Bem (2024)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867595.mp4|https://image.tmdb.org/t/p/w500//vYuxuS6Se2rWQ9BNF0Vq71PiOpK.jpg
 Hannibal Hopkins  Sir Anthony (2021)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867059.mp4|https://image.tmdb.org/t/p/w500//ADPaqb6QBsZpG7fRWYOULVZMto.jpg
 Hip Hop e a Casa Branca (2024)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1866920.mp4|https://image.tmdb.org/t/p/w500//tntCXUmED9KwU8s7vw8uNyfDUay.jpg
@@ -322,14 +322,14 @@ Horas de Desespero (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/185
 Homens de Coragem (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859952.mp4|https://image.tmdb.org/t/p/w500//y3OcMCrk798XBdF88theBRJUVj0.jpg
 Horizonte Profundo (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859799.mp4|https://image.tmdb.org/t/p/w500//vWv6Z1nG2KZwaR6IjI7wwhsIJt4.jpg
 Herói por Encomenda (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859592.mp4|https://image.tmdb.org/t/p/w500//zM8RkIxq7cJ1V6hOqKQLbHDgkRq.jpg
-Hitman O Rei dos Assassinos (1998)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859247.mp4|https://image.tmdb.org/t/p/w500//dil5UbG1RGJuAVzgKcV1Y9fHNk5.jpg
-Hierarquia do Crime (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859167.mp4|https://image.tmdb.org/t/p/w500//vMVnLjbHy5yxJL5Pr0dikIUmG34.jpg
+Hitman O Rei dos Assassinos (1998)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859247.mp4|https://image.tmdb.org/t/p/w500//dil5UbG1RGJuAVzgKcV1Y9fHNk5.jpg
+Hierarquia do Crime (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859167.mp4|https://image.tmdb.org/t/p/w500//vMVnLjbHy5yxJL5Pr0dikIUmG34.jpg
 Hotel Inferno (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859136.mp4|https://image.tmdb.org/t/p/w500//h6uT2GISxo8jlQkpjqH6WY61z5G.jpg
 Hotel Inferno 2: A Catedral da Dor (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1859104.mp4|https://image.tmdb.org/t/p/w500//5G5HaQIfIWCKnvO8siCBA7cKz2f.jpg
 Harley Davidson e Marlboro Man - Cacada Sem Treguas (1991)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859077.mp4|https://image.tmdb.org/t/p/w500//jnYHfStBfHHR6mu9DzELm7q80nq.jpg
 Hitman - Assassino 47 (2007)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858716.mp4|https://image.tmdb.org/t/p/w500//3LsQzd1CAHuZIYbePt1k84w2mE7.jpg
 Heróis de Fogo (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858537.mp4|https://image.tmdb.org/t/p/w500//1TU9bV5U33me9k3wao17qqZsFmg.jpg
-Hex - Salto Mortal (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1858317.mp4|https://image.tmdb.org/t/p/w500//qQ5lZboPw8gI0UdVuk7oifLXpeg.jpg
+Hex - Salto Mortal (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858317.mp4|https://image.tmdb.org/t/p/w500//qQ5lZboPw8gI0UdVuk7oifLXpeg.jpg
 Hora do Massacre (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858166.mp4|https://image.tmdb.org/t/p/w500//zlJ6LEmeiJmdNT9BStqlSzEpepF.jpg
 Hot Rod - Loucos Sobre Rodas (2007)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857966.mp4|https://image.tmdb.org/t/p/w500//8GqDwWlF1a4MizzlN86HsQvgmpe.jpg
 Harry Brown (2009)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1857940.mp4|https://image.tmdb.org/t/p/w500//lk9qVzvPHuL2vX9ixNut9n0KfYD.jpg

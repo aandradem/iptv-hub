@@ -1,13 +1,56 @@
+F|Quando a Vida Vira Nada (2022)|THRILLER
+F|Polaris (2022)|FICÇÃO CIENTÍFICA
+F|O Elevador (2022)|ANIMAÇÃO
+F|Preto do Meio-Dia Azul da Meia-Noite (2022)|DRAMA
+F|De Volta à Armênia (2022)|COMÉDIA
+F|As Histórias das Histórias do Porchat (2026)|LANÇAMENTO
+F|Primetime (2026)|LANÇAMENTO
+F|Paixão & Vingança (2022)|THRILLER
+F|Meu Casulo de Drywall (2024)|DRAMA
+F|Laços que se Rompem (2024)|CINEMA TV
+F|Raízes (2024)|DRAMA
+F|Em Outras Dimensões (2024)|FICÇÃO CIENTÍFICA
+F|Duelo de Psicopatas (2022)|TERROR
+F|Na Companhia do Medo (2022)|TERROR
+F|Arda Turan: Confronto (2024)|DOCUMENTÁRIO
+F|We Will Dance Again (2024)|DOCUMENTÁRIO
+F|Burial (2022)|GUERRA
+F|the Exit of Goodbyes (2022)|ANIMAÇÃO
+F|Ano 10 (2024)|FICÇÃO CIENTÍFICA
+F|A Magia do Natal (2024)|FAMÍLIA
+F|Fureru (2024)|ANIMAÇÃO
+F|Borboletas em Chamas (2024)|MISTÉRIO
+F|Um Novo Dia para Lutar (2024)|AÇÃO
+F|Sofia Foi (2024)|DRAMA
+F|Beyond After (2024)|DOCUMENTÁRIO
+F|Duty of Care: The Climate Trials (2022)|DOCUMENTÁRIO
+F|O Jogo Mais Perigoso (2022)|THRILLER
+F|Em nome do Pai (2022)|DRAMA
+F|39 (2022)|DRAMA
+F|O Trajeto (2022)|TERROR
+F|Você Não Dormirá Esta Noite (2024)|TERROR
+F|Procura-se: Lucy (2022)|FAMÍLIA
+F|Boot Camp (2024)|ROMANCE
+F|O Despertar dos Poderes (2022)|ANIMAÇÃO
+F|Silencioso e Mortal (2024)|AÇÃO
+F|Um Vislumbre Repentino de Coisas Mais Profundas (2024)|DOCUMENTÁRIO
+F|The Tutoring (2022)|VARIADOS
+F|19 (2022)|DRAMA
+F|Ninguém Mexe com a Vovó (2024)|LANÇAMENTO
+F|O 4º Rei Mago (2026)|VARIADOS
+F|Não Tem Ninguém em Casa (2024)|THRILLER
+F|Ainda Não é Amanhã (2025)|DRAMA
+F|Batman: A Queda do Morcego - Parte 2 (2026)|LANÇAMENTO
 F|Um Abraço (2025)|VARIADOS
 F|Natal no Alasca (2024)|CINEMA TV
 F|Trago Meu Amor de Volta (2025)|FANTASIA
 F|Aniversário Sangrento (2025)|TERROR
 F|Correndo em Família (2024)|ROMANCE
-F|A Espada da Vingança (2024)|FICÇÃO CIENTÍFICA
+F|A Espada da Vingança (2024)|AVENTURA
 F|Queda Livre (2024)|VARIADOS
 F|O Ouro do Mal (2024)|FAROESTE
 F|A Queda do Céu (2025)|DOCUMENTÁRIO
-F|Era Uma Vez Minha Mãe (2025)|COMÉDIA
+F|Era Uma Vez Minha Mãe (2025)|LANÇAMENTO
 F|A Fada das Trevas (2025)|COMÉDIA
 F|Reconhecidos (2025)|DOCUMENTÁRIO
 F|Pau D'Arco (2025)|DOCUMENTÁRIO
@@ -21,7 +64,7 @@ F|A Canção Que Me Salvou (2025)|DRAMA
 F|Sombras do Passado (2024)|MISTÉRIO
 F|Alegria (2024)|COMÉDIA
 F|A Febre (2024)|FANTASIA
-F|Marco: A Verdade Inventada (2024)|HISTÓRIA
+F|Marco: A Verdade Inventada (2024)|LANÇAMENTO
 F|Inferno na Torre (2024)|DRAMA
 F|Kabuki (2024)|ANIMAÇÃO
 F|O Bebê Maldito (2025)|TERROR
@@ -67,7 +110,7 @@ F|The Vigilante (2023)|THRILLER
 F|Um de Nós Morrerá (1958)|FAROESTE
 F|Pistoleiro Sem Destino (1971)|FAROESTE
 F|Mais Forte que a Vingança (1972)|FAROESTE
-F|Inferno na torre (1974)|AÇÃO
+F|Inferno na torre (1974)|THRILLER
 F|A Última Esperança da Terra (1971)|FICÇÃO CIENTÍFICA
 F|A Primeira Cobaia (2022)|TERROR
 F|Amor à Primeira Mentira (2023)|CINEMA TV
@@ -358,7 +401,7 @@ F|Os Amotinados do Presídio (1969)|THRILLER
 F|O Pássaro Azul (1976)|FAMÍLIA
 F|A Volta do Monstro (1978)|FICÇÃO CIENTÍFICA
 F|Almas Mortas (1964)|TERROR
-F|Visitantes na Noite (1970)|THRILLER
+F|Visitantes na Noite (1970)|CRIME
 F|Cleópatra Jones (1973)|THRILLER
 F|O Mestiço (1973)|FAROESTE
 F|Amorzinho... Deixa (1975)|COMÉDIA
@@ -435,7 +478,7 @@ F|Octagon: Escola para Assassinos (1980)|AVENTURA
 F|Em Busca do Prazer (1984)|ROMANCE
 F|FX - Assassinato sem Morte (1986)|THRILLER
 F|Loucuras em Plena Madrugada (1980)|FAMÍLIA
-F|Fúria de Vingança (1982)|AÇÃO
+F|Fúria de Vingança (1982)|THRILLER
 F|Clube dos Pilantras (1980)|COMÉDIA
 F|Esquizofrenia (1980)|MISTÉRIO
 F|O Monstro do Pântano (1982)|FICÇÃO CIENTÍFICA
@@ -457,7 +500,7 @@ F|Os Gritos do Silêncio (1984)|GUERRA
 F|A História de um Soldado (1984)|MISTÉRIO
 F|Beniker Gang: Os Fugitivos (1984)|DRAMA
 F|Almôndegas 2 (1984)|COMÉDIA
-F|Agora Você Não Escapa (1983)|CRIME
+F|Agora Você Não Escapa (1983)|AÇÃO
 F|Lobos (1981)|TERROR
 F|Creepshow: Arrepio do Medo (1982)|TERROR
 F|Justiça Selvagem (1984)|AVENTURA
@@ -550,10 +593,10 @@ F|Dragões em Dose Dupla (1992)|CRIME
 F|Era Uma Vez na China 2 (1992)|AÇÃO
 F|O Fantasma da Máquina (1993)|FICÇÃO CIENTÍFICA
 F|Os Pássaros 2: O Ataque Final (1994)|CINEMA TV
-F|Uma Cilada Implacável (1994)|CRIME
+F|Uma Cilada Implacável (1994)|AÇÃO
 F|O Comprador de Armas (1990)|CRIME
 F|Matou a Família e Foi ao Cinema (1991)|THRILLER
-F|Payback (1991)|AÇÃO
+F|Payback (1991)|CRIME
 F|Pulso Zero (1992)|CINEMA TV
 F|O Ninja do Deserto (1992)|FAROESTE
 F|A Cidade da Esperança (1992)|DRAMA
@@ -702,7 +745,7 @@ F|Por Toda Minha Vida - Mamonas Assassinas (2008)|MÚSICA
 F|16 (2007)|DRAMA
 F|O Guardião 3: A Maldição do Cálice de Judas (2008)|FANTASIA
 F|Rede de Intrigas (2009)|AÇÃO
-F|Cidade do Crime (2009)|AÇÃO
+F|Cidade do Crime (2009)|CRIME
 F|Aşk Tutulması (2008)|ROMANCE
 F|Garotos Perdidos 3: A Sede (2010)|TERROR
 F|Herois (2010)|AVENTURA
@@ -853,7 +896,7 @@ F|Em busca do vôo AF447 (2019)|DOCUMENTÁRIO
 F|Pig (2019)|TERROR
 F|La Siberia (2019)|DRAMA
 F|Pau pra Toda Obra: Miami (2020)|MÚSICA
-F|Vingança Maligna (2019)|TERROR
+F|Vingança Maligna (2019)|THRILLER
 F|Pacto de Sangue (2019)|THRILLER
 F|O Seu Pior Pesadelo (2020)|TERROR
 F|Meu Nome É Patrick Swayze (2019)|DOCUMENTÁRIO
@@ -965,7 +1008,7 @@ F|Missao Resgate de Natal (2026)|LANÇAMENTO
 F|Hot Wheels Velocidade Maxima Ataque do T Rex (2026)|LANÇAMENTO
 F|O Legado do Apocalipse (2025)|LANÇAMENTO
 F|O Destruidor (2025)|AÇÃO
-F|Velha Louca (2025)|THRILLER
+F|Velha Louca (2025)|TERROR
 F|Vermin (2025)|TERROR
 F|Drag Queens Contra Zumbis (2025)|LANÇAMENTO
 F|Contos de Nazaré (2025)|CINEMA TV
@@ -989,19 +1032,19 @@ F|A Arte de Ser Heumann (2026)|LANÇAMENTO
 F|Allen (2026)|LANÇAMENTO
 F|Stargate (2026)|LANÇAMENTO
 F|Run (2025)|THRILLER
-F|Fogo Contra Fogo (2012)|CRIME
+F|Fogo Contra Fogo (2012)|AÇÃO
 F|A Joia do Nilo (1985)|AVENTURA
 F|Amor e Vingança (1985)|DRAMA
 F|Policial do Futuro (1990)|FANTASIA
 F|Shootfighter 2 (1996)|AÇÃO
-F|Rota de Fuga (1999)|THRILLER
-F|Suando Frio (1999)|AÇÃO
+F|Rota de Fuga (1999)|CRIME
+F|Suando Frio (1999)|THRILLER
 F|Twist (2003)|DRAMA
 F|O Pastor (2008)|CRIME
 F|Sequestro (2009)|DOCUMENTÁRIO
 F|Vingança Sem Limites (2012)|AÇÃO
 F|TC (2000)|FICÇÃO CIENTÍFICA
-F|Operação Kickbox 3 - Sem Retorno (1995)|CRIME
+F|Operação Kickbox 3 - Sem Retorno (1995)|AÇÃO
 F|Munique (2005)|HISTÓRIA
 F|Balas de Sangue (2006)|AÇÃO
 F|Paintball: Jogue Para Sobreviver (2009)|TERROR
@@ -1326,7 +1369,7 @@ F|Deva [L] (2025)|LEGENDADO
 F|Desconectados (2013)|THRILLER
 F|As Tartarugas Ninja 2 (2025)|FAMÍLIA
 F|Um Natal para Recomeçar (2022)|CINEMA TV
-F|Drive-Thru: Fast Food da Morte (2007) (2007)|TERROR
+F|Drive-Thru: Fast Food da Morte (2007) (2007)|THRILLER
 F|Corajosa 3 4K (2026) (2026)|FILMES 4K
 F|Eneida (2022) (2022)|DOCUMENTÁRIO
 F|Obsessão 4K [DV][HDR] (2026)|LANÇAMENTO
@@ -1440,7 +1483,7 @@ F|Atraídos Pelo Destino 4K [DV][HDR] (2026)|LANÇAMENTO
 F|Believer (2018) (2018)|AÇÃO
 F|Sing: A Um Passo da Fama (1989) (1989)|DRAMA
 F|Tubarão de Guerra (2025) (2025)|GUERRA
-F|Kristy (2014)|THRILLER
+F|Kristy (2014)|TERROR
 F|Velozes e Furiosos: Turbo-Charged Prelude (2003) (2003)|AÇÃO
 F|Bem Longe de Casa (1989) (1989)|THRILLER
 F|O Segredo do Lago (2009)|THRILLER
@@ -1462,7 +1505,7 @@ F|Chichén Itzá: A Lenda da Caverna (2020) (2020)|HISTÓRIA
 F|Ta Rindo do Que! (2016)|COMÉDIA
 F|Quase Humanos: A Revolução dos Macacos (2022) (2022)|DOCUMENTÁRIO
 F|Como Impedir um Casamento (2021)|COMÉDIA
-F|Vampiros - Os Mortos (2002) (2002)|AÇÃO
+F|Vampiros - Os Mortos (2002) (2002)|TERROR
 F|Contratado para Matar (1990) (1990)|FAROESTE
 F|Reinventing Elvis: The 68' Comeback [L] (2023)|LEGENDADO
 F|Obsessiva (2009) (2009)|THRILLER
@@ -1499,7 +1542,7 @@ F|Apenas Corra 4K [DV][HDR] (2024) (2024)|FILMES 4K
 F|A Morte do Demônio: Em Chamas 4K [DV][HDR] (2026) (2026)|FILMES 4K
 F|Frozen Hot Boys 4K [DV][HDR] (2025) (2025)|FILMES 4K
 F|O Amor é Imperfeito (2012) (2012)|ROMANCE
-F|Possuídos (2007) (2007)|THRILLER
+F|Possuídos (2007) (2007)|TERROR
 F|A Vida de Chuck 4K [HDR] (2025) (2025)|FILMES 4K
 F|O Jogo do Poder (1994) (1994)|FAMÍLIA
 F|Delivery (2024) (2024)|DRAMA
@@ -1629,7 +1672,7 @@ F|As Bruxas de Eastwick (1987) (1987)|FANTASIA
 F|Em Busca Do Ouro (1965)|DOCUMENTÁRIO
 F|Canibais: A Selva Maldita (2024) (2024)|TERROR
 F|Assassinatos na Hamburgueria (2022) (2022)|CRIME
-F|Anjos da Morte (2006) (2006)|TERROR
+F|Anjos da Morte (2006) (2006)|AÇÃO
 F|Só os Valentes Voltaram (1970) (1970)|GUERRA
 F|Através das Sombras 4K [DV][HDR] (2024) (2024)|FILMES 4K
 F|CTRL (2018)|FICÇÃO CIENTÍFICA
@@ -1742,7 +1785,7 @@ F|Quinze Quase Dezesseis (2023) (2023)|DRAMA
 F|A Batalha de Seattle (2007) (2007)|AÇÃO
 F|Última Noite em Boston (2021) (2021)|DRAMA
 F|Fuga para a Liberdade (2024) (2024)|AÇÃO
-F|Mar Negro (2013) (2013)|THRILLER
+F|Mar Negro (2013) (2013)|TERROR
 F|O Outro Pai (2019)|COMÉDIA
 F|Caçadores De Recompensa (2013)|FICÇÃO CIENTÍFICA
 F|ReMember (2004)|ROMANCE
@@ -1763,7 +1806,7 @@ F|Alternativos (2024)|DOCUMENTÁRIO
 F|Invasão de Domicílio (2006) (2006)|ROMANCE
 F|Sem Controle - 0|FICÇÃO CIENTÍFICA
 F|O Professor (1971) (1971)|FAMÍLIA
-F|Resgate em Alta Velocidade (2020)|AÇÃO
+F|Resgate em Alta Velocidade (2020)|CRIME
 F|A Casa (2020)|THRILLER
 F|Ninho de Cobras (1994) (1994)|CINEMA TV
 F|Os (Quase) Ídolos da Bahía Colorada 4K [DV][HDR] (2023) (2023)|FILMES 4K
@@ -1803,13 +1846,13 @@ F|DES Conceito (2024) (2024)|DRAMA
 F|Meu Nome é Eneas 4K (2026) (2026)|LANÇAMENTO
 F|Cellar Door [L] (2016)|LEGENDADO
 F|Tubarões de Gelo (2016) (2016)|CINEMA TV
-F|Sequestro em Hollywood (2025) (2025)|AÇÃO
+F|Sequestro em Hollywood (2025) (2025)|THRILLER
 F|O Diabo na Rua no Meio do Redemunho (2023) (2023)|DRAMA
 F|Ataque ao Hotel (2023) (2023)|THRILLER
 F|Infiesto 4K [DV][HDR] (2023) (2023)|FILMES 4K
 F|Deu a Louca nos Monstros (1987) (1987)|FANTASIA
 F|Mestres do Universo 4K (2026)|LANÇAMENTO
-F|Vinganca a Sangue Frio (2019)|CRIME
+F|Vinganca a Sangue Frio (2019)|THRILLER
 F|Minha Prima Raquel (2017) (2017)|ROMANCE
 F|Coração Delator 4K [DV][HDR] (2025) (2025)|FILMES 4K
 F|Segurança Nacional (2010) (2010)|CRIME
@@ -1818,7 +1861,7 @@ F|Além do Dever 4K (2026) (2026)|FILMES 4K
 F|Batman: A Queda do Morcego - Parte 1 4K [HDR] (2026)|LANÇAMENTO
 F|Amor em Câmera Lenta 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Voe Comigo (2021) (2022)|CINEMA TV
-F|Império dos Lobos (2005) (2005)|AÇÃO
+F|Império dos Lobos (2005) (2005)|CRIME
 F|Miss Dora (1974) (1974)|VARIADOS
 F|Jogo da Vida (2012) (2012)|FAMÍLIA
 F|Alucinação (2007) (2007)|MISTÉRIO
@@ -1859,7 +1902,7 @@ F|My Weird School (2025) (2025)|CINEMA TV
 F|Bala Perdida 3 4K (2025) (2025)|FILMES 4K
 F|Maranhão 66 (1966) (1966)|DOCUMENTÁRIO
 F|O Interrogatório (1989)|CRIME
-F|Velozes e Furiosos (1954)|AÇÃO
+F|Velozes e Furiosos (1954)|CRIME
 F|Nando Entre Dois Mundos: Um Filme Sintonia 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Uma Ultima Vez (2018) (2018)|DRAMA
 F|O Príncipe Das Sombras (1988)|ROMANCE
@@ -1877,7 +1920,7 @@ F|Torrentes de Paixão (1953) (1953)|CRIME
 F|O Homem-Aranha Contra-Ataca (1978) (1978)|CINEMA TV
 F|Hardflip (2012) (2012)|AÇÃO
 F|Double Cross [Dublagem Nao Oficial] (1941)|CRIME
-F|Rampage 2 (2014)|THRILLER
+F|Rampage 2 (2014)|AÇÃO
 F|Kung Fu Panda 2 (2011)|ANIMAÇÃO
 F|Pequenos Guerreiros (2021)|AVENTURA
 F|Things Will Be Different [L] (2024)|LEGENDADO
@@ -1896,7 +1939,7 @@ F|Desastre Total: Festival Astroworld 4K [DV][HDR] (2025) (2025)|FILMES 4K
 F|Euller Miller - Entre Dois Mundos (2018) (2018)|DOCUMENTÁRIO
 F|Em Busca de Lélia (2017) (2017)|DOCUMENTÁRIO
 F|Fátima (2017) (2018)|DRAMA
-F|Glória (1980)|CRIME
+F|Glória (1980)|THRILLER
 F|Dora: Diga Hello para a Aventura (2023) (2023)|FAMÍLIA
 F|Ponto de Colisão (2009) (2009)|THRILLER
 F|The Fires (2025) (2025)|DOCUMENTÁRIO
@@ -2052,7 +2095,7 @@ F|Godzilla Minus One 4K [DV][HDR] (2023) (2023)|FILMES 4K
 F|Na Zona Cinzenta 4K [DV][HDR] (2026) (2026)|FILMES 4K
 F|O Diário 4K (2024) (2024)|FILMES 4K
 F|Enola Holmes 3 4K (2026) (2026)|LANÇAMENTO
-F|88 (2015)|THRILLER
+F|88 (2015)|AÇÃO
 F|A Lista do Papai Noel (2025) (2025)|CINEMA TV
 F|Hot Seat (2017)|COMÉDIA
 F|(1985)|DOCUMENTÁRIO
@@ -2072,11 +2115,11 @@ F|Inventário de Natal (2000) (2000)|COMÉDIA
 F|Maharaja (2024) (2024)|COMÉDIA
 F|Quatro Leões (2010) (2010)|CRIME
 F|O Duelo (2016) (2016)|FAROESTE
-F|Brincando com a Morte (1997) (1997)|AÇÃO
+F|Brincando com a Morte (1997) (1997)|CRIME
 F|Mistério no Necrotério (2018) (2018)|MISTÉRIO
 F|Sertânia (2020) (2020)|FAROESTE
 F|Obsessão Fatal (1992) (1992)|MISTÉRIO
-F|O Grande Golpe (2012) (2012)|CRIME
+F|O Grande Golpe (2012) (2012)|AÇÃO
 F|Resurrection (2009)|CINEMA TV
 F|Candidato Aloprado (2006) (2006)|THRILLER
 F|Gantz (2010) (2010)|FICÇÃO CIENTÍFICA
@@ -2092,11 +2135,11 @@ F|Má Educação (2004)|CRIME
 F|O Homem da Capa Preta (1986) (1986)|HISTÓRIA
 F|Irresistible Force (1993)|CINEMA TV
 F|Massacre 1976 (1974) (1934)|FAROESTE
-F|Jovens Canibais (2019) (2019)|TERROR
+F|Jovens Canibais (2019) (2019)|THRILLER
 F|O Assassino do Alfabeto (2008) (2008)|MISTÉRIO
 F|Roberto Carlos e o Diamante Cor-de-Rosa (1970) (1970)|MÚSICA
 F|Março de 1968 (2022) - 0|VARIADOS
-F|A Noite dos Demônios (2009) (2009)|AÇÃO
+F|A Noite dos Demônios (2009) (2009)|TERROR
 F|O Cliente (1994) (1994)|MISTÉRIO
 F|Kally's Mashup! Um Aniversário Muito Kally! (2021) (2021)|MÚSICA
 F|Projeto Vampiro (1992) (1992)|TERROR
@@ -2106,7 +2149,7 @@ F|Encontro Com A Morte (1965)|CRIME
 F|Hitpig! (2024) (2024)|ANIMAÇÃO
 F|Os Sabores do Palácio (2012) (2012)|COMÉDIA
 F|A Saga Viking (2014) (2014)|AVENTURA
-F|Baby Boy: O Dono da Rua (2001) (2001)|THRILLER
+F|Baby Boy: O Dono da Rua (2001) (2001)|CRIME
 F|Extraterrestrial (2014) (2014)|FICÇÃO CIENTÍFICA
 F|Were Wool [Dublagem Nao Oficial] - 0|VARIADOS
 F|Elefante (1980) (1980)|HISTÓRIA
@@ -2274,7 +2317,7 @@ F|Sonhos e Desejos (2006) (2006)|DRAMA
 F|Winter Thaw (2016) (2016)|FANTASIA
 F|Correndo Por um Sonho (2019)|DRAMA
 F|A Mulher Que Inventou o Amor (1980) (1980)|ROMANCE
-F|Sindrome de Estocolmo (2012)|CRIME
+F|Sindrome de Estocolmo (2012)|THRILLER
 F|Só por Uma Noite 4K [DV][HDR] (2026) (2026)|LANÇAMENTO
 F|Corrida Contra o Tempo 4K [HDR] (2026) (2026)|LANÇAMENTO
 F|Se Arrependimento Matasse (2019) (2019)|DRAMA
@@ -2514,7 +2557,7 @@ F|A Maldição do Casamento 4K (2026) (2026)|LANÇAMENTO
 F|Vermelha (2018) (2019)|VARIADOS
 F|o Gigante Cão Vermelho: O Filme (2004) (2004)|ANIMAÇÃO
 F|Busca Mortal (1991) (1991)|MISTÉRIO
-F|PEREICLES (2022)|THRILLER
+F|PEREICLES (2022)|TERROR
 F|O Preço de Uma Escolha (1996) (1996)|CINEMA TV
 F|O Garoto (2025)|DRAMA
 F|Meu Trabalho é um Parto (2009) (2009)|COMÉDIA
@@ -2818,7 +2861,7 @@ F|Pais a Bordo (2026)|LANÇAMENTO
 F|Fuga Mortal (2026)|LANÇAMENTO
 F|O Natal Perfeito de um Cachorro (2026)|LANÇAMENTO
 F|Ninho O Preco da Fama (2026)|LANÇAMENTO
-F|Territorio Hostil (2025) (2025)|CRIME
+F|Territorio Hostil (2025) (2025)|AÇÃO
 F|Mutante Destino Sombrio (2024) (2024)|LANÇAMENTO
 F|Resident Evil (2026) (2026)|LEGENDADO
 F|Minha Melhor Amiga (2026)|LANÇAMENTO
@@ -2875,7 +2918,7 @@ F|Thất Sơn Tam Linh (2019)|TERROR
 F|Era Uma Vez em… Hollywood (2019)|THRILLER
 F|焚城 (2024)|THRILLER
 F|Tempos de Barbárie – Ato I: Terapia de Vingança (2023)|THRILLER
-F|Stickman – O Pesadelo à Espreita (2017)|THRILLER
+F|Stickman – O Pesadelo à Espreita (2017)|TERROR
 F|Blind – Eu Estou Aqui (2019)|TERROR
 F|404 สุขีนิรันดร์..Run Run (2024)|TERROR
 F|Possessão – A Vingança dos Mortos (2022)|TERROR
@@ -3003,7 +3046,7 @@ F|O Jogo de Amor – Odio (2021)|ROMANCE
 F|Hudson – Os Altos e Baixos da Vida (2019)|COMÉDIA
 F|Murder Mouse Parque da Morte (2025) (2025)|LANÇAMENTO
 F|O Novato (2003) (2003)|AÇÃO
-F|Rota Mortal (2024) (2024)|TERROR
+F|Rota Mortal (2024) (2024)|AÇÃO
 F|Falando de Amor (1995) (1995)|ROMANCE
 F|Jeitosinha (2017) (2017)|COMÉDIA
 F|Carmen A Hip Hopera (2001) (2001)|MÚSICA
@@ -3098,8 +3141,8 @@ F|Annie (2014)|FAMÍLIA
 F|Resgate em Malibu (2019)|FAMÍLIA
 F|My Brother's Keeper (2021)|FAMÍLIA
 F|O Detonador (2006)|AÇÃO
-F|A Garota Final (2015)|THRILLER
-F|Pandora (2016)|AÇÃO
+F|A Garota Final (2015)|AÇÃO
+F|Pandora (2016)|THRILLER
 F|Megiddo (2001)|FANTASIA
 F|Antes Que Eu Vá (2017)|FANTASIA
 F|Hotel Teia [L] (1936)|LEGENDADO
@@ -14370,7 +14413,7 @@ F|As Irmãs Vampiras 3: Viagem para a Transilvânia (2016)|FANTASIA
 F|GWF Women's Wrestling Revolution 5 (2017)|AÇÃO
 F|Soldado em Fúria (2025)|AÇÃO
 F|C.I.C. - Central de Inteligência Cearense (2025)|AÇÃO
-F|96 Minutos [L] (2025)|AÇÃO
+F|96 Minutos [L] (2025)|CRIME
 F|Wicked: Parte 2 (2025)|AVENTURA
 F|Amigos Até a Morte (2023)|ROMANCE
 F|Kaikki oikein (2018)|COMÉDIA
@@ -14427,7 +14470,6 @@ F|Ceu em Furia (2026)|LANÇAMENTO
 F|Alma Negra do Quilombo ao Baile (2026)|LANÇAMENTO
 F|Heranca de Narcisa (2026)|LANÇAMENTO
 F|Sultana (2026)|LANÇAMENTO
-F|Marco A Verdade Inventada (2026)|LANÇAMENTO
 F|Emboscada Selvagem (2026)|LANÇAMENTO
 F|Meus Dias com Ela (2023)|DRAMA
 F|Morning Glory (2011)|VARIADOS
@@ -14465,13 +14507,13 @@ F|o Impulso e a Razão (2025)|DOCUMENTÁRIO
 F|Uma Aventura na Floresta (2024)|FAMÍLIA
 F|O Mundo Fantástico de Oz (1985)|FAMÍLIA
 F|Meu Amigo Dino: Retorno ao Mundo Perdido (2024)|FAMÍLIA
-F|Mecânica das Sombras (2016)|THRILLER
+F|Mecânica das Sombras (2016)|AÇÃO
 F|An Enemy Within (2025)|AÇÃO
 F|O Substituto (2004)|AÇÃO
 F|Backwoods Blood Feud (2025)|AÇÃO
 F|Rendel 2: Ciclo da Vingança (2024)|AÇÃO
 F|Vingança em Bangkok (2011)|AÇÃO
-F|Nascido para Lutar (2004)|AÇÃO
+F|Nascido para Lutar (2004)|CRIME
 F|Você Me Deixa Louca (2025)|FANTASIA
 F|Captain Tsunami's Army (2025)|FANTASIA
 F|Além da Vida (2017)|FANTASIA
@@ -14636,13 +14678,11 @@ F|Anjos da Guerra (2026)|LANÇAMENTO
 F|Um Pesadelo Maravilhoso (2026)|LANÇAMENTO
 F|Convocadas (2026)|LANÇAMENTO
 F|Um Goleiro Muito Improvavel (2026)|LANÇAMENTO
-F|Ninguem Mexe com a Vovo (2026)|LANÇAMENTO
 F|Hamlet (2026)|LANÇAMENTO
 F|Escalando o Everest de Chinelos (2026)|LANÇAMENTO
 F|Clika (2026)|LANÇAMENTO
 F|Citizen Vigilante (2026)|LANÇAMENTO
 F|Os Herois de Halyard (2026)|LANÇAMENTO
-F|Era Uma Vez Minha Mae (2026)|LANÇAMENTO
 F|Ruas da Gloria (2026)|LANÇAMENTO
 F|Uma Tia da Pesada 2 (2026)|LANÇAMENTO
 F|O Passado Nunca Morre (2026)|LANÇAMENTO
@@ -14696,7 +14736,7 @@ F|Tatame (2024)|MISTÉRIO
 F|A Vingança de Nina (2024)|THRILLER
 F|A Primeira Ministra - A História De Jacinda Ardern (2025)|DOCUMENTÁRIO
 F|County Line: No Fear (2022)|AÇÃO
-F|Tempo Esgotado (1995)|AÇÃO
+F|Tempo Esgotado (1995)|CRIME
 F|O Cativeiro (2010)|TERROR
 F|Uma Véspera de Ano Novo Real (2017)|CINEMA TV
 F|A Estação do Terror (2025)|MISTÉRIO
@@ -14908,7 +14948,7 @@ F|Além da Sala de Aula (2011)|FAMÍLIA
 F|Operações Especiais (2012)|AVENTURA
 F|Clancy - O Poder de Um Coração Sincero (2009)|DRAMA
 F|Down: O Elevador da Morte (2025)|THRILLER
-F|Fear 2 - Uma Noite de Halloween (1999)|THRILLER
+F|Fear 2 - Uma Noite de Halloween (1999)|TERROR
 F|O Perigo Vem do Lago (2013)|TERROR
 F|Phoenix - A Guerreira do Século XXI (1988)|FANTASIA
 F|O Último Encontro (2013)|DRAMA
@@ -14945,7 +14985,7 @@ F|Onde a Moeda Cai em Pé: A História do São Paulo Futebol Clube (2018)|DOCUME
 F|O Mês Que Não Terminou (2019)|DOCUMENTÁRIO
 F|Era o Hotel Cambridge (2017)|DOCUMENTÁRIO
 F|Brasil S/A (2016)|DOCUMENTÁRIO
-F|McQuade: O Lobo Solitário (1983)|CRIME
+F|McQuade: O Lobo Solitário (1983)|AÇÃO
 F|Mortal Kombat 2 4K [DV][HDR] (2026)|FILMES 4K
 F|Michael 4K [DV][HDR] (2026)|FILMES 4K
 F|Paixão de Escritório 4K [DV][HDR] (2026)|FILMES 4K
@@ -15095,7 +15135,7 @@ F|Beatriz Vira-folhas (2023)|FAMÍLIA
 F|Espumas ao Vento (2022)|AÇÃO
 F|Mercador de Guerra (1989)|AÇÃO
 F|Busca Sem Limites (2016)|AÇÃO
-F|Imunidade Diplomática (1991)|THRILLER
+F|Imunidade Diplomática (1991)|AÇÃO
 F|A Maldição de Cinderela (2024)|FANTASIA
 F|Capitão Astúcia (2025)|FANTASIA
 F|Focinho de Outro 4K [DV][HDR] (2026)|FILMES 4K
@@ -15359,7 +15399,7 @@ F|Operação Fox Hunt (2025)|CRIME
 F|Amei Um Bicheiro (1952)|CRIME
 F|A Fábrica de Fake News (2024)|CRIME
 F|O Selvagem da Motocicleta (1983)|CRIME
-F|Acerto de Contas (2012)|CRIME
+F|Acerto de Contas (2012)|AÇÃO
 F|Rio Babilônia (1982)|CRIME
 F|Sinhá Moça (1953)|HISTÓRIA
 F|JFK: A Pergunta Que Não Quer Calar (1991)|HISTÓRIA
@@ -15379,7 +15419,7 @@ F|Bastidores do Altar - Ucrânia (2023)|DOCUMENTÁRIO
 F|The Remainings (2021)|DOCUMENTÁRIO
 F|Pitanga (2016)|DOCUMENTÁRIO
 F|Limite Tóxico (2013)|DOCUMENTÁRIO
-F|Celular: Um Grito de Socorro (2004)|AÇÃO
+F|Celular: Um Grito de Socorro (2004)|CRIME
 F|Um Lutador Lendário (2020)|AÇÃO
 F|O Último Voo (2004)|AÇÃO
 F|A Porrada Vai Comer! (2024)|AÇÃO
@@ -15860,7 +15900,7 @@ F|Brightburn Filho das Trevas (2019)|FICÇÃO CIENTÍFICA
 F|Ted Bundy: A Irresistível Face do Mal (2019)|CRIME
 F|As Golpistas (2019)|CRIME
 F|A Rosa Venenosa (2019)|CRIME
-F|Covil de Ladrões (2018)|CRIME
+F|Covil de Ladrões (2018)|AÇÃO
 F|Apollo 11 (2019)|HISTÓRIA
 F|Poderia me Perdoar (2018)|HISTÓRIA
 F|O Genio e o Louco (2019)|HISTÓRIA
@@ -16120,7 +16160,7 @@ F|O Destino de Mister e Pete (2013)|DRAMA
 F|Horizonte (2024)|VARIADOS
 F|De Olhos Bem Abertos (2025)|LANÇAMENTO
 F|O Monstro da Ilha (2025)|LANÇAMENTO
-F|Icefall: Saque no Gelo (2025)|CRIME
+F|Icefall: Saque no Gelo (2025)|AÇÃO
 F|Terror em Silent Hill: Regresso Para o Inferno 4K [HDR] (2026)|FILMES 4K
 F|Eles Vão te Matar 4K [DV][HDR] (2026)|LANÇAMENTO
 F|Pedagogia do Abandono 4K (2026)|LANÇAMENTO
@@ -16158,7 +16198,7 @@ F|Scooby-Doo! Piratas à Bordo (2006) (2006)|FAMÍLIA
 F|Uma Emboscada para o Rei (2022) (2022)|AÇÃO
 F|Missao Refugio (2026) (2026)|AÇÃO
 F|Cabana da Morte (2017) (2017)|AÇÃO
-F|Dinheiro Sujo (2024) (2024)|AÇÃO
+F|Dinheiro Sujo (2024) (2024)|CRIME
 F|Drácula (1979) (1979)|FANTASIA
 F|Overlord O Heroi Sombrio (2017) (2017)|ANIMAÇÃO
 F|Robin Hood: O Justiceiro (1952) (1952)|AVENTURA
@@ -16226,7 +16266,7 @@ F|Sábado (1995)|COMÉDIA
 F|Yiya Murano: Muerte a la hora del té (2026)|VARIADOS
 F|Yiya Murano: Muerte a la hora del té [L] (2026)|LANÇAMENTO
 F|A Dois Passos do Assassino (2024)|MISTÉRIO
-F|PUSH: No Limite do Medo (2025)|TERROR
+F|PUSH: No Limite do Medo (2025)|THRILLER
 F|Halloween - O Espantalho Assassino (2025)|THRILLER
 F|O Medo Atrás da Tela (2024)|THRILLER
 F|Ele Te Vê Enquanto Você Dorme (2024)|TERROR
@@ -16438,7 +16478,7 @@ F|Rogai Por Nós (2022)|DOCUMENTÁRIO
 F|O Aborto dos Outros (2008)|DOCUMENTÁRIO
 F|O Brasil na Batalha do Atlântico (2012)|DOCUMENTÁRIO
 F|Thomas & Friends: Blue Mountain Mystery (2012)|ANIMAÇÃO
-F|Olhos Frios (2013)|AÇÃO
+F|Olhos Frios (2013)|CRIME
 F|Monte Carlo (2011)|AVENTURA
 F|Guerras de Verão (2009)|ANIMAÇÃO
 F|Adivinhe Quem Vem para o Natal (2013)|ROMANCE
@@ -16626,10 +16666,10 @@ F|Avenida Brasília Formosa (2010)|DOCUMENTÁRIO
 F|Minha Filha É Um Quarterback (2008)|FAMÍLIA
 F|Pequenos Grandes Astros 2 (2006)|FAMÍLIA
 F|O Recomeço (2011)|FAMÍLIA
-F|o Assassino (2001)|AÇÃO
+F|o Assassino (2001)|CRIME
 F|Invasão U.S.A. (1985)|AÇÃO
 F|Il legionario (2022)|AÇÃO
-F|Treinada para Matar (2024)|AÇÃO
+F|Treinada para Matar (2024)|THRILLER
 F|Contrato das Sombras (2024)|FANTASIA
 F|Avatar: Fogo e Cinzas [Cinema] - 2025|FANTASIA
 F|Exorcismus: A Possessão [L] (2010)|LEGENDADO
@@ -20151,18 +20191,18 @@ F|Ong-Bak: Guerreiro Sagrado (2003)|AÇÃO
 F|As Confissoes De Felix Krull Cavalheiro de Industria (2021)|CRIME
 F|Dead Before They Wake (2025)|THRILLER
 F|Em Busca de Redencao (2023)|CRIME
-F|Desconfianca (2024)|CRIME
+F|Desconfianca (2024)|THRILLER
 F|O Som ao Redor (2012)|CRIME
 F|Os Vigaristas (2003)|CRIME
 F|Desafio no Bronx (1993)|CRIME
 F|Atraidas Pelo Perigo (2001)|CRIME
-F|Os Donos da Noite (2007)|CRIME
+F|Os Donos da Noite (2007)|THRILLER
 F|O Diabo (2019)|CRIME
 F|Quem e JonBenet (2017)|CRIME
 F|Tudo Por Justica (2013)|CRIME
 F|Santos e Pecadores (2010)|AÇÃO
 F|Habit (2021)|CRIME
-F|Jallikattu (2019)|AÇÃO
+F|Jallikattu (2019)|CRIME
 F|New Jack City A Gangue Brutal (1991)|CRIME
 F|Drive (2011)|CRIME
 F|Crepusculo dos Guerreiros Walled In (2024)|CRIME
@@ -20173,7 +20213,7 @@ F|The Toolbox Killer (2021)|CRIME
 F|Escola Base Um Reporter Enfrenta o Passado (2022)|CRIME
 F|Uma Mulher Astuta (2025)|CRIME
 F|O Super Lobista (2010)|CRIME
-F|In Youth We Trust (2024)|AÇÃO
+F|In Youth We Trust (2024)|CRIME
 F|Os Fugitivos (2006)|CRIME
 F|Bad Lands (2023)|CRIME
 F|A Fuga (2012)|CRIME
@@ -20182,15 +20222,15 @@ F|As Tres Mortes de Marisela (2020)|CRIME
 F|Operacao Resgate (2024)|AÇÃO
 F|Os Tres Males (2023)|CRIME
 F|Horas de Desespero (1990)|THRILLER
-F|Perdidos en la noche (2023)|THRILLER
-F|A Serbian Film  Terror sem Limites (2010)|CRIME
+F|Perdidos en la noche (2023)|CRIME
+F|A Serbian Film  Terror sem Limites (2010)|THRILLER
 F|Educacao Americana: Fraude E Privilegio (2021)|CRIME
 F|By Night's End (2020)|CRIME
 F|O Grande assalto (1993)|CRIME
 F|Doce Vinganca (2010)|CRIME
 F|Wall Street: O Dinheiro Nunca Dorme (2010)|CRIME
 F|Cidade do Crime (2017)|CRIME
-F|FIST (1978)|CRIME
+F|FIST (1978)|AÇÃO
 F|Amor Ate As Cinzas (2018)|CRIME
 F|Tratamento de Choque (2004)|CRIME
 F|Untold: Briga na NBA (2021)|CRIME
@@ -20209,7 +20249,7 @@ F|Abstruse (2019)|CRIME
 F|Seaspiracy: Mar Vermelho (2021)|CRIME
 F|Esquadrao de Elite Home Run (2023)|AÇÃO
 F|A Dark Foe (2021)|TERROR
-F|No Corredor da Morte (2002)|AÇÃO
+F|No Corredor da Morte (2002)|THRILLER
 F|Que Mulher e Essa (2001)|CRIME
 F|No Coracao do Mundo (2019)|CRIME
 F|The Dirty Truth (2019)|CRIME
@@ -20221,14 +20261,14 @@ F|Elefante (2003)|CRIME
 F|A Civil (2021)|CRIME
 F|Flutuacao (2019)|CRIME
 F|Dois Policiais em Apuros (1986)|CRIME
-F|Snatch Up (2018)|CRIME
+F|Snatch Up (2018)|AÇÃO
 F|The Birthday Cake (2021)|CRIME
 F|Nostalgia (2022)|CRIME
 F|O Traidor (2019)|CRIME
 F|Ate Que A Fuga Os Separe (1999)|CRIME
 F|O Cara Certo (2016)|CRIME
 F|Onze Homens e um Segredo (2001)|THRILLER
-F|Horror (2015)|TERROR
+F|Horror (2015)|THRILLER
 F|Heranca Roubada (2024)|CRIME
 F|A Centopeia Humana 2 (2011)|CRIME
 F|Um Dia de Cao (1975)|CRIME
@@ -20237,7 +20277,7 @@ F|12 Rounds 3 - Cacada Mortal (2015)|CRIME
 F|Os Irmaos Kickboxers (1990)|AÇÃO
 F|Equal Standard (2021)|CRIME
 F|Sucesso Acima De Tudo (2015)|THRILLER
-F|Antes Que o Diabo Saiba Que Voce Esta Morto (2007)|CRIME
+F|Antes Que o Diabo Saiba Que Voce Esta Morto (2007)|THRILLER
 F|O Misterio do Poco (2019)|CRIME
 F|Mara O Demonio Do Sono (2018)|CRIME
 F|I Love Us (2021)|CRIME
@@ -20246,22 +20286,22 @@ F|Gassed Up (2024)|CRIME
 F|Kill the Jockey (2024)|CRIME
 F|Sob o Ceu Aberto (2021)|CRIME
 F|The Innocent (2022)|CRIME
-F|Mass Jathara (2025)|CRIME
+F|Mass Jathara (2025)|THRILLER
 F|Trainspotting 2 (2017)|CRIME
 F|Bones e os Anjos das Trevas (2001)|CRIME
 F|Caos (2005)|CRIME
 F|Line of Duty (2019)|CRIME
 F|Firewall Seguranca em Risco (2006)|CRIME
-F|Ladroes (2010)|CRIME
+F|Ladroes (2010)|AÇÃO
 F|A Ocasiao Faz O Ladrao (2010)|CRIME
 F|Great Freedom (2021)|CRIME
 F|Craving (2023)|CRIME
 F|Trafico Sexual (2023)|CRIME
 F|Entrega Especial (2022)|AÇÃO
-F|Chumbo Grosso (2007)|CRIME
+F|Chumbo Grosso (2007)|AÇÃO
 F|Infiesto (2023)|CRIME
 F|A Nova Transa da Pantera Cor-de-Rosa (1976)|CRIME
-F|Respite (2020)|CRIME
+F|Respite (2020)|AÇÃO
 F|Proud Mary A Profissional (2018)|CRIME
 F|Perseguicao 2: O Resgate (2009)|CRIME
 F|100 Days to Live (2019)|CRIME
@@ -20285,7 +20325,7 @@ F|Demonios (2018)|AÇÃO
 F|Senhorita Shampoo (2023)|CRIME
 F|Uma Questao de Respeito (1992)|CRIME
 F|Veia de Lutador (2009)|CRIME
-F|Cao de Briga (2024)|CRIME
+F|Cao de Briga (2024)|AÇÃO
 F|The Black Mass (2024)|CRIME
 F|Take the Night (2022)|CRIME
 F|High Ground (2025)|AÇÃO
@@ -20301,7 +20341,7 @@ F|Cães de Aluguel (1992)|CRIME
 F|Blitz (2018)|CRIME
 F|Fogo Contra Fogo (1995)|LANÇAMENTO
 F|Quero Matar Meu Chefe (2011)|CRIME
-F|Boyka: O Imbatível 1 (2002)|AÇÃO
+F|Boyka: O Imbatível 1 (2002)|CRIME
 F|Sou Sua Mulher (2020)|CRIME
 F|Caminhos De Sangue (2019)|CRIME
 F|O Trapaceiro (2012)|CRIME
@@ -20318,11 +20358,11 @@ F|Na Mira do Chefe (2008)|CRIME
 F|Os Salafrarios (2021)|CRIME
 F|Sin City: A Cidade do Pecado (2005)|AÇÃO
 F|Angela (2023)|CRIME
-F|Asfalto de Sangue (2018)|THRILLER
-F|Jogo Bruto (1986)|AÇÃO
+F|Asfalto de Sangue (2018)|CRIME
+F|Jogo Bruto (1986)|CRIME
 F|Jack Reacher o Ultimo Tiro (2012)|AÇÃO
 F|Cartas na Mesa (1998)|CRIME
-F|2 Coelhos (2012)|AÇÃO
+F|2 Coelhos (2012)|CRIME
 F|jigra (2024)|CRIME
 F|O Poder e a Lei (2011)|THRILLER
 F|Intervenção (2021)|CRIME
@@ -20347,10 +20387,10 @@ F|Leal So Existe uma Maneira de Viver (2018)|CRIME
 F|Um Tira da Pesada 3 (1994)|AÇÃO
 F|Loucademia de Policia 7 - Missao Moscou (1994)|CRIME
 F|Os Bons Companheiros (1990)|CRIME
-F|Bala Perdida (2020)|AÇÃO
+F|Bala Perdida (2020)|CRIME
 F|Um Morto Muito Louco (1989)|CRIME
 F|Gangues De Londres (2019)|CRIME
-F|The Last Days of American Crime (2020)|CRIME
+F|The Last Days of American Crime (2020)|AÇÃO
 F|Sobre Sonhos e Liberdade (1994)|CRIME
 F|Quebrando a Banca (2008)|CRIME
 F|Em Busca Da Fama (2020)|CRIME
@@ -20359,13 +20399,13 @@ F|Equipe Anticorrupção (2019)|AÇÃO
 F|Sexy e Marginal (1972)|CRIME
 F|Os Donos da Noite (1989)|CRIME
 F|Quem E Morto Sempre Aparece (2005)|CRIME
-F|Esquadrão Sem Limites (2012)|CRIME
+F|Esquadrão Sem Limites (2012)|AÇÃO
 F|Miss Simpatia (2000)|CRIME
 F|A Lavanderia (2019)|CRIME
 F|A Gangue está em Campo (2006)|CRIME
 F|Caçada Humana (1966)|CRIME
 F|Operação França 2 (1975)|AÇÃO
-F|Taxi (2004)|THRILLER
+F|Taxi (2004)|CRIME
 F|Arizona Nunca Mais (1987)|CRIME
 F|Um Drink no Inferno (1996)|AÇÃO
 F|Um Crime Perfeito (1998)|CRIME
@@ -20389,8 +20429,8 @@ F|Escobar - A Traicao (2017)|CRIME
 F|Carcereiros - O Filme (2019)|CRIME
 F|Betibú (2014)|CRIME
 F|O Melhor Lance (2013)|CRIME
-F|Jogos Mortais V (2008)|THRILLER
-F|Dragon Fight (1989)|AÇÃO
+F|Jogos Mortais V (2008)|TERROR
+F|Dragon Fight (1989)|CRIME
 F|Os Matadores (1997)|CRIME
 F|Minha Noiva é de Matar (2020)|CRIME
 F|Os Suspeitos (1995)|CRIME
@@ -20398,15 +20438,15 @@ F|Os Dois Super-Tiras em Miami (1985)|CRIME
 F|Donnie Brasco (1997)|THRILLER
 F|A Senha: Swordfish (2001)|CRIME
 F|O Poderoso Chefão (1972)|CRIME
-F|Mafia contra Mafia (2019)|CRIME
+F|Mafia contra Mafia (2019)|AÇÃO
 F|Sem Direito a Resgate (2013)|CRIME
-F|The Parts You Lose (2019)|THRILLER
+F|The Parts You Lose (2019)|CRIME
 F|Implacavel (2019)|AÇÃO
 F|Distração Fatal (1993)|CRIME
 F|Estômago 2: O Poderoso Chef (2024)|CRIME
 F|Uma Ladra Sem Limites (2013)|CRIME
 F|Vingança e Traição (2019)|CRIME
-F|Alvo Duplo (2012)|AÇÃO
+F|Alvo Duplo (2012)|CRIME
 F|Cálculo Mortal (2002)|CRIME
 F|A Grande Mentira (2019)|CRIME
 F|Ferry (2021)|AÇÃO
@@ -20438,7 +20478,7 @@ F|Eu Sou a Fúria (2016)|CRIME
 F|Alpha Dog (2006)|THRILLER
 F|Sedutora e Diabólica (2006)|CRIME
 F|Um Drink no Inferno 2: Texas Sangrento (1999)|CRIME
-F|O Invasor (2001)|CRIME
+F|O Invasor (2001)|THRILLER
 F|Noites Alienígenas (2023)|CRIME
 F|Vovo Zona (2006)|CRIME
 F|Morte Súbita (1995)|CRIME
@@ -20451,8 +20491,8 @@ F|Fúria Sem Limites (2022)|AÇÃO
 F|Peçanha Contra o Animal (2021)|CRIME
 F|O Mal Está Lá Fora (2020)|THRILLER
 F|Polar (2019)|CRIME
-F|O Menino Que Matou Meus Pais (2021)|THRILLER
-F|Small Engine Repair (2021)|THRILLER
+F|O Menino Que Matou Meus Pais (2021)|CRIME
+F|Small Engine Repair (2021)|CRIME
 F|Rei do Rio (1985)|CRIME
 F|Réquiem para um Sonho (2000)|CRIME
 F|O Plano Perfeito (2006)|CRIME
@@ -20467,7 +20507,7 @@ F|A Mão do Diabo (2002)|CRIME
 F|Meu Nome Nao E Johnny (2008)|CRIME
 F|O Protetor 2 (2018)|AÇÃO
 F|Valente (2007)|CRIME
-F|O Roubo dos Diamantes (2023)|AÇÃO
+F|O Roubo dos Diamantes (2023)|THRILLER
 F|O Dossiê Pelicano (1993)|THRILLER
 F|Corrida Selvagem (2006)|AÇÃO
 F|Wall Street: Poder e Cobiça (1987)|CRIME
@@ -20476,7 +20516,7 @@ F|Ponto Cego (2018)|CRIME
 F|A Jurada (1996)|THRILLER
 F|Contra o Tempo (2012)|AÇÃO
 F|Loucademia de Policia 4 - O Cidadao se Defende (1987)|CRIME
-F|Operacao Invasao 2 (2014)|CRIME
+F|Operacao Invasao 2 (2014)|AÇÃO
 F|Arsenal (2017)|CRIME
 F|Plano Quase Perfeito (2017)|CRIME
 F|Defendor (2009)|AÇÃO
@@ -20486,7 +20526,7 @@ F|Jo Pil-ho - O Despertar da Ira (2019)|AÇÃO
 F|Capital Humano (2020)|CRIME
 F|Lizzie (2018)|CRIME
 F|Caçada em Atlanta (1981)|AÇÃO
-F|Ladrão de Diamantes (2004)|AÇÃO
+F|Ladrão de Diamantes (2004)|CRIME
 F|Velozes e Furiosos 4 (2009)|AÇÃO
 F|Os Segredos De Madame Claude (2021)|CRIME
 F|Eu Me Importo (2021)|THRILLER
@@ -20497,7 +20537,7 @@ F|Cidade de Deus (2002)|CRIME
 F|Possuídos (1998)|CRIME
 F|Boca de Ouro (2019)|CRIME
 F|Sindrome de Estocolmo (2019)|CRIME
-F|O Vingador (2003)|AÇÃO
+F|O Vingador (2003)|CRIME
 F|Batman: O Cavaleiro das Trevas Ressurge (2012)|AÇÃO
 F|White Boy Rick (2018)|CRIME
 F|Mafia (1998)|CRIME
@@ -20517,8 +20557,8 @@ F|Por Um Fio (2002) (2003)|CRIME
 F|Hector (2016)|CRIME
 F|Golpe Duplo (2015)|CRIME
 F|Uma Noite Infernal (2019)|CRIME
-F|Assassino a Preco Fixo 2 - A Ressurreicao (2016)|THRILLER
-F|Cano Serrado (2018)|CRIME
+F|Assassino a Preco Fixo 2 - A Ressurreicao (2016)|CRIME
+F|Cano Serrado (2018)|AÇÃO
 F|Joias Brutas (2019)|THRILLER
 F|Bonnie e Clyde: Uma Rajada de Balas (1967)|CRIME
 F|Nem Tudo é o Que Parece (2004)|CRIME
@@ -20527,7 +20567,7 @@ F|Fim de Festa (2019)|CRIME
 F|O Odio que Voce Semeia (2018)|CRIME
 F|O Senhor das Armas (2005)|CRIME
 F|Hannibal (2001)|CRIME
-F|Alvo Triplo (2017)|THRILLER
+F|Alvo Triplo (2017)|CRIME
 F|Tres Anuncios Para um Crime (2017)|CRIME
 F|Kalifornia Uma Viagem ao Inferno (1993)|CRIME
 F|Sicario Terra de Ninguem (2015)|AÇÃO
@@ -20546,13 +20586,13 @@ F|Loucademia de Policia 3 - De Volta ao Treinamento (1986)|CRIME
 F|A Menina Que Matou os Pais: A Confissão (2023)|CRIME
 F|Um Ladrão com Estilo (2018)|CRIME
 F|Familia do Bagulho (2013)|CRIME
-F|Rosario Tijeras (2005)|ROMANCE
+F|Rosario Tijeras (2005)|CRIME
 F|O Preco da Liberdade (2016)|CRIME
 F|Diario de Um Adolescente (1995)|CRIME
 F|Crimes de Família (2020)|CRIME
 F|O Homem da Cabeça de Laranja (2017)|CRIME
 F|Garotas Sem Rumo (2005)|CRIME
-F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|THRILLER
+F|Ja Nao me Sinto em Casa Nesse Mundo (2017)|CRIME
 F|Silk Road Mercado Clandestino (2021)|CRIME
 F|Meio-Irmãos (2015)|CRIME
 F|Morrer Mil Vezes (1986)|CRIME
@@ -20574,16 +20614,16 @@ F|A Vida de Togo (2022)|CRIME
 F|Legado Explosivo (2020)|CRIME
 F|Perseguição Mortal (2022)|AÇÃO
 F|As Bonecas do Crime (2019)|CRIME
-F|Pitbull - Força Bruta (2021)|AÇÃO
+F|Pitbull - Força Bruta (2021)|CRIME
 F|O Passado (2019)|CRIME
 F|Vigaristas em Hollywood (2020)|CRIME
 F|Unabomber: Terrorista (2021)|CRIME
 F|Veja por Mim (2022)|TERROR
-F|O Sequestro (2021)|THRILLER
+F|O Sequestro (2021)|CRIME
 F|Inocência (2020)|CRIME
 F|Falsos Milionários (2020)|CRIME
 F|Queen e Slim (2019)|CRIME
-F|Mulheres Rebeldes (2022)|THRILLER
+F|Mulheres Rebeldes (2022)|CRIME
 F|Don Oscar (2020)|CRIME
 F|Mea Culpa (2024)|CRIME
 F|Entre as Sombras (2019)|CRIME
@@ -20597,10 +20637,10 @@ F|Ninguém Precisa Acreditar em Mim (2023)|CRIME
 F|Cop Land (1997)|CRIME
 F|O Preço do Prazer (2021)|CRIME
 F|Operação Pizzagate (2020)|AÇÃO
-F|Sem Rastros (2020) (2020)|TERROR
+F|Sem Rastros (2020) (2020)|AÇÃO
 F|Operação Feliz Natal: O Golpe dos Duendes (2021)|CRIME
 F|Suriname (2020)|CRIME
-F|Dia das Bruxas (2019)|CRIME
+F|Dia das Bruxas (2019)|THRILLER
 F|O Último Herói (2019)|CRIME
 F|Difícil de Matar (1990)|AÇÃO
 F|Sobreviva ou Morra Tentando (2020)|CRIME
@@ -20617,7 +20657,7 @@ F|Pastoral Americana (2016)|CRIME
 F|Crime na Rodovia Paraíso (2022)|CRIME
 F|Segurança Máxima (2022)|CRIME
 F|Spree (2020)|TERROR
-F|Fogo Cruzado (2021)|AÇÃO
+F|Fogo Cruzado (2021)|CRIME
 F|Flag Day: Lembranças Perdidas (2021)|CRIME
 F|Encontro Com A Morte (2020)|CRIME
 F|Forever Rich (2021)|CRIME
@@ -20628,7 +20668,7 @@ F|Até a Última Gota (2025)|CRIME
 F|iHostage (2025)|CRIME
 F|Assalto Aéreo (2020)|AÇÃO
 F|No Lugar Errado (2022)|AÇÃO
-F|Um Dia Difícil (2022)|THRILLER
+F|Um Dia Difícil (2022)|CRIME
 F|Volkov - O Nome da Violência (2022)|CRIME
 F|O Golpe (2019)|CRIME
 F|Crime Imperfeito (2022)|CRIME
@@ -20636,50 +20676,50 @@ F|Irmãos do Crime (2019)|CRIME
 F|Silverton: Cerco Fechado (2022)|AÇÃO
 F|10 Dias de um Homem Bom (2023)|CRIME
 F|Assassinas (2021)|CRIME
-F|O Comando (2022)|CRIME
+F|O Comando (2022)|AÇÃO
 F|A Farsa (2022)|CRIME
 F|Ultimas Noticias de Yuba County (2021)|CRIME
 F|A Última Aposta (2007)|CRIME
-F|Ted Bundy: Mente Assassina (2021)|THRILLER
+F|Ted Bundy: Mente Assassina (2021)|CRIME
 F|Em Águas Agitadas (2019)|CRIME
 F|As Leis da Fronteira (2021)|CRIME
 F|Inimigo Próximo (2018)|CRIME
 F|Totalmente Selvagem (1986)|CRIME
 F|O Grande Golpe do Leste (2024)|CRIME
 F|Crime E Desejo (2019)|CRIME
-F|Caminhos de Sangue (2024)|CRIME
+F|Caminhos de Sangue (2024)|THRILLER
 F|Assalto Brutal (2024)|CRIME
 F|O Gosto da Vingança (2005)|CRIME
 F|Um Plano em Família (2021)|CRIME
 F|Amor Sem Limites (2019)|CRIME
 F|A Gangue (2021)|CRIME
-F|Ligação Explosiva (2021)|AÇÃO
+F|Ligação Explosiva (2021)|CRIME
 F|Um Golpe de Rei (2018)|CRIME
-F|Crise (2021)|CRIME
+F|Crise (2021)|THRILLER
 F|Laços do Crime (2021)|CRIME
-F|Desvio de Conduta (2021)|THRILLER
+F|Desvio de Conduta (2021)|CRIME
 F|O Roubo do Século (2020)|CRIME
 F|Desaparecidos (2022)|CRIME
-F|O Entregador (2024)|CRIME
+F|O Entregador (2024)|THRILLER
 F|Justiça Vermelha (1997)|CRIME
 F|Criptofraude (2024)|CRIME
 F|A Casa Caiu Um Cassino na Vizinhanca (2017)|CRIME
 F|O Transplante Clandestino (2021)|CRIME
 F|Um Sonho Sem Limites (1995)|CRIME
-F|Nas Sombras de Paris (2021)|THRILLER
+F|Nas Sombras de Paris (2021)|CRIME
 F|Guerrilha Sem Face (2002)|CRIME
 F|Máfia Digital (2019)|CRIME
-F|Armas em Jogo (2020)|THRILLER
+F|Armas em Jogo (2020)|CRIME
 F|Atirador Implacável (2024)|AÇÃO
 F|Assassinato em Sparrow Creek (2019)|THRILLER
 F|Kill Boksoon (2023)|CRIME
-F|Contra o Tempo (2003)|CRIME
+F|Contra o Tempo (2003)|AÇÃO
 F|A Caçada (2014)|CRIME
 F|5lbs of Pressure (2024)|CRIME
 F|The Trade (2023)|CRIME
 F|Aileen: A História de uma Serial Killer (2025)|CRIME
 F|Texas Twister (2024)|AÇÃO
-F|Atraidos Pelo Perigo (1987)|CRIME
+F|Atraidos Pelo Perigo (1987)|AÇÃO
 F|Sem Saída (2025)|AÇÃO
 F|O Massacre na Universidade de Idaho (2023)|CRIME
 F|Desejo de Matar 4: Operação Crackdown (1987)|CRIME
@@ -20688,22 +20728,22 @@ F|O Quarto do Pânico (2002)|CRIME
 F|Remédio Amargo (2020)|CRIME
 F|Massacre no Bairro Japones (1991)|CRIME
 F|Uma Visita Inesperada (2023)|CRIME
-F|Lansky (2021)|THRILLER
+F|Lansky (2021)|CRIME
 F|8 Mulheres e 1 Segredo (2018)|AÇÃO
 F|Noites Quentes de Verão (2018)|CRIME
-F|O Vingador da Iugoslávia 2 (2024)|AÇÃO
+F|O Vingador da Iugoslávia 2 (2024)|THRILLER
 F|O Gangster (2007)|CRIME
 F|O Caso Matthew Shepard: Homofobia e Morte (2023)|CRIME
 F|Sublime Amor (2021)|CRIME
 F|Assassino por Acaso (2024)|CRIME
 F|Indiferença (2024)|CRIME
-F|Jogo do Destino (2023)|CRIME
+F|Jogo do Destino (2023)|THRILLER
 F|Confissões (2023)|CRIME
 F|A Extorsão (2023)|CRIME
 F|Sorte de Quem? (2022)|CRIME
 F|Luta de Classes (2025)|CRIME
 F|Diamantes Roubados: O Golpe do Século (2025)|CRIME
-F|Corações Roubados (2024)|THRILLER
+F|Corações Roubados (2024)|CRIME
 F|Assassinato nas Minas Carter (2023)|CRIME
 F|O Aprendiz de Serial Killer (2025)|CRIME
 F|A Noite Sempre Chega (2025)|CRIME
@@ -20712,21 +20752,21 @@ F|9mm: O Preço da Vingança (2006)|CRIME
 F|Sob Suspeita (1987)|THRILLER
 F|O Rei das Fugas (2021)|CRIME
 F|A Oportunidade quase Perfeita (2021)|CRIME
-F|Zona de Confronto (2020)|AÇÃO
+F|Zona de Confronto (2020)|CRIME
 F|Abismos (2020)|CRIME
 F|Dupla em Fúria (2013)|AÇÃO
 F|Memórias de um Assassino (2003)|CRIME
 F|Hackers - Piratas de Computador (1995)|AÇÃO
 F|Jogo Sujo (2025)|CRIME
 F|Ladrões (2025)|CRIME
-F|Fogo vs Fogo (2022)|CRIME
+F|Fogo vs Fogo (2022)|THRILLER
 F|O Demônio do Alasca (2025)|CRIME
 F|Roubando Mussolini (2022)|AÇÃO
 F|O Silêncio dos Inocentes (1991)|CRIME
 F|Bordertown: A Eliminação (2021)|CRIME
 F|Millennium A Garota Na Teia De Aranha (2018)|AÇÃO
-F|Bala Perdida 2 (2022)|THRILLER
-F|Pânico VI (2023)|CRIME
+F|Bala Perdida 2 (2022)|CRIME
+F|Pânico VI (2023)|THRILLER
 F|S.W.A.T.: Comando Especial (2003)|AÇÃO
 F|Gun City (2018)|CRIME
 F|O Fim da Lealdade (2023)|AÇÃO
@@ -20752,9 +20792,9 @@ F|A Vinganca do Ninja (1983)|AÇÃO
 F|Retro (2025)|AÇÃO
 F|American Skin (2019)|CRIME
 F|Chevrolet Azul (2013)|CRIME
-F|O Rei das Armas (2010)|AÇÃO
+F|O Rei das Armas (2010)|CRIME
 F|O Assasssino Happy Face A Mente de um Monstro (2021)|CRIME
-F|Assassinos de Aluguel (2012)|THRILLER
+F|Assassinos de Aluguel (2012)|CRIME
 F|Last Testament (2021)|CRIME
 F|La Daronne (2020)|CRIME
 F|Garotas do ABC (2003)|CRIME
@@ -20782,7 +20822,7 @@ F|Um Crime Americano (2007)|CRIME
 F|Jaat (2025)|AÇÃO
 F|À Paisana (2025)|CRIME
 F|Operações Especiais (2015)|AÇÃO
-F|Ronin (1998)|AÇÃO
+F|Ronin (1998)|THRILLER
 F|Jackie Brown (1997)|CRIME
 F|Notícias de uma Guerra Particular (1999)|CRIME
 F|Uma Nova Tocaia (1993)|AÇÃO
@@ -20802,7 +20842,7 @@ F|The Mastermind (2025)|CRIME
 F|Um Mundo Perfeito (1993)|CRIME
 F|Poker Face (2022)|CRIME
 F|Esquadrão Implacável (1973)|CRIME
-F|Fortuna Pelos Canos (2020)|THRILLER
+F|Fortuna Pelos Canos (2020)|CRIME
 F|Esperando por Voce (2016)|CRIME
 F|Cassino (1995)|CRIME
 F|Os Filhos Bastardos (2024)|CRIME
@@ -20821,7 +20861,7 @@ F|A Fronteira (2012)|CRIME
 F|Familia Yakuza (2021)|CRIME
 F|1922 (2017)|CRIME
 F|Isolados (2018)|CRIME
-F|Detonando em Barcelona (1984)|CRIME
+F|Detonando em Barcelona (1984)|AÇÃO
 F|Consequencias (2018)|CRIME
 F|A Espia Que Sabia de Menos (2015)|CRIME
 F|Meu Irmao e Eu (2023)|CRIME
@@ -20867,13 +20907,13 @@ F|Infiltrado na Máfia (2023)|CRIME
 F|South Central: O Bairro Proibido (1992)|CRIME
 F|O Video de Benny (1992)|CRIME
 F|A Proxima Vitima (1983)|TERROR
-F|Uma Mulher para Dois (1993)|CRIME
+F|Uma Mulher para Dois (1993)|ROMANCE
 F|Por Justica (2022)|CRIME
 F|Uma Batalha Após a Outra (2025)|CRIME
 F|Tee Yai: Nascido para o Mal (2025)|CRIME
 F|Fora de Controle (2023)|CRIME
 F|Soberano (2025)|CRIME
-F|Território Inimigo (1987)|CRIME
+F|Território Inimigo (1987)|AÇÃO
 F|Vinganca sem Limites (2004)|CRIME
 F|Capone (2020)|CRIME
 F|Dancando no Escuro (2000)|CRIME
@@ -20892,24 +20932,24 @@ F|Gênios do Crime (2016)|AÇÃO
 F|O Gângster Nômade (2021)|CRIME
 F|Caminhos Perigosos (1973)|CRIME
 F|As Verdades (2022)|CRIME
-F|Kick-Ass: Quebrando Tudo (2010)|AÇÃO
+F|Kick-Ass: Quebrando Tudo (2010)|CRIME
 F|A Casa do Medo (2018)|CRIME
 F|Linha de Ação (2013)|THRILLER
-F|Vamos Nessa! (1999)|THRILLER
+F|Vamos Nessa! (1999)|CRIME
 F|Natal Sob Fogo Cruzado (2020)|THRILLER
 F|Jogos Mortais III (2006)|CRIME
-F|O Sequestro do Ônibus 657 (2015)|AÇÃO
+F|O Sequestro do Ônibus 657 (2015)|CRIME
 F|O Padeiro (2023)|AÇÃO
 F|Sede Assassina (2023)|CRIME
 F|O Pequeno Roubo do Grande Nunu (2023)|CRIME
-F|Guerra Contra o Terror (2023)|THRILLER
+F|Guerra Contra o Terror (2023)|AÇÃO
 F|Sequestro: Inocência Roubada (2021)|AÇÃO
 F|O Primeiro Milhao (2000)|CRIME
 F|Serpico (1973)|CRIME
 F|Os Conflitos na Irlanda (2022)|CRIME
 F|Provas e Trapaças (2008)|CRIME
 F|As Trambiqueiras (2021)|CRIME
-F|Tarde Demais Para Voltar (2023)|CRIME
+F|Tarde Demais Para Voltar (2023)|THRILLER
 F|O Diabo que Você Conhece (2022)|CRIME
 F|Logan Lucky - Roubo Em Familia (2017)|CRIME
 F|Dark Country (2009)|CRIME
@@ -20936,7 +20976,7 @@ F|A Cor da Vingança (2020)|THRILLER
 F|Bandida: A Número Um (2024)|CRIME
 F|A Duquesa Vingadora (2024)|CRIME
 F|O Preço da Herança da Vovó (2024)|CRIME
-F|Melhor Viúva Do Que Mal Acompanhada (2024)|CRIME
+F|Melhor Viúva Do Que Mal Acompanhada (2024)|THRILLER
 F|Seul em Alta Velocidade (2022)|AÇÃO
 F|Enquanto a Cidade Dorme (2019)|CRIME
 F|Dias Difíceis (2023)|CRIME
@@ -20951,14 +20991,14 @@ F|O Matador: Missão Resgate (2022)|CRIME
 F|A Rede do Tráfico (2021)|CRIME
 F|Parceiros do Crime (1993)|AÇÃO
 F|Endgame: Roubo de Identidade (2021)|CRIME
-F|Bilhete de Fuga (2022)|THRILLER
-F|1992 (2024)|THRILLER
+F|Bilhete de Fuga (2022)|AÇÃO
+F|1992 (2024)|CRIME
 F|Homens Maus (2023)|CRIME
-F|Carter (2022)|CRIME
+F|Carter (2022)|AÇÃO
 F|Efeito Espacial (2002)|CRIME
 F|Amor e Liberdade (2018)|CRIME
 F|Frio nos Ossos (2023)|TERROR
-F|O Código do Silêncio (2021)|THRILLER
+F|O Código do Silêncio (2021)|CRIME
 F|Finestkind (2023)|CRIME
 F|O Homem Sem Medo (2022)|AÇÃO
 F|Pura Adrenalina (1996)|CRIME
@@ -20976,8 +21016,8 @@ F|O Contador de Cartas (2021)|CRIME
 F|One Day as a Lion (2023)|AÇÃO
 F|Macho Alfa (2022)|CRIME
 F|Quem Matou Lady Winsley ? (2019)|CRIME
-F|Vingança Acima da Lei (2023)|CRIME
-F|Explosão no Trem-Bala (2025)|CRIME
+F|Vingança Acima da Lei (2023)|AÇÃO
+F|Explosão no Trem-Bala (2025)|AÇÃO
 F|South of Heaven (2021)|CRIME
 F|Pânico em Casa (2021)|TERROR
 F|Lições para Canalhas (2022)|CRIME
@@ -21012,16 +21052,16 @@ F|O Beco do Pesadelo (2021)|THRILLER
 F|O Açougueiro (2018)|CRIME
 F|O Desconhecido (2022)|CRIME
 F|Fuga da Meia-Noite (2021)|CRIME
-F|O Preço da Sedução (2022)|CRIME
+F|O Preço da Sedução (2022)|THRILLER
 F|O Agiota (2021)|CRIME
-F|Sequestro (1971)|AÇÃO
+F|Sequestro (1971)|CRIME
 F|Original Gangster (2020)|CRIME
 F|Um Looop Eterno (2022)|AÇÃO
-F|Inferno no Bronx (1981)|AÇÃO
+F|Inferno no Bronx (1981)|CRIME
 F|Velocidade Total (2024)|CRIME
-F|O Limite do Prazer (2023)|CRIME
+F|O Limite do Prazer (2023)|THRILLER
 F|Sombras de um Crime (2023)|CRIME
-F|O Mistério da Rodovia River (2023)|CRIME
+F|O Mistério da Rodovia River (2023)|THRILLER
 F|Esconderijo Maldito (2021)|CRIME
 F|Valan: Vale dos Anjos (2019)|CRIME
 F|O Recepcionista (2020)|CRIME
@@ -21049,16 +21089,16 @@ F|O Vingador da Iugoslávia (2017)|AÇÃO
 F|Medo Ponto Com Br (2002)|CRIME
 F|Triplo X 2 (2002)|CRIME
 F|De Caso com a Máfia (1988)|CRIME
-F|Um Dia para Morrer (2022)|THRILLER
-F|Morte às Seis da Tarde (2018)|THRILLER
+F|Um Dia para Morrer (2022)|AÇÃO
+F|Morte às Seis da Tarde (2018)|CRIME
 F|Conta Comigo (1986)|CRIME
-F|A Furia do Protetor (1985)|CRIME
+F|A Furia do Protetor (1985)|AÇÃO
 F|O Homem do Ano (2003)|THRILLER
-F|Romeu Tem Que Morrer (2000)|AÇÃO
+F|Romeu Tem Que Morrer (2000)|CRIME
 F|Justiça Brutal (2019)|AÇÃO
 F|Armas na Mesa (2016)|CRIME
 F|Ad Vitam (2025)|THRILLER
-F|A Fortuna (2019)|CRIME
+F|A Fortuna (2019)|THRILLER
 F|O Imperador de Paris (2018)|CRIME
 F|Infiltrado (2021)|CRIME
 F|Pressão Máxima (2023)|THRILLER
@@ -21076,15 +21116,15 @@ F|Pra lá de Bagdá (1998)|CRIME
 F|A Gangue de Paris (2022)|CRIME
 F|Santosh Vozes da Hierarquia (2024)|CRIME
 F|Suspeito X (2023)|CRIME
-F|O Clube de Apostas (2022)|CRIME
+F|O Clube de Apostas (2022)|THRILLER
 F|Danos Colaterais (2021)|CRIME
-F|O Dragão Invencível (2019)|THRILLER
+F|O Dragão Invencível (2019)|AÇÃO
 F|S.W.A.T.: Comando Especial 2 (2011)|CRIME
 F|Tango & Cash: Os Vingadores (1989)|AÇÃO
 F|Eike: Tudo ou Nada (2022)|CRIME
 F|Uma Noite Apavorante (2020)|CRIME
-F|Um Estranho Acidente (2020)|THRILLER
-F|Perseguição na Neve (2020)|AÇÃO
+F|Um Estranho Acidente (2020)|CRIME
+F|Perseguição na Neve (2020)|CRIME
 F|O Agente Faixa-Preta (2024)|AÇÃO
 F|O Interrogatório (2020)|CRIME
 F|Inimigo Público nº 1: Parte 2 (2008)|CRIME
@@ -21093,15 +21133,15 @@ F|Ride (2024)|CRIME
 F|Mata-me de Prazer (2002)|CRIME
 F|Ultima Parada 174 (2008)|CRIME
 F|Truque de Mestre 2 (2016)|CRIME
-F|Desejo De Matar 2 (1982)|AÇÃO
+F|Desejo De Matar 2 (1982)|THRILLER
 F|O Grande Lebowski (1998)|CRIME
 F|Carga Explosiva 3 (2008)|CRIME
 F|O Retorno de Johnny English (2011)|AÇÃO
 F|O Ultimo Assalto (2001)|AÇÃO
 F|Vida Bandida (2001)|CRIME
-F|Redenção (2011)|CRIME
+F|Redenção (2011)|AÇÃO
 F|Jogando Sujo (2020)|CRIME
-F|Anjo da Morte (2009)|AÇÃO
+F|Anjo da Morte (2009)|CRIME
 F|Fora dos Muros da Escola II (2023)|AÇÃO
 F|Emily the Criminal (2022)|CRIME
 F|Voltando à Ativa (2020)|CRIME
@@ -21116,44 +21156,44 @@ F|Taxi Driver: Motorista de Táxi (1976)|CRIME
 F|Thomas Crown - A Arte do Crime (1999)|CRIME
 F|O Beijo no Asfalto (1981)|CRIME
 F|A Divisão (2020)|CRIME
-F|Psicopata Americano (2000)|CRIME
+F|Psicopata Americano (2000)|THRILLER
 F|Snatch Porcos E Diamantes (2000)|CRIME
 F|Na Mira Dos Assassinos (2012)|AÇÃO
-F|Um Plano Brilhante (2007)|CRIME
-F|Velozes e Furiosos 5: Operação Rio (2011)|AÇÃO
+F|Um Plano Brilhante (2007)|THRILLER
+F|Velozes e Furiosos 5: Operação Rio (2011)|CRIME
 F|Desejo Inconcebível (2017)|CRIME
-F|Parte 2 (1990)|CRIME
+F|Parte 2 (1990)|AÇÃO
 F|Paixões Violentas (1984)|CRIME
 F|Negócios de Família (1989)|CRIME
 F|Sublime Amor (1961)|CRIME
 F|O Dono da Noite (1992)|CRIME
-F|Colateral (2004)|CRIME
-F|Desejo de Matar (1974)|AÇÃO
+F|Colateral (2004)|THRILLER
+F|Desejo de Matar (1974)|CRIME
 F|O Poderoso Chefão: Parte III (1990)|CRIME
 F|Hooligans (2005)|CRIME
 F|À Sombra de um Disfarce (1993)|THRILLER
-F|Velozes e Furiosos: Desafio em Tóquio (2006)|THRILLER
-F|O Homem da Máfia (2012)|CRIME
-F|Abaixo de Zero (2021)|CRIME
+F|Velozes e Furiosos: Desafio em Tóquio (2006)|AÇÃO
+F|O Homem da Máfia (2012)|THRILLER
+F|Abaixo de Zero (2021)|AÇÃO
 F|O Herói e o Terror (1988)|AÇÃO
 F|Vício Frenético (2009)|CRIME
 F|Golpe Baixo (2005)|CRIME
 F|400 Contra 1: Uma História do Crime Organizado (2010)|AÇÃO
 F|Loucademia de Policia 6 - Cidade em Estado de Sitio (1989)|CRIME
 F|Raízes de Sangue (2018)|CRIME
-F|Inimigo Público nº 1 (2008)|AÇÃO
-F|Need for Speed: O Filme (2014)|AÇÃO
+F|Inimigo Público nº 1 (2008)|CRIME
+F|Need for Speed: O Filme (2014)|CRIME
 F|Sentinela (2006)|AÇÃO
 F|O Besouro Verde (2011)|AÇÃO
 F|Jogos Mortais: O Final (2010)|CRIME
 F|O Rei das Sombras (2023)|CRIME
 F|Obrigada Por Tudo (2019)|CRIME
-F|Bangkok no Limite: Entre o Inferno e o Paraíso (2024)|CRIME
+F|Bangkok no Limite: Entre o Inferno e o Paraíso (2024)|AÇÃO
 F|Bogotá: A Cidade dos Sonhos Perdidos (2024)|CRIME
 F|A Semente do Fruto Sagrado (2024)|CRIME
 F|Cores da Justiça (2019)|AÇÃO
 F|Donnybrook - Luta Pela Redenção (2018)|CRIME
-F|Alta Temperatura (2009)|THRILLER
+F|Alta Temperatura (2009)|CRIME
 F|Breaking (2022)|CRIME
 F|Vitória (2025)|CRIME
 F|Shade - Nos Bastidores do Jogo (2003)|CRIME
@@ -21171,7 +21211,7 @@ F|Acompanhante Fatal (2023)|CRIME
 F|Chacina de Sangue (2024)|CRIME
 F|Encurralados (2007)|CRIME
 F|Clube dos Vândalos (2024)|CRIME
-F|Assassino Sem Rastro (2022)|AÇÃO
+F|Assassino Sem Rastro (2022)|CRIME
 F|Colarinho Branco 2 (2025)|CRIME
 F|O Amor Sangra (2024)|CRIME
 F|O Protetor: Capitulo Final (2023)|AÇÃO
@@ -21182,7 +21222,7 @@ F|The Killer (2024)|AÇÃO
 F|Assalto na Paulista (2022)|CRIME
 F|Em Busca do Bilhete Premiado (2022)|CRIME
 F|60 Minutos (2024)|AVENTURA
-F|KILL: O Massacre no Trem (2024)|CRIME
+F|KILL: O Massacre no Trem (2024)|AÇÃO
 F|Contra o Mundo (2024)|CRIME
 F|Lift: Roubo nas Alturas (2024)|AÇÃO
 F|Calor Mortífero (2024)|CRIME
@@ -21191,18 +21231,18 @@ F|A Mula (2018)|CRIME
 F|10 Dias de um Homem Mau (2023)|CRIME
 F|Resgate Implacável (2025)|THRILLER
 F|Caos e Destruição (2025)|AÇÃO
-F|John Wick 4: Baba Yaga (2023)|AÇÃO
+F|John Wick 4: Baba Yaga (2023)|THRILLER
 F|Estrada Sem Lei (2019)|CRIME
 F|A Máquina do Crime (2023)|CRIME
 F|O Entregador da Noite (2023)|CRIME
-F|Pacto de Sangue (2024)|AÇÃO
+F|Pacto de Sangue (2024)|CRIME
 F|Covil de Ladrões 2 (2025)|CRIME
 F|Maníaco do Parque (2024)|CRIME
 F|Passei por Aqui (2022)|CRIME
 F|O Assassino Perfeito (2022)|AÇÃO
 F|Um Crime Argentino (2022)|CRIME
 F|Bad Boys Para Sempre (2020)|AÇÃO
-F|O Silêncio da Vingança (2023)|AÇÃO
+F|O Silêncio da Vingança (2023)|CRIME
 F|Bela Vingança (2020)|CRIME
 F|O Peso do Talento (2022)|CRIME
 F|7 Prisioneiros (2021)|CRIME
@@ -21818,13 +21858,13 @@ F|Lado a Lado com um Assassino (2009)|THRILLER
 F|A Desert (2025)|TERROR
 F|Turistas (2006)|THRILLER
 F|Desaparecidas (2021)|THRILLER
-F|The Night They Knocked (2020)|TERROR
+F|The Night They Knocked (2020)|THRILLER
 F|Foreclosure 2 (2024)|TERROR
 F|Bitch (2017)|THRILLER
 F|Operacao Napoleao (2023)|THRILLER
 F|Pretty Thing (2025)|THRILLER
 F|A Vinganca de Jennifer (1978)|THRILLER
-F|30 Dias de Noite (2007)|THRILLER
+F|30 Dias de Noite (2007)|TERROR
 F|Margin Call - O Dia Antes do Fim (2011)|THRILLER
 F|A Lista de Assassinatos (2021)|TERROR
 F|Ang Mga Kaibigan ni Mama Susan (2023)|TERROR
@@ -21843,7 +21883,7 @@ F|Eu Vi o Diabo (2010)|THRILLER
 F|A Pele em Chamas (2022)|THRILLER
 F|P2 - Sem Saida (2007)|THRILLER
 F|Clown (2014)|THRILLER
-F|Perseguicao 3: Correndo Para a Morte (2014)|TERROR
+F|Perseguicao 3: Correndo Para a Morte (2014)|THRILLER
 F|Filhos da Dinamarca (2019)|THRILLER
 F|Siga o Mestre (2007)|THRILLER
 F|Shoutai Faceless (2024)|THRILLER
@@ -21854,7 +21894,7 @@ F|Nao Fale o Mal (2022)|TERROR
 F|Doll Face (2021)|TERROR
 F|Hospede Indesejado (2019)|THRILLER
 F|Serpentine Pink (2022)|THRILLER
-F|Sangue da Familia (2018)|THRILLER
+F|Sangue da Familia (2018)|TERROR
 F|A Qualquer Preco (2015)|THRILLER
 F|Concrete Plans (2020)|THRILLER
 F|Janela Para a Morte (2018)|THRILLER
@@ -21863,7 +21903,7 @@ F|A Casa da Russia (1990)|THRILLER
 F|Emilia Perez (2024)|THRILLER
 F|The Score (2022)|THRILLER
 F|O Diario (2024)|THRILLER
-F|Muse (2017)|THRILLER
+F|Muse (2017)|TERROR
 F|O Frio da Morte (2025)|THRILLER
 F|Megan (2020)|THRILLER
 F|A Seita (2024)|THRILLER
@@ -21879,8 +21919,8 @@ F|Kill (2024)|TERROR
 F|Estranhos em Casa (2019)|THRILLER
 F|O Chefe (2021)|THRILLER
 F|Demencia (2015)|TERROR
-F|A Casa ao Lado (2017)|THRILLER
-F|VHS 5 99 (2022)|THRILLER
+F|A Casa ao Lado (2017)|TERROR
+F|VHS 5 99 (2022)|TERROR
 F|Homunculus (2021)|THRILLER
 F|Magpie (2024)|THRILLER
 F|Under Your Bed (2023)|THRILLER
@@ -21890,7 +21930,7 @@ F|O Silencio da Cidade Branca (2019)|THRILLER
 F|Always and Forever (2020)|THRILLER
 F|TQM (2022)|THRILLER
 F|Trilhas (2009)|THRILLER
-F|I Live Alone (2021)|TERROR
+F|I Live Alone (2021)|THRILLER
 F|Paixao Obsessiva (2017)|THRILLER
 F|Starfish (2023)|THRILLER
 F|O Voo Sequestrado (2024)|THRILLER
@@ -21930,12 +21970,12 @@ F|A Sindrome (2023)|THRILLER
 F|O Estranho em Minha Casa (2025)|THRILLER
 F|Menina Macom (2005)|THRILLER
 F|Panico em Alto Mar (2006)|TERROR
-F|Populacao 436 (2006)|THRILLER
+F|Populacao 436 (2006)|TERROR
 F|Casa Do Medo (2013)|THRILLER
 F|Jalsa (2022)|THRILLER
 F|Identidade Possessiva (2023)|THRILLER
 F|O Lago do Silencio (2020)|THRILLER
-F|Mantra (2022)|TERROR
+F|Mantra (2022)|THRILLER
 F|Alem Da Realidade (2016)|THRILLER
 F|Sirat (2025)|THRILLER
 F|Bleeding (2024)|THRILLER
@@ -21944,7 +21984,7 @@ F|Os Orfaos (2020)|TERROR
 F|Irul: Ghost Hotel (2021)|THRILLER
 F|Afwaah (2023)|THRILLER
 F|A Cilada (2015)|THRILLER
-F|Garota do Terceiro Andar (2019)|THRILLER
+F|Garota do Terceiro Andar (2019)|TERROR
 F|Sob o Dominio do Medo (2011)|THRILLER
 F|Diary of a Spy (2022)|THRILLER
 F|The Rule of Jenny Pen (2025)|THRILLER
@@ -21960,31 +22000,31 @@ F|Cronos (1993)|THRILLER
 F|3 Vidas (2019)|THRILLER
 F|O Filme de Ranjith (2023)|THRILLER
 F|Inspetor Zende (2025)|THRILLER
-F|Mar Aberto (2004)|TERROR
+F|Mar Aberto (2004)|THRILLER
 F|Tumulo de Melanie (2024)|THRILLER
-F|Nas Garras do Tigre (2010)|TERROR
+F|Nas Garras do Tigre (2010)|THRILLER
 F|O Tunel (2016)|THRILLER
 F|O Surfista (2025)|THRILLER
 F|Fuga do Hospicio: A Historia de Nellie Bly (2019)|THRILLER
-F|Creep (2014)|TERROR
-F|Dear David (2023)|TERROR
+F|Creep (2014)|THRILLER
+F|Dear David (2023)|THRILLER
 F|A Onda (2008)|THRILLER
 F|De Quem E a Culpa? (2020)|THRILLER
-F|VHS 4 94 (2021)|THRILLER
+F|VHS 4 94 (2021)|TERROR
 F|Piggy (2012)|THRILLER
 F|Cortina Rasgada (1966)|THRILLER
-F|O Terceiro Olho (2017)|TERROR
+F|O Terceiro Olho (2017)|THRILLER
 F|The Village in the Woods (2021)|THRILLER
 F|Lilly Lives Alone (2025)|THRILLER
 F|Atividade Paranormal: Toquio (2010)|THRILLER
-F|Terror no Pantano 2 (2010)|THRILLER
+F|Terror no Pantano 2 (2010)|TERROR
 F|Os Miseraveis (2019)|THRILLER
 F|Twas the Night (2021)|THRILLER
 F|Assassino a Preco Fixo (1972)|AÇÃO
 F|Kingdom (2025)|AÇÃO
 F|Heroico (2023)|THRILLER
 F|Refem (2021)|THRILLER
-F|A Final (2010)|TERROR
+F|A Final (2010)|THRILLER
 F|Departamento Q - O Ausente (2014)|THRILLER
 F|Traffik - Liberdade Roubada (2018)|AÇÃO
 F|Pulimada (2023)|THRILLER
@@ -21997,17 +22037,17 @@ F|Incitement (2019)|THRILLER
 F|O Sequestro (2017)|AÇÃO
 F|O Forasteiro (2003)|AÇÃO
 F|Gangstas (2025)|CRIME
-F|O Lobo Atrás da Porta (2013)|CRIME
-F|Uma Cidade Sem Lei (2010)|THRILLER
+F|O Lobo Atrás da Porta (2013)|THRILLER
+F|Uma Cidade Sem Lei (2010)|AÇÃO
 F|Treze Homens e um Novo Segredo (2007)|THRILLER
 F|A Lição de Moremi (2020)|THRILLER
 F|Origens Secretas (2020)|THRILLER
-F|À Prova de Morte (2007)|AÇÃO
+F|À Prova de Morte (2007)|THRILLER
 F|3 Pedidos (2017)|THRILLER
 F|O Codigo (2012)|CRIME
 F|Pânico na Neve (2010)|THRILLER
 F|Roubando Vidas (2004)|THRILLER
-F|Resgate Sem Limites (2003)|AÇÃO
+F|Resgate Sem Limites (2003)|THRILLER
 F|El Camino: A Breaking Bad Film (2019)|CRIME
 F|O Livro de Henry (2017)|CRIME
 F|A Vigilante (2019)|THRILLER
@@ -22017,8 +22057,8 @@ F|Banho de Sangue (2018)|CRIME
 F|Capital (2012)|THRILLER
 F|Entrelinhas (2024)|THRILLER
 F|Noite Sem Fim (2015)|CRIME
-F|A Queima Roupa (2019)|THRILLER
-F|Cela 211 (2009)|THRILLER
+F|A Queima Roupa (2019)|AÇÃO
+F|Cela 211 (2009)|AÇÃO
 F|A Grande Ilusão (2006)|THRILLER
 F|A Força em Alerta (1992)|AÇÃO
 F|O Preço da Verdade (2019)|THRILLER
@@ -22027,13 +22067,13 @@ F|Duro de Matar (1988)|AÇÃO
 F|O Ultimo Desafio (2013)|CRIME
 F|Tempestade (1998)|THRILLER
 F|Fratura (2019)|THRILLER
-F|Carga Explosiva 2 (2005)|CRIME
+F|Carga Explosiva 2 (2005)|AÇÃO
 F|Código para o Inferno (1998)|CRIME
 F|Aliança Mortal (2013)|AÇÃO
 F|Lar Doce Inferno (2015)|THRILLER
 F|O Preço da Ganância (2017)|THRILLER
 F|Jogos Letais (2011)|CRIME
-F|O Protetor (2014)|CRIME
+F|O Protetor (2014)|THRILLER
 F|Bom Comportamento (2017)|THRILLER
 F|Sob o Domínio do Mal (1962)|THRILLER
 F|Jardim dos Girassóis (2024)|THRILLER
@@ -22044,7 +22084,7 @@ F|72 Horas (2010)|CRIME
 F|Crimes Obscuros (2016)|THRILLER
 F|O Caso Collini (2019)|THRILLER
 F|Doce Virginia (2017)|THRILLER
-F|Caçadores de Emoção (1991)|CRIME
+F|Caçadores de Emoção (1991)|THRILLER
 F|Con Air - A Rota da Fuga (1997)|AÇÃO
 F|Praça Paris (2017)|THRILLER
 F|A Casa de Vidro (2001)|THRILLER
@@ -22052,42 +22092,42 @@ F|O Grande Assalto 11.6 (2013)|THRILLER
 F|O Articulador (2002)|THRILLER
 F|Reviravolta (1997)|CRIME
 F|Os Suspeitos (2013)|CRIME
-F|Velocidade Mortal (2018)|CRIME
+F|Velocidade Mortal (2018)|THRILLER
 F|A Última Casa (2009)|TERROR
 F|Rede de Mentiras (2008)|AÇÃO
 F|Temos Vagas (2007)|TERROR
 F|A Chorona (2020)|TERROR
 F|Carcaça (2025)|THRILLER
-F|Jogos Mortais VI (2009)|THRILLER
+F|Jogos Mortais VI (2009)|TERROR
 F|Carvão (2022)|CRIME
 F|The Perfection (2018)|TERROR
 F|A Marca Negra (2018)|THRILLER
 F|O Operário (2004)|THRILLER
 F|Paixão Mortal (2013)|THRILLER
 F|Agentes Duplos (2018)|CRIME
-F|Sangue Jovem (2014)|THRILLER
+F|Sangue Jovem (2014)|CRIME
 F|Conexao Escobar (2016)|CRIME
 F|Carga Explosiva (2002)|THRILLER
 F|Sexta-Feira 13 - Parte IV: O Capítulo Final (1984)|TERROR
 F|Exorcistas do Vaticano (2015)|TERROR
-F|A Mulher de Preto 2: Anjo da Morte (2014)|TERROR
+F|A Mulher de Preto 2: Anjo da Morte (2014)|THRILLER
 F|O Primeiro Ministro (2016)|THRILLER
 F|Setembro Em Shiraz (2015)|THRILLER
 F|Serial Kelly (2022)|THRILLER
 F|Pânico Abaixo de Zero (2020)|THRILLER
 F|O Acerto (2020)|THRILLER
-F|A Maldicao da Casa Winchester (2018)|THRILLER
+F|A Maldicao da Casa Winchester (2018)|TERROR
 F|O Sequestro do Voo 375 (2023)|THRILLER
 F|O Legado Bourne (2012)|AÇÃO
 F|O Declínio (2020)|AÇÃO
 F|Medo (1996)|THRILLER
-F|A Forca 2 - Segundo Ato (2019)|THRILLER
-F|Perigo em Bangkok (2008)|CRIME
+F|A Forca 2 - Segundo Ato (2019)|TERROR
+F|Perigo em Bangkok (2008)|THRILLER
 F|A Criada (2016)|THRILLER
 F|Seberg Contra Todos (2019)|THRILLER
 F|A Vida Secreta de Zoe (2014)|THRILLER
 F|O Mediador (2020)|THRILLER
-F|Inimigo do Estado (1998)|AÇÃO
+F|Inimigo do Estado (1998)|THRILLER
 F|Duro de Matar 4.0 (2007)|AÇÃO
 F|Elle (2016)|THRILLER
 F|Empire State (1987)|THRILLER
@@ -22109,9 +22149,9 @@ F|Poder e Corrupcao (2019)|CRIME
 F|Bartkowiak (2021)|AÇÃO
 F|Perigo Para a Sociedade (1993)|CRIME
 F|Operacao Sombra Jack Ryan (2014)|THRILLER
-F|O Plano Perfeito 2 (2019)|AÇÃO
+F|O Plano Perfeito 2 (2019)|CRIME
 F|Cartas Para Quem Ficou (2018)|THRILLER
-F|Códigos de Defesa (2013)|AÇÃO
+F|Códigos de Defesa (2013)|THRILLER
 F|O Assassinato de Nicole Brown Simpson (2020)|CRIME
 F|Visoes De Um Crime (2011)|THRILLER
 F|Distrito 666 (2022)|THRILLER
@@ -22120,17 +22160,17 @@ F|Sombra Ardente (2018)|THRILLER
 F|Lavanda (2016)|THRILLER
 F|Perseguidor Implacável (1971)|AÇÃO
 F|Mentiras Perigosas (2020)|THRILLER
-F|Mente Obsessiva (2009)|THRILLER
-F|Experimentos Macabros (2020)|THRILLER
+F|Mente Obsessiva (2009)|TERROR
+F|Experimentos Macabros (2020)|TERROR
 F|Os Estranhos (2008)|TERROR
 F|Doze Homens e Outro Segredo (2004)|CRIME
 F|Um Álibi Perfeito (2014)|CRIME
-F|Chamada de Emergência (2013)|CRIME
+F|Chamada de Emergência (2013)|THRILLER
 F|Instinct (1999)|THRILLER
 F|Cucuy O Bicho-Papao (2018)|TERROR
 F|Sobrenatural (2010)|THRILLER
 F|Crash: Estranhos Prazeres (1996)|THRILLER
-F|Cisne Negro (2010)|THRILLER
+F|Cisne Negro (2010)|TERROR
 F|O Impossivel (2017)|THRILLER
 F|Natureza Assassina (2018)|THRILLER
 F|Além do Alcance (2014)|THRILLER
@@ -22146,18 +22186,18 @@ F|Doce Vinganca 2 (2013)|TERROR
 F|Na Trilha da Vingança (2012)|THRILLER
 F|Legado de Violência (2019)|CRIME
 F|Suburra (2015)|THRILLER
-F|O Abutre (2014)|THRILLER
+F|O Abutre (2014)|CRIME
 F|22 Milhas (2018)|AÇÃO
 F|Fora de Controle (1984)|THRILLER
 F|A Hora do Lobo (2019)|THRILLER
 F|À Procura (2014)|CRIME
-F|Cabo do Medo (1991)|THRILLER
+F|Cabo do Medo (1991)|CRIME
 F|O Vendedor Chines (2017)|AÇÃO
 F|Dog Soldiers - Cães de Caça (2002)|AÇÃO
 F|Intenções Perigosas (1993)|THRILLER
 F|Oportunistas (2017)|THRILLER
 F|Operacao Invasao 1 (2012)|CRIME
-F|Aponte Para A Boneca (2007)|CRIME
+F|Aponte Para A Boneca (2007)|THRILLER
 F|M-8: Quando a Morte Socorre a Vida (2019)|THRILLER
 F|Ponte dos Espiões (2015)|THRILLER
 F|Um Crime de Mestre (2007)|THRILLER
@@ -22166,7 +22206,7 @@ F|Silvio (2024)|CRIME
 F|Interrompemos a Programação (2021)|THRILLER
 F|Seu Filho (2018)|THRILLER
 F|A Cisterna (2021)|THRILLER
-F|Meu Vizinho Mafioso 2 (2004)|THRILLER
+F|Meu Vizinho Mafioso 2 (2004)|CRIME
 F|Crimes Ocultos (2015)|THRILLER
 F|O Informante (1999) (1999)|THRILLER
 F|Paciente 11 (2018)|THRILLER
@@ -22211,18 +22251,18 @@ F|Brooklyn - Sem Pai Nem Mãe (2019)|THRILLER
 F|Invasão de Privacidade (1993)|THRILLER
 F|Conspiracao Tequila (1988)|CRIME
 F|Lua de Fel (1992)|THRILLER
-F|Tempo de Caça (2020)|THRILLER
+F|Tempo de Caça (2020)|AÇÃO
 F|Uma Babá Objeto de Desejo (1995)|THRILLER
 F|Agentes Secretos (2004)|CRIME
 F|Revelações (2022)|THRILLER
-F|211 - O Grande Assalto (2018)|AÇÃO
+F|211 - O Grande Assalto (2018)|CRIME
 F|A Última Coisa que Ele Queria (2020)|THRILLER
 F|Direção Explosiva (2018)|THRILLER
 F|Arizona (2018)|THRILLER
 F|O Herdeiro das Drogas (2019)|CRIME
-F|Pânico na Floresta (2003)|TERROR
+F|Pânico na Floresta (2003)|THRILLER
 F|Cinquenta Tons de Cinza (2015)|THRILLER
-F|[REC] 4 Apocalipse (2014)|THRILLER
+F|[REC] 4 Apocalipse (2014)|TERROR
 F|Carga Bruta (2016)|CRIME
 F|Tudo por Dinheiro (2005)|CRIME
 F|Belem Zona de Conflito (2013)|THRILLER
@@ -22233,21 +22273,21 @@ F|Motel Destino (2024)|THRILLER
 F|O Culto de Chucky (2017)|TERROR
 F|Tokyo Ghoul (2017)|AÇÃO
 F|A Suspeita (2022)|CRIME
-F|Sicario 2 - Dia do Soldado (2018)|AÇÃO
+F|Sicario 2 - Dia do Soldado (2018)|CRIME
 F|Grito de Horror 2 (1985)|TERROR
 F|Sem Evidências (2013)|CRIME
-F|O Animal Cordial (2018)|THRILLER
+F|O Animal Cordial (2018)|CRIME
 F|Segurança (2021)|THRILLER
 F|Detenção (2010)|THRILLER
 F|Uma Noite Para Esquecer (2013)|THRILLER
 F|Livrai-nos do Mal (2014)|CRIME
 F|A Cordilheira (2017)|THRILLER
 F|Nem um Passo em Falso (2021)|CRIME
-F|Sem Perdão (2017) (2017)|CRIME
+F|Sem Perdão (2017) (2017)|THRILLER
 F|Por Um Triz (2003)|CRIME
 F|Jogo Assassino (2019)|THRILLER
-F|O Braço Direito (2020)|CRIME
-F|O Pacto (2018) (2018)|THRILLER
+F|O Braço Direito (2020)|THRILLER
+F|O Pacto (2018) (2018)|TERROR
 F|Jogo do Dinheiro (2016)|THRILLER
 F|Não Posso Sem Você (2022)|THRILLER
 F|Phoenix: A Última Cartada (1998)|CRIME
@@ -22256,19 +22296,19 @@ F|Meus Vizinhos Sao um Terror (1989)|TERROR
 F|Sexta.Feira.13 -8 (1989)|TERROR
 F|O Homem nas Trevas (2016)|TERROR
 F|O Tango e o Assassino (2003)|THRILLER
-F|Colega de Quarto (2011)|TERROR
-F|Sadako: Ressurreição (2020)|TERROR
+F|Colega de Quarto (2011)|THRILLER
+F|Sadako: Ressurreição (2020)|THRILLER
 F|Convite Maldito (2022)|TERROR
 F|Visões da Mente (2021)|TERROR
-F|Madre Superiora (2022)|TERROR
+F|Madre Superiora (2022)|THRILLER
 F|A Última Coisa que Mary Viu (2021)|TERROR
 F|Imersão (2021)|THRILLER
 F|A Queda (2022)|THRILLER
-F|Negra Como a Noite (2021)|TERROR
+F|Negra Como a Noite (2021)|THRILLER
 F|Voce Deveria Ter Partido (2020)|TERROR
 F|Reféns da Guerra (2021)|THRILLER
 F|Contos Sombrios (2020)|THRILLER
-F|A Maldição de Savannah (2022)|THRILLER
+F|A Maldição de Savannah (2022)|TERROR
 F|Amor de Mãe (2022)|THRILLER
 F|Traffic: Ninguém Sai Limpo (2000)|CRIME
 F|Noite de Jogos (2024)|THRILLER
@@ -22279,7 +22319,7 @@ F|Uma Noite Violenta em New York (2021)|AÇÃO
 F|Invasor (2021)|THRILLER
 F|Calor Mortal (2022)|AÇÃO
 F|Marcas do Passado (2006)|THRILLER
-F|A Comissária da Morte (2019)|THRILLER
+F|A Comissária da Morte (2019)|TERROR
 F|A Patinadora (2022)|THRILLER
 F|A Mulher Mais Bonita de Saigon (2023)|THRILLER
 F|Enjaulado (2021)|TERROR
@@ -22298,12 +22338,12 @@ F|Carrasco Americano (2019)|THRILLER
 F|Maré Baixa (2019)|THRILLER
 F|Premonições em Woodland (2018)|THRILLER
 F|(In) Seguros (2019)|TERROR
-F|A Luz do Demônio (2022)|THRILLER
+F|A Luz do Demônio (2022)|TERROR
 F|Cidade das Trevas (2020)|TERROR
 F|Os Fantasmas da Segunda-Feira (2022)|THRILLER
 F|Indústria do Prazer (2023)|THRILLER
 F|Blecaute (2019)|THRILLER
-F|A Piscina (2018)|TERROR
+F|A Piscina (2018)|THRILLER
 F|ReMember (2022)|TERROR
 F|O Matador de Aluguel (2022)|THRILLER
 F|Invasão de Domicílio (2021)|THRILLER
@@ -22324,8 +22364,8 @@ F|Mistério em Alto Mar (2023)|THRILLER
 F|Partida Fria (2019)|THRILLER
 F|Dead Water (2020)|THRILLER
 F|De Carona com o Perigo (2019)|THRILLER
-F|Fatos Estranhos (2009)|THRILLER
-F|Jogos Sombrios (2021)|THRILLER
+F|Fatos Estranhos (2009)|TERROR
+F|Jogos Sombrios (2021)|TERROR
 F|Emergência (2022)|THRILLER
 F|O Vigia (2019)|THRILLER
 F|Parasita (2019)|THRILLER
@@ -22339,7 +22379,7 @@ F|Últimos Sobreviventes (2021)|THRILLER
 F|A Oitava Cláusula (2022)|THRILLER
 F|Cárcere Privado (2019)|THRILLER
 F|Boliche do Terror (2024)|TERROR
-F|Aterrorizante (2016)|THRILLER
+F|Aterrorizante (2016)|TERROR
 F|Colinas de Sangue (2009)|TERROR
 F|O Mauritano (2021)|THRILLER
 F|Na Trilha do Perigo (2023)|THRILLER
@@ -22363,10 +22403,10 @@ F|O Acordo (2021)|THRILLER
 F|Celebração Macabra (2024)|TERROR
 F|Maligno (2019)|THRILLER
 F|A Vingança Está Servida (2023)|THRILLER
-F|Onde Está Rose? (2022)|THRILLER
+F|Onde Está Rose? (2022)|TERROR
 F|Vilões (2019)|THRILLER
 F|O Bastardo (2019)|THRILLER
-F|Terrifier 3 (2024)|THRILLER
+F|Terrifier 3 (2024)|TERROR
 F|Jogo de Sedução (2003)|THRILLER
 F|Alice no País das Trevas (2023)|THRILLER
 F|O Casal Duplicado (2022)|THRILLER
@@ -22396,7 +22436,7 @@ F|15 Câmeras (2023)|TERROR
 F|Manifest West (2022)|THRILLER
 F|O Comitê de Deus (2021)|THRILLER
 F|Game Over Legendado - 2019|THRILLER
-F|Planos Diabólicos (2020)|TERROR
+F|Planos Diabólicos (2020)|THRILLER
 F|Campo da Morte (2022)|TERROR
 F|Fronteira de Ódio (2023)|THRILLER
 F|Uma Vida Honesta (2025)|THRILLER
@@ -22432,9 +22472,9 @@ F|Breath (2022)|THRILLER
 F|Tamara (2005)|THRILLER
 F|Torn: Dark Bullets (2020)|THRILLER
 F|A Vinganca de Jennifer: Deja Vu (2019)|THRILLER
-F|A Maldicao do Poco (2020)|THRILLER
+F|A Maldicao do Poco (2020)|TERROR
 F|Breeder (2020)|THRILLER
-F|The Tank (2023)|TERROR
+F|The Tank (2023)|THRILLER
 F|Nova Ordem (2020)|THRILLER
 F|Fogg (2018)|THRILLER
 F|Sozinha Com Voce (2022)|TERROR
@@ -22445,15 +22485,15 @@ F|Colheita Maldita (1984)|THRILLER
 F|Neighborhood Watch (2025)|CRIME
 F|Bark (2024)|THRILLER
 F|Paper Dragons (2021)|THRILLER
-F|Trancada (2022)|THRILLER
+F|Trancada (2022)|TERROR
 F|O HOMEM QUE SABIA DE MENOS (2016)|THRILLER
 F|1 Milhão de Seguidores (2024)|THRILLER
-F|Terror no Navio (2015)|THRILLER
+F|Terror no Navio (2015)|TERROR
 F|Instinto Fatal (2024)|TERROR
 F|Faceless (2021)|THRILLER
 F|Sin origen (2020)|THRILLER
 F|A Weekend to Forget (2023)|THRILLER
-F|The Dead Thing (2025)|TERROR
+F|The Dead Thing (2025)|THRILLER
 F|Zona mortal (2017)|TERROR
 F|Paterno (2025)|THRILLER
 F|Panama (2015)|THRILLER
@@ -22463,15 +22503,15 @@ F|Fresh Hell: Lobos Contra o Mundo (2024)|THRILLER
 F|O Demônio que Habita em Mim (2025)|TERROR
 F|Calibre (2018)|THRILLER
 F|Natal Sangrento (2025)|TERROR
-F|Xeque Mate (2025)|TERROR
+F|Xeque Mate (2025)|THRILLER
 F|Framed (2021)|THRILLER
 F|Halloween (2018)|TERROR
 F|Vozes do Alem (2005)|TERROR
 F|Naradan (2022)|THRILLER
 F|Segunda Chance (2014)|THRILLER
 F|SalveRosa - 2025|THRILLER
-F|The Sadness (2021)|TERROR
-F|O Berço do Mal (2013)|THRILLER
+F|The Sadness (2021)|THRILLER
+F|O Berço do Mal (2013)|TERROR
 F|Objetivo Final (2002)|THRILLER
 F|Rastros de Vingança (2008)|THRILLER
 F|Tudo por Ela (2021)|THRILLER
@@ -22498,10 +22538,10 @@ F|Rapto (2019)|THRILLER
 F|Inocente ou Culpado? (1989)|THRILLER
 F|Inferno Carnal (1977)|TERROR
 F|O Afogamento (2016)|THRILLER
-F|Quadrilha de Sádicos 2 (1985)|THRILLER
+F|Quadrilha de Sádicos 2 (1985)|TERROR
 F|Trigger Happy (2025)|THRILLER
-F|Model House: A Morte Segue Você (2024)|TERROR
-F|The Reading (2023)|THRILLER
+F|Model House: A Morte Segue Você (2024)|THRILLER
+F|The Reading (2023)|TERROR
 F|Armadilha (2012)|TERROR
 F|Pizza 3 The Mummy (2023)|TERROR
 F|Segredos de Verão (2023)|THRILLER
@@ -22518,14 +22558,14 @@ F|Five Nights at Freddy's 2 [L] (2025)|TERROR
 F|Dominacao (2016)|TERROR
 F|Mojin The Secret Coffin aka Touching gold captain (2022)|THRILLER
 F|Kill Plan (2021)|THRILLER
-F|The Last Possession (2022)|THRILLER
+F|The Last Possession (2022)|TERROR
 F|Os Habitantes (2023)|TERROR
 F|Os Passaros (1963)|TERROR
 F|Central Park Dark (2021)|THRILLER
 F|Peter Five Eight (2024)|THRILLER
 F|12 Horas (2012)|THRILLER
 F|Plaza Catedral (2021)|THRILLER
-F|Gotcha  Uma Arma do Barulho (1985)|AÇÃO
+F|Gotcha  Uma Arma do Barulho (1985)|THRILLER
 F|Tres Dias e Uma Vida (2019)|CRIME
 F|Conduta de Risco (2007)|CRIME
 F|Leo Doce e Sangrento (2023)|CRIME
@@ -22539,12 +22579,12 @@ F|Os Pecados do Padre (2024)|THRILLER
 F|Kryptic (2025)|THRILLER
 F|Sede de Vingança (2015)|THRILLER
 F|Candyman 2 - A Vingança (1995)|TERROR
-F|Blood in the Water (2022)|TERROR
+F|Blood in the Water (2022)|THRILLER
 F|Perseguicao Sem Tregua (2022)|THRILLER
 F|A Grande Jogada (2018)|THRILLER
 F|O Paraiso dos Espinhos (2024)|THRILLER
 F|A Convidada (2023)|TERROR
-F|A Semeadura (2024)|TERROR
+F|A Semeadura (2024)|THRILLER
 F|O Segredo do Abrigo (2024)|THRILLER
 F|Homens de Bem (2024)|THRILLER
 F|Intruso (2016)|TERROR
@@ -22561,7 +22601,7 @@ F|Depois da Caçada (2025)|THRILLER
 F|La coda del diavolo (2024)|THRILLER
 F|Monolith (2016)|THRILLER
 F|Perseguindo o Assassino (2018)|THRILLER
-F|Além-mundo (2024)|TERROR
+F|Além-mundo (2024)|THRILLER
 F|O Telefone Preto 2 (2025)|THRILLER
 F|Jonas (2016)|THRILLER
 F|Alem da Pandemia (2020)|THRILLER
@@ -22572,17 +22612,17 @@ F|La fianza (2024)|THRILLER
 F|A Mão Que Balança o Berço (2025)|THRILLER
 F|Influencers (2025)|TERROR
 F|Reféns da Terra (2023)|THRILLER
-F|Assassinos Sádicos 3: Carnificina (2024)|TERROR
-F|Animais Perigosos (2025)|TERROR
+F|Assassinos Sádicos 3: Carnificina (2024)|THRILLER
+F|Animais Perigosos (2025)|THRILLER
 F|Perversa Paixão (1971)|THRILLER
 F|Reflexões de um Liquidificador (2010)|THRILLER
-F|Ilha do Renascimento (2024)|THRILLER
+F|Ilha do Renascimento (2024)|AÇÃO
 F|Bem-Vinda Violeta (2023)|THRILLER
 F|Sedução e Vingança (1981)|CRIME
 F|Crimes de Paixão (1984)|CRIME
 F|Os Estranhos: Capítulo 2 (2025)|THRILLER
 F|O Efeito Dominó (1996)|THRILLER
-F|Eraser  Reborn (2022)|AÇÃO
+F|Eraser  Reborn (2022)|CRIME
 F|O Vizinho (2008)|CRIME
 F|Precisamos Falar Sobre o Kevin (2011)|THRILLER
 F|O Fio da Suspeita (1985)|THRILLER
@@ -22596,7 +22636,7 @@ F|Obrigado Por Ligar (2015)|THRILLER
 F|A Mao Que Balanca O Berco (1992)|THRILLER
 F|O Informante (2019)|CRIME
 F|O Olho do Mal (2008)|THRILLER
-F|De Volta à Casa da Colina (2007)|TERROR
+F|De Volta à Casa da Colina (2007)|THRILLER
 F|O Grande Dragao Branco (1988)|THRILLER
 F|Mouse [Dublagem Nao Oficial] (2022)|THRILLER
 F|A Moça da Limpeza (2018)|TERROR
@@ -22610,7 +22650,7 @@ F|Causalidade (2021)|THRILLER
 F|Nos Bracos De Um Assassino (2019)|THRILLER
 F|Castigos da Traição (2023)|THRILLER
 F|Pedágio Mortal (2021)|TERROR
-F|Infidelidade (2019)|TERROR
+F|Infidelidade (2019)|THRILLER
 F|Um Estranho no Bosque (2024)|TERROR
 F|Girl (2020)|THRILLER
 F|Enquanto Ela Está Fora (2008)|THRILLER
@@ -22620,11 +22660,11 @@ F|Pedrinho (2021)|THRILLER
 F|Sem Conexão: Parte 2 (2021)|TERROR
 F|A Fuga de Alice (2021)|THRILLER
 F|A Paranoia de Lulu (2024)|THRILLER
-F|Medo no Pacífico (2024)|THRILLER
+F|Medo no Pacífico (2024)|TERROR
 F|V/H/S/HALLOWEEN (2025)|THRILLER
 F|Enclausurados (2023)|TERROR
 F|V/H/S/85 (2023)|TERROR
-F|O Que Se Esconde Sob as Águas (2024)|THRILLER
+F|O Que Se Esconde Sob as Águas (2024)|TERROR
 F|Um Fantasma na Batalha (2025)|THRILLER
 F|A Virada Errada (2015)|THRILLER
 F|Toro (2016)|THRILLER
@@ -22660,14 +22700,14 @@ F|Clube Zero (2023)|THRILLER
 F|Postais Mortíferos (2020)|THRILLER
 F|Amizade Maldita (2019)|THRILLER
 F|Dreamland Sonhos E Ilusoes (2019)|THRILLER
-F|Vingança e Redenção (2022)|AÇÃO
+F|Vingança e Redenção (2022)|THRILLER
 F|Cidade de Asfalto (2024)|THRILLER
 F|Doi Boy (2023)|THRILLER
 F|Revelações Perigosas (2019)|THRILLER
 F|Neste Lugar Cinzento (2019)|THRILLER
 F|Possessão Demoníaca (2021)|TERROR
 F|Cruzando a Linha (2021)|THRILLER
-F|O Contador (2016)|THRILLER
+F|O Contador (2016)|CRIME
 F|Alvo Numero Um (2020)|CRIME
 F|Teia de Vingança (2023)|THRILLER
 F|Escalada Mortal (2022)|THRILLER
@@ -22681,7 +22721,7 @@ F|Je Suis Karl (2021)|THRILLER
 F|The Royal Hotel (2023)|THRILLER
 F|Impasse (2021)|AÇÃO
 F|Fatale (2020)|THRILLER
-F|Não Desligue (2016)|THRILLER
+F|Não Desligue (2016)|TERROR
 F|Vidas Emaranhadas (2020)|THRILLER
 F|Treze Vidas: O Resgate (2022)|THRILLER
 F|Videomannen (2018)|THRILLER
@@ -22725,9 +22765,9 @@ F|Perdida no Deserto (2023)|THRILLER
 F|Lobos e Cordeiros (2024)|THRILLER
 F|A Ilha das Sombras (2023)|THRILLER
 F|Evie (2023)|THRILLER
-F|A Maldição dos Minimoys (2022)|TERROR
+F|A Maldição dos Minimoys (2022)|THRILLER
 F|F Marry Kill (2025)|THRILLER
-F|The Group (2022)|THRILLER
+F|The Group (2022)|CRIME
 F|Bull: Hora da Vingança (2021)|CRIME
 F|A Aposta (2020)|THRILLER
 F|O Exorcismo (2024)|TERROR
@@ -22749,7 +22789,7 @@ F|Enjaulada (2016)|THRILLER
 F|Todos os Meus Amigos Estão Mortos (2020)|THRILLER
 F|Lucy in the Sky (2019)|THRILLER
 F|O Hotel de um Milhão de Dólares (2000)|THRILLER
-F|Águas Rasas (2016)|THRILLER
+F|Águas Rasas (2016)|TERROR
 F|A Vingança de Charlie (2023)|TERROR
 F|Piercing (2019)|THRILLER
 F|Argo (2012)|THRILLER
@@ -22765,7 +22805,7 @@ F|A Obsessão de Celine (2024)|THRILLER
 F|A Confissão (2022)|THRILLER
 F|Foxcatcher: Uma História Que Chocou o Mundo (2014)|THRILLER
 F|Borboleta (2021)|THRILLER
-F|Minha Querida Esme (2023)|THRILLER
+F|Minha Querida Esme (2023)|TERROR
 F|por Tyler Perry (2024)|THRILLER
 F|Aura (2005)|THRILLER
 F|Acertando as Contas com o Diabo (2020)|THRILLER
@@ -22773,7 +22813,7 @@ F|Cidade Louca (2016)|THRILLER
 F|Traficantes de Corpos (2021)|CRIME
 F|Melhor Morrer (2021)|TERROR
 F|Você Nunca Esteve Realmente Aqui (2017)|CRIME
-F|O Demônio de Gelo (2021)|THRILLER
+F|O Demônio de Gelo (2021)|TERROR
 F|Trickster: Mundo de Sonhos (2018)|THRILLER
 F|Infância Roubada (2019)|CRIME
 F|Antes da Tempestade (2021)|THRILLER
@@ -22808,9 +22848,9 @@ F|Na Mira (2022)|THRILLER
 F|Angie: Garotas Perdidas (2020)|THRILLER
 F|Ilha de Segredos (2021)|THRILLER
 F|O Bom Vizinho (2022)|THRILLER
-F|Farejando Vingança (2023)|THRILLER
+F|Farejando Vingança (2023)|AÇÃO
 F|Depois de Horas (1985)|THRILLER
-F|Os Radley (2024)|THRILLER
+F|Os Radley (2024)|TERROR
 F|Um Marido Fiel (2022)|THRILLER
 F|O Mariachi (1993)|CRIME
 F|O Júri (2003)|THRILLER
@@ -22828,21 +22868,21 @@ F|Um Mergulho no Passado (2015)|THRILLER
 F|Acrimônia (2018)|THRILLER
 F|Relatos Selvagens (2014)|THRILLER
 F|O Garoto Da Casa Ao Lado (2015)|THRILLER
-F|O Talentoso Ripley (1999)|CRIME
+F|O Talentoso Ripley (1999)|THRILLER
 F|O Valor do Perdão (2018)|THRILLER
 F|A Garota de Miller (2024)|THRILLER
 F|Escorpião Apaixonado (2013)|THRILLER
 F|Red - Aposentados e Perigosos 2 (2013)|CRIME
 F|Benção Mortal (1981)|TERROR
-F|A Caça (2024)|TERROR
+F|A Caça (2024)|THRILLER
 F|Uma Jornada Entre Irmãos (2020)|THRILLER
 F|O Atirador (1993)|AÇÃO
 F|Condenação Brutal (1989)|AÇÃO
 F|Guerreiro da Escuridão (2017)|AÇÃO
 F|Refem do Medo (2016)|THRILLER
-F|Sexta-Feira 13 - Parte 6: Jason Vive (1986)|THRILLER
+F|Sexta-Feira 13 - Parte 6: Jason Vive (1986)|TERROR
 F|Conexão Perigosa (2013)|THRILLER
-F|A Escuridao (2016)|TERROR
+F|A Escuridao (2016)|THRILLER
 F|Ameaça Terrorista (2010)|THRILLER
 F|Uma Rua Chamada Pecado (1951)|THRILLER
 F|Sonâmbula (2017)|THRILLER
@@ -22862,18 +22902,18 @@ F|Mentiras de Família (2019)|THRILLER
 F|Observadores (2021)|THRILLER
 F|Cálculo Mortal (2020)|THRILLER
 F|Revelação Fatal (2023)|THRILLER
-F|Banidos (2022)|TERROR
+F|Banidos (2022)|THRILLER
 F|Tentação Perigosa (2023)|THRILLER
 F|Invasores - Nenhum Sistema Está à Salvo (2014)|THRILLER
 F|Crypto: A Aposta Final (2025)|THRILLER
-F|Turno Maldito (2023)|THRILLER
-F|Invasao a Casa Branca (2013)|AÇÃO
-F|Bem-Vindo ao Crime (2020)|TERROR
+F|Turno Maldito (2023)|TERROR
+F|Invasao a Casa Branca (2013)|THRILLER
+F|Bem-Vindo ao Crime (2020)|THRILLER
 F|Pequena Sibéria (2025)|THRILLER
 F|Um Grito Silencioso (2024)|AÇÃO
 F|Trust (2025)|THRILLER
 F|A Criada Proibida (2021)|THRILLER
-F|Motorrad (2017)|TERROR
+F|Motorrad (2017)|THRILLER
 F|Apartamento 7A (2024)|TERROR
 F|Sobrenatural A Ultima Chave (2018)|THRILLER
 F|Meu Nome Era Eileen (2023)|THRILLER
@@ -22888,17 +22928,17 @@ F|Assassinato de Elite (2024)|CRIME
 F|Dominique (2024)|AÇÃO
 F|Não Fale o Mal (2024)|TERROR
 F|O Atirador: A Última Batalha (2025)|AÇÃO
-F|Coringa (2019)|CRIME
+F|Coringa (2019)|THRILLER
 F|CTRL (2024)|THRILLER
 F|Destinos à Deriva (2023)|THRILLER
 F|Autoconfiança (2023)|THRILLER
 F|Resgate (2020)|AÇÃO
-F|Caixa de Passaros (2018)|THRILLER
+F|Caixa de Passaros (2018)|TERROR
 F|Jogo Justo (2023)|THRILLER
 F|Jurado Nº 2 (2024)|THRILLER
 F|Um Motivo para Lutar (2023)|THRILLER
-F|Pearl: Uma História de Origem 'X' (2022)|TERROR
-F|Campo do Medo (2019)|THRILLER
+F|Pearl: Uma História de Origem 'X' (2022)|THRILLER
+F|Campo do Medo (2019)|TERROR
 F|Canário Negro (2024)|THRILLER
 F|American Dream - Um Reality Sangrento (2021)|THRILLER
 F|Anônimo 2 (2025)|AÇÃO
@@ -22935,7 +22975,7 @@ F|Untitled Horror Movie (2021)|TERROR
 F|Climax (2018)|TERROR
 F|Amityville Death Toilet (2023)|TERROR
 F|Lavadeira (2023)|TERROR
-F|O Perigo Bate a Porta (2016)|TERROR
+F|O Perigo Bate a Porta (2016)|THRILLER
 F|A Casa Assombrada (2019)|TERROR
 F|Ouija Exorcismo (2015)|TERROR
 F|Hospedeira (2025)|TERROR
@@ -22945,7 +22985,7 @@ F|AliEN0089 (2024)|TERROR
 F|Cholo Zombies Monstro (2023)|TERROR
 F|Chamada Mortal (2015)|TERROR
 F|O Reino dos Pesadelos (2023)|TERROR
-F|Possuida (2009)|THRILLER
+F|Possuida (2009)|TERROR
 F|Amityville 3: O Demonio (1983)|TERROR
 F|31 - A Morte e a Unica Saida (2016)|THRILLER
 F|Horror em Amityville (2005)|TERROR
@@ -22977,7 +23017,7 @@ F|The Puppetman (2023)|TERROR
 F|Frankenstein  Legacy (2025)|TERROR
 F|Raizes da Escuridao (2019)|TERROR
 F|Amityville: O Terror (2016)|TERROR
-F|A Criatura Sombria (2017)|TERROR
+F|A Criatura Sombria (2017)|THRILLER
 F|Maniaco do Controle (2025)|TERROR
 F|Sociedade dos Talentos Mortos (2024)|TERROR
 F|Hellraiser IX - Revelacoes (2011)|TERROR
@@ -23006,7 +23046,7 @@ F|Shapeless (2021)|TERROR
 F|Bramayugam (2024)|THRILLER
 F|Insonia Mortal (2020)|TERROR
 F|Stereoscope (2024)|TERROR
-F|Sissy (2022)|THRILLER
+F|Sissy (2022)|TERROR
 F|1BR O Apartamento (2019)|TERROR
 F|Saint Clare (2025)|THRILLER
 F|Mate-me Por Favor (2015)|THRILLER
@@ -23056,7 +23096,7 @@ F|O Exorcismo de Carmen Farias (2021)|TERROR
 F|Booger (2024)|TERROR
 F|Estrela Nua (1984)|TERROR
 F|Acampamento Selvagem (2019)|TERROR
-F|O Outro (2018)|TERROR
+F|O Outro (2018)|THRILLER
 F|Blackout (2023)|TERROR
 F|O Anel Amaldicoado (2023)|TERROR
 F|A Bruxa na Janela (2018)|TERROR
@@ -23074,16 +23114,16 @@ F|Those Who Call (2021)|TERROR
 F|O Orfanato (2007)|TERROR
 F|O Retorno Do Duende (2018)|TERROR
 F|House of Sayur (2024)|TERROR
-F|Curse of the Seven Seas (2024)|THRILLER
+F|Curse of the Seven Seas (2024)|TERROR
 F|Alem da Escuridao (2012)|THRILLER
 F|Dia dos Namorados Macabro (1981)|TERROR
 F|Deadstream (2022)|TERROR
-F|Aniversario Maldito (2016)|TERROR
+F|Aniversario Maldito (2016)|THRILLER
 F|O Espirito das Trevas (2022)|TERROR
 F|A Mata Negra (2018)|TERROR
 F|1962 Halloween Massacre (2023)|TERROR
 F|A Cabeleireira (2020)|TERROR
-F|O Abrigo (2011)|TERROR
+F|O Abrigo (2011)|THRILLER
 F|Senhorita Zumbi (2013)|TERROR
 F|Sumala (2024)|THRILLER
 F|Cemiterio Maldito II (1992)|TERROR
@@ -23097,8 +23137,8 @@ F|Minha Namorada Assombrosa (2024)|TERROR
 F|Bates Motel (1987)|TERROR
 F|I Am Lisa (2020)|TERROR
 F|Bad CGI Gator (2023)|TERROR
-F|Sihir Pelakor (2025)|THRILLER
-F|Dia de Trabalho Mortal (2016)|TERROR
+F|Sihir Pelakor (2025)|TERROR
+F|Dia de Trabalho Mortal (2016)|THRILLER
 F|465 (2017)|TERROR
 F|Panico na Cabana (2018)|TERROR
 F|Abandonada: O Mal Foi Eleito (2016)|TERROR
@@ -23110,12 +23150,12 @@ F|Aviso de Tempestade (2007)|THRILLER
 F|Downrange (2018)|THRILLER
 F|Ganymede (2023)|THRILLER
 F|A Presenca (2010)|THRILLER
-F|MadS (2024)|TERROR
+F|MadS (2024)|THRILLER
 F|Wolf Creek - Viagem ao Inferno (2005)|TERROR
-F|Woman in the Maze (2023)|TERROR
+F|Woman in the Maze (2023)|THRILLER
 F|Halloween - A Lenda De Jack (2018)|TERROR
 F|Cacador de Assassinos (1986)|CRIME
-F|Eye Without a Face (2021)|TERROR
+F|Eye Without a Face (2021)|THRILLER
 F|Recife Assombrado (2019)|TERROR
 F|O Fascínio (2020)|TERROR
 F|O Massacre da Serra Elétrica (1974)|TERROR
@@ -23126,20 +23166,20 @@ F|O Ritual (2011) (2011)|TERROR
 F|Amor à Primeira Mordida (1979)|TERROR
 F|Bethany (2017)|TERROR
 F|Panico na Floresta 4 (2011)|THRILLER
-F|Panico na Floresta 5 (2012)|TERROR
-F|Bruxa de Blair (2016)|TERROR
+F|Panico na Floresta 5 (2012)|THRILLER
+F|Bruxa de Blair (2016)|THRILLER
 F|Trauma (2021)|TERROR
 F|The Banana Splits Movie (2019)|THRILLER
 F|Inatividade Paranormal (2013)|TERROR
 F|Mal Nosso (2017)|TERROR
 F|A Morte do Demônio (2013)|TERROR
-F|Knuckleball (2018)|THRILLER
+F|Knuckleball (2018)|TERROR
 F|O Olho que Tudo Vê (2002)|TERROR
 F|Mulher Objeto (1981)|TERROR
 F|O Massacre da Serra Elétrica (2003)|TERROR
 F|Arraste Me Para O Inferno (2009)|TERROR
 F|Vingança (2017) (2018)|TERROR
-F|Macabro (2019)|TERROR
+F|Macabro (2019)|THRILLER
 F|Quatro Histórias de Fantasmas (2020)|TERROR
 F|Horas de Agonia (2018)|TERROR
 F|Drácula de Bram Stoker (1992)|TERROR
@@ -23147,19 +23187,19 @@ F|Premonicao 1 (2000)|TERROR
 F|Panico na Floresta 3 (2009)|TERROR
 F|O Segredo De Mary Reilly (1996)|TERROR
 F|Um Lobisomem Americano em Londres (1981)|TERROR
-F|Hospedagem Mortal (2019)|TERROR
+F|Hospedagem Mortal (2019)|THRILLER
 F|A Hora do Espanto (2011)|TERROR
-F|A Hora do Pesadelo 6 (1991)|TERROR
+F|A Hora do Pesadelo 6 (1991)|THRILLER
 F|Dead Trigger Tiroteio Zumbi (2017)|AÇÃO
 F|Como Sobreviver a um Ataque Zumbi (2015)|TERROR
 F|Downhill (2016)|AÇÃO
 F|Dead List - Sua Hora Chegou (2018)|TERROR
 F|Mama (2013)|TERROR
-F|Escondidos (2015)|TERROR
+F|Escondidos (2015)|THRILLER
 F|Sublime (2007)|TERROR
 F|Terror em Amityville (1979)|TERROR
 F|O Albergue 2 (2007)|TERROR
-F|A Morte Pede Carona (2007)|CRIME
+F|A Morte Pede Carona (2007)|THRILLER
 F|Madalena (2021)|TERROR
 F|O Chamado 3 (2017)|TERROR
 F|Piranha 2 (2012)|TERROR
@@ -23193,7 +23233,7 @@ F|Doce Vinganca 3 (2015)|THRILLER
 F|O Albergue (2006)|TERROR
 F|Cabana da Possessão (2019)|TERROR
 F|O Inominável Retorno (1992)|TERROR
-F|Tubarão 2 (1978)|TERROR
+F|Tubarão 2 (1978)|THRILLER
 F|Cargo (2017)|TERROR
 F|Dia dos Namorados Macabro (2009)|THRILLER
 F|Influência (2019)|TERROR
@@ -23201,11 +23241,11 @@ F|Sete Minutos Na Escuridao (2018)|TERROR
 F|Halloween 7 (1998)|THRILLER
 F|Frankenstein: Entre Anjos e Demônios (2014)|TERROR
 F|Sweetheart (2019)|TERROR
-F|O Outro Lado do Lago (2018)|THRILLER
+F|O Outro Lado do Lago (2018)|TERROR
 F|A Noite das Vampiras (2023)|TERROR
 F|O Segredo de Alcatraz (2020)|TERROR
 F|Pedido de Amizade (2016)|TERROR
-F|Os 13 Pecados (2014)|THRILLER
+F|Os 13 Pecados (2014)|TERROR
 F|Joshua - O Filho do Mal (2007)|TERROR
 F|Anjos da Morte (2006)|TERROR
 F|A Ilha da Morte (2016)|TERROR
@@ -23215,7 +23255,7 @@ F|Mae e Pai (2018)|TERROR
 F|Mosquitos Assassinos (2018)|TERROR
 F|Invocação do Mal (2013)|THRILLER
 F|Forcas Malignas (2018)|TERROR
-F|O Zelador (2018)|THRILLER
+F|O Zelador (2018)|TERROR
 F|Dentro do Labirinto Cinzento (2015)|AÇÃO
 F|Esquiando para a Morte (2003)|TERROR
 F|Aterrorizados (2018)|TERROR
@@ -23227,17 +23267,17 @@ F|Vende-Se Imovel (2019)|TERROR
 F|Sem Saída (2008)|THRILLER
 F|Vozes e Vultos (2021)|TERROR
 F|Uma Família Feliz (2024)|THRILLER
-F|Subconsciente (2011)|TERROR
+F|Subconsciente (2011)|THRILLER
 F|O 3º Andar: Terror na Rua Malasana (2020)|TERROR
 F|Crianças Malignas (2018)|TERROR
 F|O Anjo Malvado (1993)|THRILLER
 F|American Poltergeist Possuidos (2016)|TERROR
 F|Olhos Famintos 2 (2003)|TERROR
 F|Vampiros X The Bronx (2020)|TERROR
-F|O Chamado do Mal (2018)|TERROR
+F|O Chamado do Mal (2018)|THRILLER
 F|Poltergeist O Fenomeno (2015)|TERROR
 F|H2 Halloween 2 (2009)|TERROR
-F|Sexta-Feira 13 - Parte 3 (1982)|TERROR
+F|Sexta-Feira 13 - Parte 3 (1982)|THRILLER
 F|Panico na Floresta 2 (2007)|THRILLER
 F|A Profecia (1976)|THRILLER
 F|Ouija: Origem do Mal (2016)|TERROR
@@ -23247,10 +23287,10 @@ F|A Marca do Demonio (2020)|TERROR
 F|A Volta dos Mortos Vivos 2 (1988)|TERROR
 F|Sangue de Pelicano (2020)|TERROR
 F|O Sétimo Dia (2021)|TERROR
-F|Dente por Dente (2020)|THRILLER
+F|Dente por Dente (2020)|TERROR
 F|Vozes (2020)|TERROR
 F|Parque do Inferno (2018)|TERROR
-F|Os Estranhos Cacada Noturna (2018)|TERROR
+F|Os Estranhos Cacada Noturna (2018)|THRILLER
 F|Brinquedo Assassino 3 (1991)|TERROR
 F|Descascado (2021)|THRILLER
 F|Clowntergeist (2017)|TERROR
@@ -23260,17 +23300,17 @@ F|Conspiração Fatal (2022)|TERROR
 F|Brinquedo Assassino 2 (1990)|THRILLER
 F|O Massacre (2018)|TERROR
 F|A Pirâmide (2014)|TERROR
-F|Halloween 6 (1995)|TERROR
+F|Halloween 6 (1995)|THRILLER
 F|Brinquedos Do Terror (2021)|TERROR
 F|A Mulher do Pântano (2011)|TERROR
 F|A Morte Pede Carona (1986)|AÇÃO
-F|Falsidade (2019)|TERROR
+F|Falsidade (2019)|THRILLER
 F|Os Assassinatos de Amityville (2018)|TERROR
-F|Na Escuridao (2009)|TERROR
+F|Na Escuridao (2009)|THRILLER
 F|A Hora do Espanto 2 (2013)|TERROR
 F|O Que Terá Acontecido a Baby Jane? (1962)|TERROR
-F|Perigo Próximo (2017)|TERROR
-F|Alma Negra (2006)|TERROR
+F|Perigo Próximo (2017)|THRILLER
+F|Alma Negra (2006)|THRILLER
 F|O Filho De Chucky (2004)|TERROR
 F|Vampiras (2012)|TERROR
 F|Mangue Negro (2008)|TERROR
@@ -23279,10 +23319,10 @@ F|Hannibal - A Origem do Mal (2007)|CRIME
 F|Tinnitus (2023)|TERROR
 F|Invocação do Mal 2 (2016)|TERROR
 F|Santet O Feitico do Mal (2018)|TERROR
-F|A Hora do Pesadelo 4 (1988)|TERROR
-F|Medo Da Chuva (2021)|TERROR
+F|A Hora do Pesadelo 4 (1988)|THRILLER
+F|Medo Da Chuva (2021)|THRILLER
 F|Oração Diabólica (2020)|TERROR
-F|O Mistério de Candyman (1992)|TERROR
+F|O Mistério de Candyman (1992)|THRILLER
 F|Sombras do Terror (2019)|THRILLER
 F|A Noite dos Mortos Vivos (1990)|TERROR
 F|A Hora do Pesadelo 2 (1985)|TERROR
@@ -23294,10 +23334,10 @@ F|Sexta.Feira.13 -5 (1985)|TERROR
 F|O Retorno dos Malditos (2007)|TERROR
 F|Jason Vai para o Inferno: A Última Sexta-Feira (1993)|THRILLER
 F|Inatividade Paranormal 2 (2014)|TERROR
-F|A Hora do Pesadelo 5 (1989)|THRILLER
+F|A Hora do Pesadelo 5 (1989)|TERROR
 F|Perigo em Alto Mar (2010)|THRILLER
 F|A Casa da Colina (1999)|TERROR
-F|Halloween 4 (1988)|THRILLER
+F|Halloween 4 (1988)|TERROR
 F|A Invocacao 2 (2013)|TERROR
 F|Cativeiro (2007)|CRIME
 F|O Exorcista (1973)|TERROR
@@ -23320,14 +23360,14 @@ F|A Enfermeira Assassina (2013)|THRILLER
 F|O Olho do Demonio (2019)|TERROR
 F|Pesadelo (2019)|TERROR
 F|A Aparicao (2012)|THRILLER
-F|Páginas da Morte (2019)|THRILLER
+F|Páginas da Morte (2019)|TERROR
 F|A Maldicao De Chucky (2013)|TERROR
 F|Frankenstein Vs A Mumia (2015)|TERROR
 F|Helldose (2021)|TERROR
 F|O Jogo da Morte (2021)|THRILLER
 F|Aracnofobia (1990)|TERROR
 F|O Dia do Terror (2001)|THRILLER
-F|[REC] 2 Posuidos (2009)|THRILLER
+F|[REC] 2 Posuidos (2009)|TERROR
 F|O Misterio Do Convento 2 Cacadora De Almas (2020)|TERROR
 F|Antologia da Pandemia (2020)|TERROR
 F|Limbo Entre O Ceu E O Inferno (2019)|TERROR
@@ -23335,7 +23375,7 @@ F|Rota Mortal 2 (2008)|TERROR
 F|Cabrito (2020)|TERROR
 F|A Lenda de Golem (2018)|TERROR
 F|Possessões (2018)|TERROR
-F|Os 3 Infernais (2019)|THRILLER
+F|Os 3 Infernais (2019)|TERROR
 F|Uma Noite De Crime 2 (2014)|THRILLER
 F|Um Estranho Segredo (2021)|THRILLER
 F|Presos no Gelo 3 (2010)|TERROR
@@ -23346,7 +23386,7 @@ F|Possessao (1981)|TERROR
 F|A Bruma Assassina O Nevoeiro (1980)|TERROR
 F|O Clube dos Canibais (2019)|TERROR
 F|Distúrbio (2018)|TERROR
-F|Ninguém Sobrevive (2013)|TERROR
+F|Ninguém Sobrevive (2013)|THRILLER
 F|A Invocacao (2012)|TERROR
 F|O Nó do Diabo (2018)|TERROR
 F|Amityville Scarecrow (2021)|TERROR
@@ -23357,7 +23397,7 @@ F|Enquanto Voce Dorme (2011)|TERROR
 F|Quando as Luzes se Apagam (2016)|TERROR
 F|Corporate Animals (2019)|TERROR
 F|Sem Seu Sangue (2019)|TERROR
-F|A Corrente do Mal (2010)|THRILLER
+F|A Corrente do Mal (2010)|TERROR
 F|A Maldição de Valburga (2019)|TERROR
 F|Sexta-Feira 13 (1980) (1980)|TERROR
 F|Annabelle 2: A Criacao do Mal (2017)|TERROR
@@ -23381,8 +23421,8 @@ F|Uma Noite com o Demônio (2023)|TERROR
 F|A Freira 2 (2023)|TERROR
 F|A Câmera do Demônio (2022)|TERROR
 F|A Bruxa dos Mortos: Baghead (2023)|TERROR
-F|Uma Natureza Violenta (2024)|THRILLER
-F|O Segredo da Paróquia (2021)|TERROR
+F|Uma Natureza Violenta (2024)|TERROR
+F|O Segredo da Paróquia (2021)|THRILLER
 F|A Maldição do Boneco (2018)|TERROR
 F|Caçada Humana (2019)|THRILLER
 F|Sombras Sinistras (2021)|TERROR
@@ -23412,7 +23452,7 @@ F|A Anfitriã (2021)|THRILLER
 F|Filhos do Privilégio (2022)|TERROR
 F|Fuja da Luz (2022)|TERROR
 F|Você Nunca Me Encontrará (2023)|THRILLER
-F|Isca (2024)|TERROR
+F|Isca (2024)|THRILLER
 F|Lenda Maldita (2022)|TERROR
 F|O Sacrifício (2021)|TERROR
 F|Infestação (2023)|THRILLER
@@ -23424,18 +23464,18 @@ F|Parque do Terror (2023)|TERROR
 F|Night of the Living Deb (2015)|TERROR
 F|Killer Weekend (2018)|TERROR
 F|A Lenda de Candyman (2021)|TERROR
-F|A Hora Da Sua Morte (2019)|THRILLER
+F|A Hora Da Sua Morte (2019)|TERROR
 F|O Rebanho (2020)|TERROR
 F|Fresh (2022)|TERROR
 F|A Mutação (2021)|TERROR
 F|Jogo de Sacrifício (2023)|THRILLER
 F|Fragmentado (2017)|TERROR
 F|Ritual Maldito (2020)|TERROR
-F|O Homem da Cabana (2022)|TERROR
+F|O Homem da Cabana (2022)|THRILLER
 F|Perigo no Recife (2022)|TERROR
 F|Ursinhos Assassinos (2022)|TERROR
 F|Demônios do Passado (2023)|TERROR
-F|Aileen Wuornos: Mente Assassina (2021)|TERROR
+F|Aileen Wuornos: Mente Assassina (2021)|THRILLER
 F|Visões Mortais (2023)|TERROR
 F|A Maldição de Rose (2020)|TERROR
 F|Oficina do Diabo (2022)|TERROR
@@ -23457,11 +23497,11 @@ F|Phobias (2021)|TERROR
 F|A Cabana Maldita (2018)|TERROR
 F|Um Jogo Entre Amigos (2022)|TERROR
 F|A Maldição de Medeia (2022)|TERROR
-F|Vozes na Escuridão (2020)|THRILLER
+F|Vozes na Escuridão (2020)|TERROR
 F|Garras Vorazes (2023)|THRILLER
 F|A Lenda do Lobo da Montanha (2022)|AÇÃO
 F|Experimento do Medo (2019)|TERROR
-F|Pânico na Floresta: A Fundação (2021)|THRILLER
+F|Pânico na Floresta: A Fundação (2021)|TERROR
 F|Vozes do Passado (2020)|TERROR
 F|A Primeira Profecia (2024)|TERROR
 F|A Próxima Vítima (2021)|TERROR
@@ -23479,7 +23519,7 @@ F|Assombrosas (2023)|TERROR
 F|Amaldiçoados (2005)|TERROR
 F|VHS 3 Viral (2014)|TERROR
 F|A Morte Mora Aqui (2011)|TERROR
-F|O Clube de Leitores Assassinos (2023)|TERROR
+F|O Clube de Leitores Assassinos (2023)|THRILLER
 F|Jovens Feiticeiras (2018)|THRILLER
 F|Continue Assistindo (2017)|THRILLER
 F|Culto de Amityville (2021)|TERROR
@@ -23513,18 +23553,18 @@ F|The Cursed (2021)|THRILLER
 F|O Garoto do Leito 6 (2020)|TERROR
 F|Duas Bruxas: A Herança Diabólica (2023)|TERROR
 F|MEB - Matadouro Extra Blood (2025)|TERROR
-F|O Enforcador (2024)|THRILLER
+F|O Enforcador (2024)|TERROR
 F|O Caçador de Espíritos (2024)|TERROR
 F|Jack: A Caixa Maldita 2 - O Despertar (2022)|TERROR
 F|Sala Escura (2024)|TERROR
 F|Terror na Parada de Caminhões (2023)|THRILLER
-F|Os Demônios da Noite (1995)|THRILLER
+F|Os Demônios da Noite (1995)|TERROR
 F|Corra (2022)|TERROR
 F|Boogeyman: Seu Medo é Real (2023)|TERROR
 F|Shades of Desire (2023)|TERROR
 F|Invocação do Mal 4: O Último Ritual [Cinema] - 2025|TERROR
 F|A Casa dos 1000 Corpos (2003)|TERROR
-F|Deep Web: O Show da Morte (2024)|THRILLER
+F|Deep Web: O Show da Morte (2024)|TERROR
 F|Minha Fera (2024)|ROMANCE
 F|Fórmula Fatal (2007)|THRILLER
 F|Sugar Dead  - A Baby teve um Baby! (2025)|TERROR
@@ -23549,7 +23589,7 @@ F|Acampamento do Terror (2016)|TERROR
 F|Ouija Warehouse (2021)|TERROR
 F|O Duende (1993)|TERROR
 F|Holocausto Canibal (1980)|TERROR
-F|A Maldicao da Ponte Ritual (2023)|TERROR
+F|A Maldicao da Ponte Ritual (2023)|THRILLER
 F|Amityville in the Hood (2021)|TERROR
 F|Zumbilandia (2009)|TERROR
 F|Suicide for Beginners (2022)|TERROR
@@ -23584,7 +23624,7 @@ F|Red Static Rising (2025)|TERROR
 F|O Jogo Do Abismo (2017)|TERROR
 F|O Juramento - Pledge (2019)|TERROR
 F|Zona Z (2024)|TERROR
-F|Infancia Sombria (2025)|THRILLER
+F|Infancia Sombria (2025)|TERROR
 F|VHS 1 As Cronicas do Medo (2012)|THRILLER
 F|Pense Antes de Clicar (2019)|TERROR
 F|Jardim do Éden (2025)|TERROR
@@ -23621,7 +23661,7 @@ F|Little Bites (2024)|TERROR
 F|A Casa de Tijolos de Barro (2024)|TERROR
 F|A Máscara da Morte (2023)|TERROR
 F|Finja-se de Morta (2025)|TERROR
-F|Vingança no Deserto (2024)|TERROR
+F|Vingança no Deserto (2024)|THRILLER
 F|Assassino de Sangue (2024)|TERROR
 F|Bibi (2023)|THRILLER
 F|A Isca (2012)|TERROR
@@ -23649,7 +23689,7 @@ F|O Massacre do Moinho de Vento (2016)|TERROR
 F|Noite das Bruxas Macabra (2013)|THRILLER
 F|Cancao de Ninar (2022)|TERROR
 F|Malum (2023)|TERROR
-F|Let It Snow (2020)|TERROR
+F|Let It Snow (2020)|THRILLER
 F|Paralisia (2023)|TERROR
 F|As Ruínas (2008)|TERROR
 F|O Último Exorcismo: Parte II (2013)|TERROR
@@ -23657,7 +23697,7 @@ F|The Severed Sun (2025)|TERROR
 F|The Moogai (2020)|TERROR
 F|Mermaids Curse 2 Return of the Witch (2025)|TERROR
 F|Cadaver (2018)|TERROR
-F|Ele Esta La Fora (2018)|THRILLER
+F|Ele Esta La Fora (2018)|TERROR
 F|Don't Turn Out the Lights (2024)|TERROR
 F|Convite Perigoso (2024)|TERROR
 F|Canina (2024)|TERROR
@@ -23667,7 +23707,7 @@ F|A Maldição da Primeira Colheita (2024)|TERROR
 F|A Morada dos Lobisomens (2023)|TERROR
 F|Antes da Lua Cheia (2025)|TERROR
 F|Nós Somos Zumbis (2024)|TERROR
-F|A Armadilha do Diabo (2024)|TERROR
+F|A Armadilha do Diabo (2024)|THRILLER
 F|Aquilo que Você Deseja (2024)|THRILLER
 F|Contos do Além Túmulo: O Bordel de Sangue (1996)|TERROR
 F|A Mansão do Inferno (1980)|TERROR
@@ -23704,7 +23744,7 @@ F|13 Fantasmas (2001)|TERROR
 F|Bom Menino (2025)|TERROR
 F|O Despertar dos Fantasmas (2023)|TERROR
 F|Não Adianta Rezar (2018)|TERROR
-F|Terror a Bordo (1989)|THRILLER
+F|Terror a Bordo (1989)|TERROR
 F|O Exorcista II - O Herege (1977)|TERROR
 F|Vamp A Noite dos Vampiros (1986)|TERROR
 F|Mentes Malignas (2018)|TERROR
@@ -23712,10 +23752,10 @@ F|O Cemiterio Maldito (1989)|TERROR
 F|Terror nos Bastidores (2015)|TERROR
 F|O Amanhecer (2020)|TERROR
 F|O Horror Entre Nós (2018)|TERROR
-F|Poltergeist III: O Capítulo Final (1988)|THRILLER
+F|Poltergeist III: O Capítulo Final (1988)|TERROR
 F|Kandisha: Invocação ao Demônio (2022)|TERROR
 F|Alguém Entre Nós (2021)|TERROR
-F|Retiro Mortal 2 (2023)|TERROR
+F|Retiro Mortal 2 (2023)|THRILLER
 F|#SemSaída (2020)|TERROR
 F|A Maldição da Casa Usher (2021)|TERROR
 F|Regresso do Mal (2015)|TERROR
@@ -23723,7 +23763,7 @@ F|Amityville: O Despertar (2017)|TERROR
 F|Tempestade Mortal (2021)|TERROR
 F|Cemitério Maldito: A Origem (2023)|TERROR
 F|Sua Alma Será Minha (2022)|TERROR
-F|Um Pesadelo Sem Fim (2024)|THRILLER
+F|Um Pesadelo Sem Fim (2024)|TERROR
 F|O Jogo do Elevador (2023)|TERROR
 F|Guardião do Espelho (2025)|TERROR
 F|Mouseboat - Massacre no Barco (2025)|TERROR
@@ -23752,7 +23792,7 @@ F|Rua dos Pecados (2020)|TERROR
 F|Cuidado com Quem Chama (2020)|TERROR
 F|Amuleto (2020)|TERROR
 F|Você Está Aí? (2019)|TERROR
-F|A Última Invocação (2023)|TERROR
+F|A Última Invocação (2023)|THRILLER
 F|O Pranto do Mal (2024)|TERROR
 F|Cíntia - A Criatura (2018)|TERROR
 F|Hotel do Medo (2018)|TERROR
@@ -23763,12 +23803,12 @@ F|Dia da Mentira (2008)|TERROR
 F|O Beijo do Demônio (2023)|TERROR
 F|O Enviado do Mal (2018)|TERROR
 F|Motel Melati (2023)|TERROR
-F|Enquanto Ela Dorme (2019)|TERROR
+F|Enquanto Ela Dorme (2019)|THRILLER
 F|O Ourives (2022)|TERROR
 F|O Closet (2020)|TERROR
 F|O Macaco (2025)|TERROR
 F|O Acampamento do Medo (2021)|TERROR
-F|Hipnose (2021)|TERROR
+F|Hipnose (2021)|THRILLER
 F|Uma Floresta Misteriosa (2023)|TERROR
 F|Encurralados em Veneza (2022)|TERROR
 F|Minta se For Capaz (2020)|THRILLER
@@ -23779,7 +23819,7 @@ F|Fantasma no Cemitério (2019)|TERROR
 F|O Fantasma do Teatro (2020)|THRILLER
 F|Bad Candy (2021)|TERROR
 F|Play Dead: Nos Bastidores Da Morte (2022)|TERROR
-F|Um Rio Muito Frio (2022)|TERROR
+F|Um Rio Muito Frio (2022)|THRILLER
 F|A Maldição (2022) (2022)|CRIME
 F|The Mean One (2022)|TERROR
 F|Cadáver (2020)|TERROR
@@ -23787,23 +23827,23 @@ F|Nix: A Entidade (2022)|TERROR
 F|O Menino Atrás da Porta (2020)|TERROR
 F|Ilha Fantasma (2021)|TERROR
 F|Oracle (2023)|TERROR
-F|Frank & Penelope (2022)|THRILLER
+F|Frank & Penelope (2022)|TERROR
 F|Nao Converse com Estranhos (2019)|TERROR
 F|O Assassino Mora ao Lado (2022)|THRILLER
 F|Pandemonium: A Capital do Inferno (2023)|TERROR
 F|Um Show de Matar (2020)|THRILLER
 F|Aquelas Que Vocês Não Queimaram (2022)|TERROR
-F|A Sombra do Mal (2023)|THRILLER
+F|A Sombra do Mal (2023)|TERROR
 F|A Ilha (2019)|TERROR
-F|A Viúva (2021)|THRILLER
+F|A Viúva (2021)|TERROR
 F|Benny Loves You (2019)|TERROR
 F|X: A Marca da Morte (2022)|THRILLER
 F|Pesadelos Reais (2023)|TERROR
 F|Vigiados (2020)|TERROR
-F|Bull Shark (2022)|TERROR
+F|Bull Shark (2022)|THRILLER
 F|Bem-Vindo ao Círculo (2020)|TERROR
 F|Jack: A Caixa Maldita (2019)|TERROR
-F|Instinto Materno (2021)|THRILLER
+F|Instinto Materno (2021)|TERROR
 F|A Marca do Medo (2014)|TERROR
 F|Skinamarink: Canção de Ninar (2023)|TERROR
 F|Até os Ossos (2022)|TERROR
@@ -23840,7 +23880,7 @@ F|Caranguejos Assassinos (2021)|TERROR
 F|A Vingança de Popeye (2025)|TERROR
 F|Não Me Mate (2021)|TERROR
 F|Feitiço das Trevas (2021)|TERROR
-F|Armadilha em Alto Mar (2024)|THRILLER
+F|Armadilha em Alto Mar (2024)|TERROR
 F|The Fall (2019)|TERROR
 F|O Que Ficou Para Trás (2020)|TERROR
 F|Herança Maldita (2020) (2020)|TERROR
@@ -23853,7 +23893,7 @@ F|Não Olhe Para o Berço (2018)|TERROR
 F|Eles Existem (2014)|TERROR
 F|Karma Aqui Se Faz. Aqui Se Paga (2018)|TERROR
 F|Sexta-Feira 13 - Parte 2 (1981)|TERROR
-F|O Motorista de Aplicativo (2020)|THRILLER
+F|O Motorista de Aplicativo (2020)|TERROR
 F|Caçadores das Almas Perdidas (2019)|TERROR
 F|O Exorcismo de Anna Ecklund (2016)|THRILLER
 F|A Face da Morte (2012)|TERROR
@@ -23889,13 +23929,13 @@ F|O Viajante (2010)|TERROR
 F|Violência Gratuita (2008)|TERROR
 F|Entrevista com o Demônio (2024)|TERROR
 F|Um Conto Sangrento (2021)|TERROR
-F|O Chapeleiro Louco (2021)|TERROR
+F|O Chapeleiro Louco (2021)|THRILLER
 F|The Power: Horror na Escuridão (2021)|TERROR
 F|O Mal que Nos Habita (2023)|THRILLER
-F|Raiva (2023)|THRILLER
+F|Raiva (2023)|TERROR
 F|O Jogo da Invocação (2023)|THRILLER
 F|A Fúria de Becky (2023)|AÇÃO
-F|30 Dias de Noite 1 (2010)|TERROR
+F|30 Dias de Noite 1 (2010)|THRILLER
 F|O Ritual: Presença Maligna (2021)|TERROR
 F|A Colheita (2018)|THRILLER
 F|Rainha de Espadas (2021)|TERROR
@@ -23926,7 +23966,7 @@ F|13 exorcismos (2022)|TERROR
 F|Oferenda ao Demônio (2022)|TERROR
 F|1303 - Apartamento do Mal (2012)|TERROR
 F|O Exorcista III (1990)|TERROR
-F|O Massacre da Serra Eletrica 3 (2013)|THRILLER
+F|O Massacre da Serra Eletrica 3 (2013)|TERROR
 F|Assim na Terra Como no Inferno (2014)|THRILLER
 F|O Monstro que vive em Mim (2023)|TERROR
 F|Os Espíritos (1996)|TERROR
@@ -23947,38 +23987,38 @@ F|Halloween O Inicio (2007)|TERROR
 F|Annabelle 1 (2014)|TERROR
 F|A Hora do Pesadelo (1984)|TERROR
 F|A Centopeia Humana (2009)|TERROR
-F|Sobrenatural: A Origem (2015)|THRILLER
+F|Sobrenatural: A Origem (2015)|TERROR
 F|Acorrentados (2012)|THRILLER
 F|As Cegas (2020)|THRILLER
 F|As Almas que Dançam no Escuro (2021)|TERROR
 F|Exterminadores do Além Contra a Loira do Banheiro (2018)|TERROR
 F|Sexta-Feira 13 (2009) (2009)|THRILLER
 F|Uma Noite Alucinante: A Morte do Demônio (1981)|TERROR
-F|O Grito 2 (2006)|THRILLER
+F|O Grito 2 (2006)|TERROR
 F|O Colecionador de Corpos 2 (2012)|THRILLER
 F|Remanescentes - Esquecidos Por Deus (2014)|THRILLER
 F|A Noiva de Chucky (1998)|TERROR
 F|O Colecionador de Corpos 1 (2009)|TERROR
 F|Jogos Mortais II (2005)|TERROR
 F|Jogo Perigoso: Vítimas do Legado (2022)|TERROR
-F|Inverno de Sangue em Veneza (1973)|TERROR
-F|Passageiro 666 (2021)|TERROR
+F|Inverno de Sangue em Veneza (1973)|THRILLER
+F|Passageiro 666 (2021)|THRILLER
 F|Enquanto Você Dorme (2021)|TERROR
 F|O Mal Mora Aqui (2024)|TERROR
 F|Ursinho Pooh: Sangue e Mel (2023)|TERROR
 F|Histórias de Terror Para Quem Odeia o Natal (2018)|TERROR
 F|Férias Macabras (2024)|TERROR
 F|Abominável Criatura (1988)|TERROR
-F|A Última Exorcista (2020)|TERROR
+F|A Última Exorcista (2020)|THRILLER
 F|A Casa do Terror (2019)|THRILLER
 F|O Massacre da Maré Vermelha (2022)|TERROR
 F|Killer Sofa Legendado - 2019|TERROR
-F|O Convento (2023)|TERROR
+F|O Convento (2023)|THRILLER
 F|Don't Look: A Morte te Aguarda (2018)|TERROR
 F|Um Lobo entre Nós (2021)|TERROR
 F|Juntos (2025)|TERROR
-F|Noites Brutais (2022)|TERROR
-F|O Exorcista: O Devoto (2023)|THRILLER
+F|Noites Brutais (2022)|THRILLER
+F|O Exorcista: O Devoto (2023)|TERROR
 F|Céu Vermelho-Sangue (2021)|AÇÃO
 F|Prenda a Respiração (2024)|THRILLER
 F|Presença (2025)|TERROR
@@ -23988,15 +24028,15 @@ F|O Ritual (2025)|THRILLER
 F|Olhos Famintos 4: Renascimento (2022)|TERROR
 F|Um Terror de Parentes (2025)|TERROR
 F|Em Confinamento (2022)|TERROR
-F|Confinado (2025)|TERROR
+F|Confinado (2025)|THRILLER
 F|Sobrenatural: A Porta Vermelha (2023)|THRILLER
 F|O Páramo (2021)|THRILLER
-F|Volte para Casa (2024)|THRILLER
+F|Volte para Casa (2024)|TERROR
 F|M3GAN (2022)|FICÇÃO CIENTÍFICA
 F|A Freira (2018)|TERROR
 F|Halloween Kills: O Terror Continua (2021)|THRILLER
-F|Halloween Ends (2022)|THRILLER
-F|Obsessao Secreta (2019)|THRILLER
+F|Halloween Ends (2022)|TERROR
+F|Obsessao Secreta (2019)|TERROR
 F|Longlegs - Vínculo Mortal (2024)|CRIME
 F|A Maldição da Fazenda Grady (2020)|TERROR
 F|Fantasma e CIA (2023)|TERROR
@@ -24017,12 +24057,12 @@ F|O Anel Maldito (1986)|TERROR
 F|Boneca Assassina (1991)|TERROR
 F|Zumbilandia Atire Duas Vezes (2019)|AÇÃO
 F|Não Solte! (2024)|TERROR
-F|Carona Aterrorizante (2023)|THRILLER
+F|Carona Aterrorizante (2023)|TERROR
 F|Fuja (2020)|THRILLER
 F|A Libertação (2024)|THRILLER
 F|A Hora do Vampiro (2024)|TERROR
 F|Aniquilacao (2018)|FICÇÃO CIENTÍFICA
-F|Os Estranhos: Capítulo 1 (2024)|THRILLER
+F|Os Estranhos: Capítulo 1 (2024)|TERROR
 F|Fale Comigo (2023)|TERROR
 F|A Babá (2022)|TERROR
 F|O Menu (2022)|THRILLER
@@ -24186,7 +24226,7 @@ F|Os Donos da Verdade (2020)|DOCUMENTÁRIO
 F|Eu Sou Ali: A Historia de Muhammad Ali (2014)|DOCUMENTÁRIO
 F|Meet Me In Paris (2023)|DOCUMENTÁRIO
 F|Elizabeth Taylor - As Fitas Perdidas (2024)|DOCUMENTÁRIO
-F|The Unbinding (2023)|THRILLER
+F|The Unbinding (2023)|TERROR
 F|O Programa (2024)|DOCUMENTÁRIO
 F|King of the Apocalypse (2025)|DOCUMENTÁRIO
 F|The Found Footage Phenomenon (2021)|DOCUMENTÁRIO
@@ -26088,7 +26128,7 @@ F|Morte Subita (2007)|AÇÃO
 F|Santos Justiceiros 2: O Retorno (2009)|CRIME
 F|O Jardineiro e a Lista da Morte (2025)|AÇÃO
 F|Steel Rain (2017)|AÇÃO
-F|O Último Assalto (2017)|THRILLER
+F|O Último Assalto (2017)|CRIME
 F|O Homem com Punhos de Ferro (2012)|AÇÃO
 F|A Prova de Balas 1 (1996)|CRIME
 F|Dragoes para Sempre (1988)|AÇÃO
@@ -26115,7 +26155,7 @@ F|Missao Extrema 2 Guerra ao Terror (2023)|AÇÃO
 F|Prova de Vida (2000)|AÇÃO
 F|The Furies (2019)|TERROR
 F|Counterintelligence (2020)|AÇÃO
-F|Um Romance do Alem (2023)|AÇÃO
+F|Um Romance do Alem (2023)|TERROR
 F|O Homem Mais Procurado do Mundo (2012)|AÇÃO
 F|Oyama  O Lutador Lendario (2004)|AÇÃO
 F|Inversao (2011)|AÇÃO
@@ -26155,10 +26195,10 @@ F|Romasanta a Casa da Besta (2004)|AÇÃO
 F|Knuckle Girl (2023)|AÇÃO
 F|Catch 44 (2011)|AÇÃO
 F|Aadikeshava (2023)|AÇÃO
-F|Conducao Perigosa (2014)|CRIME
+F|Conducao Perigosa (2014)|AÇÃO
 F|4/20 Massacre (2018)|AÇÃO
-F|Ceu em Chamas (2016)|AÇÃO
-F|Presas do Abismo (2025)|THRILLER
+F|Ceu em Chamas (2016)|CRIME
+F|Presas do Abismo (2025)|AÇÃO
 F|Perigo Real e Imediato (1994)|AÇÃO
 F|Sikandar (2025)|AÇÃO
 F|Blood Brothers Bara Naga (2025)|AÇÃO
@@ -26188,7 +26228,7 @@ F|Colateral (2025)|CRIME
 F|Tehran (2025)|AÇÃO
 F|Operacao de Risco (2023)|AÇÃO
 F|Arisaka (2021)|AÇÃO
-F|A Vida Por um Fio (2016)|AÇÃO
+F|A Vida Por um Fio (2016)|THRILLER
 F|Matador de Aluguel (1989)|THRILLER
 F|Ventos do Mar (2024)|AÇÃO
 F|Um Festival de Vinganca (2023)|AÇÃO
@@ -26199,8 +26239,8 @@ F|Busca Alucinante (2013)|AÇÃO
 F|A Origem do Dragao (2017)|AÇÃO
 F|Esposa e Mae (2024)|THRILLER
 F|Plano de Fuga (2012)|THRILLER
-F|Assalto ao Poder (2016)|AÇÃO
-F|Invasao (2018)|AÇÃO
+F|Assalto ao Poder (2016)|CRIME
+F|Invasao (2018)|CRIME
 F|The Convert (2024)|AÇÃO
 F|A Tribo (2008)|AÇÃO
 F|Azrael (2024)|AÇÃO
@@ -26216,7 +26256,7 @@ F|F.E.A.R. (2021)|AÇÃO
 F|O Guarda Costas 2 (2007)|AÇÃO
 F|Boone  O Cacador de Recompensas (2017)|AÇÃO
 F|Hunting Grounds (2025)|AÇÃO
-F|Crime Story (1993)|CRIME
+F|Crime Story (1993)|AÇÃO
 F|The Paper Tigers (2020)|AÇÃO
 F|O Falcao (2024)|AÇÃO
 F|Top Gunner (2020)|AÇÃO
@@ -26293,14 +26333,14 @@ F|O Pacificador (1997)|AÇÃO
 F|Os Fora da Lei (2012)|CRIME
 F|Táxi 3 (2003)|AÇÃO
 F|Matando Gunther (2017)|AÇÃO
-F|Os Bad Boys (1995)|AÇÃO
+F|Os Bad Boys (1995)|THRILLER
 F|Tropa de Elite 2: O Inimigo Agora é Outro (2010)|AÇÃO
 F|A Estrada do Medo (1978)|THRILLER
 F|UFC on ESPN 71: Taira vs. Park (2025)|AÇÃO
 F|O Despertar da Lenda (2014)|AÇÃO
-F|Alemão (2014)|CRIME
+F|Alemão (2014)|AÇÃO
 F|Ameaça Subterrânea (1997)|AÇÃO
-F|A Negociação (1998)|CRIME
+F|A Negociação (1998)|THRILLER
 F|Kung Pow - O Mestre da Kung Fu Sao (2002)|AÇÃO
 F|Lukas (2018)|AÇÃO
 F|Miami Vice (2006)|AÇÃO
@@ -26315,24 +26355,24 @@ F|A Balada do Pistoleiro (1995)|AÇÃO
 F|Terremoto - A Falha de San Andreas (2015)|AÇÃO
 F|Duro na Queda (2020)|AÇÃO
 F|Vencer ou Morrer (1993)|AÇÃO
-F|Nunca Morra Sozinho (2004)|THRILLER
+F|Nunca Morra Sozinho (2004)|AÇÃO
 F|Olhos de Dragão (2012)|AÇÃO
 F|Corram Que O Agente Voltou (2010)|AÇÃO
-F|O Estrangeiro (2017)|CRIME
+F|O Estrangeiro (2017)|AÇÃO
 F|UFC on ESPN 69: Usman vs. Buckley (2025)|AÇÃO
 F|Dia de Treinamento (2001)|AÇÃO
-F|Mr. Nice Guy: Bom de Briga (1997)|CRIME
+F|Mr. Nice Guy: Bom de Briga (1997)|AÇÃO
 F|Um Tira Acima Da Media (2005)|AÇÃO
 F|O Protetor 2 (2013)|AÇÃO
 F|Sem Ganho (2013)|CRIME
-F|Os Reis da Rua (2008)|CRIME
+F|Os Reis da Rua (2008)|THRILLER
 F|Os Condenados (2007)|THRILLER
-F|Paradise Beach (2019)|CRIME
-F|Velozes & Furiosos 8 (2017)|CRIME
+F|Paradise Beach (2019)|THRILLER
+F|Velozes & Furiosos 8 (2017)|AÇÃO
 F|Nos Calcanhares da Máfia (1984)|AÇÃO
 F|A Escalada (2002) (2002)|AÇÃO
 F|O Atirador 2 (2002)|AÇÃO
-F|Rede de Corrupcao (2001)|CRIME
+F|Rede de Corrupcao (2001)|THRILLER
 F|Quebrando Regras (2008)|AÇÃO
 F|Até a Morte (2007)|CRIME
 F|Zona Desmilitarizada (2018)|AÇÃO
@@ -26372,7 +26412,7 @@ F|Caça aos Gângsteres (2013)|AÇÃO
 F|Uma Noite de Crime 3 (2016)|AÇÃO
 F|Velocidade Mortal (2010)|AÇÃO
 F|John Wick 1 (2014)|AÇÃO
-F|Atos de Violência (2018)|CRIME
+F|Atos de Violência (2018)|AÇÃO
 F|A Hora do Rush (1998)|AÇÃO
 F|Noite No Paraiso (2020)|AÇÃO
 F|A Hora do Acerto (2004)|AÇÃO
@@ -26391,7 +26431,7 @@ F|Um Espião e Meio (2016)|AÇÃO
 F|Guerreira De Sangue (2016)|AÇÃO
 F|Mais Forte Que o Mundo a Historia de Jose Aldo (2016)|AÇÃO
 F|Dois Caras Legais (2016)|AÇÃO
-F|Bala Sem Nome (2023)|THRILLER
+F|Bala Sem Nome (2023)|AÇÃO
 F|Os Condenados 2 (2015)|AÇÃO
 F|O Jogo da Morte (1978)|AÇÃO
 F|O Mestre das Armas (2006)|AÇÃO
@@ -26404,17 +26444,17 @@ F|O Mestre Invencivel (1978)|AÇÃO
 F|Shaolin (2011)|AÇÃO
 F|Kill Bill: Volume 1 (2003)|AÇÃO
 F|Velocidade Máxima (1994)|AÇÃO
-F|A Marca da Corrupção (1987)|AÇÃO
+F|A Marca da Corrupção (1987)|THRILLER
 F|Crime Sem Saída (2019)|CRIME
 F|Busca Implacável 2 (2012)|AÇÃO
 F|SuperFly (2018)|CRIME
-F|União do Mal (2002)|THRILLER
+F|União do Mal (2002)|AÇÃO
 F|Cao de Briga (2005)|AÇÃO
-F|U.S. Marshals - Os Federais (1998)|CRIME
+F|U.S. Marshals - Os Federais (1998)|AÇÃO
 F|Luna: Em Busca da Verdade (2018)|AÇÃO
 F|Baywatch S.O.S Malibu (2017)|CRIME
 F|Assassinos Substitutos (1998)|AÇÃO
-F|O Implacável (2000)|THRILLER
+F|O Implacável (2000)|CRIME
 F|O Caminho Dificil (2019)|AÇÃO
 F|UFC 313: Pereira vs. Ankalaev [Card Completo] (2025)|AÇÃO
 F|Crazy Beggar So [Dublagem Nao Oficial] (2020)|AÇÃO
@@ -26427,8 +26467,8 @@ F|Apenas o Comeco (2017)|AÇÃO
 F|Tração (2023)|AÇÃO
 F|Busca Implacável 3 (2014)|AÇÃO
 F|Dupla Explosiva (2017)|THRILLER
-F|3 Dias para Matar (2014)|THRILLER
-F|Atração de Risco (2020)|AÇÃO
+F|3 Dias para Matar (2014)|AÇÃO
+F|Atração de Risco (2020)|CRIME
 F|O Legado Do Grande Mestre (2018)|CRIME
 F|Kickboxer: O Desafio do Dragão (1989)|AÇÃO
 F|Hitman: Agente 47 (2015)|AÇÃO
@@ -26440,7 +26480,7 @@ F|Horas de Desespero (2015)|AÇÃO
 F|Sistema Bruto (2022)|AÇÃO
 F|Poder Absoluto (1997)|CRIME
 F|Planeta Terror (2007)|AÇÃO
-F|Determinado a Matar (2003)|AÇÃO
+F|Determinado a Matar (2003)|THRILLER
 F|Adrenalina (2006)|AÇÃO
 F|Ruas Em Guerra (2019)|CRIME
 F|Rush No Limite da Emocao (2013)|AÇÃO
@@ -26448,16 +26488,16 @@ F|Buffalo Boys (2018)|AÇÃO
 F|Prece Para Um Condenado (1987)|THRILLER
 F|E O Fim (2013)|AÇÃO
 F|Homens de Coragem (2017)|AÇÃO
-F|O Alvo (1993)|AÇÃO
+F|O Alvo (1993)|CRIME
 F|A Noite nos Persegue (2018)|AÇÃO
 F|O Dia Do Chacal (1973)|AÇÃO
 F|Preso no Tempo (2016)|AÇÃO
-F|Impacto Fulminante (1983)|CRIME
+F|Impacto Fulminante (1983)|AÇÃO
 F|Predadores Assassinos (2019)|AÇÃO
 F|Atentado em Paris (2016)|AÇÃO
 F|Policial em Apuros (2014)|AÇÃO
 F|S.W.A.T. (2013)|AÇÃO
-F|Amado (2022)|THRILLER
+F|Amado (2022)|AÇÃO
 F|Em Busca da Vitória (2019)|AÇÃO
 F|UFC 317: Topuria vs. Oliveira (2025)|AÇÃO
 F|Sobreviva a Noite (2019)|AÇÃO
@@ -26467,19 +26507,19 @@ F|Quebrando Regras 3 (2016)|AÇÃO
 F|12 Rodadas (2009)|CRIME
 F|Caçadores de Tesouros (2017)|AÇÃO
 F|a Caçadora de Recompensas (2005)|CRIME
-F|Felon (2008)|CRIME
-F|Batman Begins (2005)|CRIME
+F|Felon (2008)|AÇÃO
+F|Batman Begins (2005)|AÇÃO
 F|Fora da Trilha (2016)|AÇÃO
 F|Annapolis (2006)|AÇÃO
-F|A Onda (2015)|THRILLER
+F|A Onda (2015)|AÇÃO
 F|Falcão - O Campeão dos Campeões (1987)|AÇÃO
 F|A Última Fortaleza (2001)|AÇÃO
 F|FX 2 - Ilusão Fatal (1991)|AÇÃO
 F|007: Os Diamantes São Eternos (1971)|AÇÃO
 F|A História de Ricky (1991)|CRIME
 F|Golpe Fulminante (1998)|CRIME
-F|Perigo Extremo (2015)|CRIME
-F|Inferno Branco (1994)|THRILLER
+F|Perigo Extremo (2015)|AÇÃO
+F|Inferno Branco (1994)|AÇÃO
 F|O Peso do Passado (2018)|AÇÃO
 F|Rainhas do Crime (2019)|AÇÃO
 F|Rota De Fuga 3 O Resgate (2019)|AÇÃO
@@ -26489,7 +26529,7 @@ F|(A) Fronteira (2007)|AÇÃO
 F|Bad Ass 3: Dois Durões em Bayou (2015)|AÇÃO
 F|O Preço de um Resgate (1996)|AÇÃO
 F|Massacre no Bairro Chines (2009)|CRIME
-F|Faça Sua Jogada (2017)|AÇÃO
+F|Faça Sua Jogada (2017)|THRILLER
 F|UFC on ESPN 66: Machado Garry vs. Prates (2025)|AÇÃO
 F|Segurando As Pontas (2008)|AÇÃO
 F|Rápida Vingança (2010)|CRIME
@@ -26497,24 +26537,24 @@ F|Magnum 44 (1973)|AÇÃO
 F|Carga Explosiva O Legado (2015)|CRIME
 F|Horizonte Profundo (2016)|AÇÃO
 F|Alta Velocidade (2001)|AÇÃO
-F|Colombiana - Em Busca de Vinganca (2011)|THRILLER
+F|Colombiana - Em Busca de Vinganca (2011)|CRIME
 F|Esporte Sangrento (1993)|AÇÃO
-F|Um Tira da Pesada 2 (1987)|CRIME
+F|Um Tira da Pesada 2 (1987)|AÇÃO
 F|Caçada Brutal (2017)|CRIME
 F|Centauro (2022)|THRILLER
 F|Alemão 2 (2022)|CRIME
 F|Rumble Through the Dark (2023)|AÇÃO
-F|Confronto no Deserto (2019)|AÇÃO
+F|Confronto no Deserto (2019)|THRILLER
 F|O Troco (2020)|AÇÃO
 F|YOLO: O Destino de Le Ying (2024)|AÇÃO
-F|De Volta ao Crime (2023)|CRIME
+F|De Volta ao Crime (2023)|AÇÃO
 F|Reféns na Ponte (2024)|AÇÃO
 F|Noite Sangrenta (2023)|AÇÃO
 F|V para Vingança (2022)|TERROR
 F|Na Toca do Tigre (2015)|CRIME
 F|Treinamento Brutal (2022)|CRIME
-F|Mumbai Saga (2021)|AÇÃO
-F|Police Story 3 Supercop (1992)|AÇÃO
+F|Mumbai Saga (2021)|CRIME
+F|Police Story 3 Supercop (1992)|CRIME
 F|Veloz Como o Vento (2016)|AÇÃO
 F|A Última Vítima (2022)|THRILLER
 F|Perseguição (2022)|AÇÃO
@@ -26535,7 +26575,7 @@ F|A Forma do Medo (2022)|AÇÃO
 F|13: O Pavilhão da Morte (2021)|AÇÃO
 F|Belas e Recatadas (2023)|AÇÃO
 F|Rastro Mortal (2019)|AÇÃO
-F|Tripla Ameaça (2019)|AÇÃO
+F|Tripla Ameaça (2019)|THRILLER
 F|Missão Cruzada (2024)|AÇÃO
 F|Dinheiro Fácil (2019)|AÇÃO
 F|O Trem-Bala (2022)|AÇÃO
@@ -26550,14 +26590,14 @@ F|Estranha Obsessão (1996)|AÇÃO
 F|Impulso (2024)|AÇÃO
 F|City Hunter (2024)|AÇÃO
 F|Um Pedido Descolado (2021)|AÇÃO
-F|Fugindo do Passado (2004)|AÇÃO
+F|Fugindo do Passado (2004)|THRILLER
 F|A Redenção (2019) (2019)|AÇÃO
 F|Agente Infiltrado (2023)|AÇÃO
 F|O Desinformante (2008)|AÇÃO
 F|Ao Leste das Montanhas (2021)|AÇÃO
 F|Rebeldes (1996)|AÇÃO
 F|Dose Dupla (2024)|CRIME
-F|Sobrevivendo ao Jogo (2021)|CRIME
+F|Sobrevivendo ao Jogo (2021)|AÇÃO
 F|Invasão Terrorista (2021)|AÇÃO
 F|Jackpot: Loteria Mortal (2024)|AÇÃO
 F|Guardiões (2021)|AÇÃO
@@ -26575,45 +26615,45 @@ F|Fúrias Femininas (2022)|AÇÃO
 F|Desastre no Voo US57 (2018)|AÇÃO
 F|Uma Noite em Banguecoque (2020)|AÇÃO
 F|Ligação Sombria (2023)|AÇÃO
-F|Plano de Aula (2022)|AÇÃO
+F|Plano de Aula (2022)|CRIME
 F|Operação Vingança (2025)|THRILLER
 F|Bem-Vindo à Morte Súbita (2020)|AÇÃO
 F|O Atirador: Resposta Global e Equipe Tática (2023)|THRILLER
 F|A Hora do Silêncio (2024)|CRIME
 F|Kickboxer 4 (1994)|AÇÃO
-F|Freestyle (2023)|CRIME
+F|Freestyle (2023)|AÇÃO
 F|O Crime Não Tira Férias (2023)|AÇÃO
 F|Prisioneiro do Caos (2024)|CRIME
 F|Vingança Solitária (2020)|AÇÃO
 F|O Último Acordo (2023)|CRIME
-F|Bang! Bang! - Vivendo sem Regras (2020)|AÇÃO
+F|Bang! Bang! - Vivendo sem Regras (2020)|CRIME
 F|REV: Adrenalina Total (2020)|AÇÃO
 F|Rastro de Violência (2019)|CRIME
 F|Fortaleza: O Olhar Do Sniper (2022)|CRIME
-F|Machete Mata (2013)|AÇÃO
+F|Machete Mata (2013)|CRIME
 F|Os Renegados (2021)|AÇÃO
-F|O Último Sol (2021)|AÇÃO
+F|O Último Sol (2021)|THRILLER
 F|Becky (2020)|AÇÃO
-F|A Mãe (2023)|AÇÃO
+F|A Mãe (2023)|THRILLER
 F|Missão Resgate (2021)|AÇÃO
 F|Adrenalina Máxima (2021)|AÇÃO
-F|No Rastro do Tráfico (2019)|THRILLER
+F|No Rastro do Tráfico (2019)|AÇÃO
 F|13 Minutos de Tormenta (2021)|AÇÃO
 F|Praga Zumbi: Invasão Americana (2021)|AÇÃO
 F|Na Mira do Perigo (2021)|AÇÃO
 F|Os Opostos Sempre Se Atraem (2022)|AÇÃO
-F|Lua de Sangue (2023)|AÇÃO
+F|Lua de Sangue (2023)|THRILLER
 F|Magnum 578 (2022)|AÇÃO
 F|O Último Mercenário (2021)|AÇÃO
 F|Um Homem Implacável (2023)|AÇÃO
-F|Como Virei Gângster (2019)|AÇÃO
+F|Como Virei Gângster (2019)|CRIME
 F|Senhor do Crime (2014)|CRIME
 F|Ataque dos Zumbis (2018)|AÇÃO
 F|Desejo de Matar (2018)|CRIME
 F|Acima da Lei (2019)|AÇÃO
 F|GTMAX (2024)|AÇÃO
-F|O Último Destino (2019)|TERROR
-F|Alerta Vermelho (2021)|CRIME
+F|O Último Destino (2019)|AÇÃO
+F|Alerta Vermelho (2021)|AÇÃO
 F|Busca Explosiva (2006)|AÇÃO
 F|Falcões da Noite (1981)|CRIME
 F|Presa (2024)|AÇÃO
@@ -26630,19 +26670,19 @@ F|Jewel Thief - The Heist Begins (2025)|AÇÃO
 F|Jackass 4.5 (2022)|AÇÃO
 F|Um Jantar Entre Espiões (2022)|AÇÃO
 F|I Am Vengeance: Retaliation (2020)|AÇÃO
-F|Em Fuga (2022)|AÇÃO
+F|Em Fuga (2022)|THRILLER
 F|UFC Fight Night 258: Imavov vs. Borralho (2025)|AÇÃO
 F|O Legado (2020)|AÇÃO
 F|American Sicario (2021)|AÇÃO
 F|Asking For It (2022)|AÇÃO
 F|Contrato Perigoso (2022)|AÇÃO
-F|Bronx (2020)|AÇÃO
+F|Bronx (2020)|CRIME
 F|O Carma de um Assassino 2 (2022)|AÇÃO
-F|Impiedoso (2023)|THRILLER
-F|Assalto ao Banco da Espanha (2021)|AÇÃO
+F|Impiedoso (2023)|AÇÃO
+F|Assalto ao Banco da Espanha (2021)|THRILLER
 F|A Queda e a Ascensão do Lutador Vampiro (2019)|AÇÃO
-F|Chamado Noturno (2024)|AÇÃO
-F|Seja Meus Olhos (2022)|THRILLER
+F|Chamado Noturno (2024)|CRIME
+F|Seja Meus Olhos (2022)|AÇÃO
 F|Luta Por Sobrevivência (2021)|AÇÃO
 F|Eu Sou a Vingança (2018)|AÇÃO
 F|Bratstvo Legendado - 2018|AÇÃO
@@ -26652,14 +26692,14 @@ F|Família à Prova de Balas (2025)|AÇÃO
 F|Terror no Deserto (2022)|AÇÃO
 F|Nezha: Correndo pela Vida (2021)|AÇÃO
 F|O Assassino Americano (2021)|AÇÃO
-F|Luta pela Sobrevivência (2022)|AÇÃO
+F|Luta pela Sobrevivência (2022)|THRILLER
 F|Perseguição Radical (2016)|AÇÃO
 F|Resgate em 12 Horas (2022)|AÇÃO
 F|Miss Bala (2019)|AÇÃO
 F|Malditas Aranhas! (2002)|AÇÃO
 F|O Carma De Um Assassino (2018)|AÇÃO
-F|O Corruptor (1999)|CRIME
-F|Mantis (2025)|THRILLER
+F|O Corruptor (1999)|AÇÃO
+F|Mantis (2025)|CRIME
 F|Gatillero (2025)|AÇÃO
 F|Detetive Knight: Independência (2023)|AÇÃO
 F|Exército de Ladrões: Invasão da Europa (2021)|CRIME
@@ -26667,22 +26707,22 @@ F|Chasing the Dragon [Dublagem Nao Oficial] (2017)|AÇÃO
 F|Desespero Profundo (2024)|AÇÃO
 F|Xeque Mate (2024)|AÇÃO
 F|A Vilã (2017)|CRIME
-F|Hitman O Rei dos Assassinos (1998)|THRILLER
+F|Hitman O Rei dos Assassinos (1998)|AÇÃO
 F|Block Z (2020)|AÇÃO
 F|Uma Corrida Pela Vida (2016)|AÇÃO
 F|Predadores (2017)|AÇÃO
-F|Jacob Tyler (2024)|AÇÃO
+F|Jacob Tyler (2024)|CRIME
 F|Dange (2024)|AÇÃO
 F|Terremoto (1974)|AÇÃO
-F|American Ninja 5 - O Pequeno Ninja (1993)|AÇÃO
+F|American Ninja 5 - O Pequeno Ninja (1993)|THRILLER
 F|Motorista de Fuga (2025)|AÇÃO
 F|Panico na Torre (2012)|AÇÃO
-F|O Troco (1999)|CRIME
+F|O Troco (1999)|AÇÃO
 F|Start Up (2019)|AÇÃO
 F|Sunray Soldado Caido - 2025|AÇÃO
 F|Luta Satanica (2024)|AÇÃO
 F|Banquete no Inferno (2005)|AÇÃO
-F|Marcado Para a Morte (1990)|AÇÃO
+F|Marcado Para a Morte (1990)|CRIME
 F|The Fable: The Killer Who Doesn't Kil (2021)|AÇÃO
 F|Night Train (2023)|AÇÃO
 F|Levantando Poeira (2018)|AÇÃO
@@ -26691,15 +26731,15 @@ F|A Casa da Armadilha (2025)|CRIME
 F|Transacao Perigosa 2-2025 (2025)|LANÇAMENTO
 F|Mercadores da Morte (1987)|AÇÃO
 F|Gladiadores (2025)|AÇÃO
-F|Hierarquia do Crime (2025)|THRILLER
-F|Corra (2024)|THRILLER
+F|Hierarquia do Crime (2025)|AÇÃO
+F|Corra (2024)|AÇÃO
 F|Corrida Contra o Destino (1971)|AÇÃO
 F|Tudo por Dinheiro (1997)|CRIME
-F|Placa de Acero (2019)|AÇÃO
+F|Placa de Acero (2019)|CRIME
 F|Irmãos de Orfanato (2025)|AÇÃO
 F|Duro de Matar 2 (1990)|THRILLER
 F|Shootfighter: O Combate Mortal (1993)|AÇÃO
-F|Quatro Irmãos (2005)|CRIME
+F|Quatro Irmãos (2005)|AÇÃO
 F|Veteranos de Guerra (2019)|CRIME
 F|I Am a Hero (2016)|AÇÃO
 F|Hotel Inferno (2013)|AÇÃO
@@ -26727,39 +26767,39 @@ F|No Man's Land (2021)|AÇÃO
 F|Com Unhas e Dentes (2025)|AÇÃO
 F|Terror na Montanha-Russa (1977)|AÇÃO
 F|Tocaia (1987)|AÇÃO
-F|Soldado de Chumbo (2025)|THRILLER
+F|Soldado de Chumbo (2025)|AÇÃO
 F|A História Real de um Assassino Falso (2016)|AÇÃO
 F|Aeroporto 79 - O Concorde (1979)|AÇÃO
 F|Entrando Numa Roubada (2015)|AÇÃO
 F|Cronos - A Relíquia do Tempo (2021)|AÇÃO
 F|The Final Run (2025)|AÇÃO
 F|Trabalho Sujo (2018)|CRIME
-F|6 Balas (2012)|AÇÃO
+F|6 Balas (2012)|CRIME
 F|Como Agarrar Meu Ex-Namorado (2012)|AÇÃO
 F|Gatao Tal Pai Tal Filho (2024)|CRIME
 F|Busca Explosiva 2 (2009)|AÇÃO
-F|Ninja 2: A Vingança (2013)|THRILLER
-F|Jawan (2023)|CRIME
-F|Sentinelle  Desafinando em Dobro (2023)|AÇÃO
+F|Ninja 2: A Vingança (2013)|AÇÃO
+F|Jawan (2023)|AÇÃO
+F|Sentinelle  Desafinando em Dobro (2023)|CRIME
 F|Cidade Virtual (2017)|CRIME
 F|Daphne e Velma (2018)|CRIME
 F|Sob Fogo (2025)|AÇÃO
 F|O Despertar de Um Assassino -2022 (2019)|AÇÃO
-F|Detetive Knight 2 Redencao (2022)|THRILLER
+F|Detetive Knight 2 Redencao (2022)|AÇÃO
 F|Elyas (2024)|AÇÃO
 F|Na Mira dos Mercenários (2023)|AÇÃO
 F|Quando Bangladesh Chorou (2023)|THRILLER
 F|Night Cops (2023)|AÇÃO
-F|O Reino (2007)|THRILLER
+F|O Reino (2007)|AÇÃO
 F|Batalha Real (2000)|AÇÃO
-F|Risque - 2025 (L) (2025)|CRIME
+F|Risque - 2025 (L) (2025)|AÇÃO
 F|684: Unidade de Combate (2003)|AÇÃO
 F|Faster: No Limite da Velocidade (2025)|AÇÃO
 F|The Last GunFight (2025)|AÇÃO
 F|A Hora dos Valentes (2025)|AÇÃO
 F|Santos Justiceiros (1999)|CRIME
 F|Thunivu (2023)|AÇÃO
-F|Arrebentando em Nova York (1995)|CRIME
+F|Arrebentando em Nova York (1995)|AÇÃO
 F|Shehzada (2023)|AÇÃO
 F|A Lista (2011)|AÇÃO
 F|Article 370 (2024)|AÇÃO
@@ -26796,16 +26836,16 @@ F|Caçadores da Fronteira (2025)|AÇÃO
 F|Fuga Fatal (2025)|AÇÃO
 F|A Furia de Dracula (2023)|AÇÃO
 F|Freaky Tales (2025)|CRIME
-F|Espiral de Violência (2024)|CRIME
+F|Espiral de Violência (2024)|AÇÃO
 F|O Preço de uma Vida (2022)|THRILLER
 F|Cortina de Fogo (1991)|AÇÃO
 F|Força Bruta: Sem Saída (2023)|CRIME
 F|Plano em Família 2 (2025)|AÇÃO
 F|Caçada Final (2024)|AÇÃO
-F|Força Bruta: Punição (2024)|AÇÃO
+F|Força Bruta: Punição (2024)|CRIME
 F|Um Tira da Pesada (1984)|CRIME
 F|Secao 8  Organizacao Secreta (2022)|AÇÃO
-F|A Arte das Oito Armas (2024)|AÇÃO
+F|A Arte das Oito Armas (2024)|THRILLER
 F|UFC on ESPN 73: Royval vs. Kape (2025)|AÇÃO
 F|Police Story A Guerra das Drogas (1985)|AÇÃO
 F|A2 Racer - Riscando o Asfalto (2004)|AÇÃO
@@ -26813,9 +26853,9 @@ F|Um Dia Fora de Controle (2025)|AÇÃO
 F|O Fantasma (2022)|AÇÃO
 F|Uma Aula de Coragem (2023)|AÇÃO
 F|RIQUINHO DE PAPAI (2024)|AÇÃO
-F|Fuga à Meia-Noite (1988)|AÇÃO
+F|Fuga à Meia-Noite (1988)|CRIME
 F|Exorcist Vengeance (2022)|AÇÃO
-F|Maratona da Morte (1976)|CRIME
+F|Maratona da Morte (1976)|THRILLER
 F|Keanu: Cadê Meu Gato?! (2016)|CRIME
 F|Meu Nome é Coogan (1968)|AÇÃO
 F|O retorno do vilao (2022)|AÇÃO
@@ -26844,7 +26884,7 @@ F|O Ataque dos Vermes Malditos 7: Ilha dos Shriekers (2020)|AÇÃO
 F|Mar em Chamas (2021)|AÇÃO
 F|Rota 666  A Estrada da Morte (2001)|AÇÃO
 F|Double Crosses [Dublagem Nao Oficial] (1988)|AÇÃO
-F|Guaxinins Assassinos: Armados Até os Dentes (2019)|AÇÃO
+F|Guaxinins Assassinos: Armados Até os Dentes (2019)|TERROR
 F|Vingança Pelo Passado (2022)|AÇÃO
 F|Danificado (2024)|AÇÃO
 F|Na Terra de Santos e Pecadores (2023)|AÇÃO
@@ -26853,10 +26893,10 @@ F|Sobreviver à Noite (2020)|THRILLER
 F|Exit (2019)|AÇÃO
 F|De Frente (2023)|AÇÃO
 F|Jogo de Risco (2003)|AÇÃO
-F|O Jogo da Espionagem (2022)|AÇÃO
+F|O Jogo da Espionagem (2022)|THRILLER
 F|A Noite dos Lobisomens (2024)|AÇÃO
 F|Uma Noite de Crime:  A Fronteira (2021)|AÇÃO
-F|Lou (2022)|AÇÃO
+F|Lou (2022)|THRILLER
 F|iNumber Number: O Ouro de Joanesburgo (2023)|CRIME
 F|a Agente Secreta (2020)|AÇÃO
 F|Alerta de Risco (2024)|AÇÃO
@@ -26865,7 +26905,7 @@ F|Clube de Caça (2023)|AÇÃO
 F|O Guarda-Costas (1992)|AÇÃO
 F|Caçada Sem Regras (2011)|AÇÃO
 F|Ponte dos Condenados (2022)|AÇÃO
-F|Águas que Corroem (2019)|CRIME
+F|Águas que Corroem (2019)|THRILLER
 F|Furioza 2 (2025)|AÇÃO
 F|Busca Explosiva 4 (2015)|AÇÃO
 F|Garras de Tigre 2 (1996)|AÇÃO
@@ -26874,44 +26914,44 @@ F|Encruzilhada (2013)|AÇÃO
 F|Morte no Lago (2013)|CRIME
 F|Entre Tiros e Beijos (2021)|AÇÃO
 F|Miyamoto Musashi e os 400 Samurais (2020)|AÇÃO
-F|Legacy of Lies (2020)|THRILLER
+F|Legacy of Lies (2020)|AÇÃO
 F|Minha Vingança (2021)|AÇÃO
 F|Punhos da Vingança (2021)|AÇÃO
 F|As Ladras (2023)|AÇÃO
 F|Darkland: O Retorno (2023)|AÇÃO
 F|Jagun Jagun: O Guerreiro (2023)|AÇÃO
 F|Lights Out (2024)|AÇÃO
-F|Segurança em Risco (2017)|THRILLER
-F|Estrada do Crime (2018)|CRIME
+F|Segurança em Risco (2017)|CRIME
+F|Estrada do Crime (2018)|AÇÃO
 F|A Negociadora (2022)|AÇÃO
 F|A Confissão (2005)|AÇÃO
 F|Na Mira (2023)|THRILLER
 F|Loucos por Justiça (2020)|AÇÃO
 F|Caça Implacável (2022)|AÇÃO
 F|Linha de Fogo (2025)|AÇÃO
-F|O Jardineiro (2021)|THRILLER
+F|O Jardineiro (2021)|AÇÃO
 F|Caçador de Tormentas (2023)|AÇÃO
 F|Ameaça Mutante (2021)|AÇÃO
 F|A Fórmula Secreta (2021)|AÇÃO
 F|Heróis de Fogo (2020)|AÇÃO
 F|Projeto Extração (2023)|AÇÃO
 F|Professor Peso Pesado (2012)|AÇÃO
-F|Códigos Ocultos (2019)|CRIME
+F|Códigos Ocultos (2019)|AÇÃO
 F|O Jogo do Disfarce (2024)|AÇÃO
-F|Plano de Aposentadoria (2023)|CRIME
+F|Plano de Aposentadoria (2023)|AÇÃO
 F|Lazarat (2019)|CRIME
 F|Ataque Terrorista (2021)|THRILLER
 F|O Vigarista (2019)|CRIME
-F|Uma Criança Por Testemunha (1989)|AÇÃO
+F|Uma Criança Por Testemunha (1989)|THRILLER
 F|O Peste (1997)|AÇÃO
 F|Alma de Caçador (2024)|AÇÃO
 F|A Última Missão (2018)|AÇÃO
 F|Voto de Coragem (2020)|AÇÃO
-F|Quando a Morte Sussurra 2 (2024)|THRILLER
+F|Quando a Morte Sussurra 2 (2024)|AÇÃO
 F|Triggered (2020)|AÇÃO
 F|A Caçada (2020)|AÇÃO
 F|Manobra Arriscada (2024)|AÇÃO
-F|A Viúva Negra (2019)|CRIME
+F|A Viúva Negra (2019)|AÇÃO
 F|Renegades (2022)|CRIME
 F|Agente Stone (2023)|AÇÃO
 F|Code Name Banshee (2022)|AÇÃO
@@ -26926,7 +26966,7 @@ F|Sooryavanshi (2021)|AÇÃO
 F|Calibre 9 (2020)|CRIME
 F|Os 4 Malfeitores (2022)|AÇÃO
 F|Instinto Policial (2020)|CRIME
-F|Coquetel Explosivo (2021)|THRILLER
+F|Coquetel Explosivo (2021)|CRIME
 F|O Crime Não Descansa (2022)|AÇÃO
 F|Fuga da Morte (2021)|CRIME
 F|Transação Perigosa (2024)|AÇÃO
@@ -26939,8 +26979,8 @@ F|O Grande Tsunami (2021)|AÇÃO
 F|Carniceiro (2023)|AÇÃO
 F|O Infiltrado (2021)|AÇÃO
 F|Medidas Extremas (2022)|AÇÃO
-F|O Sistema (2022)|AÇÃO
-F|Bailarina - Do Universo de John Wick (2025)|CRIME
+F|O Sistema (2022)|THRILLER
+F|Bailarina - Do Universo de John Wick (2025)|AÇÃO
 F|Jade: Guerreira Solitária (2024)|AÇÃO
 F|Fight or Flight (2025)|AÇÃO
 F|O Mercenário (2020)|AÇÃO
@@ -26950,7 +26990,7 @@ F|Treinado Para Matar (2021)|AÇÃO
 F|As Fora da Lei (2019)|AÇÃO
 F|Caçada Selvagem (2019)|AÇÃO
 F|Fora dos Muros da Escola (2021)|AÇÃO
-F|Sob Ataque (2021)|CRIME
+F|Sob Ataque (2021)|AÇÃO
 F|Vingança em Duas Rodas (2021)|AÇÃO
 F|O Inimigo Está Por Perto (2023)|TERROR
 F|Sayen: A Caçadora (2024)|THRILLER
@@ -26965,7 +27005,7 @@ F|Navio dos Amaldiçoados (2024)|AÇÃO
 F|Duro de Casar (2025)|AÇÃO
 F|Missão Resgate: Vingança (2025)|AÇÃO
 F|Um Homem sem Passado (2025)|AÇÃO
-F|Hex - Salto Mortal (2022)|TERROR
+F|Hex - Salto Mortal (2022)|AÇÃO
 F|Blindado (2024)|AÇÃO
 F|Viva os Noivos! (2025)|AÇÃO
 F|Tigres e Hienas (2024)|AÇÃO
@@ -26973,10 +27013,10 @@ F|242310 (2002)|AÇÃO
 F|Policia Federal a Lei e Para Todos (2017)|AÇÃO
 F|Duro de Matar 5: Um Bom Dia para Morrer (2013)|AÇÃO
 F|A Justiceira (2018)|AÇÃO
-F|Kill Bill: Volume 2 (2004)|AÇÃO
+F|Kill Bill: Volume 2 (2004)|CRIME
 F|Anjos Da Lei 2 (2014)|AÇÃO
 F|A Saga do Dragao A Luta Final (1983)|AÇÃO
-F|Verônica (2009)|AÇÃO
+F|Verônica (2009)|CRIME
 F|Velozes e Mortais (2004)|AÇÃO
 F|Veículo 19 (2013)|AÇÃO
 F|Busca Explosiva 5: Campo de Batalha (2017)|AÇÃO
@@ -26988,9 +27028,9 @@ F|Blowback - Anjo da Morte (2000)|AÇÃO
 F|Espiao por Acidente (2001)|AÇÃO
 F|Warriors - Os Selvagens da Noite (1979)|AÇÃO
 F|O Dragao Chines (1971)|AÇÃO
-F|Uma Saida de Mestre (2003)|CRIME
+F|Uma Saida de Mestre (2003)|AÇÃO
 F|48 Horas (1982)|CRIME
-F|O Pacto (2011) (2011)|THRILLER
+F|O Pacto (2011) (2011)|AÇÃO
 F|Assassinos Multiplos (2017)|AÇÃO
 F|Busca Implacável (2008)|AÇÃO
 F|O Acordo (2013)|THRILLER
@@ -27003,9 +27043,9 @@ F|Alma de Guerreiro (2021)|AÇÃO
 F|Boyka: O Imbatível 4 (2016)|AÇÃO
 F|Confronto no Pavilhão 99 (2017)|AÇÃO
 F|Dupla Explosiva 2 - E a Primeira-Dama do Crime (2021)|CRIME
-F|Correr Atirando (2022)|AÇÃO
+F|Correr Atirando (2022)|THRILLER
 F|Ferry 2 (2024)|AÇÃO
-F|Johnny & Clyde - Parceiros no Crime (2023)|AÇÃO
+F|Johnny & Clyde - Parceiros no Crime (2023)|CRIME
 F|Rápidos e Perigosos (2014)|AÇÃO
 F|Guerra ao Tráfico (2023)|CRIME
 F|O Atirador O Exterminio Final (2017)|AÇÃO
@@ -27019,18 +27059,18 @@ F|A Face da Vingança (2023)|AÇÃO
 F|Machete (2010)|AÇÃO
 F|Ascensão do Cisne Negro (2021)|AÇÃO
 F|Ação (2023)|AÇÃO
-F|O Jogo do Assassino (2024)|THRILLER
-F|Um Paraíso Perigoso (2022)|AÇÃO
+F|O Jogo do Assassino (2024)|AÇÃO
+F|Um Paraíso Perigoso (2022)|THRILLER
 F|O Rei dos Assassinos (2023)|AÇÃO
 F|Belas e Perseguidas (2015)|AÇÃO
 F|BAC Nord: Sob Pressão (2021)|CRIME
 F|Cerco ao Terror: Ataque ao Templo (2021)|AÇÃO
 F|Passado Violento (2022)|CRIME
-F|Bitch (2009)|CRIME
+F|Bitch (2009)|THRILLER
 F|Como Assaltar Um Banco (2018)|AÇÃO
 F|Através das Sombras (2024)|CRIME
 F|Inferno Vermelho (1988)|AÇÃO
-F|O Cobrador de Impostos (2020)|CRIME
+F|O Cobrador de Impostos (2020)|AÇÃO
 F|Não Tem Volta (2023)|AÇÃO
 F|UFC Fight Night 253: Kape vs. Almabayev [Card Completo] (2025)|AÇÃO
 F|Ataque Fatal (2019)|AÇÃO
@@ -27055,17 +27095,17 @@ F|Desejo de Matar 5: A Face da Morte (1994)|CRIME
 F|Agente Asher (2018)|AÇÃO
 F|Desejo De Matar 3 (1985)|CRIME
 F|Matador em Perigo (2010)|AÇÃO
-F|As Bem-Armadas (2013)|AÇÃO
+F|As Bem-Armadas (2013)|CRIME
 F|Sr. & Sra. Smith (2005)|AÇÃO
 F|UFC Fight Night 257: Walker vs. Zhang (2025)|AÇÃO
 F|O Refém - Atentado em Madri (2023)|AÇÃO
 F|Devara: Rei dos Mares - Parte 1 (2024)|AÇÃO
 F|Prison Break - O Resgate Final (2009)|AÇÃO
 F|O Cobrador de Dividas (2018)|AÇÃO
-F|Espiões Sem Rosto (1988)|THRILLER
+F|Espiões Sem Rosto (1988)|AÇÃO
 F|Blade - O Caçador de Vampiros (1998)|AÇÃO
 F|Atirador (2007)|AÇÃO
-F|Cabras da Peste (2021)|CRIME
+F|Cabras da Peste (2021)|AÇÃO
 F|Tiras em Apuros (2010)|CRIME
 F|A Força em Alerta 2 (1995)|AÇÃO
 F|Jack Reacher - Sem Retorno (2016)|CRIME
@@ -27078,21 +27118,21 @@ F|Hot Rod - Loucos Sobre Rodas (2007)|AÇÃO
 F|O Mestre da Guerra (2012)|AÇÃO
 F|Te Peguei! (2018)|AÇÃO
 F|Jogo de Espiões (2001)|CRIME
-F|K-9: D.P.: Um Policial Bom pra Cachorro (2002)|AÇÃO
+F|K-9: D.P.: Um Policial Bom pra Cachorro (2002)|CRIME
 F|Esquadrao Classe A (2010)|CRIME
-F|S.W.A.T.: Operação: Escorpião (2017)|AÇÃO
+F|S.W.A.T.: Operação: Escorpião (2017)|CRIME
 F|a Caça Vampiros (1992)|AÇÃO
 F|Harry Brown (2009)|CRIME
 F|Invasao a Londres (2016)|AÇÃO
 F|Medidas Desesperadas (1998)|CRIME
 F|Encontro Explosivo (2010)|AÇÃO
-F|O Ataque dos Tubarões (2022)|AÇÃO
+F|O Ataque dos Tubarões (2022)|THRILLER
 F|Rápidos e Perigosos 2 (2016)|AÇÃO
 F|Furioza (2021)|AÇÃO
 F|Um Herói em Ação (2021)|AÇÃO
 F|Miss Simpatia 2 - Armada e Poderosa (2005)|AÇÃO
 F|Guerra ao Cartel (2023)|AÇÃO
-F|Do Céu ao Inferno (2023)|TERROR
+F|Do Céu ao Inferno (2023)|AÇÃO
 F|Gringo: Vivo ou Morto (2018)|AÇÃO
 F|Era Uma Vez na China 3 (1993)|AÇÃO
 F|Fúria Sobre Rodas (2023)|CRIME
@@ -27111,7 +27151,7 @@ F|O Último Lutador (2023)|AÇÃO
 F|Forças Hostis (2023)|AÇÃO
 F|Destinos Opostos (2023)|AÇÃO
 F|Trovão Negro (2009)|FICÇÃO CIENTÍFICA
-F|Lobos (2024)|AÇÃO
+F|Lobos (2024)|CRIME
 F|Casamento Armado (2022)|AÇÃO
 F|Fúria Primitiva (2024)|AÇÃO
 F|De Volta à Ação (2025)|AÇÃO
@@ -27129,9 +27169,9 @@ F|Novocaine: À Prova de Dor (2025)|AÇÃO
 F|Amor Bandido (2025)|AÇÃO
 F|Sob as Águas do Sena (2024)|AÇÃO
 F|Overdose (2022)|AÇÃO
-F|Ameaça no Ar (2025)|THRILLER
+F|Ameaça no Ar (2025)|AÇÃO
 F|Cassino in Ischia (2024)|AÇÃO
-F|Nice Girls (2024)|AÇÃO
+F|Nice Girls (2024)|CRIME
 F|Troco em Dobro (2020)|THRILLER
 F|Os Infalíveis (2024)|AÇÃO
 F|Transfusão (2023)|AÇÃO
@@ -27144,7 +27184,7 @@ F|Detetive Knight: Vilão (2022)|CRIME
 F|A Terra e o Sangue (2020)|AÇÃO
 F|Exterritorial (2025)|AÇÃO
 F|Trem-Bala (2022)|AÇÃO
-F|Justiça em Família (2021)|AÇÃO
+F|Justiça em Família (2021)|THRILLER
 F|Apocalipse Z - O Princípio do Fim (2024)|TERROR
 F|Pecadores (2025)|AÇÃO
 F|A Sentinela (2021)|AÇÃO
@@ -40530,7 +40570,7 @@ F|Bihter (2023)|ROMANCE
 F|Uma Esposa de Mentira (2019)|ROMANCE
 F|Memórias de Um Amor (2020)|ROMANCE
 F|Uma Bela Manhã (2022)|ROMANCE
-F|Viva a Vida (2025)|COMÉDIA
+F|Viva a Vida (2025)|ROMANCE
 F|Cha Cha Real Smooth: O Próximo Passo (2022)|ROMANCE
 F|Roteiro de Casamento (2016)|ROMANCE
 F|O Império dos Sentidos (1976)|ROMANCE
@@ -42945,7 +42985,7 @@ F|Nota 10 em Confusão (2003)|COMÉDIA
 F|TPM! Meu amor (2023)|COMÉDIA
 F|Loucuras De Carnaval (2011)|COMÉDIA
 F|Luccas Neto em Um Natal Muito Atrapalhado (2020)|COMÉDIA
-F|Loucuras de Verão (2009)|DRAMA
+F|Loucuras de Verão (2009)|COMÉDIA
 F|Os Parças 2 (2019)|COMÉDIA
 F|Mais Uma Sexta-Feira em Apuros (2000)|COMÉDIA
 F|Terapia de Casais Para Amantes (2017)|COMÉDIA
@@ -44424,6 +44464,683 @@ S|Fora de temporada (2024)|DRAMA
 S|Segredos de uma Novela (1991)|COMÉDIA
 S|Oitava Serie (2018)|COMÉDIA
 S|Quarta Série (2021)|COMÉDIA
+S|Better Things S05E10|SERIES | VARIADOS
+S|Conversas Entre Amigos S01E10|SERIES | PRIME VIDEO
+S|Boruto: Naruto Next Generations S01E259|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E258|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E257|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E256|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E255|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E254|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E253|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E252|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E251|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E250|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E249|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E248|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E247|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E246|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E60|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E59|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E58|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E57|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E56|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E55|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E54|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E53|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E52|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E51|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E50|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E49|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E48|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E47|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E87|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E86|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E85|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E84|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E83|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E82|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E81|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E80|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E79|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E78|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E77|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E76|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E75|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E74|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E73|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E17|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E16|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E15|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E14|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E13|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E12|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E11|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E10|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E09|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E08|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E07|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E06|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E05|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E04|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E03|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E02|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E01|ANIMES | ANIMES
+S|Baymax! S01E06|ANIMAÇÃO | ANIMAÇÃO
+S|Baymax! S01E05|ANIMAÇÃO | ANIMAÇÃO
+S|Baymax! S01E04|ANIMAÇÃO | ANIMAÇÃO
+S|Baymax! S01E03|ANIMAÇÃO | ANIMAÇÃO
+S|Baymax! S01E02|ANIMAÇÃO | ANIMAÇÃO
+S|Baymax! S01E01|ANIMAÇÃO | ANIMAÇÃO
+S|Good Trouble S04E12|SERIES | PRIME VIDEO
+S|Good Trouble S04E11|SERIES | PRIME VIDEO
+S|Good Trouble S04E10|SERIES | PRIME VIDEO
+S|Good Trouble S04E09|SERIES | PRIME VIDEO
+S|Good Trouble S04E08|SERIES | PRIME VIDEO
+S|Good Trouble S04E07|SERIES | PRIME VIDEO
+S|Kaguya-sama: Love Is War S03E13|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E12|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E11|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E10|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E09|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E08|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E07|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E06|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E05|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E04|ANIMES | ANIMES
+S|Kaguya-sama: Love Is War S03E03|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E04|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E03|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E02|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E01|ANIMES | ANIMES
+S|Quem Governa o Mundo S01E40|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E39|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E38|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E37|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E35|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E34|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E33|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E32|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E31|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E30|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E29|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E28|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E27|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E26|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E25|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E24|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E23|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E22|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E21|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E20|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E19|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E18|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E16|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E15|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E14|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E13|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E11|DORAMAS | DORAMAS
+S|Quem Governa o Mundo S01E08|DORAMAS | DORAMAS
+S|Midas do Ferro-Velho S04E08|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E07|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E06|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E05|SERIES | NETFLIX
+S|Bem Juntinhos S02E10|SERIES | VARIADOS
+S|Bem Juntinhos S02E09|SERIES | VARIADOS
+S|Bem Juntinhos S02E08|SERIES | VARIADOS
+S|Bem Juntinhos S02E07|SERIES | VARIADOS
+S|Bem Juntinhos S02E06|SERIES | VARIADOS
+S|Bem Juntinhos S02E05|SERIES | VARIADOS
+S|Bem Juntinhos S02E04|SERIES | VARIADOS
+S|Bem Juntinhos S02E03|SERIES | VARIADOS
+S|Bem Juntinhos S02E02|SERIES | VARIADOS
+S|Devils S02E08|SERIES | VARIADOS
+S|Devils S02E07|SERIES | VARIADOS
+S|Devils S02E06|SERIES | VARIADOS
+S|Devils S02E05|SERIES | VARIADOS
+S|Devils S02E04|SERIES | VARIADOS
+S|Devils S02E03|SERIES | VARIADOS
+S|Devils S02E02|SERIES | VARIADOS
+S|Devils S02E01|SERIES | VARIADOS
+S|HIV 40 anos: AIDS e Suas Histórias S01E01|SERIES | VARIADOS
+S|Colosseum S01E02|SERIES | VARIADOS
+S|Colosseum S01E01|SERIES | VARIADOS
+S|(A)mar S01E10|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E09|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E08|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E07|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E06|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E05|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E04|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E03|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E02|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E01|ANIMAÇÃO | ANIMAÇÃO
+S|Overlord S04E03|ANIMES | ANIMES
+S|Overlord S04E02|ANIMES | ANIMES
+S|Overlord S04E01|ANIMES | ANIMES
+S|O Residente S05E23|SERIES | VARIADOS
+S|O Residente S05E22|SERIES | VARIADOS
+S|O Residente S05E21|SERIES | VARIADOS
+S|O Residente S05E20|SERIES | VARIADOS
+S|Badzaat S01E40|SERIES | VARIADOS
+S|Badzaat S01E39|SERIES | VARIADOS
+S|Badzaat S01E38|SERIES | VARIADOS
+S|Badzaat S01E37|SERIES | VARIADOS
+S|Badzaat S01E36|SERIES | VARIADOS
+S|Badzaat S01E35|SERIES | VARIADOS
+S|Badzaat S01E34|SERIES | VARIADOS
+S|Badzaat S01E33|SERIES | VARIADOS
+S|Badzaat S01E32|SERIES | VARIADOS
+S|Badzaat S01E31|SERIES | VARIADOS
+S|Badzaat S01E30|SERIES | VARIADOS
+S|Badzaat S01E29|SERIES | VARIADOS
+S|Badzaat S01E28|SERIES | VARIADOS
+S|Badzaat S01E27|SERIES | VARIADOS
+S|Badzaat S01E26|SERIES | VARIADOS
+S|Badzaat S01E25|SERIES | VARIADOS
+S|Badzaat S01E24|SERIES | VARIADOS
+S|Badzaat S01E23|SERIES | VARIADOS
+S|Badzaat S01E22|SERIES | VARIADOS
+S|Badzaat S01E21|SERIES | VARIADOS
+S|Badzaat S01E20|SERIES | VARIADOS
+S|Badzaat S01E19|SERIES | VARIADOS
+S|Badzaat S01E18|SERIES | VARIADOS
+S|Badzaat S01E17|SERIES | VARIADOS
+S|Badzaat S01E16|SERIES | VARIADOS
+S|Badzaat S01E15|SERIES | VARIADOS
+S|Cordélicos S01E01|ANIMAÇÃO | ANIMAÇÃO
+S|Como Criar um Quarto do Sexo S01E08|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E07|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E06|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E05|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E04|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E03|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E02|SERIES | NETFLIX
+S|Como Criar um Quarto do Sexo S01E01|SERIES | NETFLIX
+S|Doze Jurados S01E06|SERIES | VARIADOS
+S|Doze Jurados S01E05|SERIES | VARIADOS
+S|Doze Jurados S01E04|SERIES | VARIADOS
+S|Doze Jurados S01E03|SERIES | VARIADOS
+S|Doze Jurados S01E02|SERIES | VARIADOS
+S|Doze Jurados S01E01|SERIES | VARIADOS
+S|Disque Amiga para Matar S03E09|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E08|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E07|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E06|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E05|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E04|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E03|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E02|SERIES | NETFLIX
+S|Disque Amiga para Matar S03E01|SERIES | NETFLIX
+S|Brincando Com Fogo S06E10|SERIES | NETFLIX
+S|Brincando Com Fogo S06E09|SERIES | NETFLIX
+S|Brincando Com Fogo S06E08|SERIES | NETFLIX
+S|Yamishibai Japanese Ghost Stories S13E13|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E12|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E11|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E10|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E09|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E08|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E07|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E06|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E05|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E04|ANIMES | ANIMES
+S|Yamishibai Japanese Ghost Stories S13E03|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S03E24|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S03E23|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S03E22|ANIMES | ANIMES
+S|That Time I Got Reincarnated as a Slime S03E21|ANIMES | ANIMES
+S|Até que se Prove o Contrário S02E10|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E09|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E08|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E07|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E06|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E05|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E04|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E03|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E02|SERIES | DISNEY+
+S|Até que se Prove o Contrário S02E01|SERIES | DISNEY+
+S|Bem-vindos ao Wrexham S01E16|SERIES | DISNEY+
+S|Abbott Elementary S04E02|SERIES | DISNEY+
+S|Abbott Elementary S04E01|SERIES | DISNEY+
+S|9-1-1 S10E05|SERIES | DISNEY+
+S|Boruto: Naruto Next Generations S01E277|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E275|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E273|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E272|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E271|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E270|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E269|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E268|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E267|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E266|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E265|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E264|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E263|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E262|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E261|ANIMES | ANIMES
+S|Boruto: Naruto Next Generations S01E260|ANIMES | ANIMES
+S|Hudson & Rex S05E10|SERIES | VARIADOS
+S|Hudson & Rex S05E08|SERIES | VARIADOS
+S|Hudson & Rex S05E07|SERIES | VARIADOS
+S|Hudson & Rex S05E06|SERIES | VARIADOS
+S|Hudson & Rex S05E05|SERIES | VARIADOS
+S|Hudson & Rex S05E04|SERIES | VARIADOS
+S|Hudson & Rex S05E03|SERIES | VARIADOS
+S|Hudson & Rex S05E02|SERIES | VARIADOS
+S|Hudson & Rex S05E01|SERIES | VARIADOS
+S|Lei e Ordem Toronto Intencao Criminal S02E09|SERIES | PRIME VIDEO
+S|Lei e Ordem Toronto Intencao Criminal S02E08|SERIES | PRIME VIDEO
+S|Por Você S01E115|SERIES | LANÇAMENTO
+S|Only Murders in the Building S06E06|SERIES | DISNEY+
+S|Quem Ama Cuida S01E191|SERIES | LANÇAMENTO
+S|Lá na Minha Terra S01E42|SERIES | LANÇAMENTO
+S|A Record of a Mortal’s Journey to Immortality S01E124|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E123|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E122|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E121|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E120|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E119|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E118|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E117|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E116|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E115|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E114|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E113|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E112|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E72|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E71|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E70|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E69|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E68|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E67|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E66|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E65|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E64|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E63|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E62|ANIMES | ANIMES
+S|A Record of a Mortal’s Journey to Immortality S01E61|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E100|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E99|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E98|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E97|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E96|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E95|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E94|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E93|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E92|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E91|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E90|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E89|ANIMES | ANIMES
+S|Dragon Quest: A Aventura de Dai S01E88|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E129|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E128|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E127|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E126|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E125|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E124|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E123|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E122|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E121|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E120|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E119|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E118|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E35|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E33|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E32|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E31|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E30|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E29|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E28|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E27|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E26|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E25|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E24|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E23|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E22|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E21|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E20|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E19|ANIMES | ANIMES
+S|Yu-Gi-Oh! Go Rush!! S01E18|ANIMES | ANIMES
+S|Hitori No Shita - The Outcast S05E01|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E08|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E06|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E05|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E04|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E03|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E02|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E01|ANIMES | ANIMES
+S|Aşk ve Umut S01E101|NOVELAS | TURCAS
+S|Aşk ve Umut S01E82|NOVELAS | TURCAS
+S|Aşk ve Umut S01E74|NOVELAS | TURCAS
+S|Aşk ve Umut S01E73|NOVELAS | TURCAS
+S|Aşk ve Umut S01E72|NOVELAS | TURCAS
+S|Aşk ve Umut S01E57|NOVELAS | TURCAS
+S|Aşk ve Umut S01E53|NOVELAS | TURCAS
+S|Aşk ve Umut S01E48|NOVELAS | TURCAS
+S|Aşk ve Umut S01E44|NOVELAS | TURCAS
+S|Aşk ve Umut S01E43|NOVELAS | TURCAS
+S|Aşk ve Umut S01E42|NOVELAS | TURCAS
+S|Aşk ve Umut S01E40|NOVELAS | TURCAS
+S|Aşk ve Umut S01E39|NOVELAS | TURCAS
+S|Aşk ve Umut S01E38|NOVELAS | TURCAS
+S|Aşk ve Umut S01E37|NOVELAS | TURCAS
+S|Aşk ve Umut S01E36|NOVELAS | TURCAS
+S|Aşk ve Umut S01E35|NOVELAS | TURCAS
+S|Aşk ve Umut S01E34|NOVELAS | TURCAS
+S|Aşk ve Umut S01E33|NOVELAS | TURCAS
+S|Aşk ve Umut S01E32|NOVELAS | TURCAS
+S|Aşk ve Umut S01E31|NOVELAS | TURCAS
+S|Aşk ve Umut S01E30|NOVELAS | TURCAS
+S|Aşk ve Umut S01E29|NOVELAS | TURCAS
+S|Aşk ve Umut S01E27|NOVELAS | TURCAS
+S|Aşk ve Umut S01E26|NOVELAS | TURCAS
+S|Aşk ve Umut S01E25|NOVELAS | TURCAS
+S|Aşk ve Umut S01E24|NOVELAS | TURCAS
+S|Aşk ve Umut S01E23|NOVELAS | TURCAS
+S|Aşk ve Umut S01E22|NOVELAS | TURCAS
+S|Aşk ve Umut S01E21|NOVELAS | TURCAS
+S|Aşk ve Umut S01E20|NOVELAS | TURCAS
+S|Aşk ve Umut S01E19|NOVELAS | TURCAS
+S|Aşk ve Umut S01E18|NOVELAS | TURCAS
+S|Aşk ve Umut S01E17|NOVELAS | TURCAS
+S|Aşk ve Umut S01E16|NOVELAS | TURCAS
+S|Aşk ve Umut S01E15|NOVELAS | TURCAS
+S|Aşk ve Umut S01E14|NOVELAS | TURCAS
+S|Aşk ve Umut S01E13|NOVELAS | TURCAS
+S|Aşk ve Umut S01E12|NOVELAS | TURCAS
+S|Aşk ve Umut S01E11|NOVELAS | TURCAS
+S|Aşk ve Umut S01E10|NOVELAS | TURCAS
+S|Aşk ve Umut S01E09|NOVELAS | TURCAS
+S|Aşk ve Umut S01E08|NOVELAS | TURCAS
+S|Aşk ve Umut S01E07|NOVELAS | TURCAS
+S|Aşk ve Umut S01E06|NOVELAS | TURCAS
+S|Aşk ve Umut S01E05|NOVELAS | TURCAS
+S|Aşk ve Umut S01E04|NOVELAS | TURCAS
+S|Aşk ve Umut S01E03|NOVELAS | TURCAS
+S|Aşk ve Umut S01E02|NOVELAS | TURCAS
+S|Aşk ve Umut S01E01|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E19|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E14|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E13|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E12|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E11|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E10|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E09|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E08|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E07|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E06|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E05|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E04|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E03|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E02|NOVELAS | TURCAS
+S|Sol da Minha Vida S01E01|NOVELAS | TURCAS
+S|O Gênio S01E05|NOVELAS | TURCAS
+S|O Gênio S01E04|NOVELAS | TURCAS
+S|O Gênio S01E03|NOVELAS | TURCAS
+S|O Gênio S01E02|NOVELAS | TURCAS
+S|O Gênio S01E01|NOVELAS | TURCAS
+S|PSYREN S01E07|SERIES | LANÇAMENTO
+S|Blue Box S01E03|ANIMES | ANIMES
+S|Blue Box S01E02|ANIMES | ANIMES
+S|Blue Box S01E01|ANIMES | ANIMES
+S|Golden Kamuy S04E06|ANIMES | ANIMES
+S|Golden Kamuy S04E05|ANIMES | ANIMES
+S|Golden Kamuy S04E04|ANIMES | ANIMES
+S|Golden Kamuy S04E03|ANIMES | ANIMES
+S|Golden Kamuy S04E02|ANIMES | ANIMES
+S|Golden Kamuy S04E01|ANIMES | ANIMES
+S|Became Invincible S01E09|ANIMES | ANIMES
+S|Became Invincible S01E08|ANIMES | ANIMES
+S|Became Invincible S01E07|ANIMES | ANIMES
+S|Became Invincible S01E06|ANIMES | ANIMES
+S|Became Invincible S01E05|ANIMES | ANIMES
+S|Dragon Raja S01E14|ANIMES | ANIMES
+S|Dragon Raja S01E13|ANIMES | ANIMES
+S|Dragon Raja S01E12|ANIMES | ANIMES
+S|Dragon Raja S01E11|ANIMES | ANIMES
+S|Dragon Raja S01E10|ANIMES | ANIMES
+S|Dragon Raja S01E09|ANIMES | ANIMES
+S|Dragon Raja S01E08|ANIMES | ANIMES
+S|Dragon Raja S01E07|ANIMES | ANIMES
+S|Dragon Raja S01E06|ANIMES | ANIMES
+S|Dragon Raja S01E05|ANIMES | ANIMES
+S|Dragon Raja S01E04|ANIMES | ANIMES
+S|Dragon Raja S01E03|ANIMES | ANIMES
+S|Dragon Raja S01E02|ANIMES | ANIMES
+S|Dragon Raja S01E01|ANIMES | ANIMES
+S|Blue Miburo S01E01|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E12|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E11|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E10|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E09|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E08|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E07|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E06|ANIMES | ANIMES
+S|My Wife Has No Emotion S01E05|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E12|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E11|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E10|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E09|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E08|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E07|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E06|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E05|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E04|ANIMES | ANIMES
+S|Poputepipikku S02E10|ANIMES | ANIMES
+S|Poputepipikku S02E09|ANIMES | ANIMES
+S|Poputepipikku S02E06|ANIMES | ANIMES
+S|Poputepipikku S02E05|ANIMES | ANIMES
+S|Poputepipikku S02E04|ANIMES | ANIMES
+S|Poputepipikku S02E03|ANIMES | ANIMES
+S|Poputepipikku S02E02|ANIMES | ANIMES
+S|Poputepipikku S02E01|ANIMES | ANIMES
+S|A Vida Secreta das Esposas Mórmons S01E08|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E07|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E06|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E05|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E04|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E03|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E02|SERIES | DISNEY+
+S|A Vida Secreta das Esposas Mórmons S01E01|SERIES | DISNEY+
+S|Good Trouble S04E17|SERIES | PRIME VIDEO
+S|Good Trouble S04E16|SERIES | PRIME VIDEO
+S|Good Trouble S04E15|SERIES | PRIME VIDEO
+S|Good Trouble S04E14|SERIES | PRIME VIDEO
+S|Good Trouble S04E13|SERIES | PRIME VIDEO
+S|What If S01E05|SERIES | VARIADOS
+S|What If S01E04|SERIES | VARIADOS
+S|What If S01E03|SERIES | VARIADOS
+S|What If S01E02|SERIES | VARIADOS
+S|What If S01E01|SERIES | VARIADOS
+S|CODE GEASS: Rozé da Reconquista S01E12|ANIMES | ANIMES
+S|CODE GEASS: Rozé da Reconquista S01E11|ANIMES | ANIMES
+S|CODE GEASS: Rozé da Reconquista S01E10|ANIMES | ANIMES
+S|CODE GEASS: Rozé da Reconquista S01E09|ANIMES | ANIMES
+S|CODE GEASS: Rozé da Reconquista S01E08|ANIMES | ANIMES
+S|CODE GEASS: Rozé da Reconquista S01E07|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E23|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E22|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E21|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E20|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E19|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E18|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E17|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E16|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E15|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E14|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E13|ANIMES | ANIMES
+S|Como Você Se Atreve? S01E12|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E13|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E12|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E11|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E10|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E09|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E08|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E07|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E06|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E05|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E03|ANIMES | ANIMES
+S|Sword Art Online Alternative: Gun Gale Online S02E02|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E12|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E11|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E10|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E09|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E08|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E07|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E06|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E05|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E04|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E10|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E09|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E07|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E06|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E05|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E04|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E03|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E02|ANIMES | ANIMES
+S|Berserk: The Golden Age Arc - Memorial Edition S01E01|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E13|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E12|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E11|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E10|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E09|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E08|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E07|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E06|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E05|ANIMES | ANIMES
+S|Quality Assurance in Another World S01E04|ANIMES | ANIMES
+S|Chai Chai S01E13|NOVELAS | INDIANAS
+S|Chai Chai S01E04|NOVELAS | INDIANAS
+S|Três Espiãs Demais! S07E16|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E15|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E14|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E13|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E12|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E11|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E10|ANIMAÇÃO | ANIMAÇÃO
+S|Três Espiãs Demais! S07E09|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E24|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E23|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E22|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E21|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E20|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E19|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E18|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E17|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E16|ANIMAÇÃO | ANIMAÇÃO
+S|Supergatinhos S02E15|ANIMAÇÃO | ANIMAÇÃO
+S|Midas do Ferro-Velho S04E04|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E03|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E02|SERIES | NETFLIX
+S|Midas do Ferro-Velho S04E01|SERIES | NETFLIX
+S|Pennyworth: A Origem de Alfred S03E08|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E07|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E06|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E05|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E04|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E03|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E02|SERIES | VARIADOS
+S|Pennyworth: A Origem de Alfred S03E01|SERIES | VARIADOS
+S|A Jornada Heroica do Príncipe Ivandoé S01E06|ANIMAÇÃO | ANIMAÇÃO
+S|Barras Invisíveis S01E08|SERIES | VARIADOS
+S|Barras Invisíveis S01E07|SERIES | VARIADOS
+S|Barras Invisíveis S01E06|SERIES | VARIADOS
+S|Barras Invisíveis S01E05|SERIES | VARIADOS
+S|Barras Invisíveis S01E04|SERIES | VARIADOS
+S|Barras Invisíveis S01E03|SERIES | VARIADOS
+S|Barras Invisíveis S01E02|SERIES | VARIADOS
+S|Barras Invisíveis S01E01|SERIES | VARIADOS
+S|Colosseum S01E08|SERIES | VARIADOS
+S|Colosseum S01E07|SERIES | VARIADOS
+S|Colosseum S01E06|SERIES | VARIADOS
+S|Colosseum S01E05|SERIES | VARIADOS
+S|Colosseum S01E04|SERIES | VARIADOS
+S|Colosseum S01E03|SERIES | VARIADOS
+S|NieR:Automata Ver1.1a S01E24|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E23|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E22|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E21|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E20|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E19|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E18|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E17|ANIMES | ANIMES
+S|The Fable S01E24|ANIMES | ANIMES
+S|The Fable S01E23|ANIMES | ANIMES
+S|The Fable S01E22|ANIMES | ANIMES
+S|The Fable S01E21|ANIMES | ANIMES
+S|The Fable S01E20|ANIMES | ANIMES
+S|The Fable S01E19|ANIMES | ANIMES
+S|The Fable S01E18|ANIMES | ANIMES
+S|The Fable S01E17|ANIMES | ANIMES
+S|(A)mar S01E15|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E14|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E13|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E12|ANIMAÇÃO | ANIMAÇÃO
+S|(A)mar S01E11|ANIMAÇÃO | ANIMAÇÃO
+S|Murder in a Small Town S01E04|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E03|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E02|SERIES | PRIME VIDEO
+S|Murder in a Small Town S01E01|SERIES | PRIME VIDEO
+S|Wistoria Wand and Sword S01E04|ANIMES | ANIMES
+S|Overlord S04E13|ANIMES | ANIMES
+S|Overlord S04E12|ANIMES | ANIMES
+S|Overlord S04E11|ANIMES | ANIMES
+S|Overlord S04E10|ANIMES | ANIMES
+S|Overlord S04E09|ANIMES | ANIMES
+S|Overlord S04E08|ANIMES | ANIMES
+S|Overlord S04E07|ANIMES | ANIMES
+S|Overlord S04E06|ANIMES | ANIMES
+S|Overlord S04E05|ANIMES | ANIMES
+S|Overlord S04E04|ANIMES | ANIMES
+S|Pantanal S01E131|NOVELAS | BRASILEIRAS
+S|Bleach S02E08|ANIMES | ANIMES
+S|Bleach S02E07|ANIMES | ANIMES
+S|Bleach S02E05|ANIMES | ANIMES
+S|Bleach S02E04|ANIMES | ANIMES
+S|Bleach S02E03|ANIMES | ANIMES
+S|Bleach S02E02|ANIMES | ANIMES
+S|Bleach S02E01|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E52|ANIMES | ANIMES
+S|Rezero Starting Life in Another World S01E51|ANIMES | ANIMES
+S|O Residente S06E07|SERIES | VARIADOS
+S|O Residente S06E06|SERIES | VARIADOS
+S|O Residente S06E05|SERIES | VARIADOS
+S|O Residente S06E04|SERIES | VARIADOS
+S|O Residente S06E03|SERIES | VARIADOS
+S|O Residente S06E02|SERIES | VARIADOS
+S|O Residente S06E01|SERIES | VARIADOS
+S|Wonderful Precure! S01E26|ANIMES | ANIMES
+S|Badzaat S01E44|SERIES | VARIADOS
+S|Badzaat S01E43|SERIES | VARIADOS
+S|Badzaat S01E42|SERIES | VARIADOS
+S|Badzaat S01E41|SERIES | VARIADOS
+S|Lontras Citadinas S01E01|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E07|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E06|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E05|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E04|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E03|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E02|SERIES | VARIADOS
+S|Operação Fronteira: Itália S01E01|SERIES | VARIADOS
+S|The Grand Tour S06E01|SERIES | PRIME VIDEO
+S|The Grand Tour S05E01|SERIES | PRIME VIDEO
+S|Baixo Custo S01E03|SERIES | VARIADOS
+S|Casamento às Cegas: México S01E11|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E10|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E09|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E08|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E07|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E06|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E05|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E04|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E03|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E02|SERIES | NETFLIX
+S|Casamento às Cegas: México S01E01|SERIES | NETFLIX
+S|Doze Jurados S01E10|SERIES | VARIADOS
+S|Doze Jurados S01E09|SERIES | VARIADOS
+S|Doze Jurados S01E08|SERIES | VARIADOS
+S|Doze Jurados S01E07|SERIES | VARIADOS
 S|Yamishibai Japanese Ghost Stories S14E13|ANIMES | ANIMES
 S|Yamishibai Japanese Ghost Stories S14E12|ANIMES | ANIMES
 S|Yamishibai Japanese Ghost Stories S14E11|ANIMES | ANIMES
@@ -92904,7 +93621,7 @@ S|Jagamae Sangeetham [L] S01E01|SERIES | LEGENDADO
 S|Harutora-kun [L] S01E04|SERIES | LEGENDADO
 S|Harutora-kun [L] S01E03|SERIES | LEGENDADO
 S|Harutora-kun [L] S01E02|SERIES | LEGENDADO
-S|Berserk: The Golden Age Arc - Memorial Edition [L] S01E01|SERIES | LEGENDADO
+S|Berserk: The Golden Age Arc - Memorial Edition S01E01|ANIMES | ANIMES
 S|Casos Arquivados [L] S07E15|SERIES | LEGENDADO
 S|Alone Australia [L] S04E09|SERIES | LEGENDADO
 S|I'm an All-Works Maid (And Proud of It)! S01E11|SERIES | LANÇAMENTO
@@ -102740,18 +103457,18 @@ S|Flor [L] S02E04|SERIES | LEGENDADO
 S|Flor [L] S02E03|SERIES | LEGENDADO
 S|Flor [L] S02E02|SERIES | LEGENDADO
 S|Flor [L] S02E01|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E12|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E11|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E10|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E09|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E08|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E07|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E06|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E05|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E04|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E03|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E02|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S02E01|SERIES | LEGENDADO
+S|Kage no Jitsuryokusha ni Naritakute S02E12|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E11|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E10|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E09|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E08|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E07|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E06|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E05|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E04|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E03|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E02|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S02E01|ANIMES | ANIMES
 S|Onmyo Kaiten Re:Birth Verse S01E12|ANIMES | ANIMES
 S|Onmyo Kaiten Re:Birth Verse S01E11|ANIMES | ANIMES
 S|Onmyo Kaiten Re:Birth Verse S01E10|ANIMES | ANIMES
@@ -112476,19 +113193,19 @@ S|Motorvalley S01E01|SERIES | LANÇAMENTO
 S|Its Not Like That [L] S01E03|SERIES | LEGENDADO
 S|Its Not Like That [L] S01E02|SERIES | LEGENDADO
 S|Its Not Like That [L] S01E01|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E13|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E12|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E11|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E10|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E09|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E08|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E07|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E06|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E05|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E04|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E03|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E02|SERIES | LEGENDADO
-S|Shoot Goal to the Future [L] S01E01|SERIES | LEGENDADO
+S|Shoot! Goal to the Future S01E13|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E12|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E11|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E10|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E09|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E08|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E07|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E06|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E05|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E04|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E03|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E02|ANIMES | ANIMES
+S|Shoot! Goal to the Future S01E01|ANIMES | ANIMES
 S|Skate-Leading Stars S01E12|ANIMES | ANIMES
 S|Skate-Leading Stars S01E11|ANIMES | ANIMES
 S|Skate-Leading Stars S01E10|ANIMES | ANIMES
@@ -112585,18 +113302,18 @@ S|Shironeko Project: Zero Chronicle S01E04|ANIMES | ANIMES
 S|Shironeko Project: Zero Chronicle S01E03|ANIMES | ANIMES
 S|Shironeko Project: Zero Chronicle S01E02|ANIMES | ANIMES
 S|Shironeko Project: Zero Chronicle S01E01|ANIMES | ANIMES
-S|Smile of the Arsnotoria the Animation [L] S01E12|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E11|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E10|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E09|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E08|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E07|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E06|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E05|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E04|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E03|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E02|SERIES | LEGENDADO
-S|Smile of the Arsnotoria the Animation [L] S01E01|SERIES | LEGENDADO
+S|Smile of the Arsnotoria the Animation S01E12|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E11|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E10|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E09|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E08|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E07|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E06|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E05|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E04|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E03|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E02|ANIMES | ANIMES
+S|Smile of the Arsnotoria the Animation S01E01|ANIMES | ANIMES
 S|Yo Gabba Gabbalandia S01E10|SERIES | APPLE TV+
 S|Yo Gabba Gabbalandia S01E09|SERIES | APPLE TV+
 S|Yo Gabba Gabbalandia S01E08|SERIES | APPLE TV+
@@ -172970,18 +173687,18 @@ S|As Megamarcas que Mudaram o Mundo S01E04|SERIES | DISNEY+
 S|As Megamarcas que Mudaram o Mundo S01E03|SERIES | DISNEY+
 S|As Megamarcas que Mudaram o Mundo S01E02|SERIES | DISNEY+
 S|As Megamarcas que Mudaram o Mundo S01E01|SERIES | DISNEY+
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E12|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E11|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E10|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E09|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E08|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E07|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E06|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E05|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E04|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E03|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E02|SERIES | LEGENDADO
-S|The Ossan Newbie Adventurer Trained to Death by the Most Powerful Party Became Invincible [L] S01E01|SERIES | LEGENDADO
+S|Became Invincible S01E12|ANIMES | ANIMES
+S|Became Invincible S01E11|ANIMES | ANIMES
+S|Became Invincible S01E10|ANIMES | ANIMES
+S|Became Invincible S01E09|ANIMES | ANIMES
+S|Became Invincible S01E08|ANIMES | ANIMES
+S|Became Invincible S01E07|ANIMES | ANIMES
+S|Became Invincible S01E06|ANIMES | ANIMES
+S|Became Invincible S01E05|ANIMES | ANIMES
+S|Became Invincible S01E04|ANIMES | ANIMES
+S|Became Invincible S01E03|ANIMES | ANIMES
+S|Became Invincible S01E02|ANIMES | ANIMES
+S|Became Invincible S01E01|ANIMES | ANIMES
 S|Sera Que Era o Amor [L] S01E10|SERIES | LEGENDADO
 S|Sera Que Era o Amor [L] S01E09|SERIES | LEGENDADO
 S|Sera Que Era o Amor [L] S01E08|SERIES | LEGENDADO
@@ -265810,32 +266527,32 @@ S|American Rust [L] S01E04|SERIES | LEGENDADO
 S|American Rust [L] S01E03|SERIES | LEGENDADO
 S|American Rust [L] S01E02|SERIES | LEGENDADO
 S|American Rust [L] S01E01|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E26|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E25|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E24|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E23|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E22|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E21|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E20|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E19|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E18|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E17|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E16|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E15|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E14|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E13|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E12|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E11|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E10|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E09|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E08|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E07|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E06|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E05|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E04|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E03|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E02|SERIES | LEGENDADO
-S|Wonderful Precure [L] S01E01|SERIES | LEGENDADO
+S|Wonderful Precure! S01E26|ANIMES | ANIMES
+S|Wonderful Precure! S01E25|ANIMES | ANIMES
+S|Wonderful Precure! S01E24|ANIMES | ANIMES
+S|Wonderful Precure! S01E23|ANIMES | ANIMES
+S|Wonderful Precure! S01E22|ANIMES | ANIMES
+S|Wonderful Precure! S01E21|ANIMES | ANIMES
+S|Wonderful Precure! S01E20|ANIMES | ANIMES
+S|Wonderful Precure! S01E19|ANIMES | ANIMES
+S|Wonderful Precure! S01E18|ANIMES | ANIMES
+S|Wonderful Precure! S01E17|ANIMES | ANIMES
+S|Wonderful Precure! S01E16|ANIMES | ANIMES
+S|Wonderful Precure! S01E15|ANIMES | ANIMES
+S|Wonderful Precure! S01E14|ANIMES | ANIMES
+S|Wonderful Precure! S01E13|ANIMES | ANIMES
+S|Wonderful Precure! S01E12|ANIMES | ANIMES
+S|Wonderful Precure! S01E11|ANIMES | ANIMES
+S|Wonderful Precure! S01E10|ANIMES | ANIMES
+S|Wonderful Precure! S01E09|ANIMES | ANIMES
+S|Wonderful Precure! S01E08|ANIMES | ANIMES
+S|Wonderful Precure! S01E07|ANIMES | ANIMES
+S|Wonderful Precure! S01E06|ANIMES | ANIMES
+S|Wonderful Precure! S01E05|ANIMES | ANIMES
+S|Wonderful Precure! S01E04|ANIMES | ANIMES
+S|Wonderful Precure! S01E03|ANIMES | ANIMES
+S|Wonderful Precure! S01E02|ANIMES | ANIMES
+S|Wonderful Precure! S01E01|ANIMES | ANIMES
 S|Viver para Dancar [L] S01E05|SERIES | LEGENDADO
 S|Viver para Dancar [L] S01E04|SERIES | LEGENDADO
 S|Viver para Dancar [L] S01E03|SERIES | LEGENDADO
@@ -266207,18 +266924,18 @@ S|Alya Sometimes Hides Her Feelings in Russian [L] S01E04|SERIES | LEGENDADO
 S|Alya Sometimes Hides Her Feelings in Russian [L] S01E03|SERIES | LEGENDADO
 S|Alya Sometimes Hides Her Feelings in Russian [L] S01E02|SERIES | LEGENDADO
 S|Alya Sometimes Hides Her Feelings in Russian [L] S01E01|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E12|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E11|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E10|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E09|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E08|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E07|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E06|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E05|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E04|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E03|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E02|SERIES | LEGENDADO
-S|VTuber Legend How I Went Viral after Forgetting to Turn Off My Stream [L] S01E01|SERIES | LEGENDADO
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E12|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E11|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E10|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E09|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E08|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E07|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E06|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E05|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E04|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E03|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E02|ANIMES | ANIMES
+S|VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream S01E01|ANIMES | ANIMES
 S|YATAGARASU The Raven Does Not Choose Its Master [L] S01E20|SERIES | LEGENDADO
 S|YATAGARASU The Raven Does Not Choose Its Master [L] S01E19|SERIES | LEGENDADO
 S|YATAGARASU The Raven Does Not Choose Its Master [L] S01E18|SERIES | LEGENDADO
@@ -266487,30 +267204,30 @@ S|Spice and Wolf MERCHANT MEETS THE WISE WOLF [L] S01E04|SERIES | LEGENDADO
 S|Spice and Wolf MERCHANT MEETS THE WISE WOLF [L] S01E03|SERIES | LEGENDADO
 S|Spice and Wolf MERCHANT MEETS THE WISE WOLF [L] S01E02|SERIES | LEGENDADO
 S|Spice and Wolf MERCHANT MEETS THE WISE WOLF [L] S01E01|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E24|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E23|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E22|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E21|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E20|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E19|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E18|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E17|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E16|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E15|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E14|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E13|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E12|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E11|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E10|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E09|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E08|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E07|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E06|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E05|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E04|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E03|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E02|SERIES | LEGENDADO
-S|NieR:Automata Ver1.1a [L] S01E01|SERIES | LEGENDADO
+S|NieR:Automata Ver1.1a S01E24|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E23|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E22|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E21|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E20|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E19|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E18|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E17|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E16|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E15|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E14|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E13|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E12|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E11|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E10|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E09|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E08|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E07|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E06|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E05|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E04|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E03|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E02|ANIMES | ANIMES
+S|NieR:Automata Ver1.1a S01E01|ANIMES | ANIMES
 S|The Kings Avatar [L] S01E40|SERIES | LEGENDADO
 S|The Kings Avatar [L] S01E39|SERIES | LEGENDADO
 S|The Kings Avatar [L] S01E38|SERIES | LEGENDADO
@@ -269402,26 +270119,26 @@ S|Berserk S01E04|ANIMES | ANIMES
 S|Berserk S01E03|ANIMES | ANIMES
 S|Berserk S01E02|ANIMES | ANIMES
 S|Berserk S01E01|ANIMES | ANIMES
-S|The Eminence in Shadow [L] S01E20|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E19|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E18|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E17|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E16|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E15|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E14|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E13|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E12|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E11|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E10|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E09|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E08|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E07|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E06|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E05|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E04|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E03|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E02|SERIES | LEGENDADO
-S|The Eminence in Shadow [L] S01E01|SERIES | LEGENDADO
+S|Kage no Jitsuryokusha ni Naritakute S01E20|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E19|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E18|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E17|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E16|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E15|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E14|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E13|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E12|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E11|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E10|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E09|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E08|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E07|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E06|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E05|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E04|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E03|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E02|ANIMES | ANIMES
+S|Kage no Jitsuryokusha ni Naritakute S01E01|ANIMES | ANIMES
 S|Medaka Kuroiwa is Impervious to My Charms [L] S01E12|SERIES | LEGENDADO
 S|Medaka Kuroiwa is Impervious to My Charms [L] S01E11|SERIES | LEGENDADO
 S|Medaka Kuroiwa is Impervious to My Charms [L] S01E10|SERIES | LEGENDADO

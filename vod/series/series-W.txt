@@ -1,6 +1,13 @@
 WARNER CHANNEL SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438243|https://img.onetv.plus/icones_channels/Warner_HD.png
 WARNER CHANNEL HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438241|https://img.onetv.plus/icones_channels/Warner_HD.png
 WARNER CHANNEL FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438239|https://img.onetv.plus/icones_channels/Warner_HD.png
+What If S01E05|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434081.mp4|https://image.tmdb.org/t/p/w300/oBn2RIq8OD4GH83siMM8F0TO2jc.jpg
+What If S01E04|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434080.mp4|https://image.tmdb.org/t/p/w300/7Dpx1cESzOG9lJ6kNqtNjb6tg8L.jpg
+What If S01E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434079.mp4|https://image.tmdb.org/t/p/w300/vexkqHSpuLczzCKLAgfdoIEuLgs.jpg
+What If S01E02|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434078.mp4|https://image.tmdb.org/t/p/w300/so8H29K4FXhLKelu9HAdvrmI3Cf.jpg
+What If S01E01|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434077.mp4|https://image.tmdb.org/t/p/w300/7eOp8Vl5soGWV7CwaQcfuXfnmUx.jpg
+Wistoria Wand and Sword S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433947.mp4|https://image.tmdb.org/t/p/w300/7oiqWAFQv4vlkuABNvBdz3FIUUu.jpg
+Wonderful Precure! S01E26|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433919.mp4|https://image.tmdb.org/t/p/w300/fxRwEPcczD6H9VizzusUoEyQKg7.jpg
 When You Can Warble? S01E07|SERIES | LANÇAMENTO|http://zzzip.lat:80/series/65689527/29278256/2433090.mp4|https://image.tmdb.org/t/p/w300/jbJwHSDVVF63nnYr4NCCJKLbaF.jpg
 Watari-kun's ****** Is about to Collapse S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433082.mp4|https://image.tmdb.org/t/p/w300/smWt5P3HfLh4YWGzRDnSmGSeoyS.jpg
 Watari-kun's ****** Is about to Collapse S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433081.mp4|https://image.tmdb.org/t/p/w300/1Oj0iAbRqmXninuheqR24m1XUcP.jpg
@@ -1599,32 +1606,32 @@ Wake Up Girl Zoo [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/656895
 Wake Up Girl Zoo [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1901824.mp4|https://image.tmdb.org/t/p/w300/t1GYR5wAmFbJDq9aRBVDLns3lXU.jpg
 World on a Wire [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1900036.mp4|https://image.tmdb.org/t/p/w300/eLQC1mkwOUI9lUXLM8l9Cd8zVo9.jpg
 World on a Wire [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1900035.mp4|https://image.tmdb.org/t/p/w300/iim5lIo2iU6pSc9DzGMKqqW0KHh.jpg
-Wonderful Precure [L] S01E26|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896610.mp4|https://image.tmdb.org/t/p/w300/fxRwEPcczD6H9VizzusUoEyQKg7.jpg
-Wonderful Precure [L] S01E25|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896609.mp4|https://image.tmdb.org/t/p/w300/iMq3nUFah0d75zSJGj4RwnwEMnn.jpg
-Wonderful Precure [L] S01E24|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896608.mp4|https://image.tmdb.org/t/p/w300/c3LCACAPlMzyRhLzsbQaOtF09r7.jpg
-Wonderful Precure [L] S01E23|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896607.mp4|https://image.tmdb.org/t/p/w300/baH4OxId3whki3PpIg5gzae6poT.jpg
-Wonderful Precure [L] S01E22|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896606.mp4|https://image.tmdb.org/t/p/w300/rEnRHhknYv61xajOa2pTj1awodP.jpg
-Wonderful Precure [L] S01E21|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896605.mp4|https://image.tmdb.org/t/p/w300/iOzJEuq4RqtKzRn2OoJgVKIA8B4.jpg
-Wonderful Precure [L] S01E20|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896604.mp4|https://image.tmdb.org/t/p/w300/yk4tXzoukHYy2iV1FcBsubL9GZD.jpg
-Wonderful Precure [L] S01E19|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896603.mp4|https://image.tmdb.org/t/p/w300/oKctVvKtc2r4xcRCZ9vdwEkly1z.jpg
-Wonderful Precure [L] S01E18|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896602.mp4|https://image.tmdb.org/t/p/w300/fgNPrsTbTlu7wTBmb1sEuDtXK7n.jpg
-Wonderful Precure [L] S01E17|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896601.mp4|https://image.tmdb.org/t/p/w300/9cB19bB4U8eENSP3LnIOMenUXt2.jpg
-Wonderful Precure [L] S01E16|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896600.mp4|https://image.tmdb.org/t/p/w300/dFGL1ud0pX9Uu1HUXmFfiX4A6Vr.jpg
-Wonderful Precure [L] S01E15|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896599.mp4|https://image.tmdb.org/t/p/w300/mzbkt9lmhfkZzMF06G728zHIHeS.jpg
-Wonderful Precure [L] S01E14|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896598.mp4|https://image.tmdb.org/t/p/w300/ctyTkWWVKAl4bqrHemQlBVRT9D3.jpg
-Wonderful Precure [L] S01E13|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896597.mp4|https://image.tmdb.org/t/p/w300/2b7Y2mDhZUE1Qv2ffCjgn3KbmQJ.jpg
-Wonderful Precure [L] S01E12|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896596.mp4|https://image.tmdb.org/t/p/w300/5YdqPCoS0zzVeHGo2d9y5BzTMHT.jpg
-Wonderful Precure [L] S01E11|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896595.mp4|https://image.tmdb.org/t/p/w300/6KO6Z2gOQri9nKtFWfNGqSSfbVB.jpg
-Wonderful Precure [L] S01E10|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896594.mp4|https://image.tmdb.org/t/p/w300/yNkZJRquKmgSblI6ozqSu32AAaW.jpg
-Wonderful Precure [L] S01E09|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896593.mp4|https://image.tmdb.org/t/p/w300/yErTXGrE9OaMfDQFxUUuXwvNUCJ.jpg
-Wonderful Precure [L] S01E08|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896592.mp4|https://image.tmdb.org/t/p/w300/mCQFzZRN4QtKudRAdTZlCJgDZes.jpg
-Wonderful Precure [L] S01E07|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896591.mp4|https://image.tmdb.org/t/p/w300/ldFSjSVTbVgu7628t4JiV3zXCcx.jpg
-Wonderful Precure [L] S01E06|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896590.mp4|https://image.tmdb.org/t/p/w300/eEw3H0kuD76zAIIbSxffhD7QAf1.jpg
-Wonderful Precure [L] S01E05|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896589.mp4|https://image.tmdb.org/t/p/w300/48lvbeDjWqoKUWAJ8XTK62rYLlb.jpg
-Wonderful Precure [L] S01E04|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896588.mp4|https://image.tmdb.org/t/p/w300/dMxYG3aAjUUlSKXAv6KA2UqaAgL.jpg
-Wonderful Precure [L] S01E03|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896587.mp4|https://image.tmdb.org/t/p/w300/4TqdqL4PIts4N2tAEM25PFrlFPL.jpg
-Wonderful Precure [L] S01E02|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896586.mp4|https://image.tmdb.org/t/p/w300/rZC30QMzaPIfBdLjBiJjNvhHnfG.jpg
-Wonderful Precure [L] S01E01|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1896585.mp4|https://image.tmdb.org/t/p/w300/5ibk4F4yxhyS8s7Ie6nvc3Sje4t.jpg
+Wonderful Precure! S01E26|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896610.mp4|https://image.tmdb.org/t/p/w300/fxRwEPcczD6H9VizzusUoEyQKg7.jpg
+Wonderful Precure! S01E25|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896609.mp4|https://image.tmdb.org/t/p/w300/iMq3nUFah0d75zSJGj4RwnwEMnn.jpg
+Wonderful Precure! S01E24|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896608.mp4|https://image.tmdb.org/t/p/w300/c3LCACAPlMzyRhLzsbQaOtF09r7.jpg
+Wonderful Precure! S01E23|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896607.mp4|https://image.tmdb.org/t/p/w300/baH4OxId3whki3PpIg5gzae6poT.jpg
+Wonderful Precure! S01E22|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896606.mp4|https://image.tmdb.org/t/p/w300/rEnRHhknYv61xajOa2pTj1awodP.jpg
+Wonderful Precure! S01E21|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896605.mp4|https://image.tmdb.org/t/p/w300/iOzJEuq4RqtKzRn2OoJgVKIA8B4.jpg
+Wonderful Precure! S01E20|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896604.mp4|https://image.tmdb.org/t/p/w300/yk4tXzoukHYy2iV1FcBsubL9GZD.jpg
+Wonderful Precure! S01E19|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896603.mp4|https://image.tmdb.org/t/p/w300/oKctVvKtc2r4xcRCZ9vdwEkly1z.jpg
+Wonderful Precure! S01E18|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896602.mp4|https://image.tmdb.org/t/p/w300/fgNPrsTbTlu7wTBmb1sEuDtXK7n.jpg
+Wonderful Precure! S01E17|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896601.mp4|https://image.tmdb.org/t/p/w300/9cB19bB4U8eENSP3LnIOMenUXt2.jpg
+Wonderful Precure! S01E16|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896600.mp4|https://image.tmdb.org/t/p/w300/dFGL1ud0pX9Uu1HUXmFfiX4A6Vr.jpg
+Wonderful Precure! S01E15|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896599.mp4|https://image.tmdb.org/t/p/w300/mzbkt9lmhfkZzMF06G728zHIHeS.jpg
+Wonderful Precure! S01E14|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896598.mp4|https://image.tmdb.org/t/p/w300/ctyTkWWVKAl4bqrHemQlBVRT9D3.jpg
+Wonderful Precure! S01E13|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896597.mp4|https://image.tmdb.org/t/p/w300/2b7Y2mDhZUE1Qv2ffCjgn3KbmQJ.jpg
+Wonderful Precure! S01E12|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896596.mp4|https://image.tmdb.org/t/p/w300/5YdqPCoS0zzVeHGo2d9y5BzTMHT.jpg
+Wonderful Precure! S01E11|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896595.mp4|https://image.tmdb.org/t/p/w300/6KO6Z2gOQri9nKtFWfNGqSSfbVB.jpg
+Wonderful Precure! S01E10|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896594.mp4|https://image.tmdb.org/t/p/w300/yNkZJRquKmgSblI6ozqSu32AAaW.jpg
+Wonderful Precure! S01E09|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896593.mp4|https://image.tmdb.org/t/p/w300/yErTXGrE9OaMfDQFxUUuXwvNUCJ.jpg
+Wonderful Precure! S01E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896592.mp4|https://image.tmdb.org/t/p/w300/mCQFzZRN4QtKudRAdTZlCJgDZes.jpg
+Wonderful Precure! S01E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896591.mp4|https://image.tmdb.org/t/p/w300/ldFSjSVTbVgu7628t4JiV3zXCcx.jpg
+Wonderful Precure! S01E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896590.mp4|https://image.tmdb.org/t/p/w300/eEw3H0kuD76zAIIbSxffhD7QAf1.jpg
+Wonderful Precure! S01E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896589.mp4|https://image.tmdb.org/t/p/w300/48lvbeDjWqoKUWAJ8XTK62rYLlb.jpg
+Wonderful Precure! S01E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896588.mp4|https://image.tmdb.org/t/p/w300/dMxYG3aAjUUlSKXAv6KA2UqaAgL.jpg
+Wonderful Precure! S01E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896587.mp4|https://image.tmdb.org/t/p/w300/4TqdqL4PIts4N2tAEM25PFrlFPL.jpg
+Wonderful Precure! S01E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896586.mp4|https://image.tmdb.org/t/p/w300/rZC30QMzaPIfBdLjBiJjNvhHnfG.jpg
+Wonderful Precure! S01E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/1896585.mp4|https://image.tmdb.org/t/p/w300/5ibk4F4yxhyS8s7Ie6nvc3Sje4t.jpg
 Whistle [L] S01E39|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1895075.mp4|https://image.tmdb.org/t/p/w300/jtKfYbatfSRdgr71oCQ0w1NDsAr.jpg
 Whistle [L] S01E38|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1895074.mp4|https://image.tmdb.org/t/p/w300/fb6u9mfH3db3G4TuCpPGBgrC13D.jpg
 Whistle [L] S01E37|SERIES | LEGENDADO|http://zzzip.lat:80/series/65689527/29278256/1895073.mp4|https://image.tmdb.org/t/p/w300/6xMecQS26OpyieaBkQmEICFsPXS.jpg

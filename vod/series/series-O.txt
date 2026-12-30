@@ -11,6 +11,43 @@ Ozark|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342996|https://image.
 Os Vingadores A Serie|24H | MARVEL|http://zzzip.lat:80/65689527/29278256/2343024|https://image.tmdb.org/t/p/w500/91RvfAB6xYQR60vOPXcWzWWafEW.png
 O Assassino em Série de Long Island (2021)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822000.mp4|https://image.tmdb.org/t/p/w500//lTRTHmMBoJAynzGC0VrutOpgph9.jpg
 Oitava Serie (2018)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1810160.mp4|https://image.tmdb.org/t/p/w500//5cXqKpHo2vydjnaYOGbYrKbqXk8.jpg
+Overlord S04E03|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2434433.mp4|https://image.tmdb.org/t/p/w300/nihWW8H0xwqMIRhVzghWZHVJN3J.jpg
+Overlord S04E02|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2434432.mp4|https://image.tmdb.org/t/p/w300/D2C1STGhW0v4fQLEpVFTXexb96.jpg
+Overlord S04E01|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2434431.mp4|https://image.tmdb.org/t/p/w300/iwkVCzzY3Z9utQKDIJbbRKR8QsJ.jpg
+O Residente S05E23|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434430.mp4|https://image.tmdb.org/t/p/w300/h4ICcsYHMSytvrlvLuvzA9iot2s.jpg
+O Residente S05E22|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434429.mp4|https://image.tmdb.org/t/p/w300/hWa6GrFc5ZcTdAZheljxeDf0ka0.jpg
+O Residente S05E21|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434428.mp4|https://image.tmdb.org/t/p/w300/AjB6JOSHQPtNaZTMGNfnZXzkB5Q.jpg
+O Residente S05E20|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2434427.mp4|https://image.tmdb.org/t/p/w300/amMsyBoP93bl6NeRMzDRmU9caFr.jpg
+Only Murders in the Building S06E06|SERIES | DISNEY+|http://zzzip.lat:80/series/65689527/29278256/2434297.mp4|https://image.tmdb.org/t/p/w500//xj4ku8rvX1sbnBzCuZykWX6x46z.jpg
+O Gênio S01E05|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2434154.mp4|https://image.tmdb.org/t/p/w300/4QjpCWibqQNhRAnIZ0l0iP0xrVE.jpg
+O Gênio S01E04|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2434153.mp4|https://image.tmdb.org/t/p/w300/r7sQqazwHzkmu1GPTZHV4ZqNStC.jpg
+O Gênio S01E03|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2434152.mp4|https://image.tmdb.org/t/p/w300/4H9y4yEzgE7U1t1lZ9gHQkqqAr.jpg
+O Gênio S01E02|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2434151.mp4|https://image.tmdb.org/t/p/w300/4bVqYsSA5oVKBJbHPqXX1OvgV62.jpg
+O Gênio S01E01|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2434150.mp4|https://image.tmdb.org/t/p/w300/4vEc0og9T6ZuLYpzp6oTJt1eAjK.jpg
+Overlord S04E13|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433946.mp4|https://image.tmdb.org/t/p/w300/qF8JQjzOawnS6LJp4JxIv2APDqi.jpg
+Overlord S04E12|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433945.mp4|https://image.tmdb.org/t/p/w300/u449dFidrESWD0cIw9nvEO8eLRo.jpg
+Overlord S04E11|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433944.mp4|https://image.tmdb.org/t/p/w300/t73YTLD7Wm7gD5ZgKjt5Xvavyne.jpg
+Overlord S04E10|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433943.mp4|https://image.tmdb.org/t/p/w300/4Fooq9uyPByLoClZbgq5kh0jh38.jpg
+Overlord S04E09|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433942.mp4|https://image.tmdb.org/t/p/w300/mM3GDYi4Zx2OjcmdLm5xdxhU78n.jpg
+Overlord S04E08|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433941.mp4|https://image.tmdb.org/t/p/w300/miWRzjH7KQOTwVs8JtwJvSFXDbI.jpg
+Overlord S04E07|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433940.mp4|https://image.tmdb.org/t/p/w300/gJ59fROhqNKmOmWTjDbWPaI5Ifu.jpg
+Overlord S04E06|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433939.mp4|https://image.tmdb.org/t/p/w300/cdKnnv4TT6WtqwlVi1mIJZhEd19.jpg
+Overlord S04E05|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433938.mp4|https://image.tmdb.org/t/p/w300/8EODEwH5P98cBhASmtEgrjydDEI.jpg
+Overlord S04E04|ANIMES | ANIMES|http://zzzip.lat:80/series/65689527/29278256/2433937.mp4|https://image.tmdb.org/t/p/w300/6JziYMFI5FA2Wi9Mzf1nrlt4QQ5.jpg
+O Residente S06E07|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433926.mp4|https://image.tmdb.org/t/p/w300/bvWFPe6GJssVDuT7iUWnN1M729M.jpg
+O Residente S06E06|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433925.mp4|https://image.tmdb.org/t/p/w300/5KM71ZUY9Tfd9Sk01TyzKCTXwDy.jpg
+O Residente S06E05|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433924.mp4|https://image.tmdb.org/t/p/w300/tb2H47gZ3I6jakzeCqDJnzBcbYQ.jpg
+O Residente S06E04|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433923.mp4|https://image.tmdb.org/t/p/w300/cukybUbuTT1FrCHG0DKchuk1Ljo.jpg
+O Residente S06E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433922.mp4|https://image.tmdb.org/t/p/w300/41PBBkqCdW7Bo73hQmz39kdAtuy.jpg
+O Residente S06E02|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433921.mp4|https://image.tmdb.org/t/p/w300/eoOBX5FdRL6L2ThKrhxSyrlw3d.jpg
+O Residente S06E01|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433920.mp4|https://image.tmdb.org/t/p/w300/1XCcPdafZYfjZFq1yc37Mzg21zP.jpg
+Operação Fronteira: Itália S01E07|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433913.mp4|https://image.tmdb.org/t/p/w300/vpv4LMn6XNoBibwQBHhDuFhWAkG.jpg
+Operação Fronteira: Itália S01E06|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433912.mp4|https://image.tmdb.org/t/p/w300/tLnwq9YLNTm3aKyPBoIEMXXQEIj.jpg
+Operação Fronteira: Itália S01E05|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433911.mp4|https://image.tmdb.org/t/p/w300/38Tup5fo6KLfzQnHT9heeNtQS0k.jpg
+Operação Fronteira: Itália S01E04|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433910.mp4|https://image.tmdb.org/t/p/w300/8T19JGvYvsvSBIHNXW8BsoJYJzb.jpg
+Operação Fronteira: Itália S01E03|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433909.mp4|https://image.tmdb.org/t/p/w300/cS6kXLKBuhgYmt6xjW44NXcQe1U.jpg
+Operação Fronteira: Itália S01E02|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433908.mp4|https://image.tmdb.org/t/p/w300/4X8BgwQr55EVs3S01HUm589eBTp.jpg
+Operação Fronteira: Itália S01E01|SERIES | VARIADOS|http://zzzip.lat:80/series/65689527/29278256/2433907.mp4|https://image.tmdb.org/t/p/w300/k9ExBy2pTx2WGOikNmjE48H9DyY.jpg
 O Gênio S01E30|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433671.mp4|https://image.tmdb.org/t/p/w300/dOOKk7XR9dszIpFH3ASqeZLRb8U.jpg
 O Gênio S01E29|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433670.mp4|https://image.tmdb.org/t/p/w300/8ClIt7DcwdVIwW8aBY1kJTEwLVU.jpg
 O Gênio S01E28|NOVELAS | TURCAS|http://zzzip.lat:80/series/65689527/29278256/2433669.mp4|https://image.tmdb.org/t/p/w300/unU5RseIpgvw6ZKR5mVcbQ9aIhB.jpg
