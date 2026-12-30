@@ -1,6 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="As Histórias das Histórias do Porchat (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//5T8wHbWC4DPTi2Ke8WDcpQUiIUp.jpg" group-title="LANÇAMENTO",As Histórias das Histórias do Porchat (2026)
+http://zzzip.lat:80/movie/65689527/29278256/2434368.mp4
+#EXTINF:-1 tvg-name="Primetime (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//lmrulvLbmaejTix1YaMxo1oGhH1.jpg" group-title="LANÇAMENTO",Primetime (2026)
+http://zzzip.lat:80/movie/65689527/29278256/2434367.mp4
+#EXTINF:-1 tvg-name="Ninguém Mexe com a Vovó (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//mefkaNjQdM4pSKN79Rp3se28OQn.jpg" group-title="LANÇAMENTO",Ninguém Mexe com a Vovó (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433857.mp4
 #EXTINF:-1 tvg-name="Batman: A Queda do Morcego - Parte 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//dVQprZjK7IRPcjhFp5awf4PWCCx.jpg" group-title="LANÇAMENTO",Batman: A Queda do Morcego - Parte 2 (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2433853.mp4
+#EXTINF:-1 tvg-name="Era Uma Vez Minha Mãe (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//yNuUFasXoOal2oRiYLzGEXqO5V5.jpg" group-title="LANÇAMENTO",Era Uma Vez Minha Mãe (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433760.mp4
+#EXTINF:-1 tvg-name="Marco: A Verdade Inventada (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//ytNzWOWFWAastAdgdbWptQDnqn4.jpg" group-title="LANÇAMENTO",Marco: A Verdade Inventada (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433746.mp4
 #EXTINF:-1 tvg-name="A Garota no Porão (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//b6ftf7urcngXPDK4i8wfzhLSqsG.jpg" group-title="LANÇAMENTO",A Garota no Porão (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2433172.mp4
 #EXTINF:-1 tvg-name="Um Estranho Não Tão Perfeito (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5cuQnsUMbed73gJUJEXhGAB6w6o.jpg" group-title="LANÇAMENTO",Um Estranho Não Tão Perfeito (2025)
@@ -1103,8 +1113,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2366438.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2366437.mp4
 #EXTINF:-1 tvg-name="Sultana (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/v0fFR4TGDpG42tSP3RlWpTGKXgR.jpg" group-title="LANÇAMENTO",Sultana (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2366436.mp4
-#EXTINF:-1 tvg-name="Marco A Verdade Inventada (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/ytNzWOWFWAastAdgdbWptQDnqn4.jpg" group-title="LANÇAMENTO",Marco A Verdade Inventada (2026)
-http://zzzip.lat:80/movie/65689527/29278256/2366356.mp4
 #EXTINF:-1 tvg-name="Emboscada Selvagem (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/aJc0Ej0mAIpNPoQh46oOnUQCqxE.jpg" group-title="LANÇAMENTO",Emboscada Selvagem (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2366354.mp4
 #EXTINF:-1 tvg-name="Um Retrato de Esperança (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//iWckl9hilVTIum7P0OSkwCeoBEh.jpg" group-title="LANÇAMENTO",Um Retrato de Esperança (2025)
@@ -1379,8 +1387,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2361194.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361188.mp4
 #EXTINF:-1 tvg-name="Um Goleiro Muito Improvavel (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/sxZL5hNC6sHxZTjSiVIQGY5VPik.jpg" group-title="LANÇAMENTO",Um Goleiro Muito Improvavel (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2361182.mp4
-#EXTINF:-1 tvg-name="Ninguem Mexe com a Vovo (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/mefkaNjQdM4pSKN79Rp3se28OQn.jpg" group-title="LANÇAMENTO",Ninguem Mexe com a Vovo (2026)
-http://zzzip.lat:80/movie/65689527/29278256/2361180.mp4
 #EXTINF:-1 tvg-name="Hamlet (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/njatIGrIlZCxB88UUBC2xgmfCNE.jpg" group-title="LANÇAMENTO",Hamlet (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2361178.mp4
 #EXTINF:-1 tvg-name="Escalando o Everest de Chinelos (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/5FsGF8LbFweTcFC9KRvjKykygm2.jpg" group-title="LANÇAMENTO",Escalando o Everest de Chinelos (2026)
@@ -1391,8 +1397,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2361164.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2361160.mp4
 #EXTINF:-1 tvg-name="Os Herois de Halyard (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/9ucwr6G90gLA08wIBbV8mY07E6h.jpg" group-title="LANÇAMENTO",Os Herois de Halyard (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2361156.mp4
-#EXTINF:-1 tvg-name="Era Uma Vez Minha Mae (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/yNuUFasXoOal2oRiYLzGEXqO5V5.jpg" group-title="LANÇAMENTO",Era Uma Vez Minha Mae (2026)
-http://zzzip.lat:80/movie/65689527/29278256/2361149.mp4
 #EXTINF:-1 tvg-name="Ruas da Gloria (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/dnkEWz5vd1VfdF4SyTVzloxHs4P.jpg" group-title="LANÇAMENTO",Ruas da Gloria (2026)
 http://zzzip.lat:80/movie/65689527/29278256/2361143.mp4
 #EXTINF:-1 tvg-name="Uma Tia da Pesada 2 (2026)" tvg-logo="https://image.tmdb.org/t/p/w500/a6wDcSN54Td0QVncPfTEl31Mfb6.jpg" group-title="LANÇAMENTO",Uma Tia da Pesada 2 (2026)

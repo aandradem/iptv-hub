@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Burial (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//c4D22vnat4DUm9a9TFPZ0abDEsc.jpg" group-title="GUERRA",Burial (2022)
+http://zzzip.lat:80/movie/65689527/29278256/2433879.mp4
 #EXTINF:-1 tvg-name="A Noiva Era Ele (1949)" tvg-logo="https://image.tmdb.org/t/p/w500//gwliIJs9TWlZAcp6k0cx0I81W5e.jpg" group-title="GUERRA",A Noiva Era Ele (1949)
 http://zzzip.lat:80/movie/65689527/29278256/2425867.mp4
 #EXTINF:-1 tvg-name="Águas Traiçoeiras (1951)" tvg-logo="https://image.tmdb.org/t/p/w500//w76x8HiPPzpnHiaZI7j7rRIk08I.jpg" group-title="GUERRA",Águas Traiçoeiras (1951)

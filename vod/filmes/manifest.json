@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44665,
+  "total_itens": 44672,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -350,7 +350,7 @@
     {
       "chave": "animacao_o",
       "arquivo": "animacao_o.json",
-      "quantidade": 151
+      "quantidade": 152
     },
     {
       "chave": "animacao_p",
@@ -415,7 +415,7 @@
     {
       "chave": "aventura_a",
       "arquivo": "aventura_a.json",
-      "quantidade": 170
+      "quantidade": 171
     },
     {
       "chave": "aventura_b",
@@ -670,7 +670,7 @@
     {
       "chave": "comedia_a",
       "arquivo": "comedia_a.json",
-      "quantidade": 244
+      "quantidade": 243
     },
     {
       "chave": "comedia_b",
@@ -680,12 +680,12 @@
     {
       "chave": "comedia_c",
       "arquivo": "comedia_c.json",
-      "quantidade": 95
+      "quantidade": 97
     },
     {
       "chave": "comedia_d",
       "arquivo": "comedia_d.json",
-      "quantidade": 96
+      "quantidade": 97
     },
     {
       "chave": "comedia_e",
@@ -700,7 +700,7 @@
     {
       "chave": "comedia_g",
       "arquivo": "comedia_g.json",
-      "quantidade": 25
+      "quantidade": 26
     },
     {
       "chave": "comedia_h",
@@ -725,32 +725,32 @@
     {
       "chave": "comedia_l",
       "arquivo": "comedia_l.json",
-      "quantidade": 51
+      "quantidade": 52
     },
     {
       "chave": "comedia_m",
       "arquivo": "comedia_m.json",
-      "quantidade": 128
+      "quantidade": 127
     },
     {
       "chave": "comedia_n",
       "arquivo": "comedia_n.json",
-      "quantidade": 54
+      "quantidade": 53
     },
     {
       "chave": "comedia_o",
       "arquivo": "comedia_o.json",
-      "quantidade": 228
+      "quantidade": 227
     },
     {
       "chave": "comedia_p",
       "arquivo": "comedia_p.json",
-      "quantidade": 75
+      "quantidade": 76
     },
     {
       "chave": "comedia_q",
       "arquivo": "comedia_q.json",
-      "quantidade": 35
+      "quantidade": 33
     },
     {
       "chave": "comedia_r",
@@ -765,17 +765,17 @@
     {
       "chave": "comedia_t",
       "arquivo": "comedia_t.json",
-      "quantidade": 121
+      "quantidade": 122
     },
     {
       "chave": "comedia_u",
       "arquivo": "comedia_u.json",
-      "quantidade": 99
+      "quantidade": 98
     },
     {
       "chave": "comedia_v",
       "arquivo": "comedia_v.json",
-      "quantidade": 43
+      "quantidade": 42
     },
     {
       "chave": "comedia_w",
@@ -1070,12 +1070,12 @@
     {
       "chave": "drama_c",
       "arquivo": "drama_c.json",
-      "quantidade": 107
+      "quantidade": 106
     },
     {
       "chave": "drama_d",
       "arquivo": "drama_d.json",
-      "quantidade": 79
+      "quantidade": 80
     },
     {
       "chave": "drama_e",
@@ -1090,7 +1090,7 @@
     {
       "chave": "drama_g",
       "arquivo": "drama_g.json",
-      "quantidade": 33
+      "quantidade": 32
     },
     {
       "chave": "drama_h",
@@ -1120,7 +1120,7 @@
     {
       "chave": "drama_m",
       "arquivo": "drama_m.json",
-      "quantidade": 121
+      "quantidade": 122
     },
     {
       "chave": "drama_n",
@@ -1135,12 +1135,12 @@
     {
       "chave": "drama_p",
       "arquivo": "drama_p.json",
-      "quantidade": 90
+      "quantidade": 91
     },
     {
       "chave": "drama_q",
       "arquivo": "drama_q.json",
-      "quantidade": 29
+      "quantidade": 30
     },
     {
       "chave": "drama_r",
@@ -1575,7 +1575,7 @@
     {
       "chave": "ficcao-cientifica_a",
       "arquivo": "ficcao-cientifica_a.json",
-      "quantidade": 195
+      "quantidade": 194
     },
     {
       "chave": "ficcao-cientifica_b",
@@ -1650,7 +1650,7 @@
     {
       "chave": "ficcao-cientifica_p",
       "arquivo": "ficcao-cientifica_p.json",
-      "quantidade": 58
+      "quantidade": 59
     },
     {
       "chave": "ficcao-cientifica_q",
@@ -2090,7 +2090,7 @@
     {
       "chave": "lancamento_a",
       "arquivo": "lancamento_a.json",
-      "quantidade": 137
+      "quantidade": 138
     },
     {
       "chave": "lancamento_b",
@@ -2165,7 +2165,7 @@
     {
       "chave": "lancamento_p",
       "arquivo": "lancamento_p.json",
-      "quantidade": 53
+      "quantidade": 54
     },
     {
       "chave": "lancamento_q",
@@ -2610,7 +2610,7 @@
     {
       "chave": "romance_a",
       "arquivo": "romance_a.json",
-      "quantidade": 289
+      "quantidade": 290
     },
     {
       "chave": "romance_b",
@@ -2620,12 +2620,12 @@
     {
       "chave": "romance_c",
       "arquivo": "romance_c.json",
-      "quantidade": 119
+      "quantidade": 118
     },
     {
       "chave": "romance_d",
       "arquivo": "romance_d.json",
-      "quantidade": 83
+      "quantidade": 82
     },
     {
       "chave": "romance_e",
@@ -2665,7 +2665,7 @@
     {
       "chave": "romance_l",
       "arquivo": "romance_l.json",
-      "quantidade": 45
+      "quantidade": 44
     },
     {
       "chave": "romance_m",
@@ -2675,22 +2675,22 @@
     {
       "chave": "romance_n",
       "arquivo": "romance_n.json",
-      "quantidade": 65
+      "quantidade": 66
     },
     {
       "chave": "romance_o",
       "arquivo": "romance_o.json",
-      "quantidade": 171
+      "quantidade": 172
     },
     {
       "chave": "romance_p",
       "arquivo": "romance_p.json",
-      "quantidade": 83
+      "quantidade": 82
     },
     {
       "chave": "romance_q",
       "arquivo": "romance_q.json",
-      "quantidade": 30
+      "quantidade": 31
     },
     {
       "chave": "romance_r",
@@ -2705,17 +2705,17 @@
     {
       "chave": "romance_t",
       "arquivo": "romance_t.json",
-      "quantidade": 73
+      "quantidade": 72
     },
     {
       "chave": "romance_u",
       "arquivo": "romance_u.json",
-      "quantidade": 130
+      "quantidade": 131
     },
     {
       "chave": "romance_v",
       "arquivo": "romance_v.json",
-      "quantidade": 26
+      "quantidade": 27
     },
     {
       "chave": "romance_w",
@@ -2955,7 +2955,7 @@
     {
       "chave": "thriller_q",
       "arquivo": "thriller_q.json",
-      "quantidade": 9
+      "quantidade": 10
     },
     {
       "chave": "thriller_r",

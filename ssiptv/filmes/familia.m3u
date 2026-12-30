@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A Magia do Natal (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rsbPDYySA4XhSCz9HTgBAqpZNuh.jpg" group-title="FAMÍLIA",A Magia do Natal (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433876.mp4
+#EXTINF:-1 tvg-name="Procura-se: Lucy (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//ySKXEnc5jn1Jz3bjtnnq61ytiK0.jpg" group-title="FAMÍLIA",Procura-se: Lucy (2022)
+http://zzzip.lat:80/movie/65689527/29278256/2433864.mp4
 #EXTINF:-1 tvg-name="Nas Mãos de Deus (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//uFZfqW7vrI0CdJl8C9U4wRORDM3.jpg" group-title="FAMÍLIA",Nas Mãos de Deus (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2431599.mp4
 #EXTINF:-1 tvg-name="A Queridinha da Família (1934)" tvg-logo="https://image.tmdb.org/t/p/w500//e5l9pDPZedJIbb1JxCjX9m7nbfg.jpg" group-title="FAMÍLIA",A Queridinha da Família (1934)
