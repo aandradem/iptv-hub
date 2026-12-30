@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="O Carnaval é de Pelé (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//waTnocnnowYYPPWQFACknv2cFkE.jpg" group-title="MÚSICA",O Carnaval é de Pelé (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433753.mp4
+#EXTINF:-1 tvg-name="Mexeu Comigo (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//A9NbZW2Q5NEtAIZCnXv7P5ypZfo.jpg" group-title="MÚSICA",Mexeu Comigo (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433752.mp4
 #EXTINF:-1 tvg-name="Núpcias Reais (1951)" tvg-logo="https://image.tmdb.org/t/p/w500//5hOyBgsmSApFl10ZfaYxUTQu5Ze.jpg" group-title="MÚSICA",Núpcias Reais (1951)
 http://zzzip.lat:80/movie/65689527/29278256/2425852.mp4
 #EXTINF:-1 tvg-name="Natal Branco (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//A5kBQsHKbIptxJyELEpHQJROCRj.jpg" group-title="MÚSICA",Natal Branco (1954)

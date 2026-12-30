@@ -1,4 +1,14 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Prisma S01E01" tvg-logo="https://image.tmdb.org/t/p/w300/fxDcwaRBENRptCvE5xT4Xe5Y72N.jpg" group-title="SERIES | VARIADOS",Prisma S01E01
+http://zzzip.lat:80/series/65689527/29278256/2433295.mp4
+#EXTINF:-1 tvg-name="Prisma S01E02" tvg-logo="https://image.tmdb.org/t/p/w300/ryoeE1Oa02dc8YTcg6bszNf2gMP.jpg" group-title="SERIES | VARIADOS",Prisma S01E02
+http://zzzip.lat:80/series/65689527/29278256/2433296.mp4
+#EXTINF:-1 tvg-name="Prisma S01E03" tvg-logo="https://image.tmdb.org/t/p/w300/ighNC6tr4Ex9upUvbRPI5V00Boz.jpg" group-title="SERIES | VARIADOS",Prisma S01E03
+http://zzzip.lat:80/series/65689527/29278256/2433297.mp4
+#EXTINF:-1 tvg-name="Prisma S01E04" tvg-logo="https://image.tmdb.org/t/p/w300/pX4UM7hHptzOJVwbIU9Bns8xtNL.jpg" group-title="SERIES | VARIADOS",Prisma S01E04
+http://zzzip.lat:80/series/65689527/29278256/2433298.mp4
+#EXTINF:-1 tvg-name="Prisma S01E05" tvg-logo="https://image.tmdb.org/t/p/w300/cAL8u6oSwKBseAH3iYjehbegQxc.jpg" group-title="SERIES | VARIADOS",Prisma S01E05
+http://zzzip.lat:80/series/65689527/29278256/2433299.mp4
 #EXTINF:-1 tvg-name="Prisma S01E06" tvg-logo="https://image.tmdb.org/t/p/w500//vtTAIYN5NBKR648eveyV8K15dP.jpg" group-title="SERIES | VARIADOS",Prisma S01E06
 http://zzzip.lat:80/series/65689527/29278256/2431721.mp4
 #EXTINF:-1 tvg-name="Prisma S01E07" tvg-logo="https://image.tmdb.org/t/p/w500//vtTAIYN5NBKR648eveyV8K15dP.jpg" group-title="SERIES | VARIADOS",Prisma S01E07

@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Um Abraço (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//1xEi7M4lCZRMmL3xMAAojzoGRb4.jpg" group-title="VARIADOS",Um Abraço (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433769.mp4
+#EXTINF:-1 tvg-name="Queda Livre (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//AisHJncEdfcUTLKMUFx1xxayrj7.jpg" group-title="VARIADOS",Queda Livre (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433763.mp4
+#EXTINF:-1 tvg-name="Fight or Flight (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vAHM5puBvhsZdZeEDzwQ8TGFKBw.jpg" group-title="VARIADOS",Fight or Flight (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433741.mp4
+#EXTINF:-1 tvg-name="Every Breath You Take (2025)" tvg-logo="https://image.tmdb.org/t/p/w500/" group-title="VARIADOS",Every Breath You Take (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433740.mp4
 #EXTINF:-1 tvg-name="PARAISO (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dnLAy6tBMacQVGV96LtTea2I6tB.jpg" group-title="VARIADOS",PARAISO (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2433168.mp4
 #EXTINF:-1 tvg-name="The Hot Seat (2026)" tvg-logo="https://image.tmdb.org/t/p/w500//k7ypYl975OV9HyBNkHoShLGzn07.jpg" group-title="VARIADOS",The Hot Seat (2026)

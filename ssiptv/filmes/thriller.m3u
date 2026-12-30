@@ -73,6 +73,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2405604.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2405602.mp4
 #EXTINF:-1 tvg-name="Desejos Proibidos (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//tjlBZxFrqEAZP73BFPO4iOlS0yY.jpg" group-title="THRILLER",Desejos Proibidos (2018)
 http://zzzip.lat:80/movie/65689527/29278256/2403259.mp4
+#EXTINF:-1 tvg-name="Pacto de Sangue (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//lgO2gzjYSKenJxWu4V4u1VhTQYX.jpg" group-title="THRILLER",Pacto de Sangue (2019)
+http://zzzip.lat:80/movie/65689527/29278256/2401570.mp4
 #EXTINF:-1 tvg-name="Mata (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9e89MukmUXe6c8hDes3Z7asuNnD.jpg" group-title="THRILLER",Mata (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2400666.mp4
 #EXTINF:-1 tvg-name="Fluxx: Pesadelo Sem Fim (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//hydVvVAnJBy0NYix4FPwRd9vXYv.jpg" group-title="THRILLER",Fluxx: Pesadelo Sem Fim (2025)
@@ -457,8 +459,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1878084.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1878053.mp4
 #EXTINF:-1 tvg-name="Vinganca Redentora (2004)" tvg-logo="https://image.tmdb.org/t/p/w500//sCbXlGHmonE3QEOeM7I2PRkG8y6.jpg" group-title="THRILLER",Vinganca Redentora (2004)
 http://zzzip.lat:80/movie/65689527/29278256/1877990.mp4
-#EXTINF:-1 tvg-name="Crime Story (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//nGGXXnR0CP2VqHsqSxFlsYdSTq4.jpg" group-title="THRILLER",Crime Story (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1877983.mp4
 #EXTINF:-1 tvg-name="Confiar (2010)" tvg-logo="https://image.tmdb.org/t/p/w500//ktBSBdEPvo8NJ5QEdCj8baYKmHf.jpg" group-title="THRILLER",Confiar (2010)
 http://zzzip.lat:80/movie/65689527/29278256/1877941.mp4
 #EXTINF:-1 tvg-name="O Promotor (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//frthFwTTZlUZqGTjm46na3nMcAn.jpg" group-title="THRILLER",O Promotor (2024)
@@ -1855,6 +1855,8 @@ http://zzzip.lat:80/movie/65689527/29278256/1871860.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1871851.mp4
 #EXTINF:-1 tvg-name="A Casa da Árvore (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//gG7OCpt6hwp8DA2cfYs2kFhtpcZ.jpg" group-title="THRILLER",A Casa da Árvore (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1871841.mp4
+#EXTINF:-1 tvg-name="Enjaulada (2016)" tvg-logo="https://image.tmdb.org/t/p/w500//cF3NwZvPwYNHcoErW5H5cuzzYaE.jpg" group-title="THRILLER",Enjaulada (2016)
+http://zzzip.lat:80/movie/65689527/29278256/1871837.mp4
 #EXTINF:-1 tvg-name="Todos os Meus Amigos Estão Mortos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//9XuDY3jUDM5LU04xUNeqCWjzWLw.jpg" group-title="THRILLER",Todos os Meus Amigos Estão Mortos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1871836.mp4
 #EXTINF:-1 tvg-name="Lucy in the Sky (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//ofhOB6EGSBqzGHA0MStMx9zWnML.jpg" group-title="THRILLER",Lucy in the Sky (2019)

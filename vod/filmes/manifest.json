@@ -1,6 +1,6 @@
 {
   "modo": "categoria_letra",
-  "total_itens": 44630,
+  "total_itens": 44665,
   "particoes": [
     {
       "chave": "24h-cinema_c",
@@ -10,12 +10,12 @@
     {
       "chave": "acao_0-9",
       "arquivo": "acao_0-9.json",
-      "quantidade": 1
+      "quantidade": 2
     },
     {
       "chave": "acao_a",
       "arquivo": "acao_a.json",
-      "quantidade": 174
+      "quantidade": 176
     },
     {
       "chave": "acao_b",
@@ -25,7 +25,7 @@
     {
       "chave": "acao_c",
       "arquivo": "acao_c.json",
-      "quantidade": 106
+      "quantidade": 109
     },
     {
       "chave": "acao_d",
@@ -35,42 +35,42 @@
     {
       "chave": "acao_e",
       "arquivo": "acao_e.json",
-      "quantidade": 38
+      "quantidade": 41
     },
     {
       "chave": "acao_f",
       "arquivo": "acao_f.json",
-      "quantidade": 46
+      "quantidade": 45
     },
     {
       "chave": "acao_g",
       "arquivo": "acao_g.json",
-      "quantidade": 24
+      "quantidade": 23
     },
     {
       "chave": "acao_h",
       "arquivo": "acao_h.json",
-      "quantidade": 22
+      "quantidade": 25
     },
     {
       "chave": "acao_i",
       "arquivo": "acao_i.json",
-      "quantidade": 30
+      "quantidade": 28
     },
     {
       "chave": "acao_j",
       "arquivo": "acao_j.json",
-      "quantidade": 29
+      "quantidade": 24
     },
     {
       "chave": "acao_k",
       "arquivo": "acao_k.json",
-      "quantidade": 16
+      "quantidade": 14
     },
     {
       "chave": "acao_l",
       "arquivo": "acao_l.json",
-      "quantidade": 26
+      "quantidade": 22
     },
     {
       "chave": "acao_m",
@@ -85,42 +85,42 @@
     {
       "chave": "acao_o",
       "arquivo": "acao_o.json",
-      "quantidade": 185
+      "quantidade": 183
     },
     {
       "chave": "acao_p",
       "arquivo": "acao_p.json",
-      "quantidade": 60
+      "quantidade": 56
     },
     {
       "chave": "acao_q",
       "arquivo": "acao_q.json",
-      "quantidade": 7
+      "quantidade": 9
     },
     {
       "chave": "acao_r",
       "arquivo": "acao_r.json",
-      "quantidade": 50
+      "quantidade": 51
     },
     {
       "chave": "acao_s",
       "arquivo": "acao_s.json",
-      "quantidade": 76
+      "quantidade": 77
     },
     {
       "chave": "acao_t",
       "arquivo": "acao_t.json",
-      "quantidade": 65
+      "quantidade": 66
     },
     {
       "chave": "acao_u",
       "arquivo": "acao_u.json",
-      "quantidade": 76
+      "quantidade": 81
     },
     {
       "chave": "acao_v",
       "arquivo": "acao_v.json",
-      "quantidade": 41
+      "quantidade": 39
     },
     {
       "chave": "acao_w",
@@ -140,7 +140,7 @@
     {
       "chave": "acao_z",
       "arquivo": "acao_z.json",
-      "quantidade": 5
+      "quantidade": 4
     },
     {
       "chave": "adultos-em-alta_a",
@@ -305,7 +305,7 @@
     {
       "chave": "animacao_f",
       "arquivo": "animacao_f.json",
-      "quantidade": 31
+      "quantidade": 32
     },
     {
       "chave": "animacao_g",
@@ -350,7 +350,7 @@
     {
       "chave": "animacao_o",
       "arquivo": "animacao_o.json",
-      "quantidade": 150
+      "quantidade": 151
     },
     {
       "chave": "animacao_p",
@@ -375,7 +375,7 @@
     {
       "chave": "animacao_t",
       "arquivo": "animacao_t.json",
-      "quantidade": 62
+      "quantidade": 63
     },
     {
       "chave": "animacao_u",
@@ -595,7 +595,7 @@
     {
       "chave": "cinema-tv_l",
       "arquivo": "cinema-tv_l.json",
-      "quantidade": 17
+      "quantidade": 18
     },
     {
       "chave": "cinema-tv_m",
@@ -670,7 +670,7 @@
     {
       "chave": "comedia_a",
       "arquivo": "comedia_a.json",
-      "quantidade": 243
+      "quantidade": 244
     },
     {
       "chave": "comedia_b",
@@ -680,7 +680,7 @@
     {
       "chave": "comedia_c",
       "arquivo": "comedia_c.json",
-      "quantidade": 97
+      "quantidade": 95
     },
     {
       "chave": "comedia_d",
@@ -700,7 +700,7 @@
     {
       "chave": "comedia_g",
       "arquivo": "comedia_g.json",
-      "quantidade": 26
+      "quantidade": 25
     },
     {
       "chave": "comedia_h",
@@ -730,27 +730,27 @@
     {
       "chave": "comedia_m",
       "arquivo": "comedia_m.json",
-      "quantidade": 127
+      "quantidade": 128
     },
     {
       "chave": "comedia_n",
       "arquivo": "comedia_n.json",
-      "quantidade": 53
+      "quantidade": 54
     },
     {
       "chave": "comedia_o",
       "arquivo": "comedia_o.json",
-      "quantidade": 227
+      "quantidade": 228
     },
     {
       "chave": "comedia_p",
       "arquivo": "comedia_p.json",
-      "quantidade": 76
+      "quantidade": 75
     },
     {
       "chave": "comedia_q",
       "arquivo": "comedia_q.json",
-      "quantidade": 33
+      "quantidade": 35
     },
     {
       "chave": "comedia_r",
@@ -765,12 +765,12 @@
     {
       "chave": "comedia_t",
       "arquivo": "comedia_t.json",
-      "quantidade": 122
+      "quantidade": 121
     },
     {
       "chave": "comedia_u",
       "arquivo": "comedia_u.json",
-      "quantidade": 98
+      "quantidade": 99
     },
     {
       "chave": "comedia_v",
@@ -800,22 +800,22 @@
     {
       "chave": "crime_0-9",
       "arquivo": "crime_0-9.json",
-      "quantidade": 4
+      "quantidade": 5
     },
     {
       "chave": "crime_a",
       "arquivo": "crime_a.json",
-      "quantidade": 183
+      "quantidade": 179
     },
     {
       "chave": "crime_b",
       "arquivo": "crime_b.json",
-      "quantidade": 36
+      "quantidade": 40
     },
     {
       "chave": "crime_c",
       "arquivo": "crime_c.json",
-      "quantidade": 122
+      "quantidade": 115
     },
     {
       "chave": "crime_d",
@@ -825,17 +825,17 @@
     {
       "chave": "crime_e",
       "arquivo": "crime_e.json",
-      "quantidade": 48
+      "quantidade": 45
     },
     {
       "chave": "crime_f",
       "arquivo": "crime_f.json",
-      "quantidade": 33
+      "quantidade": 32
     },
     {
       "chave": "crime_g",
       "arquivo": "crime_g.json",
-      "quantidade": 26
+      "quantidade": 25
     },
     {
       "chave": "crime_h",
@@ -845,47 +845,47 @@
     {
       "chave": "crime_i",
       "arquivo": "crime_i.json",
-      "quantidade": 28
+      "quantidade": 31
     },
     {
       "chave": "crime_j",
       "arquivo": "crime_j.json",
-      "quantidade": 26
+      "quantidade": 29
     },
     {
       "chave": "crime_k",
       "arquivo": "crime_k.json",
-      "quantidade": 10
+      "quantidade": 12
     },
     {
       "chave": "crime_l",
       "arquivo": "crime_l.json",
-      "quantidade": 46
+      "quantidade": 49
     },
     {
       "chave": "crime_m",
       "arquivo": "crime_m.json",
-      "quantidade": 66
+      "quantidade": 68
     },
     {
       "chave": "crime_n",
       "arquivo": "crime_n.json",
-      "quantidade": 37
+      "quantidade": 41
     },
     {
       "chave": "crime_o",
       "arquivo": "crime_o.json",
-      "quantidade": 211
+      "quantidade": 207
     },
     {
       "chave": "crime_p",
       "arquivo": "crime_p.json",
-      "quantidade": 53
+      "quantidade": 54
     },
     {
       "chave": "crime_q",
       "arquivo": "crime_q.json",
-      "quantidade": 14
+      "quantidade": 13
     },
     {
       "chave": "crime_r",
@@ -895,22 +895,22 @@
     {
       "chave": "crime_s",
       "arquivo": "crime_s.json",
-      "quantidade": 76
+      "quantidade": 78
     },
     {
       "chave": "crime_t",
       "arquivo": "crime_t.json",
-      "quantidade": 56
+      "quantidade": 57
     },
     {
       "chave": "crime_u",
       "arquivo": "crime_u.json",
-      "quantidade": 49
+      "quantidade": 45
     },
     {
       "chave": "crime_v",
       "arquivo": "crime_v.json",
-      "quantidade": 34
+      "quantidade": 35
     },
     {
       "chave": "crime_w",
@@ -920,7 +920,7 @@
     {
       "chave": "crime_z",
       "arquivo": "crime_z.json",
-      "quantidade": 1
+      "quantidade": 2
     },
     {
       "chave": "documentario_0-9",
@@ -930,12 +930,12 @@
     {
       "chave": "documentario_a",
       "arquivo": "documentario_a.json",
-      "quantidade": 181
+      "quantidade": 182
     },
     {
       "chave": "documentario_b",
       "arquivo": "documentario_b.json",
-      "quantidade": 56
+      "quantidade": 57
     },
     {
       "chave": "documentario_c",
@@ -945,7 +945,7 @@
     {
       "chave": "documentario_d",
       "arquivo": "documentario_d.json",
-      "quantidade": 79
+      "quantidade": 80
     },
     {
       "chave": "documentario_e",
@@ -1030,7 +1030,7 @@
     {
       "chave": "documentario_u",
       "arquivo": "documentario_u.json",
-      "quantidade": 40
+      "quantidade": 41
     },
     {
       "chave": "documentario_v",
@@ -1040,7 +1040,7 @@
     {
       "chave": "documentario_w",
       "arquivo": "documentario_w.json",
-      "quantidade": 8
+      "quantidade": 9
     },
     {
       "chave": "documentario_y",
@@ -1055,12 +1055,12 @@
     {
       "chave": "drama_0-9",
       "arquivo": "drama_0-9.json",
-      "quantidade": 7
+      "quantidade": 9
     },
     {
       "chave": "drama_a",
       "arquivo": "drama_a.json",
-      "quantidade": 300
+      "quantidade": 301
     },
     {
       "chave": "drama_b",
@@ -1070,17 +1070,17 @@
     {
       "chave": "drama_c",
       "arquivo": "drama_c.json",
-      "quantidade": 106
+      "quantidade": 107
     },
     {
       "chave": "drama_d",
       "arquivo": "drama_d.json",
-      "quantidade": 80
+      "quantidade": 79
     },
     {
       "chave": "drama_e",
       "arquivo": "drama_e.json",
-      "quantidade": 77
+      "quantidade": 78
     },
     {
       "chave": "drama_f",
@@ -1090,7 +1090,7 @@
     {
       "chave": "drama_g",
       "arquivo": "drama_g.json",
-      "quantidade": 32
+      "quantidade": 33
     },
     {
       "chave": "drama_h",
@@ -1115,7 +1115,7 @@
     {
       "chave": "drama_l",
       "arquivo": "drama_l.json",
-      "quantidade": 55
+      "quantidade": 54
     },
     {
       "chave": "drama_m",
@@ -1140,17 +1140,17 @@
     {
       "chave": "drama_q",
       "arquivo": "drama_q.json",
-      "quantidade": 30
+      "quantidade": 29
     },
     {
       "chave": "drama_r",
       "arquivo": "drama_r.json",
-      "quantidade": 53
+      "quantidade": 54
     },
     {
       "chave": "drama_s",
       "arquivo": "drama_s.json",
-      "quantidade": 99
+      "quantidade": 100
     },
     {
       "chave": "drama_t",
@@ -1185,7 +1185,7 @@
     {
       "chave": "familia_a",
       "arquivo": "familia_a.json",
-      "quantidade": 165
+      "quantidade": 166
     },
     {
       "chave": "familia_b",
@@ -1260,7 +1260,7 @@
     {
       "chave": "familia_p",
       "arquivo": "familia_p.json",
-      "quantidade": 76
+      "quantidade": 77
     },
     {
       "chave": "familia_q",
@@ -1575,7 +1575,7 @@
     {
       "chave": "ficcao-cientifica_a",
       "arquivo": "ficcao-cientifica_a.json",
-      "quantidade": 194
+      "quantidade": 195
     },
     {
       "chave": "ficcao-cientifica_b",
@@ -1595,7 +1595,7 @@
     {
       "chave": "ficcao-cientifica_e",
       "arquivo": "ficcao-cientifica_e.json",
-      "quantidade": 38
+      "quantidade": 39
     },
     {
       "chave": "ficcao-cientifica_f",
@@ -1845,7 +1845,7 @@
     {
       "chave": "guerra_b",
       "arquivo": "guerra_b.json",
-      "quantidade": 17
+      "quantidade": 18
     },
     {
       "chave": "guerra_c",
@@ -2355,7 +2355,7 @@
     {
       "chave": "misterio_b",
       "arquivo": "misterio_b.json",
-      "quantidade": 25
+      "quantidade": 26
     },
     {
       "chave": "misterio_c",
@@ -2610,22 +2610,22 @@
     {
       "chave": "romance_a",
       "arquivo": "romance_a.json",
-      "quantidade": 290
+      "quantidade": 289
     },
     {
       "chave": "romance_b",
       "arquivo": "romance_b.json",
-      "quantidade": 39
+      "quantidade": 40
     },
     {
       "chave": "romance_c",
       "arquivo": "romance_c.json",
-      "quantidade": 118
+      "quantidade": 119
     },
     {
       "chave": "romance_d",
       "arquivo": "romance_d.json",
-      "quantidade": 82
+      "quantidade": 83
     },
     {
       "chave": "romance_e",
@@ -2665,7 +2665,7 @@
     {
       "chave": "romance_l",
       "arquivo": "romance_l.json",
-      "quantidade": 44
+      "quantidade": 45
     },
     {
       "chave": "romance_m",
@@ -2675,27 +2675,27 @@
     {
       "chave": "romance_n",
       "arquivo": "romance_n.json",
-      "quantidade": 66
+      "quantidade": 65
     },
     {
       "chave": "romance_o",
       "arquivo": "romance_o.json",
-      "quantidade": 172
+      "quantidade": 171
     },
     {
       "chave": "romance_p",
       "arquivo": "romance_p.json",
-      "quantidade": 82
+      "quantidade": 83
     },
     {
       "chave": "romance_q",
       "arquivo": "romance_q.json",
-      "quantidade": 31
+      "quantidade": 30
     },
     {
       "chave": "romance_r",
       "arquivo": "romance_r.json",
-      "quantidade": 44
+      "quantidade": 43
     },
     {
       "chave": "romance_s",
@@ -2705,7 +2705,7 @@
     {
       "chave": "romance_t",
       "arquivo": "romance_t.json",
-      "quantidade": 72
+      "quantidade": 73
     },
     {
       "chave": "romance_u",
@@ -2740,122 +2740,122 @@
     {
       "chave": "terror_a",
       "arquivo": "terror_a.json",
-      "quantidade": 248
+      "quantidade": 243
     },
     {
       "chave": "terror_b",
       "arquivo": "terror_b.json",
-      "quantidade": 46
+      "quantidade": 41
     },
     {
       "chave": "terror_c",
       "arquivo": "terror_c.json",
-      "quantidade": 86
+      "quantidade": 88
     },
     {
       "chave": "terror_d",
       "arquivo": "terror_d.json",
-      "quantidade": 51
+      "quantidade": 49
     },
     {
       "chave": "terror_e",
       "arquivo": "terror_e.json",
-      "quantidade": 46
+      "quantidade": 45
     },
     {
       "chave": "terror_f",
       "arquivo": "terror_f.json",
-      "quantidade": 36
+      "quantidade": 38
     },
     {
       "chave": "terror_g",
       "arquivo": "terror_g.json",
-      "quantidade": 14
+      "quantidade": 16
     },
     {
       "chave": "terror_h",
       "arquivo": "terror_h.json",
-      "quantidade": 50
+      "quantidade": 47
     },
     {
       "chave": "terror_i",
       "arquivo": "terror_i.json",
-      "quantidade": 27
+      "quantidade": 25
     },
     {
       "chave": "terror_j",
       "arquivo": "terror_j.json",
-      "quantidade": 13
+      "quantidade": 15
     },
     {
       "chave": "terror_k",
       "arquivo": "terror_k.json",
-      "quantidade": 9
+      "quantidade": 11
     },
     {
       "chave": "terror_l",
       "arquivo": "terror_l.json",
-      "quantidade": 16
+      "quantidade": 15
     },
     {
       "chave": "terror_m",
       "arquivo": "terror_m.json",
-      "quantidade": 71
+      "quantidade": 68
     },
     {
       "chave": "terror_n",
       "arquivo": "terror_n.json",
-      "quantidade": 43
+      "quantidade": 40
     },
     {
       "chave": "terror_o",
       "arquivo": "terror_o.json",
-      "quantidade": 207
+      "quantidade": 213
     },
     {
       "chave": "terror_p",
       "arquivo": "terror_p.json",
-      "quantidade": 76
+      "quantidade": 75
     },
     {
       "chave": "terror_q",
       "arquivo": "terror_q.json",
-      "quantidade": 8
+      "quantidade": 9
     },
     {
       "chave": "terror_r",
       "arquivo": "terror_r.json",
-      "quantidade": 30
+      "quantidade": 31
     },
     {
       "chave": "terror_s",
       "arquivo": "terror_s.json",
-      "quantidade": 70
+      "quantidade": 71
     },
     {
       "chave": "terror_t",
       "arquivo": "terror_t.json",
-      "quantidade": 71
+      "quantidade": 75
     },
     {
       "chave": "terror_u",
       "arquivo": "terror_u.json",
-      "quantidade": 26
+      "quantidade": 28
     },
     {
       "chave": "terror_v",
       "arquivo": "terror_v.json",
-      "quantidade": 37
+      "quantidade": 42
     },
     {
       "chave": "terror_w",
       "arquivo": "terror_w.json",
-      "quantidade": 6
+      "quantidade": 5
     },
     {
       "chave": "terror_x",
       "arquivo": "terror_x.json",
-      "quantidade": 2
+      "quantidade": 1
     },
     {
       "chave": "terror_y",
@@ -2870,32 +2870,32 @@
     {
       "chave": "thriller_0-9",
       "arquivo": "thriller_0-9.json",
-      "quantidade": 9
+      "quantidade": 7
     },
     {
       "chave": "thriller_a",
       "arquivo": "thriller_a.json",
-      "quantidade": 220
+      "quantidade": 227
     },
     {
       "chave": "thriller_b",
       "arquivo": "thriller_b.json",
-      "quantidade": 41
+      "quantidade": 42
     },
     {
       "chave": "thriller_c",
       "arquivo": "thriller_c.json",
-      "quantidade": 86
+      "quantidade": 88
     },
     {
       "chave": "thriller_d",
       "arquivo": "thriller_d.json",
-      "quantidade": 57
+      "quantidade": 60
     },
     {
       "chave": "thriller_e",
       "arquivo": "thriller_e.json",
-      "quantidade": 40
+      "quantidade": 41
     },
     {
       "chave": "thriller_f",
@@ -2915,7 +2915,7 @@
     {
       "chave": "thriller_i",
       "arquivo": "thriller_i.json",
-      "quantidade": 39
+      "quantidade": 40
     },
     {
       "chave": "thriller_j",
@@ -2925,72 +2925,72 @@
     {
       "chave": "thriller_k",
       "arquivo": "thriller_k.json",
-      "quantidade": 8
+      "quantidade": 6
     },
     {
       "chave": "thriller_l",
       "arquivo": "thriller_l.json",
-      "quantidade": 26
+      "quantidade": 28
     },
     {
       "chave": "thriller_m",
       "arquivo": "thriller_m.json",
-      "quantidade": 65
+      "quantidade": 66
     },
     {
       "chave": "thriller_n",
       "arquivo": "thriller_n.json",
-      "quantidade": 32
+      "quantidade": 34
     },
     {
       "chave": "thriller_o",
       "arquivo": "thriller_o.json",
-      "quantidade": 205
+      "quantidade": 207
     },
     {
       "chave": "thriller_p",
       "arquivo": "thriller_p.json",
-      "quantidade": 81
+      "quantidade": 86
     },
     {
       "chave": "thriller_q",
       "arquivo": "thriller_q.json",
-      "quantidade": 11
+      "quantidade": 9
     },
     {
       "chave": "thriller_r",
       "arquivo": "thriller_r.json",
-      "quantidade": 45
+      "quantidade": 44
     },
     {
       "chave": "thriller_s",
       "arquivo": "thriller_s.json",
-      "quantidade": 80
+      "quantidade": 77
     },
     {
       "chave": "thriller_t",
       "arquivo": "thriller_t.json",
-      "quantidade": 71
+      "quantidade": 65
     },
     {
       "chave": "thriller_u",
       "arquivo": "thriller_u.json",
-      "quantidade": 34
+      "quantidade": 31
     },
     {
       "chave": "thriller_v",
       "arquivo": "thriller_v.json",
-      "quantidade": 36
+      "quantidade": 33
     },
     {
       "chave": "thriller_w",
       "arquivo": "thriller_w.json",
-      "quantidade": 3
+      "quantidade": 4
     },
     {
       "chave": "thriller_x",
       "arquivo": "thriller_x.json",
-      "quantidade": 1
+      "quantidade": 2
     },
     {
       "chave": "variados_0-9",
@@ -3065,7 +3065,7 @@
     {
       "chave": "variados_o",
       "arquivo": "variados_o.json",
-      "quantidade": 32
+      "quantidade": 33
     },
     {
       "chave": "variados_p",
@@ -3090,7 +3090,7 @@
     {
       "chave": "variados_t",
       "arquivo": "variados_t.json",
-      "quantidade": 13
+      "quantidade": 14
     },
     {
       "chave": "variados_u",

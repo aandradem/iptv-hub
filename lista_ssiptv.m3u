@@ -1169,12 +1169,6 @@ http://zzzip.lat:80/65689527/29278256/235853
 http://zzzip.lat:80/65689527/29278256/235852
 #EXTINF:-1 tvg-id="canal-sony-legendado" tvg-name="CANAL SONY LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/SONY_HD.png" group-title="CANAIS LEGENDADOS",CANAL SONY LEGENDADO (SD)
 http://zzzip.lat:80/65689527/29278256/235851
-#EXTINF:-1 tvg-id="cine-canal-legendado" tvg-name="CINE CANAL LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL LEGENDADO
-http://zzzip.lat:80/65689527/29278256/235850
-#EXTINF:-1 tvg-id="cine-canal-legendado" tvg-name="CINE CANAL LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL LEGENDADO (HD)
-http://zzzip.lat:80/65689527/29278256/235849
-#EXTINF:-1 tvg-id="cine-canal-legendado" tvg-name="CINE CANAL LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s105609_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",CINE CANAL LEGENDADO (SD)
-http://zzzip.lat:80/65689527/29278256/235848
 #EXTINF:-1 tvg-id="cinemax-legendado" tvg-name="CINEMAX LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX LEGENDADO
 http://zzzip.lat:80/65689527/29278256/235847
 #EXTINF:-1 tvg-id="cinemax-legendado" tvg-name="CINEMAX LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/CineMax_HD.png" group-title="CANAIS LEGENDADOS",CINEMAX LEGENDADO (HD)
@@ -1187,12 +1181,6 @@ http://zzzip.lat:80/65689527/29278256/235857
 http://zzzip.lat:80/65689527/29278256/235858
 #EXTINF:-1 tvg-id="film-arts-legendado" tvg-name="FILM & ARTS LEGENDADO" tvg-logo="https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png" group-title="CANAIS LEGENDADOS",FILM & ARTS LEGENDADO (SD)
 http://zzzip.lat:80/65689527/29278256/235859
-#EXTINF:-1 tvg-id="fx-legendado" tvg-name="FX LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX LEGENDADO
-http://zzzip.lat:80/65689527/29278256/235844
-#EXTINF:-1 tvg-id="fx-legendado" tvg-name="FX LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX LEGENDADO (SD)
-http://zzzip.lat:80/65689527/29278256/235842
-#EXTINF:-1 tvg-id="fx-legendado" tvg-name="FX LEGENDADO" tvg-logo="http://www.tmsimg.com/assets/s98922_ll_h3_aa.png" group-title="CANAIS LEGENDADOS",FX LEGENDADO (HD)
-http://zzzip.lat:80/65689527/29278256/235843
 #EXTINF:-1 tvg-id="hbo-legendado" tvg-name="HBO + LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png" group-title="CANAIS LEGENDADOS",HBO + LEGENDADO
 http://zzzip.lat:80/65689527/29278256/235841
 #EXTINF:-1 tvg-id="hbo-legendado" tvg-name="HBO + LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/HBO_PLUS_HD.png" group-title="CANAIS LEGENDADOS",HBO + LEGENDADO (HD)
@@ -1253,6 +1241,12 @@ http://zzzip.lat:80/65689527/29278256/235811
 http://zzzip.lat:80/65689527/29278256/235810
 #EXTINF:-1 tvg-id="studio-universal-legendado" tvg-name="STUDIO UNIVERSAL LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/STUDIO_UNIVERSAL_HD.png" group-title="CANAIS LEGENDADOS",STUDIO UNIVERSAL LEGENDADO (SD)
 http://zzzip.lat:80/65689527/29278256/235809
+#EXTINF:-1 tvg-id="usa-legendado" tvg-name="USA LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA LEGENDADO
+http://zzzip.lat:80/65689527/29278256/235781
+#EXTINF:-1 tvg-id="usa-legendado" tvg-name="USA LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA LEGENDADO (HD)
+http://zzzip.lat:80/65689527/29278256/235780
+#EXTINF:-1 tvg-id="usa-legendado" tvg-name="USA LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/USA_Network.webp" group-title="CANAIS LEGENDADOS",USA LEGENDADO (SD)
+http://zzzip.lat:80/65689527/29278256/235779
 #EXTINF:-1 tvg-id="telecine-action-legendado" tvg-name="TELECINE ACTION LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="CANAIS LEGENDADOS",TELECINE ACTION LEGENDADO
 http://zzzip.lat:80/65689527/29278256/235808
 #EXTINF:-1 tvg-id="telecine-action-legendado" tvg-name="TELECINE ACTION LEGENDADO" tvg-logo="https://img.onetv.plus/icones_channels/Telecine_Action_HD.png" group-title="CANAIS LEGENDADOS",TELECINE ACTION LEGENDADO (HD)

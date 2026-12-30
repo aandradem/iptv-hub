@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A Queda do Céu (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//dzBEhUSiiDJtd6v4LSN1SykSM5F.jpg" group-title="DOCUMENTÁRIO",A Queda do Céu (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433761.mp4
+#EXTINF:-1 tvg-name="Reconhecidos (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//aCU6ToLdU5lGZ5TefEjWW8wmEY6.jpg" group-title="DOCUMENTÁRIO",Reconhecidos (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433758.mp4
+#EXTINF:-1 tvg-name="Pau D'Arco (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//iB5nwpmZC4RHXFhOJyv9iaw5Pda.jpg" group-title="DOCUMENTÁRIO",Pau D'Arco (2025)
+http://zzzip.lat:80/movie/65689527/29278256/2433757.mp4
+#EXTINF:-1 tvg-name="O Diabo Não Tem Descanso (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//vr0srKM4kbLTxr7WuozVByVS59f.jpg" group-title="DOCUMENTÁRIO",O Diabo Não Tem Descanso (2024)
+http://zzzip.lat:80/movie/65689527/29278256/2433742.mp4
 #EXTINF:-1 tvg-name="um campo aberto (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg" group-title="DOCUMENTÁRIO",um campo aberto (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2433170.mp4
 #EXTINF:-1 tvg-name="3 Obás de Xangô (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//5ecdYVdJqeIWgCPr74LAEhj5JQI.jpg" group-title="DOCUMENTÁRIO",3 Obás de Xangô (2025)
