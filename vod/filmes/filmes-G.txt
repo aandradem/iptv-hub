@@ -30,7 +30,7 @@ Gata em Fuga (2011) (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/23
 Golpe Explosivo 4K [HDR] (2026) (2025)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2387832.mp4|https://image.tmdb.org/t/p/w500//9ZxbfDA3OCcwAFwIgOGC4Rauogn.jpg
 Guerra 2 (2025)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2387600.mp4|https://image.tmdb.org/t/p/w500//fV8aL9KDdpiiggy9F32H4qyaH2c.jpg
 Grandes Olhos (2014) (2014)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2387577.mp4|https://image.tmdb.org/t/p/w500//dSl4R3xZs2fV1LJLlqdBEoabQOV.jpg
-Glória (1980)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2387393.mp4|https://image.tmdb.org/t/p/w500//mrYZInXp0JEoZYXs0Z108l2jN0C.jpg
+Glória (1980)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2387393.mp4|https://image.tmdb.org/t/p/w500//mrYZInXp0JEoZYXs0Z108l2jN0C.jpg
 Guia de Viagem para o Amor 4K [DV][HDR] (2023) (2023)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2387387.mp4|https://image.tmdb.org/t/p/w500//2nhTfuDkks0MZgx0gncPvz1L59p.jpg
 George Clooney: Leading Man [L] (2024)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2387357.mp4|https://image.tmdb.org/t/p/w500//ghd6tDRCQsK2Y5L3dFt3OzQCrEO.jpg
 Guerra de Canudos (1997)|GUERRA|http://zzzip.lat:80/movie/65689527/29278256/2387342.mp4|https://image.tmdb.org/t/p/w500//IvivmRjwNJNCavfYoRs3fsyBD1.jpg
@@ -77,7 +77,7 @@ Gangubai Kathiawadi [L] (2022)|LEGENDADO|http://zzzip.lat:80/movie/65689527/2927
 Gato (2009)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2328651.mp4|https://image.tmdb.org/t/p/w500//8XXM7RT4XPnWmGKUXJU7kNCfhz.jpg
 Gilberto Gil: Tempo Rei (1996)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2328647.mp4|https://image.tmdb.org/t/p/w500//zcI54dGgLNtUEHjrjXEb2jCatqp.jpg
 Grand Prix: A Toda Velocidade [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2328583.mp4|https://image.tmdb.org/t/p/w500//cStiqpPNuzvjCzzI8voKhtsxjoL.jpg
-Grand Prix: A Toda Velocidade (2025)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2328475.mp4|https://image.tmdb.org/t/p/w500//cStiqpPNuzvjCzzI8voKhtsxjoL.jpg
+Grand Prix: A Toda Velocidade (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2328475.mp4|https://image.tmdb.org/t/p/w500//cStiqpPNuzvjCzzI8voKhtsxjoL.jpg
 Garo: Red Requiem (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2325810.mp4|https://image.tmdb.org/t/p/w500//ssue24YN4ay40UmpRerXS4qAOOE.jpg
 Garo: Red Requiem [L] (2010)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2325804.mp4|https://image.tmdb.org/t/p/w500//ssue24YN4ay40UmpRerXS4qAOOE.jpg
 Gamer [L] (2009)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2325353.mp4|https://image.tmdb.org/t/p/w500//lMRW0oO8ptAn4Ciqr4Ojawa6GOB.jpg
@@ -179,7 +179,7 @@ Guerra Dos Monstros (2015)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/656895
 Godzilla (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882806.mp4|https://image.tmdb.org/t/p/w500//9dyFXQwmFHI1gMn2JEczgKD1hwO.jpg
 Ghost Lab (2021)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882777.mp4|https://image.tmdb.org/t/p/w500//dKKrMV0l5vWwKdtWZ5zf5yAvrYn.jpg
 Godzilla Ressurge (2016)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882676.mp4|https://image.tmdb.org/t/p/w500//aJnVDeqGvMc2mbwH8DJds652eEo.jpg
-Guardiões da Galáxia - Vol. 2 (2017)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882633.mp4|https://image.tmdb.org/t/p/w500//jGtBLu0JAKf5JxhWgmF68HROzCA.jpg
+Guardiões da Galáxia - Vol. 2 (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1882633.mp4|https://image.tmdb.org/t/p/w500//jGtBLu0JAKf5JxhWgmF68HROzCA.jpg
 Guerra Contra Aliens (2019)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882511.mp4|https://image.tmdb.org/t/p/w500//ri3zFC4E70j321qNPnO3LWYqTDU.jpg
 Gravidade (2013)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882293.mp4|https://image.tmdb.org/t/p/w500//eHLufJ1bHy4PtEBJdPSTu4jIhZ0.jpg
 Gigantes de Aço (2011)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882175.mp4|https://image.tmdb.org/t/p/w500//pp74uUjwQTknGPqNrerj4FvU0ce.jpg
@@ -198,7 +198,7 @@ Godzilla Minus One (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/6568952
 Geração do Futuro (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880988.mp4|https://image.tmdb.org/t/p/w500//eDrJ7FkAt7KV0WIfW2QhvnOH4Ye.jpg
 Guerreiro Virtual (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880807.mp4|https://image.tmdb.org/t/p/w500//5ITRvcMqKUETNskzw2mcU6C9k6d.jpg
 G.I. Joe: Retaliação (2013)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1880681.mp4|https://image.tmdb.org/t/p/w500//pMDcTdeuAtCPJKee8YdOP7Y8ElT.jpg
-Guardiões da Galáxia: Vol. 3 (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880406.mp4|https://image.tmdb.org/t/p/w500//4yycSPnchdNAZirGkmCYQwTd3cr.jpg
+Guardiões da Galáxia: Vol. 3 (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1880406.mp4|https://image.tmdb.org/t/p/w500//4yycSPnchdNAZirGkmCYQwTd3cr.jpg
 Godzilla vs. Kong (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1880392.mp4|https://image.tmdb.org/t/p/w500//teW53VSLdZMMSmkn5xBBowu3tEr.jpg
 Ghostbusters: Mais Além (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1880389.mp4|https://image.tmdb.org/t/p/w500//hwng2sUWBfiBoY1EBjOsWksCcnj.jpg
 Guerra Entre Gangues (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880076.mp4|https://image.tmdb.org/t/p/w500//xxUmhu9MfZ3FzHu3kUQmHqwhsHW.jpg
@@ -215,7 +215,7 @@ Garotas do ABC (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878248.
 Gatao: A Decisao (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878206.mp4|https://image.tmdb.org/t/p/w500//ueyZpXMB4oKwYcLsGXZcAeATk6q.jpg
 Gangues de Lagos (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878175.mp4|https://image.tmdb.org/t/p/w500//nGwFsB6EXUCr21wzPgtP5juZPSv.jpg
 Gênios do Crime (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877783.mp4|https://image.tmdb.org/t/p/w500//oeGZwp0XPmtM08gA4ObdUT9OrGq.jpg
-Guerra Contra o Terror (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877731.mp4|https://image.tmdb.org/t/p/w500//6lRSF044qVHUg2ZpQhv2QThLwS3.jpg
+Guerra Contra o Terror (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877731.mp4|https://image.tmdb.org/t/p/w500//6lRSF044qVHUg2ZpQhv2QThLwS3.jpg
 Garras de Tigre 3 (1999)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877633.mp4|https://image.tmdb.org/t/p/w500//8vuAsvTKSdvxCD38FyoImvEzApl.jpg
 Golpe Baixo (2005)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876962.mp4|https://image.tmdb.org/t/p/w500//eS83NmaqzbPRICako4P8p3u70eg.jpg
 Garotas em Fuga (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876888.mp4|https://image.tmdb.org/t/p/w500//kWJXbCDnbZ3dptB1jibZBraqmRL.jpg
@@ -236,12 +236,12 @@ Gölgeler ve Suretler (2010)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/292782
 Gotti - O Chefe da Máfia (2018)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1875074.mp4|https://image.tmdb.org/t/p/w500//jbaXd6cF2tj2jqw99jtNegfWE3i.jpg
 Gangues de Nova York (2002)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1875004.mp4|https://image.tmdb.org/t/p/w500//4rH2ttZrunRje4fQqTU8p9u0qyc.jpg
 General Hadik (2023)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1874982.mp4|https://image.tmdb.org/t/p/w500//7IrP8QOjUA3tOauNAkMkLsyTnr6.jpg
-Garota do Terceiro Andar (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874377.mp4|https://image.tmdb.org/t/p/w500//gm5JXIMPxRMFNeEtzso3VUDXQSs.jpg
+Garota do Terceiro Andar (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874377.mp4|https://image.tmdb.org/t/p/w500//gm5JXIMPxRMFNeEtzso3VUDXQSs.jpg
 Gangstas (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874227.mp4|https://image.tmdb.org/t/p/w500//924LPcY5xq8IWGtFYckxRm2j0uI.jpg
 Galveston (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873655.mp4|https://image.tmdb.org/t/p/w500//xKrbLdXx4w9DF5NJWKBygD937ZP.jpg
 Grito de Horror 2 (1985)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873467.mp4|https://image.tmdb.org/t/p/w500//a84uwwyLJE3VyTsRzKxwPt8Hpxa.jpg
 Game Over Legendado - 2019|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872954.mp4|https://image.tmdb.org/t/p/w780/wBUt6oTFZOMN1skbhIq0gpxpe6J.jpg
-Gotcha  Uma Arma do Barulho (1985)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872531.mp4|https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg
+Gotcha  Uma Arma do Barulho (1985)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1872531.mp4|https://image.tmdb.org/t/p/w500//ltQr2XmZvpVco4u5DSCEOR6nF3o.jpg
 Girl (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872255.mp4|https://image.tmdb.org/t/p/w500//xsi8n1TVWwCq5XmID3ia0lIfTUG.jpg
 Golpe de Superação (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871924.mp4|https://image.tmdb.org/t/p/w500//4ORO4zTiAI0lJedB3A05aWlFfmr.jpg
 Girl Lost 2 - Uma História de Hollywood (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871724.mp4|https://image.tmdb.org/t/p/w500//7cdIcFUXjEjX7VT2MegCyl0M2O7.jpg
@@ -281,11 +281,11 @@ Guardians of Time (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/18
 Garfield 2 (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863322.mp4|https://image.tmdb.org/t/p/w500//bXwKOr1LnYMetY7mROBQ3MFhb1a.jpg
 George O Rei da Floresta (1997)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862908.mp4|https://image.tmdb.org/t/p/w500//txoCXWx2X582EXfSpiwBGio2QDa.jpg
 Gaby Estrella: O Filme (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862403.mp4|https://image.tmdb.org/t/p/w500//9sXkwWLlDVqNV4LfGvClw4wN5Rp.jpg
-Gato de Botas - Preso Num Conto Epico (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862259.mp4|https://image.tmdb.org/t/p/w500//rdBzfAGThrxyKYgbJCMziRi9CMz.jpg
+Gato de Botas - Preso Num Conto Epico (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862259.mp4|https://image.tmdb.org/t/p/w500//rdBzfAGThrxyKYgbJCMziRi9CMz.jpg
 Grande Albert (2004)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862060.mp4|https://image.tmdb.org/t/p/w500//2hsBugHWnLXa2tDMR8jcseBNCWM.jpg
 Gump 2 - Aventura em Dobro (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861991.mp4|https://image.tmdb.org/t/p/w500//3zjnqMQTdtJojKerQkMRDH2SOgk.jpg
 Garfield - O Filme (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861367.mp4|https://image.tmdb.org/t/p/w500//sFkRpWVC9PDop5IGvcHF1ZeGqIQ.jpg
-Garfield - Fora de Casa (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1861171.mp4|https://image.tmdb.org/t/p/w500//WbnxK16vL7tSJl35GlnICa0ztP.jpg
+Garfield - Fora de Casa (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861171.mp4|https://image.tmdb.org/t/p/w500//WbnxK16vL7tSJl35GlnICa0ztP.jpg
 Gump: Uma Lição de Vida (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861058.mp4|https://image.tmdb.org/t/p/w500//zG9ZQTyt2EiBNYyeJG4f1lsEyd3.jpg
 Ghosted Sem Resposta (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860989.mp4|https://image.tmdb.org/t/p/w500//89p7MQ3I5wKzOEO0OCCXEdUqX9R.jpg
 Gangs of Godavari (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860900.mp4|https://image.tmdb.org/t/p/w500//bxRjn6c5d1QgcRpM5v3JYY5iTSC.jpg
@@ -303,7 +303,7 @@ Gatillero (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859270.mp4|
 Gladiadores (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859171.mp4|https://image.tmdb.org/t/p/w500//2oqQoRFpqZNyZDChD6ZSnuOWwwC.jpg
 Good Bad Ugly (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859090.mp4|https://image.tmdb.org/t/p/w500//8DbYYluzdiGDAZzsaP7DWGbwfLd.jpg
 Gatao Tal Pai Tal Filho (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859021.mp4|https://image.tmdb.org/t/p/w500//d5MC21pPLRLFde1ivgJxED0sTVV.jpg
-Guaxinins Assassinos: Armados Até os Dentes (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1858688.mp4|https://image.tmdb.org/t/p/w500//22WbzLmJw7doQy8QnfwH8oWG0uc.jpg
+Guaxinins Assassinos: Armados Até os Dentes (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858688.mp4|https://image.tmdb.org/t/p/w500//22WbzLmJw7doQy8QnfwH8oWG0uc.jpg
 Garras de Tigre 2 (1996)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858610.mp4|https://image.tmdb.org/t/p/w500//gUx4kExiBKATtLff8vny6zKuzEO.jpg
 Garras de Tigre (1991)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858607.mp4|https://image.tmdb.org/t/p/w500//gqnAsHlV0F8VZ8nu4X5994pgoOj.jpg
 Guerra ao Tráfico (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858186.mp4|https://image.tmdb.org/t/p/w500//ef0x4S5JBZp7Vqkct2R4oXkawgP.jpg
@@ -525,7 +525,7 @@ G.I. Joe: A Origem de Cobra (2009)|AVENTURA|http://zzzip.lat:80/movie/65689527/2
 Godzilla e Kong: O Novo Império (2024)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825177.mp4|https://image.tmdb.org/t/p/w500//fWSGD2yrzz6hscocnMD8AEXIThk.jpg
 G.I. Joe Origens: Snake Eyes (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825137.mp4|https://image.tmdb.org/t/p/w500//uVwQxrSp9TVuNzrsh63U0reYX7O.jpg
 Godzilla: O Devorador de Planetas (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825044.mp4|https://image.tmdb.org/t/p/w500//2F2rxcQJT9OXqsnWt5TcE2fe6Fw.jpg
-Gat Bull (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825005.mp4|https://image.tmdb.org/t/p/w500//xfY5c9AVzxnMMQH1fj1mkG0SzFf.jpg
+Gat Bull (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825005.mp4|https://image.tmdb.org/t/p/w500//xfY5c9AVzxnMMQH1fj1mkG0SzFf.jpg
 Gridman Universe (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824970.mp4|https://image.tmdb.org/t/p/w500//dPALPAJoQ6y9W8TTMvem50vU2ID.jpg
 Grand Theft Hamlet (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824909.mp4|https://image.tmdb.org/t/p/w500//4EapNJPpamivcOKKgivsiTiUTtM.jpg
 Guerreiros Magicos-A Lenda das Oito Luas (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824844.mp4|https://image.tmdb.org/t/p/w500//1NJHvzcoUXA6GGvlgr0usZhIPKK.jpg

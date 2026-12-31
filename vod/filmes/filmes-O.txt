@@ -15,7 +15,7 @@ O menino (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2432654.
 Os Portões (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2432650.mp4|https://image.tmdb.org/t/p/w500//dWMiHlKz0OsbVXEEZR3hYyWHcdq.jpg
 O Anjo da Liberdade (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2431923.mp4|https://image.tmdb.org/t/p/w500//8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg
 Os Rebeldes (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2431691.mp4|https://image.tmdb.org/t/p/w500//uWyUs3OWSBRahksgwcIWmp4Yp9k.jpg
-O Descendente (2025)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2431688.mp4|https://image.tmdb.org/t/p/w500//Of1UCdomAu0mJY2SNHHGjhnvx9.jpg
+O Descendente (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2431688.mp4|https://image.tmdb.org/t/p/w500//Of1UCdomAu0mJY2SNHHGjhnvx9.jpg
 O Gráfico Amador (2024)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2431605.mp4|https://image.tmdb.org/t/p/w500//rnSCHg7Z7jqphS5Y3BRBIHa9KTT.jpg
 O Que Pode O Corpo? (2024)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2431601.mp4|https://image.tmdb.org/t/p/w500//dhzXTPgBuLPGLkifsRxPIFKQcoQ.jpg
 O Diario de um Banana no Natal Apertem os Cintos (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2427165.mp4|https://image.tmdb.org/t/p/w500/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg
@@ -88,7 +88,7 @@ O Mensageiro da Morte (1959)|FAROESTE|http://zzzip.lat:80/movie/65689527/2927825
 O Sangue de Drácula (1970)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2424719.mp4|https://image.tmdb.org/t/p/w500//32FkfQ2PFYPq9UJeNaeiOIIZQg6.jpg
 O Cortiço (1978)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2424709.mp4|https://image.tmdb.org/t/p/w500//2vMbGud6oueSfgyuQiZNMWvtRNl.jpg
 O Irmão Mais Esperto de Sherlock Holmes (1975)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2424702.mp4|https://image.tmdb.org/t/p/w500//mggqC6NsD3sYxDzcnzr0MIjuxUL.jpg
-Os Guerreiros do Bronx (1982)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2421606.mp4|https://image.tmdb.org/t/p/w500//w8s5YdbaXmlaXYaumDxbsuCL3c0.jpg
+Os Guerreiros do Bronx (1982)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2421606.mp4|https://image.tmdb.org/t/p/w500//w8s5YdbaXmlaXYaumDxbsuCL3c0.jpg
 Octagon: Escola para Assassinos (1980)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2421596.mp4|https://image.tmdb.org/t/p/w500//nmU47EXTeEWRJDHqX1pa3JnDKrw.jpg
 O Monstro do Pântano (1982)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2421589.mp4|https://image.tmdb.org/t/p/w500//hRgpTV76cAs4gkTADSjtmbD0smT.jpg
 O Primeiro Assalto de Trem (1978)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2421581.mp4|https://image.tmdb.org/t/p/w500//4LqLUNoCwoPQNmrRuDZa0zC3hT8.jpg
@@ -122,12 +122,12 @@ O Último Pedido (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/
 O Justiceiro (1995)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2419359.mp4|https://image.tmdb.org/t/p/w500//dVySxFxeaUvT6COQ4Rx7znwh9C4.jpg
 Os Três Desejos (1995)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2419349.mp4|https://image.tmdb.org/t/p/w500//8uzNbDH1b90DTsy38NPLqVIVpAH.jpg
 O ARREBATAMENTO (1998)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2418486.mp4|https://image.tmdb.org/t/p/w500//rfUzUhSto3NwAg9iYnmr9iJUTPp.jpg
-Os Quase Heróis (1998)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2418482.mp4|https://image.tmdb.org/t/p/w500//kwZoIxl1RlsM0utYGt04CM20Kk9.jpg
+Os Quase Heróis (1998)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2418482.mp4|https://image.tmdb.org/t/p/w500//kwZoIxl1RlsM0utYGt04CM20Kk9.jpg
 O Bloqueio (2001)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2417902.mp4|https://image.tmdb.org/t/p/w500/
 Open Day (2001)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2417900.mp4|https://image.tmdb.org/t/p/w500/
-Os Melhores Anos de Caco (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2416842.mp4|https://image.tmdb.org/t/p/w500//1KCgtq413cBz1qgMT0gkPX67xzZ.jpg
+Os Melhores Anos de Caco (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2416842.mp4|https://image.tmdb.org/t/p/w500//1KCgtq413cBz1qgMT0gkPX67xzZ.jpg
 Our Time Is Up (2004)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2415220.mp4|https://image.tmdb.org/t/p/w500//epfcXjjB0HZeLRvnUjuoFtNKaLZ.jpg
-O Guardião 2: Retorno às Minas do Rei Salomão (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2415215.mp4|https://image.tmdb.org/t/p/w500//4UxUdJUCLwirPdYzAsYg8ayKhGN.jpg
+O Guardião 2: Retorno às Minas do Rei Salomão (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2415215.mp4|https://image.tmdb.org/t/p/w500//4UxUdJUCLwirPdYzAsYg8ayKhGN.jpg
 O Guardião: Em Busca da Lança Sagrada (2004)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2415214.mp4|https://image.tmdb.org/t/p/w500//wRwbSr0imj632D0qxaHQig4WYf3.jpg
 O Guardião 3: A Maldição do Cálice de Judas (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2413664.mp4|https://image.tmdb.org/t/p/w500//qzpTcjPdhmKmEYx9oJO8y4ZZLU6.jpg
 O Solteirão (2010)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2412879.mp4|https://image.tmdb.org/t/p/w500//jAsN4vPpycVxC89QlA6NYBXRuK7.jpg
@@ -140,12 +140,12 @@ Os Renegados (2012)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2411106
 O Renascimento do Parto (2013)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2410332.mp4|https://image.tmdb.org/t/p/w500//gHtGIuSuKJg53AZpVtTWdZYwcub.jpg
 O Corpo (2015)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2408784.mp4|https://image.tmdb.org/t/p/w500//ttqrFUQvUC5om92ks7lQ9vnGEE0.jpg
 O Que Veio do Décimo Andar (2024)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2407232.mp4|https://image.tmdb.org/t/p/w500//p6iZU9PHvUmDTBc8Ov9iNJd2Wnh.jpg
-O Menino Monstro (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2407231.mp4|https://image.tmdb.org/t/p/w500//n5NjEyARQp3E2GADcwK9L2UnbkE.jpg
+O Menino Monstro (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2407231.mp4|https://image.tmdb.org/t/p/w500//n5NjEyARQp3E2GADcwK9L2UnbkE.jpg
 O Que Fica (2024)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2407230.mp4|https://image.tmdb.org/t/p/w500//8a1x1G5Z4h7ytAGHcxgzND8wI3n.jpg
 O Chamado vs. O Grito (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2406415.mp4|https://image.tmdb.org/t/p/w500//bRNL8q6utwEc2Vog5GwTFgm5NEQ.jpg
 O Nosso Primeiro Beijo (2017)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2404804.mp4|https://image.tmdb.org/t/p/w500//y1aGJVgkk06fTyPiwLIzHSCaDRb.jpg
 Operação Resgate – Caverna na Tailândia (2018)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2403260.mp4|https://image.tmdb.org/t/p/w500//1ibkgLrUx5K2Ejoij3VkAJgnCCh.jpg
-O Caso Assassino do Meu Marido (2024)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2402470.mp4|https://image.tmdb.org/t/p/w500//mFu3lqJ9LZIaZ0uyRhNT27sjD1E.jpg
+O Caso Assassino do Meu Marido (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2402470.mp4|https://image.tmdb.org/t/p/w500//mFu3lqJ9LZIaZ0uyRhNT27sjD1E.jpg
 O Seguidor (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2402469.mp4|https://image.tmdb.org/t/p/w500//giGb4FKwXK0FChBHONaMJRKBbI8.jpg
 O Garoto que Desapareceu (2025)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2402467.mp4|https://image.tmdb.org/t/p/w500//6tNdevmmSfeJ2Aenjj9YwCp40fq.jpg
 O Seu Pior Pesadelo (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2401569.mp4|https://image.tmdb.org/t/p/w500//b4SWX1noGPLfs6L7knfz1vqJJXH.jpg
@@ -165,7 +165,7 @@ O Legado do Apocalipse (2025)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/292
 O Destruidor (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2397835.mp4|https://image.tmdb.org/t/p/w500//5JHPHQxcE1b0W2Spbncq5uJKW7i.jpg
 O Futuro (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2397448.mp4|https://image.tmdb.org/t/p/w500/i996T0lI1fGtFEowiH3V6eZthL0.jpg
 O Pastor (2008)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2394179.mp4|https://image.tmdb.org/t/p/w500//q16Hoe5oqE9rRxakSzNikqFvy3P.jpg
-Operação Kickbox 3 - Sem Retorno (1995)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2394175.mp4|https://image.tmdb.org/t/p/w500//kUZ2Hbj2Gjpou5uQVzgqh2ELZiK.jpg
+Operação Kickbox 3 - Sem Retorno (1995)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2394175.mp4|https://image.tmdb.org/t/p/w500//kUZ2Hbj2Gjpou5uQVzgqh2ELZiK.jpg
 O Último Guerreiro das Estrelas (1984)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2394166.mp4|https://image.tmdb.org/t/p/w500//A7oAHTjtYnIEQjJs62IONRufooq.jpg
 O Policial Desconhecido (1941) (1941)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2393795.mp4|https://image.tmdb.org/t/p/w500//dXPB0WoySnYC4a1ToxcIMNPR314.jpg
 O Natal Mágico do Mickey - Nevou na Casa do Mickey (2001) (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2393794.mp4|https://image.tmdb.org/t/p/w500//rUkFRdxLDKqvPkIlWk5FJEIkigL.jpg
@@ -176,7 +176,7 @@ O Despertar de Um Mestre (2018) (2018)|MÚSICA|http://zzzip.lat:80/movie/6568952
 O Anjo (1974)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2393727.mp4|https://image.tmdb.org/t/p/w500//foaTPPv7HvsTOBaVASsNtPBp2BI.jpg
 oregano e rock (2006) (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2393726.mp4|https://image.tmdb.org/t/p/w500//tjE4se4cCIyMH7xt5eUaghMnnF4.jpg
 O Veterano (2015)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2393723.mp4|https://image.tmdb.org/t/p/w500//fbVbk4vpZczsB52OqsQkmijFhXP.jpg
-O Garoto de Ouro (2014) (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2393722.mp4|https://image.tmdb.org/t/p/w500//tbcNJAsBXZqgRQ6xnMMSyFz76ob.jpg
+O Garoto de Ouro (2014) (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2393722.mp4|https://image.tmdb.org/t/p/w500//tbcNJAsBXZqgRQ6xnMMSyFz76ob.jpg
 O Mochileiro Kai: Herói ou Assassino? 4K [DV][HDR] (2023) (2023)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2393713.mp4|https://image.tmdb.org/t/p/w500//7XoC4db23nIaMFtDvn2VKWbDTr9.jpg
 O Bacana do Volante (1968) (1968)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2393709.mp4|https://image.tmdb.org/t/p/w500//eWjGauqY2NIdZOCi7KW9ZNpHBxV.jpg
 O Maior Amor do Mundo (2016) (2016)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2393706.mp4|https://image.tmdb.org/t/p/w500//6tlIPSj1S74DlFkjhXK5yaXx1jp.jpg
@@ -325,7 +325,7 @@ O Clube dos Prazeres (2012) (2012)|TERROR|http://zzzip.lat:80/movie/65689527/292
 O Pequeno Poderoso Bheem: Eu Amo o Taj Mahal (2022) (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387222.mp4|https://image.tmdb.org/t/p/w500//yo4EvR9u2w3uZmX3ZnEKybZOLvD.jpg
 O Duelo (2016) (2016)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2387216.mp4|https://image.tmdb.org/t/p/w500//eazS4WuqFxx7rLhCUq3VnFV7CLN.jpg
 Obsessão Fatal (1992) (1992)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2387212.mp4|https://image.tmdb.org/t/p/w500//75nICco1SS0gRTTgHZv1cZBzpXE.jpg
-O Grande Golpe (2012) (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387211.mp4|https://image.tmdb.org/t/p/w500//jty9uFw9LOmE7jz5WLe2NNSXqOy.jpg
+O Grande Golpe (2012) (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2387211.mp4|https://image.tmdb.org/t/p/w500//jty9uFw9LOmE7jz5WLe2NNSXqOy.jpg
 O Fim da Rua 4K [DV][HDR] (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2387207.mp4|https://image.tmdb.org/t/p/w500//4uuHvSqtAqbFFl0ZgOMx3xbGw1J.jpg
 Os Encrenqueiros (1994) (1994)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2387206.mp4|https://image.tmdb.org/t/p/w500//eSe1sAZOR4q3HUuWOznMkxxk4ZJ.jpg
 Os Descendentes (2008) (2008)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2387204.mp4|https://image.tmdb.org/t/p/w500//9MFFdFlu7zFLjvH4evZqYqoPi7Q.jpg
@@ -447,7 +447,7 @@ Ossos & Rock’n’Roll (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278
 O Corcunda de Notre Dame II – O Segredo do Sino (2002)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2385183.mp4|https://image.tmdb.org/t/p/w500//rveweT36Sv05MMvOrviu09WhNJ8.jpg
 O Corvo 2 – Salvacao (2000)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2385181.mp4|https://image.tmdb.org/t/p/w500//hNN7qmQWzbNoutbp6upYXZR77j3.jpg
 O Corvo 3 – Vinganca Maldita (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2385178.mp4|https://image.tmdb.org/t/p/w500//iIAJJP961taokMdhYhosYGf0JKT.jpg
-Os Sete Pecados Capitais: Fúria de Edimburgo – Parte 2 (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2385177.mp4|https://image.tmdb.org/t/p/w500//rgtDBMqh9na55V3sP6PgAr4WgKd.jpg
+Os Sete Pecados Capitais: Fúria de Edimburgo – Parte 2 (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2385177.mp4|https://image.tmdb.org/t/p/w500//rgtDBMqh9na55V3sP6PgAr4WgKd.jpg
 “O Morro dos Ventos Uivantes” 4K [HDR] (2026)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2385175.mp4|https://image.tmdb.org/t/p/w500//762vOiAWzosAH95sKLzUqYaAoHR.jpg
 Os Três Mosqueteiros: D’Artagnan 4K [Hybrid] (2023)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2385174.mp4|https://image.tmdb.org/t/p/w500//tps40YlcyllmGLAOrAHUez72CQA.jpg
 O Jogo de Amor – Odio 4K [HDR] (2021)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2385166.mp4|https://image.tmdb.org/t/p/w500//nWTeXUGWsSDoDLC4UucMeM07gA5.jpg
@@ -627,7 +627,7 @@ Os Sete Gatinhos (1980)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/232
 O Mascote Assassino (2014)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2328622.mp4|https://image.tmdb.org/t/p/w500//bzKxMClveNIVoSmTAIt5WvUvdgR.jpg
 O Último Voo (2004)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2328613.mp4|https://image.tmdb.org/t/p/w500//5NiQDczfxh8jYmEufD4gm1CrbnV.jpg
 O Arrebatamento (1998)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2328611.mp4|https://image.tmdb.org/t/p/w500//inVi2VSASiSliDGFhH2PBxzsR32.jpg
-Odisseu e a Ilha da Neblina (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2328610.mp4|https://image.tmdb.org/t/p/w500//zUXjP2obdu9mupWhBh4tfugd5Nz.jpg
+Odisseu e a Ilha da Neblina (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2328610.mp4|https://image.tmdb.org/t/p/w500//zUXjP2obdu9mupWhBh4tfugd5Nz.jpg
 O Menino Golfinho (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2328608.mp4|https://image.tmdb.org/t/p/w500//i3AulRKD2zt9gZUSFYpVPChkm8d.jpg
 O Drama 4K [HDR] (2026)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2328603.mp4|https://image.tmdb.org/t/p/w500//tM3hbeEwJZdQAjwwt5UjFn638AY.jpg
 O Mascote Assassino [L] (2014)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2328595.mp4|https://image.tmdb.org/t/p/w500//bzKxMClveNIVoSmTAIt5WvUvdgR.jpg
@@ -744,7 +744,7 @@ O Boneco de Barro [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/292782
 O Dominador (2010)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2055302.mp4|https://image.tmdb.org/t/p/w500//yXnGO8s2aWyYenZVMbuco1W5cQk.jpg
 O Aborto dos Outros (2008)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2055295.mp4|https://image.tmdb.org/t/p/w500//A0PzEIFDjZy2QggnXjrU7ekkD0m.jpg
 O Brasil na Batalha do Atlântico (2012)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2055294.mp4|https://image.tmdb.org/t/p/w500//99eFoVMdHXWAhTJnXTiAEvQcagx.jpg
-Olhos Frios (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2055292.mp4|https://image.tmdb.org/t/p/w500//7UjwV9QvXV3OYq044yjHUIASYDb.jpg
+Olhos Frios (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2055292.mp4|https://image.tmdb.org/t/p/w500//7UjwV9QvXV3OYq044yjHUIASYDb.jpg
 O Poder de Alguns (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2054332.mp4|https://image.tmdb.org/t/p/w500//pIsibPpOCJ49rEntZ1xb6oqqThI.jpg
 O Natal da Princesa Encantada (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2054327.mp4|https://image.tmdb.org/t/p/w500//ndOEhAMSbmhchESqBa8NEfmgqEF.jpg
 Os Meninos Super Poderosos (2009)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2054325.mp4|https://image.tmdb.org/t/p/w500//8jJBOq36SMQOb6Bs1NxRkEmNPzK.jpg
@@ -773,8 +773,8 @@ O Terror da Premonição (2004)|TERROR|http://zzzip.lat:80/movie/65689527/292782
 O Fabuloso Fittipaldi (1973)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2053325.mp4|https://image.tmdb.org/t/p/w500//WkcyR9wGTPmqEYhYufvLRGQnwH.jpg
 O TerrirVel (2020)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2053322.mp4|https://image.tmdb.org/t/p/w500//cilBTQ2rnMcOK57cGh9kqkcw7hO.jpg
 O Tempo e o Lugar (2008)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2053320.mp4|https://image.tmdb.org/t/p/w500//fdXYNTBynJTuB7UH4aI3JaG1E6u.jpg
-O Recomeço (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2053313.mp4|https://image.tmdb.org/t/p/w500//2DBc5jAbCDigZLtanXvlwKe3DUP.jpg
-o Assassino (2001)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2053312.mp4|https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg
+O Recomeço (2011)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2053313.mp4|https://image.tmdb.org/t/p/w500//2DBc5jAbCDigZLtanXvlwKe3DUP.jpg
+o Assassino (2001)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2053312.mp4|https://image.tmdb.org/t/p/w500//hJPW8HAJNX2wsaqb0PQWsYThoTL.jpg
 O Ataque dos Insetos [L] (2003)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2053303.mp4|https://image.tmdb.org/t/p/w500//e7s0PlEfbAVP8lJzqiBZ2YdifMK.jpg
 O Corte [L] (2005)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2053281.mp4|https://image.tmdb.org/t/p/w500//pVQejupZ3aGNvPxZ4o6tdQVeyor.jpg
 O Demolidor [L] (1993)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2053278.mp4|https://image.tmdb.org/t/p/w500//2BjAYQNwmdIZF6XQQ2rLOrios1Q.jpg
@@ -1190,7 +1190,7 @@ O Predestinado (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29
 O Doador de Memórias (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882817.mp4|https://image.tmdb.org/t/p/w500//Abe0Pmz6cuW2mWVyVEkEetVFtgG.jpg
 O Casamento do Incrível Hulk (1980)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882800.mp4|https://image.tmdb.org/t/p/w500//qVr1dJguIozbeJuJo8gyN0EmoTm.jpg
 Os Agentes do Destino (2011)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882766.mp4|https://image.tmdb.org/t/p/w500//cvepcobwgtLwCplwBihcvlgqd0A.jpg
-O Incrivel Hulk (2008)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882751.mp4|https://image.tmdb.org/t/p/w500//pA6dp7I97HoTcZ30xKLxkYj59w2.jpg
+O Incrivel Hulk (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1882751.mp4|https://image.tmdb.org/t/p/w500//pA6dp7I97HoTcZ30xKLxkYj59w2.jpg
 O Grande Truque (2006)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882702.mp4|https://image.tmdb.org/t/p/w500//9yOIPXWQ9ttsZfzHvmcS7XiV8To.jpg
 Os Escolhidos (2013) (2013)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882669.mp4|https://image.tmdb.org/t/p/w500//w6reBLxU6m8aIgga1JyceE15gVY.jpg
 Os Vingadores: The Avengers (2012)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1882643.mp4|https://image.tmdb.org/t/p/w500//j9hwS307Zlc5mQTbAnwV75vXG0H.jpg
@@ -1262,7 +1262,7 @@ O Homem de Lugar Nenhum (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65
 O Homem Invisível (2020)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881022.mp4|https://image.tmdb.org/t/p/w500//aQhkamz4n7UHlDOJJ8paDijEf4E.jpg
 Os Irmãos Aventura: O Filme (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880939.mp4|https://image.tmdb.org/t/p/w500//oGX6dBRHjO2FsQG5FaNpS7NOtFs.jpg
 O Monstro da Lagoa Negra (1954)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1880935.mp4|https://image.tmdb.org/t/p/w500//h6piGwroDcJDLZpszm7g2LIcHqw.jpg
-O X do Natal (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1880928.mp4|https://image.tmdb.org/t/p/w500//3UGrAX6D1AMVra80jmUMUOLq8Qr.jpg
+O X do Natal (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880928.mp4|https://image.tmdb.org/t/p/w500//3UGrAX6D1AMVra80jmUMUOLq8Qr.jpg
 os Guerreiros do Futuro (1993)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880894.mp4|https://image.tmdb.org/t/p/w500//yprvCrZcdWNvoGmhkEy93l5NRDW.jpg
 O Céu da Meia-Noite (2020)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880858.mp4|https://image.tmdb.org/t/p/w500//kgWWLoRyWvE5s6rrKgAIf2a0pni.jpg
 O Apocalipse (2014)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880832.mp4|https://image.tmdb.org/t/p/w500//3fHwNFmm0Kcs2VP5y3Pob7Dc3K1.jpg
@@ -1281,7 +1281,7 @@ O Astronauta (2024)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/2927
 Ong-Bak: Guerreiro Sagrado (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880345.mp4|https://image.tmdb.org/t/p/w500//656do53t3n3FqkOJZZ249izDMn5.jpg
 O Som ao Redor (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880327.mp4|https://image.tmdb.org/t/p/w500//7HQ9q3JicyaWSY0iKd5f3S2FOHE.jpg
 Os Vigaristas (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880324.mp4|https://image.tmdb.org/t/p/w500//8Lbn5XQua5cKdYqhVGr9nF9JT7S.jpg
-Os Donos da Noite (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880315.mp4|https://image.tmdb.org/t/p/w500//7w7nbyTJUAa8Pyuv0WzMBL8FofN.jpg
+Os Donos da Noite (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880315.mp4|https://image.tmdb.org/t/p/w500//7w7nbyTJUAa8Pyuv0WzMBL8FofN.jpg
 O Diabo (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880312.mp4|https://image.tmdb.org/t/p/w500//nLNKX18xxW6RpkARYrmxDZvuB8r.jpg
 O Vigilante Mascarado (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880278.mp4|https://image.tmdb.org/t/p/w500//pi6vhBfckUQutfqIDweu1qlKGc3.jpg
 O Super Lobista (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880263.mp4|https://image.tmdb.org/t/p/w500//eFI1rRBCdLMgtVHZ4a9ckvvYxlY.jpg
@@ -1322,19 +1322,19 @@ O Voo Do Dragao (1972)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/187941
 O Silêncio da Chuva (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879397.mp4|https://image.tmdb.org/t/p/w500//8nUWNGJYNx4Y4WDIe9kJkgeFBfK.jpg
 O Amor Custa Caro (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879393.mp4|https://image.tmdb.org/t/p/w500//x1WAuVhDW7g6WVT2rPLTkF6dpjt.jpg
 Os Segredos da Cosa Nostra (1972)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879376.mp4|https://image.tmdb.org/t/p/w500//nYJCNk31L6WWpFcVEFdHTl31Zjg.jpg
-O Invasor (2001)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879351.mp4|https://image.tmdb.org/t/p/w500//eToltyeAuwv9SMKdX9n9QQvdR1G.jpg
+O Invasor (2001)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879351.mp4|https://image.tmdb.org/t/p/w500//eToltyeAuwv9SMKdX9n9QQvdR1G.jpg
 O Mal Está Lá Fora (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879313.mp4|https://image.tmdb.org/t/p/w500//15yzHHChGGMQieTjxoXe7ChOlgm.jpg
-O Menino Que Matou Meus Pais (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879306.mp4|https://image.tmdb.org/t/p/w500//rZDEY4IztUVky6hEjGFfqKE4hiu.jpg
+O Menino Que Matou Meus Pais (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879306.mp4|https://image.tmdb.org/t/p/w500//rZDEY4IztUVky6hEjGFfqKE4hiu.jpg
 O Plano Perfeito (2006)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879292.mp4|https://image.tmdb.org/t/p/w500//76z8q24vMul7IPguc0QUODF3THk.jpg
 O Matador (1989)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879282.mp4|https://image.tmdb.org/t/p/w500//q9rRcgxOnLiCZgg0DPY1Q08zCev.jpg
 O Protetor 2 (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879258.mp4|https://image.tmdb.org/t/p/w500//q8BiYs0DjyCuqmcUYsembVbjwKT.jpg
-O Roubo dos Diamantes (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879251.mp4|https://image.tmdb.org/t/p/w500//cYD8XNHL11t85b5DrsAzp3kJqCk.jpg
+O Roubo dos Diamantes (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879251.mp4|https://image.tmdb.org/t/p/w500//cYD8XNHL11t85b5DrsAzp3kJqCk.jpg
 O Dossiê Pelicano (1993)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879247.mp4|https://image.tmdb.org/t/p/w500//b7MwjwDa38FCsKh0HIfT2VqtdaA.jpg
 O Apostador (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879237.mp4|https://image.tmdb.org/t/p/w500//nK01W0xiAfWmgftFSBWBZExcVKq.jpg
-Operacao Invasao 2 (2014)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879220.mp4|https://image.tmdb.org/t/p/w500//7wubJeBNod3z4UTG30XvEhXA7Xr.jpg
+Operacao Invasao 2 (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879220.mp4|https://image.tmdb.org/t/p/w500//7wubJeBNod3z4UTG30XvEhXA7Xr.jpg
 Os Segredos De Madame Claude (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879178.mp4|https://image.tmdb.org/t/p/w500//mwpkBKS9EvHihuWbdGAcBRjNp0o.jpg
 O Homem Que Copiava (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879164.mp4|https://image.tmdb.org/t/p/w500//a7cP7NqFuD745Gdw4nKFQMtJ6lZ.jpg
-O Vingador (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879150.mp4|https://image.tmdb.org/t/p/w500//eNCtX8fnHq17lkHG3ZVqVMtTtQT.jpg
+O Vingador (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879150.mp4|https://image.tmdb.org/t/p/w500//eNCtX8fnHq17lkHG3ZVqVMtTtQT.jpg
 O Golpista Do Ano (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879130.mp4|https://image.tmdb.org/t/p/w500//i0LQDAfveTTw7OLiKQKT6MWyVgr.jpg
 O Beijo do Dragao (2001)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879109.mp4|https://image.tmdb.org/t/p/w500//hpGBqX4SG7xNJx4wqLv075KQoQl.jpg
 O Sangue de Romeu (1993)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879102.mp4|https://image.tmdb.org/t/p/w500//kaL98VGy4uqAqKWjb4OBfP6SFtC.jpg
@@ -1346,7 +1346,7 @@ O Homem da Cabeça de Laranja (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29
 O Crime de Georgetown (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878916.mp4|https://image.tmdb.org/t/p/w500//iOWbf5oPwCpUznpXJD2snOODprk.jpg
 O Efeito Marco (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878909.mp4|https://image.tmdb.org/t/p/w500//5rhSefNpdyN7WHG8MnzRl7op4W.jpg
 O Passado (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878874.mp4|https://image.tmdb.org/t/p/w500//dPvgiDbZ16wrB9CTaYtBBUuF4q8.jpg
-O Sequestro (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878860.mp4|https://image.tmdb.org/t/p/w500//xf9dcjz6cyJJEKzSQG1wiFD61dh.jpg
+O Sequestro (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878860.mp4|https://image.tmdb.org/t/p/w500//xf9dcjz6cyJJEKzSQG1wiFD61dh.jpg
 O Sequestro de Eden (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878818.mp4|https://image.tmdb.org/t/p/w500//z2BurR1duynNPt3Dt7KUgQvhEHW.jpg
 O Preço do Prazer (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878804.mp4|https://image.tmdb.org/t/p/w500//uvnvE2lwwcFH4Smc4ilz194EdoD.jpg
 Operação Pizzagate (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878801.mp4|https://image.tmdb.org/t/p/w500//4MRYyz3CAzXsuUNDgt6L04GxP8H.jpg
@@ -1354,16 +1354,16 @@ Operação Feliz Natal: O Golpe dos Duendes (2021)|CRIME|http://zzzip.lat:80/mov
 O Último Herói (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878786.mp4|https://image.tmdb.org/t/p/w500//942A3wIwBXuegIaVUnclyhLqSaC.jpg
 O Mestre do Crime (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878776.mp4|https://image.tmdb.org/t/p/w500//mkxECqhal1sRGHIWzKoJyHfGiOK.jpg
 O Golpe (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878691.mp4|https://image.tmdb.org/t/p/w500//rOIWNpTDUfIqBJI87vCDqGkCY0h.jpg
-O Comando (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878670.mp4|https://image.tmdb.org/t/p/w500//gZuWBZVRJFvczvLUtdh9auGV1Nb.jpg
+O Comando (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878670.mp4|https://image.tmdb.org/t/p/w500//gZuWBZVRJFvczvLUtdh9auGV1Nb.jpg
 O Grande Golpe do Leste (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878639.mp4|https://image.tmdb.org/t/p/w500//6JUgGBoCjfKo28FgfPPFFkVcxJv.jpg
 O Gosto da Vingança (2005)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878625.mp4|https://image.tmdb.org/t/p/w500//wQgjUyuwi8IfFfo70uZTMNV067J.jpg
 O Roubo do Século (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878594.mp4|https://image.tmdb.org/t/p/w500//8uAwFcUqBpxe4hMCnFwhHCOk3Qt.jpg
-O Entregador (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878587.mp4|https://image.tmdb.org/t/p/w500//e3u7f56BUOBjRuctXK4xqXi7n0a.jpg
+O Entregador (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878587.mp4|https://image.tmdb.org/t/p/w500//e3u7f56BUOBjRuctXK4xqXi7n0a.jpg
 O Transplante Clandestino (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878573.mp4|https://image.tmdb.org/t/p/w500//jCAGAzlIADgEW4eQrubB8FspyVr.jpg
 O Massacre na Universidade de Idaho (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878521.mp4|https://image.tmdb.org/t/p/w500//dMDuHlUhxyZnlMBCncwz6GCoylk.jpg
 O Sequestro do Metrô 1 2 3 (2009)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878514.mp4|https://image.tmdb.org/t/p/w500//pvXIIjl6ZmqfDn1BFZ7EAHocwp7.jpg
 O Quarto do Pânico (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878511.mp4|https://image.tmdb.org/t/p/w500//vPiYqc5K2OYCCmhs3dv3tP2C6lk.jpg
-O Vingador da Iugoslávia 2 (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878479.mp4|https://image.tmdb.org/t/p/w500//fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg
+O Vingador da Iugoslávia 2 (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878479.mp4|https://image.tmdb.org/t/p/w500//fSrBQXN5u0EeG9Acv2SBX84yuBY.jpg
 O Gangster (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878476.mp4|https://image.tmdb.org/t/p/w500//gXHWwa2EUCE9BKrdzwyOiWxuufh.jpg
 O Caso Matthew Shepard: Homofobia e Morte (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878472.mp4|https://image.tmdb.org/t/p/w500//mk40s2bOC2huyvFst6EZCx0FDbL.jpg
 O Aprendiz de Serial Killer (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878424.mp4|https://image.tmdb.org/t/p/w500//wk0MqP8BMVfzpzYqdCjEiLlkSbS.jpg
@@ -1372,7 +1372,7 @@ O Demônio do Alasca (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/18
 O Silêncio dos Inocentes (1991)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878365.mp4|https://image.tmdb.org/t/p/w500//paGUSTwcFrAxpGV1hSQ2wsI28id.jpg
 O Fim da Lealdade (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878344.mp4|https://image.tmdb.org/t/p/w500//sy1r4ABRjNrk6Xsp2hPnfhDPM7.jpg
 O Rei do Crime (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878302.mp4|https://image.tmdb.org/t/p/w500//1m18uBBXzlwv0sVXAVE2tWe9rsb.jpg
-O Rei das Armas (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878265.mp4|https://image.tmdb.org/t/p/w500//jH5vHXoHn3LICtxV7S3VKri1t7C.jpg
+O Rei das Armas (2010)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878265.mp4|https://image.tmdb.org/t/p/w500//jH5vHXoHn3LICtxV7S3VKri1t7C.jpg
 O Assasssino Happy Face A Mente de um Monstro (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878262.mp4|https://image.tmdb.org/t/p/w500//880MwOHnNMGPOKS9uyWvVH1FwGN.jpg
 O Trote (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878213.mp4|https://image.tmdb.org/t/p/w500/whwnPtQrahHEjyTmaxUq7eNefOH.jpg
 Obsessao (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878203.mp4|https://image.tmdb.org/t/p/w500//doBSSh3dsCY8iMnhbdXCDqY59jU.jpg
@@ -1393,7 +1393,7 @@ Offshoot (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877878.mp4|ht
 O Video de Benny (1992)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877864.mp4|https://image.tmdb.org/t/p/w500//fhDPR0lOxwvqtPdJh4YnkzPCLSZ.jpg
 Onze Homens e um Segredo (1960)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877818.mp4|https://image.tmdb.org/t/p/w500//9JRi6H8NdxbcxZ2OTAcXzn4ORPH.jpg
 O Gângster Nômade (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877780.mp4|https://image.tmdb.org/t/p/w500//goLoLNagbnWpPQh4YQE9R2hSLqj.jpg
-O Sequestro do Ônibus 657 (2015)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877748.mp4|https://image.tmdb.org/t/p/w500//88MF5TO8GdpIqRJqTH4N9hnaVtY.jpg
+O Sequestro do Ônibus 657 (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877748.mp4|https://image.tmdb.org/t/p/w500//88MF5TO8GdpIqRJqTH4N9hnaVtY.jpg
 O Padeiro (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877745.mp4|https://image.tmdb.org/t/p/w500//2deqSt3Z3OXgBfLvUn9jASrKa1c.jpg
 O Pequeno Roubo do Grande Nunu (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877734.mp4|https://image.tmdb.org/t/p/w500//k4fi3epbUws0Y8qbudyCIaNjciw.jpg
 O Primeiro Milhao (2000)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877724.mp4|https://image.tmdb.org/t/p/w500//i8FcOABRZNCjUlAcV6QksEoubP3.jpg
@@ -1403,7 +1403,7 @@ O Rei das Drogas (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/18776
 O Homem Errado (1956)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877637.mp4|https://image.tmdb.org/t/p/w500//zVM9auCbCUJLxyfot1GjHrwTnM6.jpg
 O Preço da Herança da Vovó (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877616.mp4|https://image.tmdb.org/t/p/w500//91Oi51b6unAU2ziK0o9wIkOMNda.jpg
 O Matador: Missão Resgate (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877575.mp4|https://image.tmdb.org/t/p/w500//9aVY0w3q2bxZX9rcGOGSWiM7mH8.jpg
-O Código do Silêncio (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877542.mp4|https://image.tmdb.org/t/p/w500//j80L97soVZdgSM3S4fXpSUFvOM0.jpg
+O Código do Silêncio (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877542.mp4|https://image.tmdb.org/t/p/w500//j80L97soVZdgSM3S4fXpSUFvOM0.jpg
 O Homem Sem Medo (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877536.mp4|https://image.tmdb.org/t/p/w500//jILHhjChpQgKwMMPxKEhK1YzDnx.jpg
 O Cobrador de Dívidas 2 (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877518.mp4|https://image.tmdb.org/t/p/w500//dcWNH4CLkQV5RSwKmpObmXmOklJ.jpg
 O Suplente (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877505.mp4|https://image.tmdb.org/t/p/w500//uOoPOjz93DbZzMAcm2g8xa1WxK6.jpg
@@ -1418,11 +1418,11 @@ Onda de crimes (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877399.
 O Beco do Pesadelo (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877384.mp4|https://image.tmdb.org/t/p/w500//nndZUt9Lf8ZwefYBTGe5opGLJuY.jpg
 O Açougueiro (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877381.mp4|https://image.tmdb.org/t/p/w500//o8e9qY7OPruSSb8i1aiHGGF4EPB.jpg
 O Desconhecido (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877377.mp4|https://image.tmdb.org/t/p/w500//pt4Ukp5FzN3PFFiG14E6phEV2rZ.jpg
-O Preço da Sedução (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877371.mp4|https://image.tmdb.org/t/p/w500//5PhCJDL4jquPP23buc58vR9w1o2.jpg
+O Preço da Sedução (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877371.mp4|https://image.tmdb.org/t/p/w500//5PhCJDL4jquPP23buc58vR9w1o2.jpg
 O Agiota (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877369.mp4|https://image.tmdb.org/t/p/w500//sdbAoj5akfFHj7dTDOpUIrTcHT1.jpg
 Original Gangster (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877362.mp4|https://image.tmdb.org/t/p/w500//dNnmaGIjy5PyfjpRMx0opPEsMaP.jpg
-O Limite do Prazer (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877351.mp4|https://image.tmdb.org/t/p/w500//fmLQaEPC9uRCbjPs1NI4S90qimH.jpg
-O Mistério da Rodovia River (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877346.mp4|https://image.tmdb.org/t/p/w500//tqbGrJw1ucJJobS9N0KytIvChna.jpg
+O Limite do Prazer (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877351.mp4|https://image.tmdb.org/t/p/w500//fmLQaEPC9uRCbjPs1NI4S90qimH.jpg
+O Mistério da Rodovia River (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877346.mp4|https://image.tmdb.org/t/p/w500//tqbGrJw1ucJJobS9N0KytIvChna.jpg
 O Recepcionista (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877335.mp4|https://image.tmdb.org/t/p/w500//8Mr1efvuQKAtUN8sSiBM0uJbO8e.jpg
 O Assassino do Calendário (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877332.mp4|https://image.tmdb.org/t/p/w500//aUZutzzSNvE7IDchtBRlHPCLvjB.jpg
 O Lobo de Wall Street (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877277.mp4|https://image.tmdb.org/t/p/w500//esJTXTdj4JZDyP5LUI1Fq3kyNda.jpg
@@ -1431,8 +1431,8 @@ O Homem do Ano (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18772
 O Imperador de Paris (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877219.mp4|https://image.tmdb.org/t/p/w500//eXbRJiYpQgzcxRmjjHXJVeUxyFQ.jpg
 O 'W' da Questão (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877208.mp4|https://image.tmdb.org/t/p/w500//v1UcNhFWSSSAnOxIBbHTnUJ9jEU.jpg
 O Maior Roubo de Arte da História (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877189.mp4|https://image.tmdb.org/t/p/w500//mlLiUFxmOHlbmIhPtLdABMYOhLA.jpg
-O Clube de Apostas (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877167.mp4|https://image.tmdb.org/t/p/w500//ljS9zHjqilgvqfuzcrGqrK9E8N9.jpg
-O Dragão Invencível (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877160.mp4|https://image.tmdb.org/t/p/w500//6ZrNAMpwNOBISooQDQtTOlb1oSM.jpg
+O Clube de Apostas (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877167.mp4|https://image.tmdb.org/t/p/w500//ljS9zHjqilgvqfuzcrGqrK9E8N9.jpg
+O Dragão Invencível (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877160.mp4|https://image.tmdb.org/t/p/w500//6ZrNAMpwNOBISooQDQtTOlb1oSM.jpg
 O Agente Faixa-Preta (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877126.mp4|https://image.tmdb.org/t/p/w500//Amy9rY0rR5y6fHNYlLVXVmFEGUi.jpg
 O Interrogatório (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877122.mp4|https://image.tmdb.org/t/p/w500//lBNbNXumaDW5k4veOBBgdEqA7F7.jpg
 O Grande Lebowski (1998)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877097.mp4|https://image.tmdb.org/t/p/w500//uJNhSEVXNtdZ7Ez5Pye1ZYeMjoe.jpg
@@ -1442,7 +1442,7 @@ O Profissional (1994)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877045.
 O Beijo no Asfalto (1981)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877033.mp4|https://image.tmdb.org/t/p/w500//iI9Fi4YUAVpBHIbgGz0sEWyMczm.jpg
 O Dono da Noite (1992)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876997.mp4|https://image.tmdb.org/t/p/w500//9vOyeRXNIxosjL3lxWUAVmKmvBE.jpg
 O Poderoso Chefão: Parte III (1990)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876987.mp4|https://image.tmdb.org/t/p/w500//sLvNxyDfM9cHS3jwG0rEa7eR4lh.jpg
-O Homem da Máfia (2012)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1876973.mp4|https://image.tmdb.org/t/p/w500//1rUbQu5P0rkDsTGLU2f2AGMm9HV.jpg
+O Homem da Máfia (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876973.mp4|https://image.tmdb.org/t/p/w500//1rUbQu5P0rkDsTGLU2f2AGMm9HV.jpg
 O Herói e o Terror (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876969.mp4|https://image.tmdb.org/t/p/w500//eEOLxVXmpD0JJxuRu92O5wBWke9.jpg
 O Besouro Verde (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876945.mp4|https://image.tmdb.org/t/p/w500//9A8qgDY8LI55IsvbmG6veN1JPPn.jpg
 O Rei das Sombras (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876939.mp4|https://image.tmdb.org/t/p/w500//o0UxfLtPJ7rN1lKyBMFwbw5ngNU.jpg
@@ -1454,7 +1454,7 @@ O Roubo de 88 (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876843.m
 O Assassino (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876809.mp4|https://image.tmdb.org/t/p/w500//mkEQgdQcvmxSYvY4bMhabxLjjXY.jpg
 O Entregador da Noite (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876784.mp4|https://image.tmdb.org/t/p/w500//vxbxmUtuoVeIH4teo1EuQl9Gw4z.jpg
 O Assassino Perfeito (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876769.mp4|https://image.tmdb.org/t/p/w500//62DJXEJbCazNo1woUU6Jr7l7rgQ.jpg
-O Silêncio da Vingança (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876758.mp4|https://image.tmdb.org/t/p/w500//7W2fdpbWV2MiaCpjYakbudP3Ywx.jpg
+O Silêncio da Vingança (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876758.mp4|https://image.tmdb.org/t/p/w500//7W2fdpbWV2MiaCpjYakbudP3Ywx.jpg
 O Peso do Talento (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876752.mp4|https://image.tmdb.org/t/p/w500//9ShEHTKPMnRJnh05vzCnsF4YMFb.jpg
 Os Provocadores (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876736.mp4|https://image.tmdb.org/t/p/w500//c1qQoDtpY8CxTalHv6lkLBKF7IS.jpg
 Os Pequenos Vestígios (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876729.mp4|https://image.tmdb.org/t/p/w500//vL6Yv0rtxvgt4hqcPYWtK1vGF3D.jpg
@@ -1592,19 +1592,19 @@ Os Orfaos (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874389.mp4|
 O Filme de Ranjith (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874334.mp4|https://image.tmdb.org/t/p/w500//zSx7nwhbRfQ68JL982uBICGob6Y.jpg
 O Tunel (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874321.mp4|https://image.tmdb.org/t/p/w500//xeoy33iYnZs2gFdzY14pG6LoSWW.jpg
 O Surfista (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874319.mp4|https://image.tmdb.org/t/p/w500//5ZEksAUM9z3XcvzzA5mO9POyxMx.jpg
-O Terceiro Olho (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874298.mp4|https://image.tmdb.org/t/p/w500//20GKTIfX0pynsmbyV9KAgnD6YzM.jpg
+O Terceiro Olho (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874298.mp4|https://image.tmdb.org/t/p/w500//20GKTIfX0pynsmbyV9KAgnD6YzM.jpg
 Os Miseraveis (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874282.mp4|https://image.tmdb.org/t/p/w500//ywO4oyCfohDvrbU7motFRd2WdqL.jpg
 O Limite (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874242.mp4|https://image.tmdb.org/t/p/w500//w4ClNk0kIS7KnXtatQyFFXP8hiu.jpg
 O Sequestro (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874234.mp4|https://image.tmdb.org/t/p/w500//oDvaDdX4Mghfw7DZE3j208qqux1.jpg
 O Forasteiro (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874231.mp4|https://image.tmdb.org/t/p/w500//v2b9FhXcmY2GhpFg0Y3dAcdiRUx.jpg
-O Lobo Atrás da Porta (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874224.mp4|https://image.tmdb.org/t/p/w500//3FuCmHut4sZurDnVi1HvrBCUFzZ.jpg
+O Lobo Atrás da Porta (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874224.mp4|https://image.tmdb.org/t/p/w500//3FuCmHut4sZurDnVi1HvrBCUFzZ.jpg
 Origens Secretas (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874212.mp4|https://image.tmdb.org/t/p/w500//qZBo9ZxVMd2qwAp0qJWWvmM2twV.jpg
 O Codigo (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874204.mp4|https://image.tmdb.org/t/p/w500//oAW1cpxsJh4QS5nsS18VpVBeaKI.jpg
 O Livro de Henry (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874187.mp4|https://image.tmdb.org/t/p/w500//3WElgi83JCvmZMIKwGfzYcaz2gt.jpg
 O Preço da Verdade (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874147.mp4|https://image.tmdb.org/t/p/w500//tcld71a8mrMWzEHaX8N6cBwA4S1.jpg
 O Ultimo Desafio (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874138.mp4|https://image.tmdb.org/t/p/w500//brDYycnYgG6hxsM3Ysyqsg9ANyx.jpg
 O Preço da Ganância (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874117.mp4|https://image.tmdb.org/t/p/w500//dvyLxnYzFNxEfrYOBOvWu8nd55W.jpg
-O Protetor (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874110.mp4|https://image.tmdb.org/t/p/w500//7OFa5cqzrleJjswuHZXCqyovTS3.jpg
+O Protetor (2014)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874110.mp4|https://image.tmdb.org/t/p/w500//7OFa5cqzrleJjswuHZXCqyovTS3.jpg
 O Caso Collini (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874079.mp4|https://image.tmdb.org/t/p/w500//nq75Nl93yOtBdMuqVu8D4xOST9f.jpg
 O Grande Assalto 11.6 (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874061.mp4|https://image.tmdb.org/t/p/w500//ol9cPkqXpG1blZfGgXPl3VBqvJM.jpg
 O Articulador (2002)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874057.mp4|https://image.tmdb.org/t/p/w500//dbQ8WhvtoKYw3TvCJw6TDRH7boG.jpg
@@ -1620,11 +1620,11 @@ O Segredo de Nora (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 O Quarto de Jack (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873909.mp4|https://image.tmdb.org/t/p/w500//aRP20TeYnP8gkWmy6mi9Ez1Zgde.jpg
 O Fantasma da Opera (2004)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873900.mp4|https://image.tmdb.org/t/p/w500//tevlea1T7hUA5mZnnrbJnWjtJwV.jpg
 Operacao Sombra Jack Ryan (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873866.mp4|https://image.tmdb.org/t/p/w500//r0Z5gDSgS1h6bzdt7L4psUTtSzn.jpg
-O Plano Perfeito 2 (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873862.mp4|https://image.tmdb.org/t/p/w500//mQg74asUFsfANQwlSKzxSg2YrZJ.jpg
+O Plano Perfeito 2 (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873862.mp4|https://image.tmdb.org/t/p/w500//mQg74asUFsfANQwlSKzxSg2YrZJ.jpg
 O Assassinato de Nicole Brown Simpson (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873852.mp4|https://image.tmdb.org/t/p/w500//sUOvmVshnmz13Qa0uWvkAeYnejp.jpg
 Os Estranhos (2008)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873816.mp4|https://image.tmdb.org/t/p/w500//ekskn5Zjclv4F2YBwJNmrYt4Z2q.jpg
 O Impossivel (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873787.mp4|https://image.tmdb.org/t/p/w500//CgkjbiVUTCYe1QabchGYjJyID.jpg
-O Abutre (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873740.mp4|https://image.tmdb.org/t/p/w500//4dJp8HOCyr7gwiBijhBG46qf7vU.jpg
+O Abutre (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873740.mp4|https://image.tmdb.org/t/p/w500//4dJp8HOCyr7gwiBijhBG46qf7vU.jpg
 O Vendedor Chines (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873720.mp4|https://image.tmdb.org/t/p/w500//nLQ9Ugvc3DjkZrLFojpgY6OZowr.jpg
 Oportunistas (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873710.mp4|https://image.tmdb.org/t/p/w500//tZwo3I5QyrPxbnSF4foW6rwkgvw.jpg
 Operacao Invasao 1 (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873706.mp4|https://image.tmdb.org/t/p/w500//5dDHkDbzj8rYOCYqlFIna3sV8tg.jpg
@@ -1635,9 +1635,9 @@ O Especialista (1994)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18735
 O Herdeiro das Drogas (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873511.mp4|https://image.tmdb.org/t/p/w500//wdI8mVnAMt2V8xUmsFxfMVYfCEe.jpg
 Olhar de Anjo (2001)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873492.mp4|https://image.tmdb.org/t/p/w500//rdfs35cXY8BPQnVCoXVBCFmCCWN.jpg
 O Culto de Chucky (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873481.mp4|https://image.tmdb.org/t/p/w500//sPwKVpuWmw9OAhs9hgxVf2n3P7Y.jpg
-O Animal Cordial (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873462.mp4|https://image.tmdb.org/t/p/w500//2lTwjwVihwacEcgLgwvFt4ehEVv.jpg
-O Braço Direito (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873432.mp4|https://image.tmdb.org/t/p/w500//rfz55desDS1XAQVw9Jan42XyL0Q.jpg
-O Pacto (2018) (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873431.mp4|https://image.tmdb.org/t/p/w500//fGYUJHra2k4qdbIBaMsdybhspip.jpg
+O Animal Cordial (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873462.mp4|https://image.tmdb.org/t/p/w500//2lTwjwVihwacEcgLgwvFt4ehEVv.jpg
+O Braço Direito (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873432.mp4|https://image.tmdb.org/t/p/w500//rfz55desDS1XAQVw9Jan42XyL0Q.jpg
+O Pacto (2018) (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873431.mp4|https://image.tmdb.org/t/p/w500//fGYUJHra2k4qdbIBaMsdybhspip.jpg
 O Homem nas Trevas (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873406.mp4|https://image.tmdb.org/t/p/w500//tBtjyqf8oIdeFkis41bdaJzewBh.jpg
 O Tango e o Assassino (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873403.mp4|https://image.tmdb.org/t/p/w500//3muiZ9yF1RpKfzn9eqAxqA1YFWG.jpg
 O Rei da Festa (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873312.mp4|https://image.tmdb.org/t/p/w500//58wdFd013l6bRjpViTv5PYy2EQ4.jpg
@@ -1652,7 +1652,7 @@ O Acusado (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873113.mp
 O Túnel (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873103.mp4|https://image.tmdb.org/t/p/w500//g5dnzmXp65vpMrTtbHUwf8eXKM8.jpg
 Onda de choque 2 (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873085.mp4|https://image.tmdb.org/t/p/w500//oMtnpQWp8yVZMxbntdEBGFYf4SK.jpg
 O Acordo (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873083.mp4|https://image.tmdb.org/t/p/w500//u5AaSuL48lbDKnqyyQ51kaPtPRb.jpg
-Onde Está Rose? (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873066.mp4|https://image.tmdb.org/t/p/w500//zJc9IPykvZPKeRzdYolrWjSaXDQ.jpg
+Onde Está Rose? (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873066.mp4|https://image.tmdb.org/t/p/w500//zJc9IPykvZPKeRzdYolrWjSaXDQ.jpg
 O Bastardo (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873059.mp4|https://image.tmdb.org/t/p/w500//2ohNQuHOhD7Ad31HAWor3BuFJiq.jpg
 O Casal Duplicado (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873048.mp4|https://image.tmdb.org/t/p/w500//ynVZ44b9w8GDsOV5Knsrn8pmxRE.jpg
 O Elixir (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873021.mp4|https://image.tmdb.org/t/p/w500//45OuEJ4leKmQl9oQCEcQQTBDFwl.jpg
@@ -1662,7 +1662,7 @@ O Nomade (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872857.mp4
 O HOMEM QUE SABIA DE MENOS (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872779.mp4|https://image.tmdb.org/t/p/w500//5vQEOEmoHgkIHB8xBgBa24MPE45.jpg
 O Encontro (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872744.mp4|https://image.tmdb.org/t/p/w500//6Ura5NmCJMOCFZ1BQZJPrleB7ec.jpg
 O Demônio que Habita em Mim (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872736.mp4|https://image.tmdb.org/t/p/w500//qUoznhGA1izG3G9xUE218JltOoz.jpg
-O Berço do Mal (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872702.mp4|https://image.tmdb.org/t/p/w500/xE036K7S9QlOCyYDkKyhnewJRky.jpg
+O Berço do Mal (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872702.mp4|https://image.tmdb.org/t/p/w500/xE036K7S9QlOCyYDkKyhnewJRky.jpg
 Objetivo Final (2002)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872699.mp4|https://image.tmdb.org/t/p/w500/UIGD4ZCpyp9qzRCycsddKmXgAe.jpg
 O Pentelho (1996)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872685.mp4|https://image.tmdb.org/t/p/w500//xqbr4oTS9ANuzSwhnCxocUda6eO.jpg
 Obsessao (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872665.mp4|https://image.tmdb.org/t/p/w500//jAPBpuTL8KXYCMXnHD4i2ZPHuhK.jpg
@@ -1688,7 +1688,7 @@ O Olho do Mal (2008)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/187231
 O Grande Dragao Branco (1988)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872305.mp4|https://image.tmdb.org/t/p/w500//3mVz0Hj92bGYpnyLgKUC6Zqueon.jpg
 Onda de Calor (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872292.mp4|https://image.tmdb.org/t/p/w500//6SG9gR1DPukdCCRkx0WXe6LxOch.jpg
 Orgulho e Preconceito e Zumbis (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872288.mp4|https://image.tmdb.org/t/p/w500//xWp81fGy6Fbg7zXWEvVILZoIhTT.jpg
-O Que Se Esconde Sob as Águas (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872217.mp4|https://image.tmdb.org/t/p/w500//rCZNzg1a15EYX0hdDDlI8l2DRlt.jpg
+O Que Se Esconde Sob as Águas (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872217.mp4|https://image.tmdb.org/t/p/w500//rCZNzg1a15EYX0hdDDlI8l2DRlt.jpg
 O Último Refúgio (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872207.mp4|https://image.tmdb.org/t/p/w500//95pve5bSSHQ695P5bKivC8oe2QY.jpg
 O Último Mergulho (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872201.mp4|https://image.tmdb.org/t/p/w500//5DDkYPtk1aX9fmP4PKN5ko3hymy.jpg
 O Preço do Poder (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872190.mp4|https://image.tmdb.org/t/p/w500//dtDfNAUoCPJVKexcRx2JlT2JAxI.jpg
@@ -1696,7 +1696,7 @@ Operação Ilegal (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 O Gênio e o Monstro (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872172.mp4|https://image.tmdb.org/t/p/w500//yUwCjvZJBedTLJ6JQxHmyPEq24j.jpg
 O Capitão Soviético (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872152.mp4|https://image.tmdb.org/t/p/w500//ncVSZQn1fH0U4EB7kRzb4Pw53Mi.jpg
 O Culpado Entre Nós (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872148.mp4|https://image.tmdb.org/t/p/w500//rgffDAxhIhykunILwDSrTZFLbGG.jpg
-O Contador (2016)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1872084.mp4|https://image.tmdb.org/t/p/w500//br5SjDttw1AwAiTfneWxZBBaqjC.jpg
+O Contador (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872084.mp4|https://image.tmdb.org/t/p/w500//br5SjDttw1AwAiTfneWxZBBaqjC.jpg
 O Maquinista (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872065.mp4|https://image.tmdb.org/t/p/w500//4LCurXEiyONpk4X5EwCysOgcxT0.jpg
 O Golpe de Milhões (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871970.mp4|https://image.tmdb.org/t/p/w500//74xxiDE300e1yRZz4iDoCvR2ike.jpg
 O Segredo do Lago (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871944.mp4|https://image.tmdb.org/t/p/w500//eBTtHx6eCLlqBRrmC0xn75Tuiuy.jpg
@@ -1711,12 +1711,12 @@ O Pai que Move Montanhas (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/2927
 O Demônio à Espreita (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871684.mp4|https://image.tmdb.org/t/p/w500//oQrCl7q51JO86gP8RC5KMAkjauA.jpg
 O Manicomio (1946)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871654.mp4|https://image.tmdb.org/t/p/w500//rDYbo7kSkVjdKMAdJwN4pOMO6z1.jpg
 O Bom Vizinho (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871637.mp4|https://image.tmdb.org/t/p/w500//6JwlTcz1p4giA5wMZcgUNH40sLC.jpg
-Os Radley (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871629.mp4|https://image.tmdb.org/t/p/w500//lElYnVpy7pjIarhz533cQGyfhup.jpg
+Os Radley (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871629.mp4|https://image.tmdb.org/t/p/w500//lElYnVpy7pjIarhz533cQGyfhup.jpg
 O Mariachi (1993)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1871622.mp4|https://image.tmdb.org/t/p/w500//kPmLM0jXVKRwUUK69qzOEd9K8e2.jpg
 O Júri (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871618.mp4|https://image.tmdb.org/t/p/w500//tf5NAi0Mvo5bxzxRxupsJmFn51a.jpg
 O Ataque (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1871611.mp4|https://image.tmdb.org/t/p/w500//kNAF5z4W5NqV8hfkX5CfgPCX2Ur.jpg
 O Garoto Da Casa Ao Lado (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871572.mp4|https://image.tmdb.org/t/p/w500//mSe9JkjAgr8VfLnEoSlxLWxnKCo.jpg
-O Talentoso Ripley (1999)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871568.mp4|https://image.tmdb.org/t/p/w500//OXKtnDkIB2qRFOmkR63hQaziWR.jpg
+O Talentoso Ripley (1999)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1871568.mp4|https://image.tmdb.org/t/p/w500//OXKtnDkIB2qRFOmkR63hQaziWR.jpg
 O Valor do Perdão (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871565.mp4|https://image.tmdb.org/t/p/w500//3hucFwT5CYUvxgwYlIg8ERBoSu9.jpg
 O Atirador (1993)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1871541.mp4|https://image.tmdb.org/t/p/w500//bVIRvLEjitBYwcdGMc32Q6keCfn.jpg
 O Fim da Verdade (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871504.mp4|https://image.tmdb.org/t/p/w500//861XrLGrvZF9FpXvvEoeZRJ2fui.jpg
@@ -1729,7 +1729,7 @@ O Último Respiro (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 O Sequestro (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871313.mp4|https://image.tmdb.org/t/p/w500//k5vgkmlaOSDOMqgKPUhWBXEYTpR.jpg
 O Exorcista do Papa (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871306.mp4|https://image.tmdb.org/t/p/w500//hCoN0wXf3v6gKVNN5tLcc8k23XP.jpg
 O Poder do Pecado (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871280.mp4|https://image.tmdb.org/t/p/w500//kQB6VcKQir5QTfuqwAQ83JVTz7S.jpg
-O Perigo Bate a Porta (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871231.mp4|https://image.tmdb.org/t/p/w500//2xYrHgNCCIZuDmL6tB8bcYMvibq.jpg
+O Perigo Bate a Porta (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871231.mp4|https://image.tmdb.org/t/p/w500//2xYrHgNCCIZuDmL6tB8bcYMvibq.jpg
 Ouija Exorcismo (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871224.mp4|https://image.tmdb.org/t/p/w500//rpiD2QCKSNdJf2AxvpVK8dLuFKB.jpg
 O Reino dos Pesadelos (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871202.mp4|https://image.tmdb.org/t/p/w500//4L3KEAR1XcpdrXMtAmHaVGhCDXb.jpg
 O Chamado vs. O Grito (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871160.mp4|https://image.tmdb.org/t/p/w500//trv4FHZzMgEG2GCbbqOJP0oCrRv.jpg
@@ -1743,14 +1743,14 @@ O Crime do Seculo Parte 1 (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278
 O Manicomio (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870902.mp4|https://image.tmdb.org/t/p/w500//9saSzkXNCTkFur2NMriDzCfrKJP.jpg
 O Olho do Mal (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870877.mp4|https://image.tmdb.org/t/p/w500//4I1hVy5PN8QcYIDWIMlnXo0QEsU.jpg
 O Exorcismo de Carmen Farias (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870858.mp4|https://image.tmdb.org/t/p/w500//t6kCQW8ZbZWZdREQO69NrIcPhzA.jpg
-O Outro (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870846.mp4|https://image.tmdb.org/t/p/w500//urrCNl6jz5h1xIm0JZk0Dn5SEUJ.jpg
+O Outro (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870846.mp4|https://image.tmdb.org/t/p/w500//urrCNl6jz5h1xIm0JZk0Dn5SEUJ.jpg
 O Anel Amaldicoado (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870840.mp4|https://image.tmdb.org/t/p/w500//7HKgVo8jBISdqxtn4h9CnEgFrKh.jpg
 O Convite (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870818.mp4|https://image.tmdb.org/t/p/w500//rv2DPFutyCJeSvVPUHI0RZlB3NZ.jpg
 O Retorno do Morto Vivo (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870811.mp4|https://image.tmdb.org/t/p/w500//qsAVhfBz71WE5OvKoO9ykOWig3y.jpg
 O Orfanato (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870799.mp4|https://image.tmdb.org/t/p/w500//f6npb07xOJBj3xLILSo8wXOHWga.jpg
 O Retorno Do Duende (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870795.mp4|https://image.tmdb.org/t/p/w500//ArWgn0hG6SCNNlDLwVOaYuec8RH.jpg
 O Espirito das Trevas (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870773.mp4|https://image.tmdb.org/t/p/w500//eqdyEEAak7HH8giobsEmWNiJsfv.jpg
-O Abrigo (2011)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870759.mp4|https://image.tmdb.org/t/p/w500//a1Xl3EEfRIiXQsNno7zsk1h1kho.jpg
+O Abrigo (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870759.mp4|https://image.tmdb.org/t/p/w500//a1Xl3EEfRIiXQsNno7zsk1h1kho.jpg
 O Fascínio (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870650.mp4|https://image.tmdb.org/t/p/w500//plQ0vnvI28VzEdeIlrSAw4Dtxic.jpg
 O Massacre da Serra Elétrica (1974)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870647.mp4|https://image.tmdb.org/t/p/w500//p4ASEhC23kteI4pabD3cvFccCgO.jpg
 O Ritual (2011) (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870633.mp4|https://image.tmdb.org/t/p/w500//yFRTz69BvtqZa7VjkyNGehjVb6p.jpg
@@ -1765,24 +1765,24 @@ O Desejo Final (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870423
 O Mistério das Duas Irmãs (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870411.mp4|https://image.tmdb.org/t/p/w500//lGiJe3J8tgsLzRWsrAB6kCYB5FJ.jpg
 O Albergue (2006)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870404.mp4|https://image.tmdb.org/t/p/w500//lF0qaRHBa86mOHomjunVg31fJMz.jpg
 O Inominável Retorno (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870399.mp4|https://image.tmdb.org/t/p/w500//akHi9yE0XMBe9y7T2l4wyvAVuDz.jpg
-O Outro Lado do Lago (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870371.mp4|https://image.tmdb.org/t/p/w500//68ily0Maw2i9jtWW2ssY1kQ4lvW.jpg
+O Outro Lado do Lago (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870371.mp4|https://image.tmdb.org/t/p/w500//68ily0Maw2i9jtWW2ssY1kQ4lvW.jpg
 O Segredo de Alcatraz (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870367.mp4|https://image.tmdb.org/t/p/w500//jGjUonjH7VsDYPeLQKOMAudDAsI.jpg
-Os 13 Pecados (2014)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870360.mp4|https://image.tmdb.org/t/p/w500//afBMXuBdEfowk06jMUWHd5isX7J.jpg
-O Zelador (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870315.mp4|https://image.tmdb.org/t/p/w500//sv6DONy98rvz1ZP5aENQK19UYLN.jpg
+Os 13 Pecados (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870360.mp4|https://image.tmdb.org/t/p/w500//afBMXuBdEfowk06jMUWHd5isX7J.jpg
+O Zelador (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870315.mp4|https://image.tmdb.org/t/p/w500//sv6DONy98rvz1ZP5aENQK19UYLN.jpg
 O 3º Andar: Terror na Rua Malasana (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870260.mp4|https://image.tmdb.org/t/p/w500//kbrmCEZDDd19x9vZxtpROUBCFzy.jpg
-O Anjo Malvado (1993)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870253.mp4|https://image.tmdb.org/t/p/w500//bWPPuRPWRM0gKHxINxKBr6EpH3O.jpg
+O Anjo Malvado (1993)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870253.mp4|https://image.tmdb.org/t/p/w500//bWPPuRPWRM0gKHxINxKBr6EpH3O.jpg
 Olhos Famintos 2 (2003)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870247.mp4|https://image.tmdb.org/t/p/w500//aRK3qCe5FtTK6W3STgPihEhgpxA.jpg
 O Chamado do Mal (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870241.mp4|https://image.tmdb.org/t/p/w500//sSMz9j9oeydYLviGNYoro7Zk8Uc.jpg
 Ouija: Origem do Mal (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870224.mp4|https://image.tmdb.org/t/p/w500//erYqlNmU9CWqciZK608MptRiuQK.jpg
 O Sétimo Dia (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870202.mp4|https://image.tmdb.org/t/p/w500//2NBiv0mpQJppmm5U912XXnokjnN.jpg
-Os Estranhos Cacada Noturna (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870191.mp4|https://image.tmdb.org/t/p/w500//w81oy2uftuBwGb1Ncx0V4OOO27G.jpg
+Os Estranhos Cacada Noturna (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870191.mp4|https://image.tmdb.org/t/p/w500//w81oy2uftuBwGb1Ncx0V4OOO27G.jpg
 O Massacre da Serra Eletrica - O Inicio (2006)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870177.mp4|https://image.tmdb.org/t/p/w500//a6oqQberLAI2KWkYEz6c4gP2nIk.jpg
 O Massacre (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870164.mp4|https://image.tmdb.org/t/p/w500//cBGV4nnmVl3QsODbHnz9bOSvLZd.jpg
 Os Assassinatos de Amityville (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870140.mp4|https://image.tmdb.org/t/p/w500//xFWRmD0RCMFVMgOVDnSHCpF2jRd.jpg
 O Que Terá Acontecido a Baby Jane? (1962)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870130.mp4|https://image.tmdb.org/t/p/w500//cUmqJtXESwRNTUU9s1Xtu6PJSUH.jpg
 O Filho De Chucky (2004)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870120.mp4|https://image.tmdb.org/t/p/w500//a7vVEDLt4rFYTxZRPeRGEv7QbNQ.jpg
 Oração Diabólica (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870086.mp4|https://image.tmdb.org/t/p/w500//9LcOsiSqeR94knLnpJ0ktnOx7OQ.jpg
-O Mistério de Candyman (1992)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870082.mp4|https://image.tmdb.org/t/p/w500//ro5OqAeL8OQzeTJMnBchKg25rEg.jpg
+O Mistério de Candyman (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870082.mp4|https://image.tmdb.org/t/p/w500//ro5OqAeL8OQzeTJMnBchKg25rEg.jpg
 O Retorno dos Malditos (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870052.mp4|https://image.tmdb.org/t/p/w500//tFLQiq2nOZoRYyZUnmRdRToTpfM.jpg
 O Exorcista (1973)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870022.mp4|https://image.tmdb.org/t/p/w500//bYTMDg3eGFuO7emXbQip02a8zvQ.jpg
 O Massacre da Serra Eletrica 2 (1986)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870018.mp4|https://image.tmdb.org/t/p/w500//3QWzAXPpahidbnbMXm8x1pgPcra.jpg
@@ -1792,33 +1792,33 @@ O Olho do Demonio (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869
 O Jogo da Morte (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869948.mp4|https://image.tmdb.org/t/p/w500//jVtGLK4dJvq1djPwFwMUIhEE6np.jpg
 O Dia do Terror (2001)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869941.mp4|https://image.tmdb.org/t/p/w500//rIkq7p64L7lYazR0ukTcIqG54pn.jpg
 O Misterio Do Convento 2 Cacadora De Almas (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869936.mp4|https://image.tmdb.org/t/p/w500//u9ekkViulyHAVCPFcXRgk06Z3PK.jpg
-Os 3 Infernais (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869917.mp4|https://image.tmdb.org/t/p/w500//4cmh5vjv9Tbsu8vbRKH0BcBH9b7.jpg
+Os 3 Infernais (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869917.mp4|https://image.tmdb.org/t/p/w500//4cmh5vjv9Tbsu8vbRKH0BcBH9b7.jpg
 O Albergue 3 (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869903.mp4|https://image.tmdb.org/t/p/w500//YUYdVD8hBud7j5mQ33kj1lGhGQ.jpg
 O Clube dos Canibais (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869889.mp4|https://image.tmdb.org/t/p/w500//hR7v2W9yQ0H6RAtOmj8sUPnGsP2.jpg
 O Nó do Diabo (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869876.mp4|https://image.tmdb.org/t/p/w500//fSCso8sdVvBsyNetxkpE563bH2P.jpg
 O Juízo (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869828.mp4|https://image.tmdb.org/t/p/w500//zVdOTQ7ioVKhIwEMxILfqTbqzsq.jpg
 O Último Ritual (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869777.mp4|https://image.tmdb.org/t/p/w500//9WpuwUQdH9f0Iow2H6GR6bNqAof.jpg
-O Segredo da Paróquia (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869753.mp4|https://image.tmdb.org/t/p/w500//jP2rFPYlGeDYM1aNegGkeJgZWhM.jpg
+O Segredo da Paróquia (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869753.mp4|https://image.tmdb.org/t/p/w500//jP2rFPYlGeDYM1aNegGkeJgZWhM.jpg
 Ouija: A Casa Amaldiçoada (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869735.mp4|https://image.tmdb.org/t/p/w500//meXl6V5ifDJsiOGCZGOeu4N5rGX.jpg
 O Bruxo (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869724.mp4|https://image.tmdb.org/t/p/w500//e8XdUq7Uxian03kR1jb8SuvD1ms.jpg
 O Senhor do Caos (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869693.mp4|https://image.tmdb.org/t/p/w500//7UzrLLNAAU1JdBJdrqtC0CuSc8E.jpg
 O Unicórnio Assassino (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869676.mp4|https://image.tmdb.org/t/p/w500//wWvJLSMR5CITxuFSt5K9NyqWY7H.jpg
 O Sacrifício (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869647.mp4|https://image.tmdb.org/t/p/w500//fRsRPuLU78Tvx2E5SkTHCvNSswV.jpg
 O Rebanho (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869614.mp4|https://image.tmdb.org/t/p/w500//2ZZeSKqhbteQ7lDZnse9DmpIQDC.jpg
-O Homem da Cabana (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869596.mp4|https://image.tmdb.org/t/p/w500//njTeSfX4j6ahuijngzq9PnrC5UQ.jpg
+O Homem da Cabana (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869596.mp4|https://image.tmdb.org/t/p/w500//njTeSfX4j6ahuijngzq9PnrC5UQ.jpg
 Oficina do Diabo (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869572.mp4|https://image.tmdb.org/t/p/w500//rowUyokuj4xb17eWvghIry6nLgN.jpg
 Os Domésticos (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869536.mp4|https://image.tmdb.org/t/p/w500//h6OReqEC3AQEG4LaWtLH6PIQ2aB.jpg
 O Diabo Vem à Noite (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869454.mp4|https://image.tmdb.org/t/p/w500//kVmJrm0J2w2eUzQumtoFaHtcGvO.jpg
-O Clube de Leitores Assassinos (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869433.mp4|https://image.tmdb.org/t/p/w500//rn7PFMpdUUEPxaf6AYMVF91DUfJ.jpg
+O Clube de Leitores Assassinos (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869433.mp4|https://image.tmdb.org/t/p/w500//rn7PFMpdUUEPxaf6AYMVF91DUfJ.jpg
 O Massacre da Festa do Pijama (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869409.mp4|https://image.tmdb.org/t/p/w500//uMZthINUZ2HbkIJM9xg7uEcWHmQ.jpg
 O Ser que Habita em Mim (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869396.mp4|https://image.tmdb.org/t/p/w500//tRmzbNI4SDwwKf1NjDPXIwIjlpL.jpg
 Orca: A Baleia Assassina (1977)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869369.mp4|https://image.tmdb.org/t/p/w500//sPPE5rdxtv3yF4a9HkIyRVHV8Gp.jpg
 O Poço das Trevas (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869342.mp4|https://image.tmdb.org/t/p/w500//eHqdPcnYB6L2dX5xDE3ucZhvFua.jpg
 O Livro das Forças Malditas (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869339.mp4|https://image.tmdb.org/t/p/w500//y6vOZ0XJhdGUzjWmWs3BeoOE5Ni.jpg
 O Garoto do Leito 6 (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869313.mp4|https://image.tmdb.org/t/p/w500//aB0WKO2P7nbePLszD5ztVzTgY1J.jpg
-O Enforcador (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869302.mp4|https://image.tmdb.org/t/p/w500//5MWVUSfuwnGJsjfdH6Y1l95FZbf.jpg
+O Enforcador (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869302.mp4|https://image.tmdb.org/t/p/w500//5MWVUSfuwnGJsjfdH6Y1l95FZbf.jpg
 O Caçador de Espíritos (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869298.mp4|https://image.tmdb.org/t/p/w500//4ANVucaJtWX6NwaT4WM5kNA6UvB.jpg
-Os Demônios da Noite (1995)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869285.mp4|https://image.tmdb.org/t/p/w500//d589sNe1f2r2arMKLnmuMjHbyGx.jpg
+Os Demônios da Noite (1995)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869285.mp4|https://image.tmdb.org/t/p/w500//d589sNe1f2r2arMKLnmuMjHbyGx.jpg
 O Palhaço de Green Bay (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869253.mp4|https://image.tmdb.org/t/p/w500//1CrKX9qeRXFz9GIGlbj9UPtXb7G.jpg
 O Nascimento do Mal [Dublagem Nao Oficial] (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869250.mp4|https://image.tmdb.org/t/p/w500//fKbnk16Af4E34fAK7L7K5GSgpIV.jpg
 O Homem do Saco (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869245.mp4|https://image.tmdb.org/t/p/w500//upJVPS6e99GK1xP6gNKHKNxMsHB.jpg
@@ -1878,7 +1878,7 @@ Os Canibais (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868330.mp
 O Tio (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868297.mp4|https://image.tmdb.org/t/p/w500//u6OgZGQBNiS6lnmzh7kywkSTK1v.jpg
 O Que Ficou Para Trás (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868259.mp4|https://image.tmdb.org/t/p/w500//1A0jzG0fsngFDl3dw2HwIQxB7zu.jpg
 O Segredo da Borboleta (2012)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868246.mp4|https://image.tmdb.org/t/p/w500//i9TiVYxtFlB5b7gQYZQWKeb4zwG.jpg
-O Motorista de Aplicativo (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868222.mp4|https://image.tmdb.org/t/p/w500//lfcR6c3MPoScJnzqfZCdKfNZVqB.jpg
+O Motorista de Aplicativo (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868222.mp4|https://image.tmdb.org/t/p/w500//lfcR6c3MPoScJnzqfZCdKfNZVqB.jpg
 O Exorcismo de Anna Ecklund (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868215.mp4|https://image.tmdb.org/t/p/w500//wJ8thYCnYnDefYirsYaS2ge5vuq.jpg
 Olhos Famintos 3 (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868197.mp4|https://image.tmdb.org/t/p/w500//7PB0l5Y162Hcgx8JwyW4hsafLWY.jpg
 O Lobisomem (2010)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868191.mp4|https://image.tmdb.org/t/p/w500//2lsbwPdWfnr3NwVfPzASZI8FJlK.jpg
@@ -1887,7 +1887,7 @@ O Homem de Branco (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868
 O Meme do Mal (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868147.mp4|https://image.tmdb.org/t/p/w500//wAjwcIUMOM5ADGvzrqwTtrZhKYy.jpg
 O Nono Passageiro (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868126.mp4|https://image.tmdb.org/t/p/w500//wGoC9zZZQQqKcY90Dmf0FayhLDb.jpg
 O Viajante (2010)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868122.mp4|https://image.tmdb.org/t/p/w500//fLd7jr7lFYWGCVQ2jwBiCAFY5zR.jpg
-O Chapeleiro Louco (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868106.mp4|https://image.tmdb.org/t/p/w500//caJNuRJkwNmhNtssEynFW6IQl0i.jpg
+O Chapeleiro Louco (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868106.mp4|https://image.tmdb.org/t/p/w500//caJNuRJkwNmhNtssEynFW6IQl0i.jpg
 O Mal que Nos Habita (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868099.mp4|https://image.tmdb.org/t/p/w500//t6cWfm0o5TzCa3nHtHhXpzjBc8V.jpg
 O Jogo da Invocação (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1868093.mp4|https://image.tmdb.org/t/p/w500//1MjoxpL5VJOLFWLQXgVSvuaL3el.jpg
 O Ritual: Presença Maligna (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868083.mp4|https://image.tmdb.org/t/p/w500//1iD6CkuA6p97hvbVojMuAxwqTo2.jpg
@@ -1897,27 +1897,27 @@ O Caminho dos Mártires (2021)|TERROR|http://zzzip.lat:80/movie/65689527/2927825
 O Exorcista: O Início (2004)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868008.mp4|https://image.tmdb.org/t/p/w500//mqPIcqZ16iIsrF3fItVe4n3JCMJ.jpg
 Oferenda ao Demônio (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867987.mp4|https://image.tmdb.org/t/p/w500//lI8sI9pQuJmdYJgp6JuPIPg7Rqx.jpg
 O Exorcista III (1990)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867982.mp4|https://image.tmdb.org/t/p/w500//4anOiUefH0hFRy2A5pa235mn2AQ.jpg
-O Massacre da Serra Eletrica 3 (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867979.mp4|https://image.tmdb.org/t/p/w500//34y53bP3bWX4DTAr8cishqcyP4f.jpg
+O Massacre da Serra Eletrica 3 (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867979.mp4|https://image.tmdb.org/t/p/w500//34y53bP3bWX4DTAr8cishqcyP4f.jpg
 O Monstro que vive em Mim (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867969.mp4|https://image.tmdb.org/t/p/w500//fDBAZRH4YiqtOrcTwmwbjz4KsXe.jpg
 Os Espíritos (1996)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867966.mp4|https://image.tmdb.org/t/p/w500//bmnanp9FQWs4J4fhwlt0uY17Iq4.jpg
 Os Garotos Perdidos (1987)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867948.mp4|https://image.tmdb.org/t/p/w500//xlzkIfReoFJbPkbV67NcsuMcu6T.jpg
 O Carro Assassino (1983)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867927.mp4|https://image.tmdb.org/t/p/w500//lQgflKBffMBXkOsM0PpLl2nWFyn.jpg
-O Grito 2 (2006)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867888.mp4|https://image.tmdb.org/t/p/w500//f5k6okNJeMv78MHjvSwGC170F5z.jpg
+O Grito 2 (2006)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867888.mp4|https://image.tmdb.org/t/p/w500//f5k6okNJeMv78MHjvSwGC170F5z.jpg
 O Colecionador de Corpos 2 (2012)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867884.mp4|https://image.tmdb.org/t/p/w500//mg2cHxnN3vrO0F7EWQVdC3Smwo6.jpg
 O Colecionador de Corpos 1 (2009)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867874.mp4|https://image.tmdb.org/t/p/w500//2MpepGlOCJpIF5LMY80eQYStSta.jpg
 O Mal Mora Aqui (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867856.mp4|https://image.tmdb.org/t/p/w500//sa2BEa8uIw0Gugtr6CJUusvgl6K.jpg
 O Massacre da Maré Vermelha (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867829.mp4|https://image.tmdb.org/t/p/w500//pG8b6ahq2ZJIrqojFBQFRYhVmO7.jpg
-O Convento (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867822.mp4|https://image.tmdb.org/t/p/w500//8QxMELawAmT6IUEIJEvof1Dhasd.jpg
-O Exorcista: O Devoto (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867807.mp4|https://image.tmdb.org/t/p/w500//m2Ubk7aBWywqtHhYHbmlS4ylBOU.jpg
+O Convento (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867822.mp4|https://image.tmdb.org/t/p/w500//8QxMELawAmT6IUEIJEvof1Dhasd.jpg
+O Exorcista: O Devoto (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867807.mp4|https://image.tmdb.org/t/p/w500//m2Ubk7aBWywqtHhYHbmlS4ylBOU.jpg
 O Ritual (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867787.mp4|https://image.tmdb.org/t/p/w500//fQv7neaPTFjBzvKkysAA6FXDIz7.jpg
 Olhos Famintos 4: Renascimento (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867786.mp4|https://image.tmdb.org/t/p/w500//37xwMszfSsl1PVjaFXvKeB0nETa.jpg
 O Páramo (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867769.mp4|https://image.tmdb.org/t/p/w500//dLOkvK9MtksR3riXrXG0f98092L.jpg
-Obsessao Secreta (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867751.mp4|https://image.tmdb.org/t/p/w500//uQRwtMCDKVqNm88A1CMg0Tj7dpq.jpg
+Obsessao Secreta (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867751.mp4|https://image.tmdb.org/t/p/w500//uQRwtMCDKVqNm88A1CMg0Tj7dpq.jpg
 O Telefone Preto (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867733.mp4|https://image.tmdb.org/t/p/w500//yw6H4C64tjBWlyKFG1pzmq5zOQh.jpg
 Órfã 2: A Origem (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867729.mp4|https://image.tmdb.org/t/p/w500//uRdpVgEufzYNVnDPTXEjt0mpD99.jpg
 O Exorcismo da Minha Melhor Amiga (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867726.mp4|https://image.tmdb.org/t/p/w500//vAmkfhNzINNoaWkE70927FCpBX2.jpg
 O Anel Maldito (1986)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867698.mp4|https://image.tmdb.org/t/p/w500//sVY1TUU0uktvkRHLlTpiTDeit8.jpg
-Os Estranhos: Capítulo 1 (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867669.mp4|https://image.tmdb.org/t/p/w500//vjyZvt5qMJ5xQAzQ8JvT0arlpkK.jpg
+Os Estranhos: Capítulo 1 (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867669.mp4|https://image.tmdb.org/t/p/w500//vjyZvt5qMJ5xQAzQ8JvT0arlpkK.jpg
 O Menu (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867660.mp4|https://image.tmdb.org/t/p/w500//rxNelQvAjOmNGUUHRujmsHiPEIh.jpg
 O Jogo do Medo (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1867653.mp4|https://image.tmdb.org/t/p/w500//cmbBqnLjawUQblDb29wWqhYT6oA.jpg
 O Voo da Despedida (2022)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1867623.mp4|https://image.tmdb.org/t/p/w500//o1bzdEvMF8qUTrUEn9KrqCGZAv6.jpg
@@ -2072,7 +2072,7 @@ O Território (2022)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1
 O Pequeno Stuart Little 2 (2002)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1864011.mp4|https://image.tmdb.org/t/p/w500//5JEDi0zjtJeLSL0IQb3H0MMbCCI.jpg
 O Carneiro - O Filme: A Fazenda Contra-Ataca (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863996.mp4|https://image.tmdb.org/t/p/w500//uVr8U96Pbj7sLk9qX6EQ8s3eTin.jpg
 O Voo do Navegador (1986)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863993.mp4|https://image.tmdb.org/t/p/w500//b5JF37cP5Hj7AeNdBevDpjy1aOf.jpg
-O Pequeno Principe (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863938.mp4|https://image.tmdb.org/t/p/w500//AeWqkAp2bAZEoj1GGd2jLc6R0LD.jpg
+O Pequeno Principe (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863938.mp4|https://image.tmdb.org/t/p/w500//AeWqkAp2bAZEoj1GGd2jLc6R0LD.jpg
 O Inimigo ao Meu Redor (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863930.mp4|https://image.tmdb.org/t/p/w500//dqMb5AR8hd2gSriksX43fYiZqVO.jpg
 O Grande Mentiroso (2002)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863906.mp4|https://image.tmdb.org/t/p/w500//hRfa79dwJkLtVJjYLnCoPNLPz5.jpg
 O Susto de Shrek (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863897.mp4|https://image.tmdb.org/t/p/w500//dYXfaQgt7EEM8b83exUnSCzcNrW.jpg
@@ -2088,14 +2088,14 @@ Os Pinguins do Papai (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256
 Operacao Baba (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863634.mp4|https://image.tmdb.org/t/p/w500//K1DaD3dlJTnpj8q6f64mb58DgN.jpg
 Os Flintstones em Viva Rock Vegas (2000)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863621.mp4|https://image.tmdb.org/t/p/w500//glaxFaAVF1fekZXttOlWB1VomYY.jpg
 O Longo Jogo (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863618.mp4|https://image.tmdb.org/t/p/w500//xowoHAQC0mEezfXBR6d4fpSynFj.jpg
-Os Investigadores e a Maldição da Montanha (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863593.mp4|https://image.tmdb.org/t/p/w500//kJAZxJAf8bZsmeTgARqXlmqF5Kq.jpg
+Os Investigadores e a Maldição da Montanha (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863593.mp4|https://image.tmdb.org/t/p/w500//kJAZxJAf8bZsmeTgARqXlmqF5Kq.jpg
 O Pequeno Bulldog (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863590.mp4|https://image.tmdb.org/t/p/w500//2QEqmXf0yYpzooe24LJyETlhM9L.jpg
 O Natal Encantado (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863587.mp4|https://image.tmdb.org/t/p/w500//t7RWYLh5vuHY6zIf794gyjrRQG3.jpg
 Oliver! (1968)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863519.mp4|https://image.tmdb.org/t/p/w500//1XJgoaOWKrqxkKeBKWLKSigqG8c.jpg
 O Lorax: Em Busca da Trúfula Perdida (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863496.mp4|https://image.tmdb.org/t/p/w500//3rfClKuMmhFawkdCJXMEV3OGOJ3.jpg
 Os Ursinhos de Yellowstone (1963)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863489.mp4|https://image.tmdb.org/t/p/w500//obfsGf8eQKCOVSAHYrNF1vvexq3.jpg
-O Baile das Bruxas (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863479.mp4|https://image.tmdb.org/t/p/w500//70RiLlSIi5q17Ybnq61rUt8JVoU.jpg
-O Filho do Máskara (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863475.mp4|https://image.tmdb.org/t/p/w500//dYiQoSOtnKqdlpIqNGr3JS7xKBx.jpg
+O Baile das Bruxas (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863479.mp4|https://image.tmdb.org/t/p/w500//70RiLlSIi5q17Ybnq61rUt8JVoU.jpg
+O Filho do Máskara (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863475.mp4|https://image.tmdb.org/t/p/w500//dYiQoSOtnKqdlpIqNGr3JS7xKBx.jpg
 O Diario Da Princesa 1 (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863465.mp4|https://image.tmdb.org/t/p/w500//7oYNvPAPSFBDh4o7NdRc58ICzUR.jpg
 O Filho do Ace Ventura (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863451.mp4|https://image.tmdb.org/t/p/w500//yj8a9BMuIUgeKhKZRWJVeKE5jXl.jpg
 O Caminho para El Dorado (2000)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863440.mp4|https://image.tmdb.org/t/p/w500//oaj2kKqOyFEo4Mj2Y12rwbjgv8u.jpg
@@ -2104,7 +2104,7 @@ O Soldado de Cristo (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/
 Oz - Magico e Poderoso (2013)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863343.mp4|https://image.tmdb.org/t/p/w500//oh4J8VEdORbZkajRlJDQqHvM5tj.jpg
 O Pequeno Spirou (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863335.mp4|https://image.tmdb.org/t/p/w500//oSGAjR1pm8jpKCWEqOTnstLNlCl.jpg
 O Pimentinha (1993)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863302.mp4|https://image.tmdb.org/t/p/w500//A9zJyQvF8yXC5HPTMB24hMeQFq1.jpg
-o Golfinho (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863239.mp4|https://image.tmdb.org/t/p/w500//lHqItazez95c6Ar1z4va6ngTQlD.jpg
+o Golfinho (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863239.mp4|https://image.tmdb.org/t/p/w500//lHqItazez95c6Ar1z4va6ngTQlD.jpg
 O Jardim Secreto (1993)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863236.mp4|https://image.tmdb.org/t/p/w500//fVeMN35BExINaKiO78ThVTwn1xS.jpg
 O Clube das Babás (1995)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863233.mp4|https://image.tmdb.org/t/p/w500//juT5eKRDhmluaiVhymjViyXArCq.jpg
 Os Heróis do Pedaço (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863206.mp4|https://image.tmdb.org/t/p/w500//mvhb61EWrbEPb69cR0xqlzkYdS2.jpg
@@ -2118,12 +2118,12 @@ O Mistério da Fé (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1
 O Trapalhão nas Minas do Rei Salomão (1977)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863048.mp4|https://image.tmdb.org/t/p/w500//9YOkjJwbM0GiYSJKnaU49jpl5DN.jpg
 O Dragão (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863035.mp4|https://image.tmdb.org/t/p/w500//gozblxrP4IhkEWXNjsRWpFmny04.jpg
 O Pestinha 2 (1991)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863011.mp4|https://image.tmdb.org/t/p/w500//8IHLYVF7Pl7GflinQh2TW8cnN8m.jpg
-O Rei Leao 2 (1998)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862968.mp4|https://image.tmdb.org/t/p/w500//9GB2FntD6nBGx1EsKKOtR7v4Tza.jpg
+O Rei Leao 2 (1998)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862968.mp4|https://image.tmdb.org/t/p/w500//9GB2FntD6nBGx1EsKKOtR7v4Tza.jpg
 O Mistério de Robin Hood (1990)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862961.mp4|https://image.tmdb.org/t/p/w500//uc4pjBZk3IUuVZwCjQH7gwPyfoA.jpg
 o Cupido Trapalhão (2003)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862917.mp4|https://image.tmdb.org/t/p/w500//z5YT7IXrikXxA7pq97r7w3FethX.jpg
 O Mundo Mágico de Rufus (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862904.mp4|https://image.tmdb.org/t/p/w500//xA6GjkuxpW4lx2lDTd1LgYPFndo.jpg
 Os Flintstones: O Filme (1994)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862881.mp4|https://image.tmdb.org/t/p/w500//tmYUwoDwuIIHK3yVQlvVN0J3CKh.jpg
-O Grande Dave (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862850.mp4|https://image.tmdb.org/t/p/w500//sEzO5ls8mjsUbgdcYEbg57FQr7v.jpg
+O Grande Dave (2008)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862850.mp4|https://image.tmdb.org/t/p/w500//sEzO5ls8mjsUbgdcYEbg57FQr7v.jpg
 Os Três Mosqueteiros Trapalhões (1980)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862836.mp4|https://image.tmdb.org/t/p/w500//tjMrF8d7uI60ICFNt8yuYwC6vcc.jpg
 O Mistério da Casa Assombrada (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862820.mp4|https://image.tmdb.org/t/p/w500//j8EcGvxeF6F5nGapm279xDTTo6Y.jpg
 O Corcunda de Notre Dame (1996)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862813.mp4|https://image.tmdb.org/t/p/w500//mvdPI1neAfdMKvetXEBj4hpPQoI.jpg
@@ -2135,7 +2135,7 @@ O Mágico de Oz (1939)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862
 O Tiro Que Não Saiu Pela Culatra (1989)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862769.mp4|https://image.tmdb.org/t/p/w500//a2Vx0eeASEwIm3Gv5ri2Z9wOD9L.jpg
 O Gato (2003)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1862758.mp4|https://image.tmdb.org/t/p/w500//w49qk2ZLSY7Nm9kjWJe3mNYvnYI.jpg
 O Mistério do Lago (1996)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862749.mp4|https://image.tmdb.org/t/p/w500//fMXL9o1N150SK0z6Sk6aXnC4oEB.jpg
-O Bicho Vai Pegar 1 (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1862736.mp4|https://image.tmdb.org/t/p/w500//t6n81JDmbKnjjdagHmPx3gSGVNr.jpg
+O Bicho Vai Pegar 1 (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1862736.mp4|https://image.tmdb.org/t/p/w500//t6n81JDmbKnjjdagHmPx3gSGVNr.jpg
 Os Heróis Trapalhões: Uma Aventura na Selva (1988)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862732.mp4|https://image.tmdb.org/t/p/w500//453yiNegbpWSsQQLNUCs1McIIS7.jpg
 O Feitico do Natal (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862709.mp4|https://image.tmdb.org/t/p/w500//nK1HlQmh7876NPFXzHqVZQJgYFp.jpg
 O Que de Verdade Importa (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862679.mp4|https://image.tmdb.org/t/p/w500//3e4w4EJKTLmdHc63y3oG6GYcv7N.jpg
@@ -2179,7 +2179,7 @@ Os Paspalhoes em Pinoquio 3000 (1980)|FAMÍLIA|http://zzzip.lat:80/movie/6568952
 Operacao Presente (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861934.mp4|https://image.tmdb.org/t/p/w500//jM70oesdUFVfHrEdknBSB0cC5Ap.jpg
 O Jeremias (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861921.mp4|https://image.tmdb.org/t/p/w500//zMXXuiLJAF2HyHboaE5xB93SS7O.jpg
 Os Casagrandes: O Filme (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861860.mp4|https://image.tmdb.org/t/p/w500//yRD3xPQuEbANBcSWiEfiydKQRkz.jpg
-O Cão e a Raposa (1981)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861854.mp4|https://image.tmdb.org/t/p/w500//2GcEm7Oq65yCVZ7Xo89mm9aAwMJ.jpg
+O Cão e a Raposa (1981)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861854.mp4|https://image.tmdb.org/t/p/w500//2GcEm7Oq65yCVZ7Xo89mm9aAwMJ.jpg
 O Imaginário (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861844.mp4|https://image.tmdb.org/t/p/w500//m2SAArWDXMUIH4Kip7D63Ik2bpW.jpg
 o Gigante Cão Vermelho (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1861826.mp4|https://image.tmdb.org/t/p/w500//g51VeVAIM7q9ZqpZRlPEqqhLThR.jpg
 Os Pestes (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861809.mp4|https://image.tmdb.org/t/p/w500//1xw2Nl7QykRxZEQF07tI5arpwbO.jpg
@@ -2193,12 +2193,12 @@ O Chamado da Floresta (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/2927825
 O Jardim de Isabel (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861586.mp4|https://image.tmdb.org/t/p/w500//fToDKEYZGe1QhiYi9Ei0CszLr3W.jpg
 O Resgate de Ruby (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861576.mp4|https://image.tmdb.org/t/p/w500//uvhYsuo1tsPkfFzYljCKjCkxL1T.jpg
 O Magico Circo de Noel (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861574.mp4|https://image.tmdb.org/t/p/w500//eh7grC9yyDgUxdugDQQJHLD0S35.jpg
-Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861523.mp4|https://image.tmdb.org/t/p/w500//vLHoUumoFz32rDuPWDpJv3RwlEM.jpg
-o Coelho de Brinquedo e a Máquina do Tempo (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861515.mp4|https://image.tmdb.org/t/p/w500//gjPhcHGQZpHUwl0t7q6DK4llRaH.jpg
+Osmose Jones - Uma Aventura Radical pelo Corpo Humano (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861523.mp4|https://image.tmdb.org/t/p/w500//vLHoUumoFz32rDuPWDpJv3RwlEM.jpg
+o Coelho de Brinquedo e a Máquina do Tempo (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861515.mp4|https://image.tmdb.org/t/p/w500//gjPhcHGQZpHUwl0t7q6DK4llRaH.jpg
 O Lar das Criancas Peculiares (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1861496.mp4|https://image.tmdb.org/t/p/w500//hduPv3S40NElnwnBUB5g9GbkKYx.jpg
 O Diario Da Princesa 2 (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861486.mp4|https://image.tmdb.org/t/p/w500//5MoDnvPW64Sfw3QZ6ADnCYopnTv.jpg
 Os Pequenos Ajudantes Do Papai Noel (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861430.mp4|https://image.tmdb.org/t/p/w500//1RwIbBIU4r6By0Ra37W3huNpNrO.jpg
-O Instituto de Mágica (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1861424.mp4|https://image.tmdb.org/t/p/w500//q9HpD5BzdWtIYAplALJ3x2FdVne.jpg
+O Instituto de Mágica (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861424.mp4|https://image.tmdb.org/t/p/w500//q9HpD5BzdWtIYAplALJ3x2FdVne.jpg
 O Despertar do Tigre (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861417.mp4|https://image.tmdb.org/t/p/w500//w2efaHolCVmubFWZDxFgkc0ZKnx.jpg
 O Quebra Nozes e os Quatro Reinos (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861391.mp4|https://image.tmdb.org/t/p/w500//ywVUrTIDztdNYqk7emPOxq7Am9R.jpg
 o Pimentinha Ataca Novamente (1998)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861388.mp4|https://image.tmdb.org/t/p/w500//9AnwwTia1JiQH6lItJ3dSz9onvI.jpg
@@ -2216,7 +2216,7 @@ O Melhor Verão da Minha Vida (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527
 O Menino que Queria Ser Rei (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861150.mp4|https://image.tmdb.org/t/p/w500//bu0BurnKgnobJoCEXUsHKxvlXd4.jpg
 O Aprendiz do Tigre (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861131.mp4|https://image.tmdb.org/t/p/w500//dJOIVQoyjoK0hPlmh0nDFsFROvW.jpg
 O Misterio do Relogio na Parede (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861124.mp4|https://image.tmdb.org/t/p/w500//nu63HA3CkIq245FphWi2zCObLVJ.jpg
-O Coelhinho de Veludo (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861121.mp4|https://image.tmdb.org/t/p/w500//aMOIiDPPAE6oHDQ3taaBtLQ21QF.jpg
+O Coelhinho de Veludo (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1861121.mp4|https://image.tmdb.org/t/p/w500//aMOIiDPPAE6oHDQ3taaBtLQ21QF.jpg
 O Grande Ivan (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861118.mp4|https://image.tmdb.org/t/p/w500//iLqOH0SSJ1hy3Y1POl5cr6H1RtL.jpg
 O Homem-Cão (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861116.mp4|https://image.tmdb.org/t/p/w500//iBZlbYSVOYjBJDwg4D3bcK0hE8F.jpg
 O Último Vagão (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861110.mp4|https://image.tmdb.org/t/p/w500//9PkragT5Qwt3cxpbFfsOY9fQees.jpg
@@ -2224,7 +2224,7 @@ O Lobo E O Leão (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/186
 O Lendário Cão Guerreiro (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861069.mp4|https://image.tmdb.org/t/p/w500//zwS6boYHEUOgQUMVrAFAPk9J0zF.jpg
 O Trampo (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861054.mp4|https://image.tmdb.org/t/p/w500//8NueL7FxycgLMd9krpQenDUQvU4.jpg
 O Jardineiro e a Lista da Morte (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861035.mp4|https://image.tmdb.org/t/p/w500//kZUox1zoYvH8tHTPDmisQ5T6S5z.jpg
-O Último Assalto (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1861028.mp4|https://image.tmdb.org/t/p/w500//vuDFri9vueus4azeYAr6iq5Fliv.jpg
+O Último Assalto (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1861028.mp4|https://image.tmdb.org/t/p/w500//vuDFri9vueus4azeYAr6iq5Fliv.jpg
 O Homem com Punhos de Ferro (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861025.mp4|https://image.tmdb.org/t/p/w500//4KzlFgE0HYNmekGxSEg10RfDDq4.jpg
 Out Come the Wolves (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1861009.mp4|https://image.tmdb.org/t/p/w500//kDijoX2DQlymtUL44lCxJ1JLsGL.jpg
 O Motorista (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1860995.mp4|https://image.tmdb.org/t/p/w500//i6LwOcJuavPQI2cjYp1hdkYSS3y.jpg
@@ -2252,12 +2252,12 @@ O Turista (2010)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860456.mp4|
 O Duelo Final (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860451.mp4|https://image.tmdb.org/t/p/w500//otD1urhitVQlTs0j6UJqiJZnp2I.jpg
 O Pacificador (1997)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860428.mp4|https://image.tmdb.org/t/p/w500//bFVnHoop9hLUtdqUeXfdc2bNVsS.jpg
 Os Fora da Lei (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860426.mp4|https://image.tmdb.org/t/p/w500//sCjLpFUP21rPZY2hjbTwCHDDvPb.jpg
-Os Bad Boys (1995)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860416.mp4|https://image.tmdb.org/t/p/w500//8fkDLt6Fbr2yyBqt3MEwiumnsar.jpg
+Os Bad Boys (1995)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860416.mp4|https://image.tmdb.org/t/p/w500//8fkDLt6Fbr2yyBqt3MEwiumnsar.jpg
 O Despertar da Lenda (2014)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860405.mp4|https://image.tmdb.org/t/p/w500//oyli2Yv4OFCbcvcNHIxkmpbQmGB.jpg
 Olhos de Dragão (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860352.mp4|https://image.tmdb.org/t/p/w500//iOU8xDtY4dcuPnvsefWcuiPoTNn.jpg
-O Estrangeiro (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860346.mp4|https://image.tmdb.org/t/p/w500//c0k6pnGCNPJHmTHyRzY6tbgVZvl.jpg
+O Estrangeiro (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860346.mp4|https://image.tmdb.org/t/p/w500//c0k6pnGCNPJHmTHyRzY6tbgVZvl.jpg
 O Protetor 2 (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860331.mp4|https://image.tmdb.org/t/p/w500//shptMCGxgD78ReBeFPmRvezIa6G.jpg
-Os Reis da Rua (2008)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860325.mp4|https://image.tmdb.org/t/p/w500//fEmNVeb7Am2YE3FEH4tD9dcxSdH.jpg
+Os Reis da Rua (2008)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860325.mp4|https://image.tmdb.org/t/p/w500//fEmNVeb7Am2YE3FEH4tD9dcxSdH.jpg
 Os Condenados (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860321.mp4|https://image.tmdb.org/t/p/w500//ti2s7DhiurLvONSygW97AzzsGHR.jpg
 O Atirador 2 (2002)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860309.mp4|https://image.tmdb.org/t/p/w500//fNqnWkSexhMQIWmTdCXNN2SoBW5.jpg
 O Fugitivo (1993)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860282.mp4|https://image.tmdb.org/t/p/w500//wtnJT8erud18YdokcXKMwDelPn0.jpg
@@ -2273,7 +2273,7 @@ Os Condenados 2 (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/186011
 O Jogo da Morte (1978)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860116.mp4|https://image.tmdb.org/t/p/w500//z6Le2lNTx8ySBd311RlOxkFaTsI.jpg
 O Mestre das Armas (2006)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860113.mp4|https://image.tmdb.org/t/p/w500//yLIjBJxgu5qlR1CZo1P4GkUggu0.jpg
 O Mestre Invencivel (1978)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860095.mp4|https://image.tmdb.org/t/p/w500//o2KO4o1kJIgz8Zuucx50YwQx281.jpg
-O Implacável (2000)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860053.mp4|https://image.tmdb.org/t/p/w500//pHpgkcvHdNFj2jazqwRXgmKTArH.jpg
+O Implacável (2000)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860053.mp4|https://image.tmdb.org/t/p/w500//pHpgkcvHdNFj2jazqwRXgmKTArH.jpg
 O Caminho Dificil (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860050.mp4|https://image.tmdb.org/t/p/w500//ivLPgzzlTbxOMH33TfBZcEjGjB7.jpg
 O Magnata (2007)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860033.mp4|https://image.tmdb.org/t/p/w500//tqo5s068F1koBYgc7Lspy0OtSoy.jpg
 O Legado Do Grande Mestre (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860004.mp4|https://image.tmdb.org/t/p/w500//9p96GZXBm2FHeEjApGSDnKZSldN.jpg
@@ -2291,16 +2291,16 @@ O Atirador: Resposta Global e Equipe Tática (2023)|THRILLER|http://zzzip.lat:80
 O Crime Não Tira Férias (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859532.mp4|https://image.tmdb.org/t/p/w500//uRusSJ8Fu1vy9tgACbvGeo9AUQd.jpg
 O Último Acordo (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859524.mp4|https://image.tmdb.org/t/p/w500//nLzOajCEeJVN1xGn9X2fleTtVR7.jpg
 Os Renegados (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859507.mp4|https://image.tmdb.org/t/p/w500//vrYpppKn5UimPMwsuL8cM2aoFXL.jpg
-O Último Sol (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859504.mp4|https://image.tmdb.org/t/p/w500//t9X1KTfm09AJj4r6lQJkfNccPP2.jpg
+O Último Sol (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859504.mp4|https://image.tmdb.org/t/p/w500//t9X1KTfm09AJj4r6lQJkfNccPP2.jpg
 Os Opostos Sempre Se Atraem (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859476.mp4|https://image.tmdb.org/t/p/w500//o1KfmIKXZb3zXYWFKWt31G3w8DI.jpg
 O Último Mercenário (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859468.mp4|https://image.tmdb.org/t/p/w500//iT9k4FyhjLcfMRH8Qzk3wR99pDC.jpg
-O Último Destino (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859443.mp4|https://image.tmdb.org/t/p/w500//rq5cNezZ1M74uysOsNdWIn7pGH.jpg
+O Último Destino (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1859443.mp4|https://image.tmdb.org/t/p/w500//rq5cNezZ1M74uysOsNdWIn7pGH.jpg
 O Legado (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859376.mp4|https://image.tmdb.org/t/p/w500//fhU40W8ryuDAPKTbUgxIwOCKJbZ.jpg
 O Carma de um Assassino 2 (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859349.mp4|https://image.tmdb.org/t/p/w500//vzvcglIL6e5tMlOxU8pwSWaOqXL.jpg
 O Assassino Americano (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859302.mp4|https://image.tmdb.org/t/p/w500//yApYYf92j8OgCQyMQNTFbxRrTbU.jpg
 O Carma De Um Assassino (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859283.mp4|https://image.tmdb.org/t/p/w500//8K5bTpTaCwSvmLo1KiSlw8Md2zP.jpg
-O Corruptor (1999)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859277.mp4|https://image.tmdb.org/t/p/w500//m02qOBHBu0JEVh9oDkWBw0qIxTe.jpg
-O Troco (1999)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859213.mp4|https://image.tmdb.org/t/p/w500//m50snGbX9dzc4csq4xtuCa4C8To.jpg
+O Corruptor (1999)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859277.mp4|https://image.tmdb.org/t/p/w500//m02qOBHBu0JEVh9oDkWBw0qIxTe.jpg
+O Troco (1999)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859213.mp4|https://image.tmdb.org/t/p/w500//m50snGbX9dzc4csq4xtuCa4C8To.jpg
 O Grande Dragao Branco 2 (1996)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859127.mp4|https://image.tmdb.org/t/p/w500//wQ2WKzinHvTYF6krkec0hdYzL0s.jpg
 O Nome Dele e OG (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859107.mp4|https://image.tmdb.org/t/p/w500//7KQb1DLRrPV14wbntZ5bWzCUItr.jpg
 Os Selvagens (2006)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859100.mp4|https://image.tmdb.org/t/p/w500//3rgP74AFvUT0jiBTfH8CKirGGzS.jpg
@@ -2324,9 +2324,9 @@ O Doutrinador (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858752.m
 O Punho do Condor (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858712.mp4|https://image.tmdb.org/t/p/w500//80KfEkM3VtyO836akCVOJZljCxZ.jpg
 O Salário do Medo (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858709.mp4|https://image.tmdb.org/t/p/w500//wQpmQV4asLYTAmw4BwgmtfGx0Os.jpg
 O Ataque dos Vermes Malditos 7: Ilha dos Shriekers (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858699.mp4|https://image.tmdb.org/t/p/w500//rPnnnrq6fCY4BMG57CSNIN7z7g4.jpg
-O Jogo da Espionagem (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858657.mp4|https://image.tmdb.org/t/p/w500//rGjCKq4yXSecw0zpadWsVIFjyF6.jpg
+O Jogo da Espionagem (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858657.mp4|https://image.tmdb.org/t/p/w500//rGjCKq4yXSecw0zpadWsVIFjyF6.jpg
 O Guarda-Costas (1992)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858630.mp4|https://image.tmdb.org/t/p/w500//z9sDwQcCBYjA5DvNqmd8m5rkBqh.jpg
-O Jardineiro (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858550.mp4|https://image.tmdb.org/t/p/w500//rhJYhUm7YMGEfUaWzfAeK2M4tYO.jpg
+O Jardineiro (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858550.mp4|https://image.tmdb.org/t/p/w500//rhJYhUm7YMGEfUaWzfAeK2M4tYO.jpg
 O Jogo do Disfarce (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858524.mp4|https://image.tmdb.org/t/p/w500//d9O2dIxU1X8Qc8s8kf9RFiiDMMB.jpg
 O Vigarista (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858513.mp4|https://image.tmdb.org/t/p/w500//4kiVg3QJQghjtRupyfWYI3T1R0O.jpg
 O Peste (1997)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858507.mp4|https://image.tmdb.org/t/p/w500//2k3Z7iNfxdXeHO70aHL6ozUUlZO.jpg
@@ -2337,20 +2337,20 @@ O Engenheiro (2023)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/185841
 Operação Panda (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858409.mp4|https://image.tmdb.org/t/p/w500//pdX1SiCPw5qwKSUdX8AXU3B1QHZ.jpg
 O Grande Tsunami (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858407.mp4|https://image.tmdb.org/t/p/w500//xKWAZSjfr8dHyewirbR9NMeTz9j.jpg
 O Infiltrado (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858401.mp4|https://image.tmdb.org/t/p/w500//qql5LcwpfooxQFk8RKimSduHUsP.jpg
-O Sistema (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858394.mp4|https://image.tmdb.org/t/p/w500//nP4kUNBCYBCDPBtTZEfjllu7048.jpg
+O Sistema (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858394.mp4|https://image.tmdb.org/t/p/w500//nP4kUNBCYBCDPBtTZEfjllu7048.jpg
 O Mercenário (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858381.mp4|https://image.tmdb.org/t/p/w500//e6UpLOZZDDadXQGqkERfuvxiEJp.jpg
 O Inimigo Está Por Perto (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1858355.mp4|https://image.tmdb.org/t/p/w500//bc6CI6cTv30SDWtSutfHb6aGix.jpg
 O Soldado Fantasma (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858346.mp4|https://image.tmdb.org/t/p/w500//kl8CzY2ApzC8BrYpnHq6evGD9dc.jpg
 O Guarda-Costas em Acao (1994)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858270.mp4|https://image.tmdb.org/t/p/w500//eJOtGPybhBaMQyaJe0CGmkYBM28.jpg
 Os Bad Boys II (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858266.mp4|https://image.tmdb.org/t/p/w500//owcyf6tip6K7ZhYJmb2pckvmmHU.jpg
 O Dragao Chines (1971)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858248.mp4|https://image.tmdb.org/t/p/w500//lHJNefejNktGY7onhed4y3V65mT.jpg
-O Pacto (2011) (2011)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858238.mp4|https://image.tmdb.org/t/p/w500//Ala7fREE1zkHpHLs2aqWvZI6Gcq.jpg
+O Pacto (2011) (2011)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858238.mp4|https://image.tmdb.org/t/p/w500//Ala7fREE1zkHpHLs2aqWvZI6Gcq.jpg
 O Acordo (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858230.mp4|https://image.tmdb.org/t/p/w500//8pv8Ipisrz7682hlThmS6b5WFoY.jpg
 O Jogo da Morte 2 (1981)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858219.mp4|https://image.tmdb.org/t/p/w500//amxV1WwFI2sDzJ5i5n82jyYqSXN.jpg
 O Atirador O Exterminio Final (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858183.mp4|https://image.tmdb.org/t/p/w500//l7p6KKU4JlmPndHtAoN4s6QbPML.jpg
-O Jogo do Assassino (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858147.mp4|https://image.tmdb.org/t/p/w500//pPmxLP2eMJEFiY7KZ3WkSFQ1b20.jpg
+O Jogo do Assassino (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858147.mp4|https://image.tmdb.org/t/p/w500//pPmxLP2eMJEFiY7KZ3WkSFQ1b20.jpg
 O Rei dos Assassinos (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858140.mp4|https://image.tmdb.org/t/p/w500//tHA2wltMBWuaTzOzSf7P2bzhmIy.jpg
-O Cobrador de Impostos (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858105.mp4|https://image.tmdb.org/t/p/w500//43fdO16uhawDtpVvNXnUNhlzOEt.jpg
+O Cobrador de Impostos (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858105.mp4|https://image.tmdb.org/t/p/w500//43fdO16uhawDtpVvNXnUNhlzOEt.jpg
 O Ritmo da Vingança (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858088.mp4|https://image.tmdb.org/t/p/w500//jZXUktfFwCT6zrz830SmupHClsV.jpg
 Operação Narco (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858084.mp4|https://image.tmdb.org/t/p/w500//7I9P77PCKCQgAxbNK3weNAin318.jpg
 O Justiceiro (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858078.mp4|https://image.tmdb.org/t/p/w500//9RQ6LDA2NG97cxL2bLw1O2R2nkp.jpg
@@ -2358,7 +2358,7 @@ O Coletivo (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858055.mp4
 O Refém - Atentado em Madri (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858016.mp4|https://image.tmdb.org/t/p/w500//aDx49ejZlYewu89zn16JN7pMFeP.jpg
 O Cobrador de Dividas (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858008.mp4|https://image.tmdb.org/t/p/w500//cJORC8qf0ttyVRBOWMgMq1IdCNU.jpg
 O Mestre da Guerra (2012)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857963.mp4|https://image.tmdb.org/t/p/w500//aha0AgGYBBe6BuND9zTqt9aYRJJ.jpg
-O Ataque dos Tubarões (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1857927.mp4|https://image.tmdb.org/t/p/w500//oEkB4NcjO7qFZKzjqWmUOuKmdQl.jpg
+O Ataque dos Tubarões (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857927.mp4|https://image.tmdb.org/t/p/w500//oEkB4NcjO7qFZKzjqWmUOuKmdQl.jpg
 O Último Combate (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857897.mp4|https://image.tmdb.org/t/p/w500//w8sNJnX5ZEUgFBRf3vx1spI9BsU.jpg
 O Último Lutador (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857865.mp4|https://image.tmdb.org/t/p/w500//emnk3rHlqcKc5gr7YOuBwt0aoIB.jpg
 Overdose (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857805.mp4|https://image.tmdb.org/t/p/w500//jHh0hkCjIAEicS1vMaOu4fdHpuP.jpg
@@ -2384,7 +2384,7 @@ Os Quatro 3 - A Batalha Final (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527
 O Novissimo Testamento (2015)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857456.mp4|https://image.tmdb.org/t/p/w500//loAd6xxwucGjogXrxiOXqIMhCdT.jpg
 O Mundo Imaginario do Dr Parnassus (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857439.mp4|https://image.tmdb.org/t/p/w500//hf85C8N2sHZFh6PtX1MWD6t06Js.jpg
 O Aviso (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857386.mp4|https://image.tmdb.org/t/p/w500//zhZmA5LGQyBo2lKNGwvniVm1AI3.jpg
-O Ultimo Grande Heroi (1993)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1857321.mp4|https://image.tmdb.org/t/p/w500//tEzmqkjzlGINuADqWYmS148xGgP.jpg
+O Ultimo Grande Heroi (1993)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1857321.mp4|https://image.tmdb.org/t/p/w500//tEzmqkjzlGINuADqWYmS148xGgP.jpg
 O Mestre das Ilusões (1995)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857230.mp4|https://image.tmdb.org/t/p/w500//8MZu8s01psozeTuD6OzstP4vSvM.jpg
 Os Mortos Não Morrem (2019)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1857203.mp4|https://image.tmdb.org/t/p/w500//kaJPzTMa5c2auRragjzfBESR3RR.jpg
 O Último Trem (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857200.mp4|https://image.tmdb.org/t/p/w500//mKCYe6xKwnty0DB5BeJ87rYPJwF.jpg
@@ -2392,7 +2392,7 @@ O Canto da Sereia (1983)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/18
 O Medalhao (2003)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857164.mp4|https://image.tmdb.org/t/p/w500//jIDabdk9nrC3gDsT3IJFrE1UzVP.jpg
 O Peregrino - Uma Jornada para o Céu (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857161.mp4|https://image.tmdb.org/t/p/w500//aE2ryADO2PVezrxVUUiBz6Niuj7.jpg
 O Soldado do Futuro (1998)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857158.mp4|https://image.tmdb.org/t/p/w500//4K6RAULPsyQtsztyByHSqfaJTz5.jpg
-O Segredo do Vale da Lua (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857151.mp4|https://image.tmdb.org/t/p/w500//apvQgHsJSEDytsECnTe3g7b7qLf.jpg
+O Segredo do Vale da Lua (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1857151.mp4|https://image.tmdb.org/t/p/w500//apvQgHsJSEDytsECnTe3g7b7qLf.jpg
 O Escorpiao Rei 5 (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857138.mp4|https://image.tmdb.org/t/p/w500//skPN6VsQx1NG0xZ6EFBAXrOH7a7.jpg
 O Escorpiao Rei 2 (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857131.mp4|https://image.tmdb.org/t/p/w500//cFN11ixhnyFp3QZF01ZaCUaNdFW.jpg
 O Cristal Encantado (1982)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1857121.mp4|https://image.tmdb.org/t/p/w500//4XvmHnJdjcvd2OYBqylEQs2q6IY.jpg
@@ -2449,8 +2449,8 @@ O Homem dos Sonhos (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1
 O Dia da Colheita (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856294.mp4|https://image.tmdb.org/t/p/w500//tqR4TQnyhOnzLmPTkY1aqq5ZD71.jpg
 O Homem que Amava Discos Voadores (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856282.mp4|https://image.tmdb.org/t/p/w500//ndsXQkUIyzY7arHFpq9BKkQa9rB.jpg
 O Mundo Mágico de Andrew Bennett (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856262.mp4|https://image.tmdb.org/t/p/w500//vWUkPLf1PoarqVmfAstBt7Dk7Yd.jpg
-O Senhor dos Anéis: O Retorno do Rei (2003)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1856217.mp4|https://image.tmdb.org/t/p/w500//egSO4klmc9pnI1CNnHoYKV70XKI.jpg
-O Parque dos Sonhos (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1856211.mp4|https://image.tmdb.org/t/p/w500//sxybUNiRTGSCkOOWtOf3kDse43v.jpg
+O Senhor dos Anéis: O Retorno do Rei (2003)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856217.mp4|https://image.tmdb.org/t/p/w500//egSO4klmc9pnI1CNnHoYKV70XKI.jpg
+O Parque dos Sonhos (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1856211.mp4|https://image.tmdb.org/t/p/w500//sxybUNiRTGSCkOOWtOf3kDse43v.jpg
 O Portal Secreto (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856207.mp4|https://image.tmdb.org/t/p/w500//3mu3olAbPYTm4GkEdsr6Bk1MU5.jpg
 O Feiticeiro e a Serpente Branca (2011)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856192.mp4|https://image.tmdb.org/t/p/w500//7taNfesbTgQ7lQmz1MVJ096dTWb.jpg
 O Guerreiro Imortal (1986)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856189.mp4|https://image.tmdb.org/t/p/w500//74PP2NUjqjJi9QzHNjQlg1jUOdY.jpg
@@ -2507,7 +2507,7 @@ Os Caca Fantasmas 2 (1989)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/
 O Amor Dá Trabalho (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855128.mp4|https://image.tmdb.org/t/p/w500//nFYmSbOQ1MqnNmKwggTfdm0Rdjc.jpg
 O Duelo (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855125.mp4|https://image.tmdb.org/t/p/w500//A7wR2bxwQfiFJJqw8G4YMBtjpSv.jpg
 O Feitico de Aquila (1985)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855087.mp4|https://image.tmdb.org/t/p/w500//ukD0bIefPRm12ZBPYNtWdGd0c7L.jpg
-Os Smurfs 2 (2013)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855085.mp4|https://image.tmdb.org/t/p/w500//52p2PtBAebB0HwvfY5YIowT7sFI.jpg
+Os Smurfs 2 (2013)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855085.mp4|https://image.tmdb.org/t/p/w500//52p2PtBAebB0HwvfY5YIowT7sFI.jpg
 O Rei da Montanha (2017)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855070.mp4|https://image.tmdb.org/t/p/w500//mS33kCNG2j5Wbc8A13kYJ1fTKRc.jpg
 Os Três Desejos da Cinderela (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855011.mp4|https://image.tmdb.org/t/p/w500//wEoMVCqFs5YtxeF6huRF3tvMwd.jpg
 O Troll da Montanha (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1855008.mp4|https://image.tmdb.org/t/p/w500//n9qC2hL61IcVYEGyRonx6qakJWw.jpg
@@ -3723,13 +3723,13 @@ O Golpe De Ouro (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827
 O Comboio do Medo (1977)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827669.mp4|https://image.tmdb.org/t/p/w500//2b7oexm173SF1FSEq0DdgxZZNRH.jpg
 O Reino Animal (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827638.mp4|https://image.tmdb.org/t/p/w500//bDH0XmxKYXcEMYeydGowhha6jvy.jpg
 O Forasteiro - Violencia Sem Limites (2012)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827635.mp4|https://image.tmdb.org/t/p/w500//tXUKJt2c3iY9StKRmxk1WfG7op8.jpg
-Os Rugrats e os Thornberrys Vao Aprontar (2003)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1827623.mp4|https://image.tmdb.org/t/p/w500//cDG9GLILtQz0rA8nwIH7aVCrqw0.jpg
+Os Rugrats e os Thornberrys Vao Aprontar (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827623.mp4|https://image.tmdb.org/t/p/w500//cDG9GLILtQz0rA8nwIH7aVCrqw0.jpg
 o Curioso (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827622.mp4|https://image.tmdb.org/t/p/w500//60RXQPjPgjrjsVnvwG0sutIeoeY.jpg
 O Rio Selvagem (1994)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827610.mp4|https://image.tmdb.org/t/p/w500//zzEQ6YTyHMGJTa2VrkfHywow0UQ.jpg
 O Ultimo Tepui (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827582.mp4|https://image.tmdb.org/t/p/w500//vn8WJ1IpXbg5xBBq5hWkKF62fQG.jpg
 O Homem das Cavernas (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827579.mp4|https://image.tmdb.org/t/p/w500//o8dMhhcO92QhGlMy7eROcZjjphJ.jpg
 O Comandante Panico nas Alturas (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827552.mp4|https://image.tmdb.org/t/p/w500//fNBrFOw3GcJMGkJL6DTKgbkn0jW.jpg
-O Filho do Batman 2- Batman vs Robin (2015)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1827546.mp4|https://image.tmdb.org/t/p/w500//wqUSibhHyXqlvP8uqYbB2mPjDZd.jpg
+O Filho do Batman 2- Batman vs Robin (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827546.mp4|https://image.tmdb.org/t/p/w500//wqUSibhHyXqlvP8uqYbB2mPjDZd.jpg
 O Ultimo Mestre do Ar (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1827511.mp4|https://image.tmdb.org/t/p/w500//sQGFIDDScR6tX3KXotHaQywewYU.jpg
 O Principe Justiceiro (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1827508.mp4|https://image.tmdb.org/t/p/w500//1H2xEZOixs0z0JKwyjANZiKNNVJ.jpg
 Omniscient Reader The Prophecy (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1827505.mp4|https://image.tmdb.org/t/p/w500//6BTk9XiV6kVOzO5RSFRE2jEy0Yz.jpg
@@ -3793,13 +3793,13 @@ Os Reis do Mundo (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/182
 Os Últimos Cavaleiros (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826292.mp4|https://image.tmdb.org/t/p/w500//znKE6rRND5dkrR8MO8yQsWKCJj2.jpg
 Os Gatões: Uma Nova Balada (2005)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826221.mp4|https://image.tmdb.org/t/p/w500//hJ38nipYAyOUgUv9tzL3RAIBgXV.jpg
 O Tesouro da Montanha Nebulosa (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826197.mp4|https://image.tmdb.org/t/p/w500//1mMG78tbmYUN5VSy61MeUVzLNco.jpg
-O Ataque dos Dinossauros (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826185.mp4|https://image.tmdb.org/t/p/w500//nxmOSShhyLfy6HzfrxxHYOv8rly.jpg
+O Ataque dos Dinossauros (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826185.mp4|https://image.tmdb.org/t/p/w500//nxmOSShhyLfy6HzfrxxHYOv8rly.jpg
 O Outro Lado do Ceu (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1826179.mp4|https://image.tmdb.org/t/p/w500//oVghb1iiBMUth0I1viekeznyQC.jpg
 O Pagamento (2003)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826172.mp4|https://image.tmdb.org/t/p/w500//8d6VZvqRqTPKGA074BfZiOGGw94.jpg
 O Cacador de Peles (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826165.mp4|https://image.tmdb.org/t/p/w500//776o8QBAM29ZUdEwnc3ULJLtt8f.jpg
 O Segredo dos Diamantes (2014)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826144.mp4|https://image.tmdb.org/t/p/w500//1ltS2h0XBKCyw6kEOs0cKLQ39DP.jpg
 Os Mercenarios (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826119.mp4|https://image.tmdb.org/t/p/w500//67xVbBwIO6Pq4p9KS22sZ4k3bmQ.jpg
-o Carneiro: O Filme (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1826113.mp4|https://image.tmdb.org/t/p/w500//uAx85MUf14GYGg4ivHlCEFORjDc.jpg
+o Carneiro: O Filme (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1826113.mp4|https://image.tmdb.org/t/p/w500//uAx85MUf14GYGg4ivHlCEFORjDc.jpg
 O Último Golpe (1974)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826096.mp4|https://image.tmdb.org/t/p/w500//p6XnQSd0kSqjTcPW7nEKPpPfKmN.jpg
 O Encantador de Cavalos (1998)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826031.mp4|https://image.tmdb.org/t/p/w500//64V3LgOYPY6xNadOzmzW5ONNIlm.jpg
 Operação Corvo 2 (2009)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826028.mp4|https://image.tmdb.org/t/p/w500//wPhyJrd4EVERGWrY1buXOzS4Mim.jpg
@@ -3810,7 +3810,7 @@ Os Irmãos Grimm (2005)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/182
 Operação Corvo 3: Explode (2014)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825926.mp4|https://image.tmdb.org/t/p/w500//p3VS8wXVk6mfInfeHSUl23VXPLA.jpg
 Os Bárbaros (1987)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825923.mp4|https://image.tmdb.org/t/p/w500//gRMoHAeSYRZmiX45hwpEN1csd0G.jpg
 O Elo Perdido (1988)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825917.mp4|https://image.tmdb.org/t/p/w500//ysKqcDxPGbSx5hfUynjyase7om3.jpg
-Os Ratos: Uma História de The Witcher (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825890.mp4|https://image.tmdb.org/t/p/w500//kC3RUDlTk0KcOFWEPWlgtDxcTTz.jpg
+Os Ratos: Uma História de The Witcher (2025)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825890.mp4|https://image.tmdb.org/t/p/w500//kC3RUDlTk0KcOFWEPWlgtDxcTTz.jpg
 O Hobbit: A Desolação de Smaug (2013)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825821.mp4|https://image.tmdb.org/t/p/w500//ws5z2UmmVzRDD8hZtHTHfcqTOAW.jpg
 Os Reis da Rua Mulberry: Que Reine o Amor (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825800.mp4|https://image.tmdb.org/t/p/w500//3Tr5ziHzI6nEJyXwcyr0z29mA77.jpg
 O Clube do Tesouro (2024)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825777.mp4|https://image.tmdb.org/t/p/w500//shKztvANU0Lqo1WB4QU6wT0cuft.jpg
@@ -3820,7 +3820,7 @@ O Último Garoto da Terra (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/292
 O Esquadrão Suicida (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825709.mp4|https://image.tmdb.org/t/p/w500//wTS3dS2DJiMFFgqKDz5fxMTri.jpg
 O Radicão (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825706.mp4|https://image.tmdb.org/t/p/w500//AqH1hjH7sAmPGuFoK9zugLmPsr9.jpg
 O Jovem Viking (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825697.mp4|https://image.tmdb.org/t/p/w500//zLBhwOuV5IfY98vSCTUkk5AZI9q.jpg
-O Golfinho 2 (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825688.mp4|https://image.tmdb.org/t/p/w500//eIJh0bF1dxfNsRxVlgRhdo8YJkv.jpg
+O Golfinho 2 (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825688.mp4|https://image.tmdb.org/t/p/w500//eIJh0bF1dxfNsRxVlgRhdo8YJkv.jpg
 Os Perdedores (2010)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825671.mp4|https://image.tmdb.org/t/p/w500//4K87EAcsXhFfyyHLRuBvF34sAVx.jpg
 O Garoto de Vidro (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825666.mp4|https://image.tmdb.org/t/p/w500//y57Ys0YIKIgW5P1kpQ713mVVxlX.jpg
 o Curioso: Aventuras no Mar (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825663.mp4|https://image.tmdb.org/t/p/w500//539klzkpRB4KvpsiWaFjKjeGWwc.jpg
@@ -3845,7 +3845,7 @@ Operacao Big Hero (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/
 O Assassino O Primeiro Alvo (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825296.mp4|https://image.tmdb.org/t/p/w500//juJrnDHS8kIDzdjtLkP9329bmah.jpg
 O Incrível Monstro Trapalhão (1980)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825274.mp4|https://image.tmdb.org/t/p/w500//m7iUJv3KGBnTOAbbacnMpje1esf.jpg
 Os 3 Cães Mosqueteiros (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825260.mp4|https://image.tmdb.org/t/p/w500//7C0n4AG21G9lap9BnlIJhppBXCl.jpg
-O Fantástico Sr. Raposo (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825242.mp4|https://image.tmdb.org/t/p/w500//shnKG2crnnCEToZHdxsiM2uDsKs.jpg
+O Fantástico Sr. Raposo (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825242.mp4|https://image.tmdb.org/t/p/w500//shnKG2crnnCEToZHdxsiM2uDsKs.jpg
 O Cacador de Encrencas (1993)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825234.mp4|https://image.tmdb.org/t/p/w500//kiI6SZNweOy7R4l02RUwVu6hVfF.jpg
 O Triângulo da Morte (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825213.mp4|https://image.tmdb.org/t/p/w500//it9D3yvCyAmNfqp6zz9lhh4dR97.jpg
 O Homem de Toronto (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825180.mp4|https://image.tmdb.org/t/p/w500//A7WtrzlvLAhdmXObY9aZCRhtAMs.jpg
@@ -3853,7 +3853,7 @@ O Exterminador do Futuro: Destino Sombrio (2019)|AVENTURA|http://zzzip.lat:80/mo
 O Esquema Fenício (2025)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825134.mp4|https://image.tmdb.org/t/p/w500//u2jxeYLXTYfu0bqJmnLGIgZswib.jpg
 O Livro de Clarence (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825098.mp4|https://image.tmdb.org/t/p/w500//6SuEJPQZiP9Hzgzl2NJ9YFIefdn.jpg
 O Conde de Monte Cristo (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825073.mp4|https://image.tmdb.org/t/p/w500//zpg7yCvUVhFZUzSnI8qETAUhCt3.jpg
-O Gato de Botas: Os Tres Diabos (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825038.mp4|https://image.tmdb.org/t/p/w500//ptvbHUWpU8Nh6vrmSvjx4ESDgfC.jpg
+O Gato de Botas: Os Tres Diabos (2012)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825038.mp4|https://image.tmdb.org/t/p/w500//ptvbHUWpU8Nh6vrmSvjx4ESDgfC.jpg
 O Jardim das Palavras (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824982.mp4|https://image.tmdb.org/t/p/w500//6TFbmnHFUxWEnqqjyf8gR2s5Hxf.jpg
 O Conto de Natal do Mickey (1983)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824931.mp4|https://image.tmdb.org/t/p/w500//7yKOdH05wTqWiRH0mpFF5TsLnYr.jpg
 O Grande Milagre (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824879.mp4|https://image.tmdb.org/t/p/w500//l4sIksgZzptdkzxx7Wp8mRCF6bC.jpg
@@ -3868,7 +3868,7 @@ O Pergaminho Vermelho (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278
 O Homem Duplo (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824728.mp4|https://image.tmdb.org/t/p/w500//znYzC1cP1DEiGJEuMk8GcPR7SKj.jpg
 O Que Será de Nozes 2 (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824627.mp4|https://image.tmdb.org/t/p/w500//mYdF23DN5K9enPqF6VlihO0aMJY.jpg
 O Segredo dos Animais (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824612.mp4|https://image.tmdb.org/t/p/w500//nG4eJPNA4M4odMPR9bso3RZUKOL.jpg
-Os Croods (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824600.mp4|https://image.tmdb.org/t/p/w500//7k9w3RgKYoJ9MCwdBY0ZBxC323L.jpg
+Os Croods (2013)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824600.mp4|https://image.tmdb.org/t/p/w500//7k9w3RgKYoJ9MCwdBY0ZBxC323L.jpg
 Octonautas e o Circulo de Fogo (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824568.mp4|https://image.tmdb.org/t/p/w500//aGFtQaLlhpQ2zmmx9dcx8dNYLuI.jpg
 O Bicho Vai Pegar 4 (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824558.mp4|https://image.tmdb.org/t/p/w500//z2dwEPtt8xBP6DSehwuwOGskokL.jpg
 O Poderoso Chefinho (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824540.mp4|https://image.tmdb.org/t/p/w500//sUJzHEA9Ft1JXoae7QeNYSBhY4q.jpg
@@ -3878,18 +3878,18 @@ O Ritmo da Selva: O Filme (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/2
 O Bicho Vai Pegar 3 (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824465.mp4|https://image.tmdb.org/t/p/w500//cwPUGK0THXrgqaFf4QnG5pdmnJw.jpg
 O Menino e o Mestre (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824462.mp4|https://image.tmdb.org/t/p/w500//238wu3QBbHxWiXkn3BmOrBesnwW.jpg
 Os Irmãos Willoughby (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824455.mp4|https://image.tmdb.org/t/p/w500//8DnmmpThvdY1PrOAJoL3rDEI4el.jpg
-Os Incríveis (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824431.mp4|https://image.tmdb.org/t/p/w500//z8k5EhZZTLsCRF8NWjSe6snWNZg.jpg
+Os Incríveis (2004)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824431.mp4|https://image.tmdb.org/t/p/w500//z8k5EhZZTLsCRF8NWjSe6snWNZg.jpg
 O Natal do Ze Coleta (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824400.mp4|https://image.tmdb.org/t/p/w500//8IvONOYDawf3TFbXM29kkCw4LzU.jpg
 Octonautas e As Cavernas de Sac Actun (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824363.mp4|https://image.tmdb.org/t/p/w500//wlizMbZByBYPOC4i2AN64e4W1iM.jpg
 O Unicórnio (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824340.mp4|https://image.tmdb.org/t/p/w500//dli52SBON2KpzW5CCWhHBP1GuHr.jpg
 O Bicho Vai Pegar 2 (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824323.mp4|https://image.tmdb.org/t/p/w500//wOlviAu1Bc8Xz9y4vG8gEZzpU2z.jpg
 O Rei Leao 3 (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824314.mp4|https://image.tmdb.org/t/p/w500//vtX3wirmv2VkQi1u4C9cSdHTXQn.jpg
 O Espanta Tubaroes (2004)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824287.mp4|https://image.tmdb.org/t/p/w500//7CPBvGiryIQkylibEm0YbLUvBEB.jpg
-Oliver e Sua Turma (1988)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824275.mp4|https://image.tmdb.org/t/p/w500//AqjEHCoGou8QjY5Yh9JyQ57ut9Z.jpg
-O Fusquinha de Polícia (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824221.mp4|https://image.tmdb.org/t/p/w500//nh65HisHokHajVOtdwIs02s6nQI.jpg
+Oliver e Sua Turma (1988)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824275.mp4|https://image.tmdb.org/t/p/w500//AqjEHCoGou8QjY5Yh9JyQ57ut9Z.jpg
+O Fusquinha de Polícia (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824221.mp4|https://image.tmdb.org/t/p/w500//nh65HisHokHajVOtdwIs02s6nQI.jpg
 Os Sem Floresta (2006)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824193.mp4|https://image.tmdb.org/t/p/w500//brRa33QT2jMwMHyjqh4N3EPq1zO.jpg
-o Filme (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824189.mp4|https://image.tmdb.org/t/p/w500//lnBbIL2gYex4aVomvZOg5ZGtOOa.jpg
-O Bom Dinossauro (2015)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824186.mp4|https://image.tmdb.org/t/p/w500//mKGYOFSf9WvhNjWcmQXAQe5VuiE.jpg
+o Filme (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824189.mp4|https://image.tmdb.org/t/p/w500//lnBbIL2gYex4aVomvZOg5ZGtOOa.jpg
+O Bom Dinossauro (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824186.mp4|https://image.tmdb.org/t/p/w500//mKGYOFSf9WvhNjWcmQXAQe5VuiE.jpg
 Os Pinguins De Madagascar (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824164.mp4|https://image.tmdb.org/t/p/w500//w9jno0ySammISRGvc0RZREjYUvg.jpg
 O Castelo Animado (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824144.mp4|https://image.tmdb.org/t/p/w500//1hTfaEWktMJPxCk5nZNtK7F86C9.jpg
 O Expresso Polar (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824141.mp4|https://image.tmdb.org/t/p/w500//adXE99ie9wBdpdvdrB2HDpl9aoV.jpg
@@ -3900,16 +3900,16 @@ O Reino dos Golfinhos (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278
 O Cachorro Mágico (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824062.mp4|https://image.tmdb.org/t/p/w500//s7Yzy2Yrw4JQXD2IWCQdGpeQZbC.jpg
 O Filme: Candace Contra o Universo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824052.mp4|https://image.tmdb.org/t/p/w500//xNYCXgfBZiFdPcSY5h1AGxly7W8.jpg
 Os Cavaleiros do Zodíaco: O Prólogo do Céu (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824049.mp4|https://image.tmdb.org/t/p/w500//rRJKrlFqW9nBh6UTkEexLXGazrH.jpg
-O Reino Gelado: A Terra dos Espelhos (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823989.mp4|https://image.tmdb.org/t/p/w500//r9o9YYuS1MKv1jsYu47hnWqqkC3.jpg
-Os Fantasmas de Scrooge (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823965.mp4|https://image.tmdb.org/t/p/w500//1qhU3VJo10sISkHIyANLsHioq0Y.jpg
+O Reino Gelado: A Terra dos Espelhos (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823989.mp4|https://image.tmdb.org/t/p/w500//r9o9YYuS1MKv1jsYu47hnWqqkC3.jpg
+Os Fantasmas de Scrooge (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823965.mp4|https://image.tmdb.org/t/p/w500//1qhU3VJo10sISkHIyANLsHioq0Y.jpg
 O Caldeirão Mágico (1985)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823959.mp4|https://image.tmdb.org/t/p/w500//euAKR1FKFxkS7MCVDVYgdoa15km.jpg
 O Príncipe do Egito (1998)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823947.mp4|https://image.tmdb.org/t/p/w500//5jco6VjKwjAyN8HElg4F3dXGfT8.jpg
 O Show da Luna: Bichos na Fazenda (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823902.mp4|https://image.tmdb.org/t/p/w500//bbECz3sNhmj3eSzBVtj13CnZ5e4.jpg
-O Reino Gelado 2 (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823875.mp4|https://image.tmdb.org/t/p/w500//mZJGBPMZy2Fy1yFVHmLNK3BznP4.jpg
+O Reino Gelado 2 (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823875.mp4|https://image.tmdb.org/t/p/w500//mZJGBPMZy2Fy1yFVHmLNK3BznP4.jpg
 O Que Será de Nozes? (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823866.mp4|https://image.tmdb.org/t/p/w500//77kZV9SUlQd3bEzekD2xC06VMAt.jpg
 O Mundo dos Pequeninos (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823815.mp4|https://image.tmdb.org/t/p/w500//yovlgDFP53N7IW7O4irM6INBxmp.jpg
-O Rei Piu-Piu (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823812.mp4|https://image.tmdb.org/t/p/w500//jJatuRAVIsxAIszL3QTxrbIzxzc.jpg
-O Serviço de Entregas da Kiki (1989)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823800.mp4|https://image.tmdb.org/t/p/w500//eM4mDoXpOTwqMldmCy76cftok9m.jpg
+O Rei Piu-Piu (2022)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/1823812.mp4|https://image.tmdb.org/t/p/w500//jJatuRAVIsxAIszL3QTxrbIzxzc.jpg
+O Serviço de Entregas da Kiki (1989)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823800.mp4|https://image.tmdb.org/t/p/w500//eM4mDoXpOTwqMldmCy76cftok9m.jpg
 O Tempo com Você (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823779.mp4|https://image.tmdb.org/t/p/w500//jrf9rNJbz4IJJGNmb9GFalAv9L1.jpg
 O Despertar das Tartarugas Ninja: O Filme (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823734.mp4|https://image.tmdb.org/t/p/w500//1lJgQ0cTKsU4gVEVkNOc6jEJU0o.jpg
 O Touro Ferdinando (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823719.mp4|https://image.tmdb.org/t/p/w500//rnoYZvoSbS6uogrESSbKOpwg0sB.jpg
@@ -3919,14 +3919,14 @@ One Piece Gold: O Filme (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/292
 Os Caras Malvados (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823658.mp4|https://image.tmdb.org/t/p/w500//syKg3OmdtSYmkA7nNdtPUYdSFGL.jpg
 Os Caras Malvados: Assalto Assombrado (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823652.mp4|https://image.tmdb.org/t/p/w500//tbR70ceR2Qw2fNMDj1cvOhmTfwa.jpg
 O Conto da Princesa Kaguya (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823612.mp4|https://image.tmdb.org/t/p/w500//cerV9QJhSdDlnUigrsKZQfOeTpA.jpg
-O Grande Mauricinho (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823609.mp4|https://image.tmdb.org/t/p/w500//qcCZnuFQv6faxbXUb9pa8Le5ujB.jpg
+O Grande Mauricinho (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823609.mp4|https://image.tmdb.org/t/p/w500//qcCZnuFQv6faxbXUb9pa8Le5ujB.jpg
 O Dia da Castração (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823581.mp4|https://image.tmdb.org/t/p/w500//5MFVblp0VAi1UMtI7AG2tzhPfAJ.jpg
 Os Cavaleiros do Zodíaco: A Grande Batalha dos Deuses (1988)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823559.mp4|https://image.tmdb.org/t/p/w500//1RsREkIc1t0oJLbYlz0tE8uZTbG.jpg
 O Senhor dos Anéis: A Guerra dos Rohirrim (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823529.mp4|https://image.tmdb.org/t/p/w500//aLOROyUuOum0zztqPiJDCFgFMcw.jpg
 O Pequeno Narigudo (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823499.mp4|https://image.tmdb.org/t/p/w500//yYRijal6Yda1sas16XKu01RXPn8.jpg
-Operacao Presente (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823472.mp4|https://image.tmdb.org/t/p/w500//8eOg1Yrb3ASxWqw1xj4zBP9s1rq.jpg
+Operacao Presente (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823472.mp4|https://image.tmdb.org/t/p/w500//8eOg1Yrb3ASxWqw1xj4zBP9s1rq.jpg
 O Grilo e a Formiga (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823469.mp4|https://image.tmdb.org/t/p/w500//9U4oa0E53WcEERxqOLl0enyzH2J.jpg
-OFilho de Batman 3 - Sangue Ruim - (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823447.mp4|https://image.tmdb.org/t/p/w500//ngM7Ht2Tt5sEr8CgEPAbrk4vxSp.jpg
+OFilho de Batman 3 - Sangue Ruim - (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823447.mp4|https://image.tmdb.org/t/p/w500//ngM7Ht2Tt5sEr8CgEPAbrk4vxSp.jpg
 O Senhor dos Milagres (2000)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823407.mp4|https://image.tmdb.org/t/p/w500//zUkcxO06ZetdAampAgNLinTUQh0.jpg
 O Bem Aventurado (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823401.mp4|https://image.tmdb.org/t/p/w500//lNCDy4PK8szbLdsI81E3tr0J3wI.jpg
 O Golfinho - A História de Um Sonhador (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823393.mp4|https://image.tmdb.org/t/p/w500//f1jSTZY3POZl7cA4qWOgx0zyfUx.jpg
@@ -3940,14 +3940,14 @@ O Começo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823195.
 Os Cavaleiros do Zodíaco: O Santo Guerreiro (1987)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823194.mp4|https://image.tmdb.org/t/p/w500//nziTxFxx0l2hO7ZddZo903kVVU0.jpg
 O Presente de Natal de Angela (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823187.mp4|https://image.tmdb.org/t/p/w500//6TFKcVSIfIFDffi91XztloA6X7o.jpg
 Os Trapalhões no Rabo do Cometa (1986)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823137.mp4|https://image.tmdb.org/t/p/w500//2DGNbWQKpTwbugIOIRuMiMG1Gmv.jpg
-O Galinho Chicken Little (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823118.mp4|https://image.tmdb.org/t/p/w500//fUCBkuNWpAIfH6yhuRzujy5Zjv0.jpg
+O Galinho Chicken Little (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823118.mp4|https://image.tmdb.org/t/p/w500//fUCBkuNWpAIfH6yhuRzujy5Zjv0.jpg
 Olhos de Gato (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823105.mp4|https://image.tmdb.org/t/p/w500//xoMN4exFcNZNCpTLCzv3IP6xULV.jpg
 O Poderoso Chefinho 2: Negócios da Família (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823096.mp4|https://image.tmdb.org/t/p/w500//2wBy31OCllFS1pSHkTnInxoHXOX.jpg
-O Cavaleiro do Dragão (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823089.mp4|https://image.tmdb.org/t/p/w500//v8O3Sk7xw50LMLpxYNhEY4gTZvd.jpg
+O Cavaleiro do Dragão (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823089.mp4|https://image.tmdb.org/t/p/w500//v8O3Sk7xw50LMLpxYNhEY4gTZvd.jpg
 O Filme: O Tesouro da Lâmpada Perdida (1990)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823074.mp4|https://image.tmdb.org/t/p/w500//wsLP8ULSWhauYHynFn3n8zU03Io.jpg
 O Jogo de Geri (1997)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823071.mp4|https://image.tmdb.org/t/p/w500//aWw2EZ1p0onNYlOdAfVOFcnUe44.jpg
 OVERLORD: O Reino Sagrado (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823059.mp4|https://image.tmdb.org/t/p/w500//u9gboNAQNAu6rzL4nm27On5GsbF.jpg
-O Rei Leão (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823056.mp4|https://image.tmdb.org/t/p/w500//wrHr8eEJYDAA7WYybyH162s4oZ4.jpg
+O Rei Leão (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823056.mp4|https://image.tmdb.org/t/p/w500//wrHr8eEJYDAA7WYybyH162s4oZ4.jpg
 Os Inseparáveis (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822975.mp4|https://image.tmdb.org/t/p/w500//agmVK43JaFqp7P9dALQyJnCg66T.jpg
 Okko e Os Espíritos (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822950.mp4|https://image.tmdb.org/t/p/w500//lYai9w83Ega6FiznyriW49rFXUY.jpg
 O Diário de um Banana: As Regras do Rodrick (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822931.mp4|https://image.tmdb.org/t/p/w500//zL7uRZfIguunWKQDWbOcOqYg1AX.jpg
@@ -3965,7 +3965,7 @@ Os Simpsons: Homer Papai Noel (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/656895
 Os Smurfs (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822676.mp4|https://image.tmdb.org/t/p/w500//4xGhRkBo791KeITsAKbWtrforxi.jpg
 Orion e o Escuro (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822661.mp4|https://image.tmdb.org/t/p/w500//ulUmkLFtT1Y0YGtmO6lBkMwLsBR.jpg
 Os Barkers E Os Gatos (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822652.mp4|https://image.tmdb.org/t/p/w500//3GaPpXt40bBnvjEIDaTdyUnSad2.jpg
-o Bart e o Loki (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822637.mp4|https://image.tmdb.org/t/p/w500//5hO4RYsWZqP7U9ikLZquJAB3oSH.jpg
+o Bart e o Loki (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822637.mp4|https://image.tmdb.org/t/p/w500//5hO4RYsWZqP7U9ikLZquJAB3oSH.jpg
 O Touro Ferdinando (1938)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822628.mp4|https://image.tmdb.org/t/p/w500//pf6v66CQUFf0JzJcj9crXcKx4DW.jpg
 Os Cavaleiros do Zodíaco: A Lenda do Santuário (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822592.mp4|https://image.tmdb.org/t/p/w500//ozSUEsKgMNOdL4em13Xd7uKf9TW.jpg
 o Filme: Segredos da Selva (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822535.mp4|https://image.tmdb.org/t/p/w500//eqw2liU8vZivyShbVhOFRISYIkp.jpg

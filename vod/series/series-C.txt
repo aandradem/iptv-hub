@@ -16,9 +16,6 @@ CINE 06|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/235865|http://st1
 CINE 07|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/235866|http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png
 CINE 08|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/235867|http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png
 CINE 09|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/235868|http://st1.novomundo.live:8080/icon/2162-s-1758941745688.png
-Chainsaw Man|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342438|https://image.tmdb.org/t/p/w500/8X3AdUA5q3owusAXOiCOn3FwXUa.png
-Cowboy Bebop|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342439|https://image.tmdb.org/t/p/w500/6vmCfzkK9Skrhlccu0VtviIsVH0.png
-Chuck Norris O Homem da Lei|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342972|https://image.tmdb.org/t/p/w500/7WpyxyOzJhjqDUNPpmWgX2sBwNy.png
 Coisa de Novela (2025)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2404813.mp4|https://image.tmdb.org/t/p/w500//eVMOUqKVMB1KNEY6NjMp116cFfv.jpg
 Crimes em Série (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878182.mp4|https://image.tmdb.org/t/p/w500//l3tc6krbXQlBvUyBAV3MWrAG9hK.jpg
 Crimes em Série [L] (2004)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1839594.mp4|https://image.tmdb.org/t/p/w500//l3tc6krbXQlBvUyBAV3MWrAG9hK.jpg

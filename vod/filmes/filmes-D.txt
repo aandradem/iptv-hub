@@ -5,7 +5,7 @@ Detetive Chinatown: O Mistério de (1900)|MISTÉRIO|http://zzzip.lat:80/movie/65
 Digger (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2432652.mp4|https://image.tmdb.org/t/p/w500//1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg
 Dando o Troco (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2431653.mp4|https://image.tmdb.org/t/p/w500//ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg
 Dois Sertões (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2431603.mp4|https://image.tmdb.org/t/p/w500//gQZM4RPprGRONqILwKNiIN6wT4S.jpg
-Dolores Duran: O Coração da Noite (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2431600.mp4|https://image.tmdb.org/t/p/w500//4OPMWm4qVnAhfUKENngxe8cudxM.jpg
+Dolores Duran: O Coração da Noite (2023)|MÚSICA|http://zzzip.lat:80/movie/65689527/29278256/2431600.mp4|https://image.tmdb.org/t/p/w500//4OPMWm4qVnAhfUKENngxe8cudxM.jpg
 Dia Ruim (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2427145.mp4|https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg
 Depois da Escuridao (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2427134.mp4|https://image.tmdb.org/t/p/w500/vcGr0uO5YzvBPxukA8RbBKm9U46.jpg
 Drango (1957)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2425841.mp4|https://image.tmdb.org/t/p/w500//k1QykStgJZSfxOsVWG1aXyN6uUR.jpg
@@ -29,7 +29,7 @@ Dragões em Dose Dupla (1992)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/
 Deadlocked: Dad of the Dead (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419655.mp4|https://image.tmdb.org/t/p/w500//gWeUbgZvrfbEFYra8omnqJQJZid.jpg
 Depois do Impacto (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419654.mp4|https://image.tmdb.org/t/p/w500//yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg
 Dois Contra o Oeste (1994)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2419364.mp4|https://image.tmdb.org/t/p/w500//xRYheMiWnjdvUFuXmb1IzjbO9kz.jpg
-Drops From Hell (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2408787.mp4|https://image.tmdb.org/t/p/w500//35hKGd7y20t0mjFmv4b3vAaIWSb.jpg
+Drops From Hell (2024)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2408787.mp4|https://image.tmdb.org/t/p/w500//35hKGd7y20t0mjFmv4b3vAaIWSb.jpg
 Deliha (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2408783.mp4|https://image.tmdb.org/t/p/w500//kQqpC4qYqQqFTt9DZYjsz3s1yHv.jpg
 Delibal (2015)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2407228.mp4|https://image.tmdb.org/t/p/w500//cJKvlZWs2QiZNsKvwkxtplyHhtj.jpg
 Demonios (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2405604.mp4|https://image.tmdb.org/t/p/w500//sU3xrLwWGAnZtkK9JP5CoaJ0ERa.jpg
@@ -58,7 +58,7 @@ Distrito 9 (2019) (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/23
 Desejo 4K [DV][HDR] (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2388025.mp4|https://image.tmdb.org/t/p/w500//6iToFU4GaJz4OlLMx34v3VWV7JE.jpg
 Deva [L] (2025)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2387979.mp4|https://image.tmdb.org/t/p/w500//gHIyRuVTs3sbvyDaH6kOHeDCEeD.jpg
 Desconectados (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2387978.mp4|https://image.tmdb.org/t/p/w500//3ANjE8hHrLHDmhRFD6PJXa9aECt.jpg
-Drive-Thru: Fast Food da Morte (2007) (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2387975.mp4|https://image.tmdb.org/t/p/w500//kvWbBxshh4cuXsfEeBq4EWGCFDi.jpg
+Drive-Thru: Fast Food da Morte (2007) (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2387975.mp4|https://image.tmdb.org/t/p/w500//kvWbBxshh4cuXsfEeBq4EWGCFDi.jpg
 Dupla Explosiva (2002) (2002)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2387967.mp4|https://image.tmdb.org/t/p/w500//1Dua4SbwfQL1guPsW3oEoexaChp.jpg
 Divorcio (2021)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2387960.mp4|https://image.tmdb.org/t/p/w500/
 Do You Know Me (2009) (2009)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2387954.mp4|https://image.tmdb.org/t/p/w500//nsQPjGTUxSqupDaODIIQF9e1Fsy.jpg
@@ -201,7 +201,7 @@ Dead Leaves (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/232393
 De Volta ao Meu Coração (2023)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2323933.mp4|https://image.tmdb.org/t/p/w500//a9xfA2ir7RfViL7esrXHvuCJ2sw.jpg
 Deadwood (2019)|FAROESTE|http://zzzip.lat:80/movie/65689527/29278256/2070920.mp4|https://image.tmdb.org/t/p/w500//yfjU44FxUxjgedHafq8o3HmzIja.jpg
 Desejos Ocultos (2019)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2070902.mp4|https://image.tmdb.org/t/p/w500//jM3pv9GEe137fdOzMgu3j7r2e0k.jpg
-Dumbo (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2070877.mp4|https://image.tmdb.org/t/p/w500//4EoFz2i2h2OYtv51dAddVYeZXcj.jpg
+Dumbo (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2070877.mp4|https://image.tmdb.org/t/p/w500//4EoFz2i2h2OYtv51dAddVYeZXcj.jpg
 Diane [L] (2019)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2070864.mp4|https://image.tmdb.org/t/p/w500//tvvifwP1I8FFGdFWOxYxTzXdIYG.jpg
 Dumbo [L] - (2019)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2070857.mp4|https://image.tmdb.org/t/p/w500//4EoFz2i2h2OYtv51dAddVYeZXcj.jpg
 Dragon Ball Super: Broly [L] - (2018)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2070814.mp4|https://image.tmdb.org/t/p/w500//tuay76gZt7kOIb806hTzIktsQDT.jpg
@@ -217,7 +217,7 @@ Depois de Ser Cinza (2020)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/206
 De Olhos Bem Abertos (2025)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2068703.mp4|https://image.tmdb.org/t/p/w500//mgteCoPVupMqCj9HjWcWki1gZjF.jpg
 Dracula 3000 (2004) (2004)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2068418.mp4|https://image.tmdb.org/t/p/w500//ucrvSJIoxw1D2SZ2p6J9EIHzFPg.jpg
 Don Q O Chefao do Crime (2024) (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2068414.mp4|https://image.tmdb.org/t/p/w500//oucgBOIPVPLXhFyWbkblUFhQXJJ.jpg
-Dinheiro Sujo (2024) (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2068399.mp4|https://image.tmdb.org/t/p/w500//xTZixn2a9kwlO3BH2kyY1UnP484.jpg
+Dinheiro Sujo (2024) (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2068399.mp4|https://image.tmdb.org/t/p/w500//xTZixn2a9kwlO3BH2kyY1UnP484.jpg
 Drácula (1979) (1979)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2068398.mp4|https://image.tmdb.org/t/p/w500//eoGngyCPquWRwT56Sjo15ZqcbO6.jpg
 Devoradores de Estrelas (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2068395.mp4|https://image.tmdb.org/t/p/w500//bOzG3SG6gBxHGGHYiq7xXeNb1bG.jpg
 Descendants/ZOMBIES Worlds Collide - Concert Special [L] (2026)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2056114.mp4|https://image.tmdb.org/t/p/w500//ogWhinTSMe8UhlIPhrztPVxpOsl.jpg
@@ -387,17 +387,17 @@ Deadpool & Wolverine (2024)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689
 Dezesseis Facadas (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1880439.mp4|https://image.tmdb.org/t/p/w500//o5tWAiHfxEvu2z1qkJKU4gW1uPY.jpg
 D Tox (2002)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1880362.mp4|https://image.tmdb.org/t/p/w500//aUnDfGWIeHfW3eCwc8UM0SaufrJ.jpg
 Dead Before They Wake (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880338.mp4|https://image.tmdb.org/t/p/w500//rzbgScqarEMF451jJ8yaATLtEMN.jpg
-Desconfianca (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880331.mp4|https://image.tmdb.org/t/p/w500//hh2q5z7CsG1fAf4aAfkTIFxFU37.jpg
+Desconfianca (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880331.mp4|https://image.tmdb.org/t/p/w500//hh2q5z7CsG1fAf4aAfkTIFxFU37.jpg
 Desafio no Bronx (1993)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880322.mp4|https://image.tmdb.org/t/p/w500//aqo0G243ukYfVJNgncKGhqgmHfc.jpg
 Drive (2011)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880286.mp4|https://image.tmdb.org/t/p/w500//602vevIURmpDfzbnv5Ubi6wIkQm.jpg
-Doce Vinganca (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880218.mp4|https://image.tmdb.org/t/p/w500//3Awd26Ktx3E9VuIcHkRcIIIp9G0.jpg
+Doce Vinganca (2010)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880218.mp4|https://image.tmdb.org/t/p/w500//3Awd26Ktx3E9VuIcHkRcIIIp9G0.jpg
 Dois Policiais em Apuros (1986)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880118.mp4|https://image.tmdb.org/t/p/w500//dZqrAun6xC3UgVbxoe048GVXcsq.jpg
 Dogville (2003)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879931.mp4|https://image.tmdb.org/t/p/w500//lm15bys92MD234HV0geYKzhz0cs.jpg
 Demonios (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879899.mp4|https://image.tmdb.org/t/p/w500//19EAWSOy3GTWM7dROiPfetkInEz.jpg
 Dirty Harry na Lista Negra (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879816.mp4|https://image.tmdb.org/t/p/w500//3HZ1C8W0n9zLG2iznlbBpq5hHyG.jpg
 Dora e Gabriel (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879741.mp4|https://image.tmdb.org/t/p/w500//nfy3ZYbIboTD10YyHDEykL3tmY9.jpg
 Dominada Pelo Medo (1991)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879553.mp4|https://image.tmdb.org/t/p/w500//96TKKCpeYT4q8ib8OHV0IOrxuFO.jpg
-Dragon Fight (1989)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879519.mp4|https://image.tmdb.org/t/p/w500//1miB6DDMlVAWoPwYOqJFZzCxCm4.jpg
+Dragon Fight (1989)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879519.mp4|https://image.tmdb.org/t/p/w500//1miB6DDMlVAWoPwYOqJFZzCxCm4.jpg
 Donnie Brasco (1997)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879502.mp4|https://image.tmdb.org/t/p/w500//xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg
 Distração Fatal (1993)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879477.mp4|https://image.tmdb.org/t/p/w500//syewFnehGbbya5BdxoHLzrcm5Ne.jpg
 Dias Melhores (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879404.mp4|https://image.tmdb.org/t/p/w500//hHt3i1CZWwI6BRpheCcVvBdrBcb.jpg
@@ -408,7 +408,7 @@ Doce Trapaça (2001)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879011.m
 Diario de Um Adolescente (1995)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878975.mp4|https://image.tmdb.org/t/p/w500//mdQoyPS3QICr3texSpvNqkdmqD.jpg
 Desconhecidos (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878905.mp4|https://image.tmdb.org/t/p/w500//qN0attJyVKppNgftg7NCozwrmAP.jpg
 Don Oscar (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878843.mp4|https://image.tmdb.org/t/p/w500//2N8JbnOYUKGMEMghqNydGYfbrX0.jpg
-Dia das Bruxas (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878789.mp4|https://image.tmdb.org/t/p/w500//yFJ0vCbuSkzXBwg2KBueM3j1QbA.jpg
+Dia das Bruxas (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878789.mp4|https://image.tmdb.org/t/p/w500//yFJ0vCbuSkzXBwg2KBueM3j1QbA.jpg
 Difícil de Matar (1990)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878784.mp4|https://image.tmdb.org/t/p/w500//ytZk9AnveQLkDyOTv5tihQzhrcg.jpg
 De Sombra e Silêncio (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878773.mp4|https://image.tmdb.org/t/p/w500//dOuPJKkK6ks5V435jgrANVD0OyO.jpg
 Desvio de Conduta (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878597.mp4|https://image.tmdb.org/t/p/w500//1dJuX3YlWxfK54r6GbTaxoEwgGA.jpg
@@ -418,7 +418,7 @@ Diamantes Roubados: O Golpe do Século (2025)|CRIME|http://zzzip.lat:80/movie/65
 Dupla em Fúria (2013)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878393.mp4|https://image.tmdb.org/t/p/w500//3oiFevn4lSptX1O2c88QC5NFlHx.jpg
 Disfarce Divino (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878333.mp4|https://image.tmdb.org/t/p/w500//iaCgKDktxGpeyP9MpREkcSrvJI1.jpg
 Diga Quem Morre (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878309.mp4|https://image.tmdb.org/t/p/w500//xCgrFRMBcpX0Us4fBvXB3Tcq8Ay.jpg
-Detonando em Barcelona (1984)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878018.mp4|https://image.tmdb.org/t/p/w500//eirxMZCtRMLEo7jNSpY4OnX5mpk.jpg
+Detonando em Barcelona (1984)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878018.mp4|https://image.tmdb.org/t/p/w500//eirxMZCtRMLEo7jNSpY4OnX5mpk.jpg
 Departamento Q: Sem Limites (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877888.mp4|https://image.tmdb.org/t/p/w500//m0lWjjzPxW06SQlmeUOiCzfpXm6.jpg
 Dinheiro e Ma Companhia (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877885.mp4|https://image.tmdb.org/t/p/w500//372j3Rk55RN78YFxXkL4tklxw7Y.jpg
 Dancando no Escuro (2000)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877825.mp4|https://image.tmdb.org/t/p/w500//uQvZJngcelbZLiROMwmNMkarlzB.jpg
@@ -432,9 +432,9 @@ De Caso com a Máfia (1988)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/18
 Despedida em Grande Estilo (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877193.mp4|https://image.tmdb.org/t/p/w500//6nge1qOYikif7e6dN80KOQuRTtT.jpg
 Danos Colaterais (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877163.mp4|https://image.tmdb.org/t/p/w500//tw2bWYb3bn6TcqxpBe5OOKfZR5X.jpg
 Dogman (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877116.mp4|https://image.tmdb.org/t/p/w500//3L91Cmz5lhfPR5ppsmkGT2IC2lJ.jpg
-Desejo De Matar 2 (1982)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1877101.mp4|https://image.tmdb.org/t/p/w500//357EWbyESrXogZb4OiPva3yTLmy.jpg
+Desejo De Matar 2 (1982)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877101.mp4|https://image.tmdb.org/t/p/w500//357EWbyESrXogZb4OiPva3yTLmy.jpg
 Desejo Inconcebível (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877011.mp4|https://image.tmdb.org/t/p/w500//pbg0UKmSstQVOSzugekIxoUPoiP.jpg
-Desejo de Matar (1974)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876990.mp4|https://image.tmdb.org/t/p/w500//hp2UoNtftbFqwUWym3McsLcjZdP.jpg
+Desejo de Matar (1974)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1876990.mp4|https://image.tmdb.org/t/p/w500//hp2UoNtftbFqwUWym3McsLcjZdP.jpg
 Donnybrook - Luta Pela Redenção (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1876922.mp4|https://image.tmdb.org/t/p/w500//jbw7jGT9PFLJQqyoxuXLqbhQmWQ.jpg
 Delicioso - Da Cozinha para o Mundo (2021)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1876532.mp4|https://image.tmdb.org/t/p/w500//vNLZrItbgSb3FgHpEBAnoNieK4z.jpg
 Dear Basketball (2017)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/1876500.mp4|https://image.tmdb.org/t/p/w500//b3NGzWIhzgquYP263ZfAQNsi11Z.jpg
@@ -470,7 +470,7 @@ Door in the Woods (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18
 Dead Whisper (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874441.mp4|https://image.tmdb.org/t/p/w500//eh4B3ABVhsx5w9p5eNbtwYx2YUO.jpg
 Diario de Um Exorcista - Zero (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874393.mp4|https://image.tmdb.org/t/p/w500//fKqTwTE8c7inpQz0Jflr0RMSMb6.jpg
 Diary of a Spy (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874373.mp4|https://image.tmdb.org/t/p/w500//1Edo6T4MQRxlH5IeQalb1UTSYUb.jpg
-Dear David (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874311.mp4|https://image.tmdb.org/t/p/w500//kT5tsoIWnXlLBaeOfkoso11dUgB.jpg
+Dear David (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874311.mp4|https://image.tmdb.org/t/p/w500//kT5tsoIWnXlLBaeOfkoso11dUgB.jpg
 De Quem E a Culpa? (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874305.mp4|https://image.tmdb.org/t/p/w500//qOXYA00nvxL7QGggB0zJtrKpBB3.jpg
 Departamento Q - O Ausente (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874263.mp4|https://image.tmdb.org/t/p/w500//ciVxnOrlREugwcEQp2WuHOBQgeG.jpg
 Duro de Matar (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1874140.mp4|https://image.tmdb.org/t/p/w500//jcAU1PXB4Dg0NP3uY2XEwO9rNsi.jpg
@@ -480,7 +480,7 @@ Distrito 666 (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873844
 Doze Homens e Outro Segredo (2004)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873812.mp4|https://image.tmdb.org/t/p/w500//jLt2z5Zg3lDHuWU0NabkLDSvfDy.jpg
 Dominação (2000)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873775.mp4|https://image.tmdb.org/t/p/w500//pvfF8bvV9G7b3lAoaHvsAk6U6Ew.jpg
 Doce Vinganca 2 (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873753.mp4|https://image.tmdb.org/t/p/w500//qnU2jXAL4YWP0d7hnrp8xTyz1P4.jpg
-Dog Soldiers - Cães de Caça (2002)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873716.mp4|https://image.tmdb.org/t/p/w500//37L8NYlGkJF3XURQSX2DJ6zwkX8.jpg
+Dog Soldiers - Cães de Caça (2002)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873716.mp4|https://image.tmdb.org/t/p/w500//37L8NYlGkJF3XURQSX2DJ6zwkX8.jpg
 Diamante de Sangue (2006)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873635.mp4|https://image.tmdb.org/t/p/w500//hPxJvcZJiuDdYCUzwCbOCzsKAOf.jpg
 Deadly Girls Night Out (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873597.mp4|https://image.tmdb.org/t/p/w500//w65eczD1QpwU6oBvGXdFFLEzabE.jpg
 Duro de Matar 3: A Vingança (1995)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873549.mp4|https://image.tmdb.org/t/p/w500//rujGZSxMjAXFSwbikMycrJNCMeW.jpg
@@ -495,7 +495,7 @@ De Tyler Perry: Duplicidade (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/2
 Dark Windows (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872803.mp4|https://image.tmdb.org/t/p/w500//hANd38mgGlOzA3lt12vfXMZbj90.jpg
 Dominacao (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872562.mp4|https://image.tmdb.org/t/p/w500//je7OnpSFzT1RB3VbQHvgitXyIB7.jpg
 Depois da Caçada (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872430.mp4|https://image.tmdb.org/t/p/w500//aYhUKN7plYmCJyPbgKgroDDfYyM.jpg
-De Volta à Casa da Colina (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872308.mp4|https://image.tmdb.org/t/p/w500//l572nc1w54hYUxkV2oaqb6Duhbq.jpg
+De Volta à Casa da Colina (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1872308.mp4|https://image.tmdb.org/t/p/w500//l572nc1w54hYUxkV2oaqb6Duhbq.jpg
 Discurso Oculto (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872200.mp4|https://image.tmdb.org/t/p/w500//w7bqaBPmeak5FD7vKDWcZXj1YHW.jpg
 Dreamland Sonhos E Ilusoes (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872108.mp4|https://image.tmdb.org/t/p/w500//eLyzumCf2ytZHyV61fPCCFSYsyU.jpg
 Doi Boy (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1872098.mp4|https://image.tmdb.org/t/p/w500//79Fpqtpw1bpnzAkqz2vcxplzI84.jpg
@@ -515,7 +515,7 @@ Deadware (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870940.mp4|h
 Dia dos Namorados Macabro (1981)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870782.mp4|https://image.tmdb.org/t/p/w500//vlSAtYWYhmaP7P8U3a2AXAz1nge.jpg
 Deadstream (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870780.mp4|https://image.tmdb.org/t/p/w500//dC38JMmb17geWFIjIBgNoKRMFnL.jpg
 Daddys Head (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870729.mp4|https://image.tmdb.org/t/p/w500//nEWbEBs8BalwasA4Un8rll3kauT.jpg
-Dia de Trabalho Mortal (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870708.mp4|https://image.tmdb.org/t/p/w500//2txZz1LixqsFiI0REP4ONuUnhF9.jpg
+Dia de Trabalho Mortal (2016)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870708.mp4|https://image.tmdb.org/t/p/w500//2txZz1LixqsFiI0REP4ONuUnhF9.jpg
 Downrange (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870680.mp4|https://image.tmdb.org/t/p/w500//55DunZ4QMzuwMRoGnrh5zYZvsP.jpg
 Delivery Macabro (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870643.mp4|https://image.tmdb.org/t/p/w500//7nEE8KLQGVim5hiTvVotOeGzME7.jpg
 Drácula de Bram Stoker (1992)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870570.mp4|https://image.tmdb.org/t/p/w500//6JnvgcFX5bNZC6Xq2FPURBJFCxH.jpg
@@ -526,7 +526,7 @@ Doce Vinganca 3 (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870
 Dia dos Namorados Macabro (2009)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870389.mp4|https://image.tmdb.org/t/p/w500//8XWnYqt7JsvW8VlZlxuzSdyITNt.jpg
 Dragao Vermelho (2002)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1870346.mp4|https://image.tmdb.org/t/p/w500//rGkQ90ZA8OZHrlRdkljvPtMjRaK.jpg
 Dentro do Labirinto Cinzento (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1870311.mp4|https://image.tmdb.org/t/p/w500//sFdfWjHpLKRqxmTUdB4AYvcKTcQ.jpg
-Dente por Dente (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870199.mp4|https://image.tmdb.org/t/p/w500//n8HkVU1IWFD1lywIQa783LqN87w.jpg
+Dente por Dente (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870199.mp4|https://image.tmdb.org/t/p/w500//n8HkVU1IWFD1lywIQa783LqN87w.jpg
 Descascado (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870184.mp4|https://image.tmdb.org/t/p/w500//wUQMdpFuyDuxjStpiO4t63XslWu.jpg
 Distúrbio (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869885.mp4|https://image.tmdb.org/t/p/w500//woEtadesDou5F5hVb6MgQMhk3KE.jpg
 Desperte o Medo (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869738.mp4|https://image.tmdb.org/t/p/w500//iL5IWRrxOYCr9hKLL3sH7ddmlri.jpg
@@ -534,7 +534,7 @@ Disco Inferno (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869686.
 Demônios do Passado (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869586.mp4|https://image.tmdb.org/t/p/w500//sNd82Y9zto0OIgpghOOe15g8Pbi.jpg
 Delírios do Passado (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869382.mp4|https://image.tmdb.org/t/p/w500//zHIlxwA43v32KZrgchb4nLL4H90.jpg
 Duas Bruxas: A Herança Diabólica (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869306.mp4|https://image.tmdb.org/t/p/w500//roIvnwBdGyiE1Yc8KYA9XZXhOXF.jpg
-Deep Web: O Show da Morte (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1869264.mp4|https://image.tmdb.org/t/p/w500//800mv7NGYi96MoU5oy6Yd9zizcZ.jpg
+Deep Web: O Show da Morte (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1869264.mp4|https://image.tmdb.org/t/p/w500//800mv7NGYi96MoU5oy6Yd9zizcZ.jpg
 Debbie Does Demons (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868931.mp4|https://image.tmdb.org/t/p/w500//bmMQHGmYOVuYwmtwP8rtcZBH1UU.jpg
 Don't Turn Out the Lights (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868844.mp4|https://image.tmdb.org/t/p/w500//81DfMbLBzrO51fyau7t3YCff3VE.jpg
 Destinos Aterrorizantes  No Caminho do Medo (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868792.mp4|https://image.tmdb.org/t/p/w500//hSMqCcPoUdezVonGbf7cqkL8nUZ.jpg
@@ -601,7 +601,7 @@ Deive Leonardo - Antes  Depois (2025)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65
 De humani corporis fabrica (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1865129.mp4|https://image.tmdb.org/t/p/w500//hgJyn6bAbGytW5Ywt6EgPs9B2OH.jpg
 Do Amor Ninguém Foge (2020)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1865055.mp4|https://image.tmdb.org/t/p/w500//4Jyzwlejx1Bc4ElFayCGqMerSET.jpg
 Depois dos Incendios Florestais (2020)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1865021.mp4|https://image.tmdb.org/t/p/w500//pA36xauHowuiIBeAep6EeueycEp.jpg
-Duas Coroas (2017)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864875.mp4|https://image.tmdb.org/t/p/w500//hdusZOole4pKRJUNmahKqLsMiRX.jpg
+Duas Coroas (2017)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/1864875.mp4|https://image.tmdb.org/t/p/w500//hdusZOole4pKRJUNmahKqLsMiRX.jpg
 David Holmes  O Menino Que Sobreviveu (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864847.mp4|https://image.tmdb.org/t/p/w500//7VUAsr1eyKabq1kekxBDYnlJIgz.jpg
 Despertar - Data Limite (2019)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864802.mp4|https://image.tmdb.org/t/p/w500//ha6r0JOUQlspTbPF4CJyJoWo8G9.jpg
 Depois da Morte (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864753.mp4|https://image.tmdb.org/t/p/w500//kKQ9kUOWAPTe7VpE6Z4s3V18r9J.jpg
@@ -620,13 +620,13 @@ Deive Leonardo: A Resposta (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/656895
 Desaparecida: O Caso Lucie Blackman (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1864095.mp4|https://image.tmdb.org/t/p/w500//bz44Ug0pzMwV0kjNTeS4y1lxUar.jpg
 Duas Vidas: Do que Estamos Falando Quando Falamos Sobre Aborto (2023)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/1864020.mp4|https://image.tmdb.org/t/p/w500//5p3I4AnmviNAFRrrf7u9U6B8Gxc.jpg
 Dois Pais para Lulu (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863965.mp4|https://image.tmdb.org/t/p/w500//cxjrIzbm1qw868K78QvpMbzA7pG.jpg
-Digimon Adventure tri - Capitulo 2 Determinacao (2016)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1863919.mp4|https://image.tmdb.org/t/p/w500//9MgRXRB8RiLlPewunhcDgkYNt30.jpg
+Digimon Adventure tri - Capitulo 2 Determinacao (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1863919.mp4|https://image.tmdb.org/t/p/w500//9MgRXRB8RiLlPewunhcDgkYNt30.jpg
 Doutora Brinquedos: Amizade e o melhor remedio (2012)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863916.mp4|https://image.tmdb.org/t/p/w500//bCCV3TQo5RQkxBjLW3TW28N5PLt.jpg
 Doces ou Travessuras (2018)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863895.mp4|https://image.tmdb.org/t/p/w500//fV58h19dy7Swa3oU5eY8AQCznsJ.jpg
 Doutora Brinquedos - Veterinaria (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863778.mp4|https://image.tmdb.org/t/p/w500//cCy5vLXRQkCAHOB5BPN4XIquxIt.jpg
 Digimon Adventure tri - Capitulo 3 Confissao (2016)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863758.mp4|https://image.tmdb.org/t/p/w500//kY6foWRGKPk2u6BykQiAiWqKlZg.jpg
 De Volta a Ilha da Imaginacao (2013)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863713.mp4|https://image.tmdb.org/t/p/w500//uidrRc6Sp44ViXaHkLswVGVwPCh.jpg
-Digimon O Filme (2000)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863687.mp4|https://image.tmdb.org/t/p/w500//tiH1muonzAWzlLjPhjAcAYVAjzm.jpg
+Digimon O Filme (2000)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863687.mp4|https://image.tmdb.org/t/p/w500//tiH1muonzAWzlLjPhjAcAYVAjzm.jpg
 D.P.A. Detetives do Predio Azul - O Filme (2017)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863669.mp4|https://image.tmdb.org/t/p/w500//4ezEwZp2gUCfiT5STguLWNV4BYR.jpg
 Deu a Louca nos Bichos (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863570.mp4|https://image.tmdb.org/t/p/w500//zX95nyovPV4vV8UHR25IfnpjSSw.jpg
 Desafio na Neve (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863556.mp4|https://image.tmdb.org/t/p/w500//zJ4fDJ4rakX0pSXG73hqpiVm4Vr.jpg
@@ -662,10 +662,10 @@ Doze é Demais (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/18618
 Donald e Pateta: Os Três Mosqueteiros (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861799.mp4|https://image.tmdb.org/t/p/w500//euce4fzdZOLM0ytoQJv5ZJCorhy.jpg
 D.A.R.Y.L. (1985)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861743.mp4|https://image.tmdb.org/t/p/w500//87huhTOQijJy0pLhusZfest1MoZ.jpg
 Dally e Spanky: Uma Amizade Improvável (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861736.mp4|https://image.tmdb.org/t/p/w500//2hA414cDBnXnhjVGAk1QBinKmDv.jpg
-Diário de um Banana (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861679.mp4|https://image.tmdb.org/t/p/w500//vPUoz6a3UfLhSAu6XLPQZXQODiI.jpg
-Dakota (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861675.mp4|https://image.tmdb.org/t/p/w500//j3eUOPUoDwkupwTPTDk6ESqrzGt.jpg
+Diário de um Banana (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861679.mp4|https://image.tmdb.org/t/p/w500//vPUoz6a3UfLhSAu6XLPQZXQODiI.jpg
+Dakota (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1861675.mp4|https://image.tmdb.org/t/p/w500//j3eUOPUoDwkupwTPTDk6ESqrzGt.jpg
 De Volta para Casa (2020) (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861624.mp4|https://image.tmdb.org/t/p/w500//60cmS9njm7eHQSRSPTTBpxCWJeL.jpg
-Debaixo do Píer (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861602.mp4|https://image.tmdb.org/t/p/w500//cc8hlSJTcbkgW1VbejYcgizqgbv.jpg
+Debaixo do Píer (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861602.mp4|https://image.tmdb.org/t/p/w500//cc8hlSJTcbkgW1VbejYcgizqgbv.jpg
 Dino Trem: Ilha da Aventura (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861461.mp4|https://image.tmdb.org/t/p/w500//cZCZJ9WkcFJtLfGaGaptrJec77u.jpg
 David e os Duendes de Natal (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861454.mp4|https://image.tmdb.org/t/p/w500//bGAkhpLoDsNddSRybFsrNM6kfAF.jpg
 Diário de um Banana (2010)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861284.mp4|https://image.tmdb.org/t/p/w500//tY58gmX8031nEX76v76acQyqi6U.jpg
@@ -684,8 +684,8 @@ Dia de Treinamento (2001)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/186
 Dragnet - Desafiando o Perigo (1987)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1860228.mp4|https://image.tmdb.org/t/p/w500//f3rq3tn7c8QSnwMInaJZpHKVhaE.jpg
 Dois Caras Legais (2016)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1860124.mp4|https://image.tmdb.org/t/p/w500//68Qf8DZ6mJFlA6aBaxVrEzUhJgu.jpg
 Dupla Explosiva (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1860013.mp4|https://image.tmdb.org/t/p/w500//x4VSZIJq9vCzcubz1PYOap5Zp15.jpg
-Determinado a Matar (2003)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859974.mp4|https://image.tmdb.org/t/p/w500//cyZO0NEDSi0b1IatGGU8GGTy8Go.jpg
-De Volta ao Crime (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859761.mp4|https://image.tmdb.org/t/p/w500//jbwGX0S31kJ0y42SojjoD2pN6D7.jpg
+Determinado a Matar (2003)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859974.mp4|https://image.tmdb.org/t/p/w500//cyZO0NEDSi0b1IatGGU8GGTy8Go.jpg
+De Volta ao Crime (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859761.mp4|https://image.tmdb.org/t/p/w500//jbwGX0S31kJ0y42SojjoD2pN6D7.jpg
 Dinheiro Fácil (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859668.mp4|https://image.tmdb.org/t/p/w500//gUaNDUTQ3sVlcRMBpJDEdu4aDsj.jpg
 Dose Dupla (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859610.mp4|https://image.tmdb.org/t/p/w500//gvWk6HFzZxULDuG8BI16RvbJ3g8.jpg
 Desastre no Voo US57 (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859561.mp4|https://image.tmdb.org/t/p/w500//ycMecYeceyoXrXzQqjyiSHJXQVA.jpg
@@ -696,7 +696,7 @@ Dange (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859230.mp4|http
 Duro de Matar 2 (1990)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859152.mp4|https://image.tmdb.org/t/p/w500//lHtV1SrCJUAHXK8jeX3KrpxwTFf.jpg
 Dhurandhar (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859087.mp4|https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg
 Daphne e Velma (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859003.mp4|https://image.tmdb.org/t/p/w500//zG2DHbo2GNxSmcFWqGkAPgS6hC8.jpg
-Detetive Knight 2 Redencao (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858993.mp4|https://image.tmdb.org/t/p/w500//3orh0EZQ10ea87vGDOylrvBV6HC.jpg
+Detetive Knight 2 Redencao (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858993.mp4|https://image.tmdb.org/t/p/w500//3orh0EZQ10ea87vGDOylrvBV6HC.jpg
 Double Crosses [Dublagem Nao Oficial] (1988)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858691.mp4|https://image.tmdb.org/t/p/w500//5EYpLae6jaxYIovxgYNaZqbXlGY.jpg
 Danificado (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858682.mp4|https://image.tmdb.org/t/p/w500//2cXxEXhVGDMTMXspbAhHs2RXEA9.jpg
 De Frente (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858664.mp4|https://image.tmdb.org/t/p/w500//ehjadJ0ESLYdj0NNdcMhmyxKBhp.jpg
@@ -709,7 +709,7 @@ Desejo de Matar 5: A Face da Morte (1994)|CRIME|http://zzzip.lat:80/movie/656895
 Desejo De Matar 3 (1985)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858035.mp4|https://image.tmdb.org/t/p/w500//d1G0T6Krq6yGn2v8wFuUffCmlES.jpg
 Devara: Rei dos Mares - Parte 1 (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858015.mp4|https://image.tmdb.org/t/p/w500//reL2aDdytm4bfKSyMeUm3hwgOw5.jpg
 Diablo: A Última Corrida (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1857976.mp4|https://image.tmdb.org/t/p/w500//2nS51L97ALSAu6yGuIoqpagYAU6.jpg
-Do Céu ao Inferno (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857909.mp4|https://image.tmdb.org/t/p/w500//yGfLZSEjg9Yw70qo7hJcxyyqvuC.jpg
+Do Céu ao Inferno (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1857909.mp4|https://image.tmdb.org/t/p/w500//yGfLZSEjg9Yw70qo7hJcxyyqvuC.jpg
 Dark Web: Cicada 3301 (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857894.mp4|https://image.tmdb.org/t/p/w500//tJlLfuvIBBn5aFoyW1IQWeFHl6v.jpg
 Destinos Opostos (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857858.mp4|https://image.tmdb.org/t/p/w500//nwEnFfGog2PjaJNJci0EMPWdFOX.jpg
 De Volta à Ação (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857846.mp4|https://image.tmdb.org/t/p/w500//m4gzzzeYRmrwasrBdJmjhBmjS3U.jpg
@@ -718,7 +718,7 @@ Detetive Knight: Vilão (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256
 Death Note O Primeiro Nome (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857711.mp4|https://image.tmdb.org/t/p/w500//jx6E3bufNYBdzPNkVLEvEKOLwq5.jpg
 Dinotopia (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857671.mp4|https://image.tmdb.org/t/p/w500//iI2PXv94VoEINZZFoJNeDfT0uxg.jpg
 Dragon Ball 2 - A Princesa Adormecida no Castelo Amaldicoado (1987)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857625.mp4|https://image.tmdb.org/t/p/w500//scvwYMmVLI5aEBX4efEG9ByjeDu.jpg
-Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857536.mp4|https://image.tmdb.org/t/p/w500//skma6TxKgk2Scko2rQh3Aes9jmn.jpg
+Demon Slayer  Kimetsu no Yaiba  To the Hashira Training (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857536.mp4|https://image.tmdb.org/t/p/w500//skma6TxKgk2Scko2rQh3Aes9jmn.jpg
 Dracula (2000)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1857522.mp4|https://image.tmdb.org/t/p/w500//ryShPsIo1HtOWv0sq94vVihiXfS.jpg
 Demon Slayer Kimetsu no Yaiba Castelo Infinito (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857394.mp4|https://image.tmdb.org/t/p/w500//c55sXCaQBj3vuHqZe62tv90xCQS.jpg
 Dr Dolittle 4 (2008)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1857372.mp4|https://image.tmdb.org/t/p/w500//cN2WUr3VbJPT5isKDJfIQsCmkQx.jpg
@@ -740,7 +740,7 @@ Darkman 2: O Retorno de Durant (1995)|FANTASIA|http://zzzip.lat:80/movie/6568952
 Dezesseis Luas (2013)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856588.mp4|https://image.tmdb.org/t/p/w500//8BcxlJFLBk9DpDpcKYFExc4iubS.jpg
 Deuses do Egito (2016)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856548.mp4|https://image.tmdb.org/t/p/w500//4xJb2Nll3vHKztHVasHwf6603MB.jpg
 Deixados para Trás 2 - Comando Tribulação (2002)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856468.mp4|https://image.tmdb.org/t/p/w500//qSXPrBoNQhBizgqaBwxqgVlp39z.jpg
-Dalia e o Livro Vermelho (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856311.mp4|https://image.tmdb.org/t/p/w500//4LCpqQxa95g9VniypAuGC6jbHaB.jpg
+Dalia e o Livro Vermelho (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1856311.mp4|https://image.tmdb.org/t/p/w500//4LCpqQxa95g9VniypAuGC6jbHaB.jpg
 Death Note O Ultimo Nome (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856205.mp4|https://image.tmdb.org/t/p/w500//idhFfAFJ69wNuTxV3OfItnDxBTT.jpg
 Dampyr: O Filho do Vampiro (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856168.mp4|https://image.tmdb.org/t/p/w500//msPaqyt06Na9wT6hIyUZak3Smfv.jpg
 Deixados para Trás 3 - Mundo em Guerra (2005)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1856123.mp4|https://image.tmdb.org/t/p/w500//y0sZlyEBX1SeNonM4FrC9mvD59K.jpg
@@ -753,7 +753,7 @@ Digimon Adventure: O Filme (1999)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/
 Delírios (1991)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855819.mp4|https://image.tmdb.org/t/p/w500//spzoO1ypufLdCoTbgIgBqbfV8Ts.jpg
 Dia de Cólera (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855812.mp4|https://image.tmdb.org/t/p/w500//wHvFoSZdkxTJdCs8Yopnn5jwdgV.jpg
 Drácula - Uma História de Amor Eterno (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855803.mp4|https://image.tmdb.org/t/p/w500//eypGGvlpSiEpbeGkczyJCKboS4F.jpg
-Descobrindo o Natal (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1855783.mp4|https://image.tmdb.org/t/p/w500//8DOkbSDl6ZDmNshnPkDx3vKnKHR.jpg
+Descobrindo o Natal (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855783.mp4|https://image.tmdb.org/t/p/w500//8DOkbSDl6ZDmNshnPkDx3vKnKHR.jpg
 Dragon Ball: A Caminho do Poder (1996)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855675.mp4|https://image.tmdb.org/t/p/w500//rFEdH9qtmecGInK5pGSfA980K0B.jpg
 Destino em Dose Dupla (1990)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855647.mp4|https://image.tmdb.org/t/p/w500//wiWzmYFyl723n6MLadIGVBElJSS.jpg
 Deixados para Trás: O Ínicio do Fim (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855625.mp4|https://image.tmdb.org/t/p/w500//944LdA7uTyUO5vYc3hvqv5aRFow.jpg
@@ -763,7 +763,7 @@ Demon City (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855404.m
 Digimon Adventure 02: O Início (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1855390.mp4|https://image.tmdb.org/t/p/w500//kI1NNv0bwXPddlKCHQnT1PxH3dD.jpg
 Dois Corações (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855247.mp4|https://image.tmdb.org/t/p/w500//3AeCHiYQMOudsuEcSn68hqiwgv6.jpg
 Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855230.mp4|https://image.tmdb.org/t/p/w500//kIzMlyaIFWWkFDVbla2O10kYe1b.jpg
-Desculpe te Incomodar (2018)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1855057.mp4|https://image.tmdb.org/t/p/w500//765hS3KlZDDUiRmIbcH4Jp0V0s4.jpg
+Desculpe te Incomodar (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855057.mp4|https://image.tmdb.org/t/p/w500//765hS3KlZDDUiRmIbcH4Jp0V0s4.jpg
 Desejo e Obsessão (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855014.mp4|https://image.tmdb.org/t/p/w500//4CMYFwp6tJuufQViFceAtGE9rOZ.jpg
 Drácula: A Última Viagem do Deméter (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854955.mp4|https://image.tmdb.org/t/p/w500//bojgIXdqn5VbvO8EtQVsLXrepSb.jpg
 Donzela (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1854932.mp4|https://image.tmdb.org/t/p/w500//ub4EHdVBVm3nHJiamU0gGcKS4ae.jpg
@@ -1208,7 +1208,7 @@ De Volta para o Futuro 2 (1989)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/6
 David Vs Golias - A Batalha da Fe (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827148.mp4|https://image.tmdb.org/t/p/w500//7g0x8sdh0ZN6zBbt1CpUi9VMHmU.jpg
 Destino Especial (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827045.mp4|https://image.tmdb.org/t/p/w500//tC5W68X3z23Mvh51r5cUvPRtVIO.jpg
 Depois Daquela Montanha (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826957.mp4|https://image.tmdb.org/t/p/w500//9b9RYlZ6CXCNl6BlgdmCboyFkdt.jpg
-De Volta ao Planeta dos Macacos (1970)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826927.mp4|https://image.tmdb.org/t/p/w500//hF8pbEph4cRTte6wprju5Vea1m1.jpg
+De Volta ao Planeta dos Macacos (1970)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826927.mp4|https://image.tmdb.org/t/p/w500//hF8pbEph4cRTte6wprju5Vea1m1.jpg
 Doze é Demais 2 (2005)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826685.mp4|https://image.tmdb.org/t/p/w500//pWycE2t6Vu4X8QWbJLzq4Wx0aO6.jpg
 Dois na Lona (1968)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826634.mp4|https://image.tmdb.org/t/p/w500//o3nMosj3HQtmiirWsKNaLpyfbQi.jpg
 Deus E Brasileiro (2003)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826598.mp4|https://image.tmdb.org/t/p/w500//u2n0p7sgFWwthbyXSHYeFWXxZZQ.jpg
@@ -1221,10 +1221,10 @@ Deserto do Ouro (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826
 Duelo de Espiões (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826224.mp4|https://image.tmdb.org/t/p/w500//abQ2AxjfiDRcflfPX1EUe4rXy0i.jpg
 Deu a Louca na Branca de Neve (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1826125.mp4|https://image.tmdb.org/t/p/w500//8fIdQKJkPpVaI3BpsbVKDG4cFS3.jpg
 Destruicao - Los Angeles (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826112.mp4|https://image.tmdb.org/t/p/w500//jNiNVc56JuJMQogg4KUucHqkIso.jpg
-Dynasty Warriors (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825960.mp4|https://image.tmdb.org/t/p/w500//9Y9mBU305rbJov60e6LDv0sTRhA.jpg
+Dynasty Warriors (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825960.mp4|https://image.tmdb.org/t/p/w500//9Y9mBU305rbJov60e6LDv0sTRhA.jpg
 Dick Tracy (1990)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825948.mp4|https://image.tmdb.org/t/p/w500//sjeP4bpgsUvAGE8oFcICy2GaHxw.jpg
 Devorar a Noite (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825920.mp4|https://image.tmdb.org/t/p/w500//fIZbrmA8Lmml9w8yxEbz9SHciKY.jpg
-Dragonlance: Dragões do Crepúsculo do Outono (2008)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825902.mp4|https://image.tmdb.org/t/p/w500//cssz1AP3foW0FfeKqiPd1Ix868u.jpg
+Dragonlance: Dragões do Crepúsculo do Outono (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825902.mp4|https://image.tmdb.org/t/p/w500//cssz1AP3foW0FfeKqiPd1Ix868u.jpg
 Deixados para Trás - A Nova Geração (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825876.mp4|https://image.tmdb.org/t/p/w500//risnIUsOOqrdjCvWPg78d2Gjdci.jpg
 De Volta para o Futuro (1985)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825861.mp4|https://image.tmdb.org/t/p/w500//JoAiVdWmz8XFA9rl43EtjT8ipn.jpg
 Divisão de Homicídios (2003)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825855.mp4|https://image.tmdb.org/t/p/w500//3I2FJaYvikV7MhUp44SbP0X3fw5.jpg
@@ -1244,7 +1244,7 @@ Doutor Estranho (2007)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/18
 Death Billiards (2013)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824746.mp4|https://image.tmdb.org/t/p/w500//vNOoWNDFwyivqOYzeWYS9XyYTub.jpg
 Digimon Adventure tri - Capitulo 5 Simbiose (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824738.mp4|https://image.tmdb.org/t/p/w500//AkZckvYklifPYbX3ptnHWe2Bp7r.jpg
 Detetive Conan: O Misterio do Atirador de Elite (2014)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824722.mp4|https://image.tmdb.org/t/p/w500//DRI9zgVP8tf038hyUoi2IGsxRw.jpg
-Doraemon: Nobita e Os Herois do Espaco (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824688.mp4|https://image.tmdb.org/t/p/w500//wDMyAnbQuq9qaMd3ScV5raNMogA.jpg
+Doraemon: Nobita e Os Herois do Espaco (2015)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824688.mp4|https://image.tmdb.org/t/p/w500//wDMyAnbQuq9qaMd3ScV5raNMogA.jpg
 Dragon Ball Z: A Batalha Nos Dois Mundos (1993)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824525.mp4|https://image.tmdb.org/t/p/w500//yufW8vCgxW2o3egUfY7ivN5rC9B.jpg
 Dragon Ball Z: O Poder Invencível (1993)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824506.mp4|https://image.tmdb.org/t/p/w500//qwgp3aihvSPONoQh0gqWU4LrPDb.jpg
 Dragon Ball Z: Uma Vingança Para Freeza (1991)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824481.mp4|https://image.tmdb.org/t/p/w500//tSPplgwerlYhDWV362A1oec9Hg2.jpg
@@ -1266,27 +1266,27 @@ Deu Preguiça (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823
 Dragon Ball Z: O Retorno dos Androides (1992)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823623.mp4|https://image.tmdb.org/t/p/w500//k6O0cgVpYbYeiw0kwjY8h93sUuL.jpg
 Davi: Nasce Um Rei (2025)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/1823426.mp4|https://image.tmdb.org/t/p/w500//kr5Owq7ixs2gsOMZm1MferN8qZX.jpg
 Duda e os Gnomos (2017)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823382.mp4|https://image.tmdb.org/t/p/w500//dvLogoBfPPGi26pgIOaPeYFfulN.jpg
-Digimon Adventure 02: Revenge of Diaboromon (2001)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823378.mp4|https://image.tmdb.org/t/p/w500//xE2FzwcFOEh1EPb13oZE0UU0znx.jpg
+Digimon Adventure 02: Revenge of Diaboromon (2001)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823378.mp4|https://image.tmdb.org/t/p/w500//xE2FzwcFOEh1EPb13oZE0UU0znx.jpg
 Dragon Ball: Episodio de Bardock (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823329.mp4|https://image.tmdb.org/t/p/w500//1Egyv93SPuCGs9Pdn8u1yfJoQxP.jpg
 Dragon Ball 3 - Uma Grande Aventura Mistica (1988)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823304.mp4|https://image.tmdb.org/t/p/w500//aG5Vq24AD4TEFvQjPWOQyQKZTri.jpg
-Deu a Louca na Chapeuzinho 2 (2011)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823292.mp4|https://image.tmdb.org/t/p/w500//7gDPL7IajxEr9rrXCESmyovsbDG.jpg
+Deu a Louca na Chapeuzinho 2 (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823292.mp4|https://image.tmdb.org/t/p/w500//7gDPL7IajxEr9rrXCESmyovsbDG.jpg
 Diário de um Banana: A Gota d'Água (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823283.mp4|https://image.tmdb.org/t/p/w500//pnrKoVURk7mjaWghhXVTKsrDw8l.jpg
 Dragon Ball GT: O Legado de um Heroi (1997)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823280.mp4|https://image.tmdb.org/t/p/w500//giJnisBQfE1LqfOdWZojDc2lh8c.jpg
 Dino King: Viagem à Montanha do Fogo (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823171.mp4|https://image.tmdb.org/t/p/w500//6kPqYNZFQVEv0AJIdA0MOSwLLrn.jpg
 Deu A Louca Na Cinderela (2007)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823133.mp4|https://image.tmdb.org/t/p/w500//iQHANwF0Gd1aY9bbbtspzFdMun9.jpg
 Detetive Conan: O Punho da Safira Azul (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823110.mp4|https://image.tmdb.org/t/p/w500//nqh6ICoyDPWCIHl8PZkmvrAn3OG.jpg
-Demon Slayer - Mugen Train: O Filme (2020)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822976.mp4|https://image.tmdb.org/t/p/w500//jlGL6yoyDTAZeVzqTfD9aU1tFnr.jpg
+Demon Slayer - Mugen Train: O Filme (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822976.mp4|https://image.tmdb.org/t/p/w500//jlGL6yoyDTAZeVzqTfD9aU1tFnr.jpg
 Drifting Home (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822959.mp4|https://image.tmdb.org/t/p/w500//AkyfA3Ch4HdsPae040QgneHvlzG.jpg
 Dragon Ball Super: SUPER HERO (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1822943.mp4|https://image.tmdb.org/t/p/w500//FiqBRypTDyHzqcxdbpPb3ddFep.jpg
 Descendentes: O Casamento Real (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822934.mp4|https://image.tmdb.org/t/p/w500//qzNIgQ4hjeNFln9DdLuJmNXVV9j.jpg
-Dragões: O Presente do Fúria da Noite (2011)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822862.mp4|https://image.tmdb.org/t/p/w500//4t0fdGGLEg94AFGlBHATqSb8OGy.jpg
-Divertida Mente (2015)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822829.mp4|https://image.tmdb.org/t/p/w500//4Kg34KTlnoHvjLzD7ji2jUSouvD.jpg
+Dragões: O Presente do Fúria da Noite (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822862.mp4|https://image.tmdb.org/t/p/w500//4t0fdGGLEg94AFGlBHATqSb8OGy.jpg
+Divertida Mente (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822829.mp4|https://image.tmdb.org/t/p/w500//4Kg34KTlnoHvjLzD7ji2jUSouvD.jpg
 Dragon Ball Z: Devolva-me Gohan!! (1989)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822817.mp4|https://image.tmdb.org/t/p/w500//bgSKtVLW8RPSQc4ovtXLrpReCAT.jpg
 Dragon Ball Z: O Retorno de Cooler (1992)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822703.mp4|https://image.tmdb.org/t/p/w500//lvlHl1IFBdBfnLA4sgyjdqeyIEU.jpg
 Dudu e Edu - Namorados a Força (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822673.mp4|https://image.tmdb.org/t/p/w500//xCusLLUjWCtFfuxP0WVmDVrE9zN.jpg
 Dragon Ball Z: O Retorno do Guerreiro Lendário (1994)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822655.mp4|https://image.tmdb.org/t/p/w500//aVlkvo8FvttSFPuJ7y9QO0jCYMG.jpg
 Dragon Ball Z: Uma Nova Fusão (1995)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822622.mp4|https://image.tmdb.org/t/p/w500//fwTazcLR8ApguyLHGDWkSPKmnB0.jpg
-Daisy Quokka: O Animal Mais Feroz Do Mundo (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822526.mp4|https://image.tmdb.org/t/p/w500//p9dbwWKE8SQqyHoN3Vo8BHpt8fc.jpg
+Daisy Quokka: O Animal Mais Feroz Do Mundo (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822526.mp4|https://image.tmdb.org/t/p/w500//p9dbwWKE8SQqyHoN3Vo8BHpt8fc.jpg
 Diário de um Banana no Natal: Casa dos Horrores (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822478.mp4|https://image.tmdb.org/t/p/w500//1tbFuwWZOcAXySQ2A1KpxExUirH.jpg
 DC Liga dos Superpets (2022)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822439.mp4|https://image.tmdb.org/t/p/w500//sQN9v8dIkEYtrGhLULweNNKONHg.jpg
 Dias de Violencia (1990)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/1822329.mp4|https://image.tmdb.org/t/p/w500//xMNLQ5UvZrQH5vzpIXJiKz247on.jpg
@@ -1526,7 +1526,7 @@ Deslumbrado (2025)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808645.
 Debi & Lóide - Dois Idiotas em Apuros (1994)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808610.mp4|https://image.tmdb.org/t/p/w500//3pJwSxO8L2MOGXGaJIOAAq35LAP.jpg
 Deslizando pela Vida 2 (2025)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808538.mp4|https://image.tmdb.org/t/p/w500//kYhfg9OkOqnJl0RFJYRY7djvngq.jpg
 Doce Vida (2024)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808486.mp4|https://image.tmdb.org/t/p/w500//xSPhZ3jSzUBZTjqvzRMqQz7KnQH.jpg
-Do Not Disturb (2023)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4|https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg
+Do Not Disturb (2023)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4|https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg
 De Repente Pai (2013)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808295.mp4|https://image.tmdb.org/t/p/w500//4iviSGM2KWEUDhU4m8ujyN9MI6K.jpg
 Downtown Owl (2023)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808255.mp4|https://image.tmdb.org/t/p/w500//faDNFxp3reZcGMSTxEBt9T3h4Eb.jpg
 Duplamente Grávida 2 (2022)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/1808252.mp4|https://image.tmdb.org/t/p/w500//1hk0j5TWq7sUfbvNBIHId2R9cNA.jpg

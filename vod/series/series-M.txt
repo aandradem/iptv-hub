@@ -1,13 +1,6 @@
 MEGAPIX SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438180|https://img.onetv.plus/icones_channels/MEGAPIX_HD.png
 MEGAPIX HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438178|https://img.onetv.plus/icones_channels/MEGAPIX_HD.png
 MEGAPIX FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438176|https://img.onetv.plus/icones_channels/MEGAPIX_HD.png
-MF GHOST L|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342471|https://image.tmdb.org/t/p/w500/gsFayc9ygfTD2eNhgFRaNbhRYZF.png
-Mob Psycho 100|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342472|https://image.tmdb.org/t/p/w500/nH2KsyLFAj9hB0VZYVhpPkFeKPD.png
-My Hero Academia Vigilantes|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342473|https://image.tmdb.org/t/p/w500/vimvF2sV798HPYAZRDQzRrWp7Iy.png
-Marasli O Protetor|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342986|https://image.tmdb.org/t/p/w500/zl5ygjZuL5o78Rba1iND5yePn6E.png
-Marvel - Demolidor|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342987|https://image.tmdb.org/t/p/w500/6NOjoUajyG0ffmU4AvWDCjhdkIW.png
-Meu Nome e Farah|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342988|https://image.tmdb.org/t/p/w500/v9Pq4jRuKMdCdwDaqEX8oM1TM3s.png
-Mindhunter|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342989|https://image.tmdb.org/t/p/w500/2fjBLwz8HPrkzpxbWuLcM5Zx46p.png
 Maria e Jose Uma Adaptacao da Novela Jesus (2024)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/1891715.mp4|https://image.tmdb.org/t/p/w500//dadAr4WuTksEGWU9tlQUV3I4Uc7.jpg
 Midas do Ferro-Velho S04E08|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2434467.mp4|https://image.tmdb.org/t/p/w300/hFzimOp3CxkdMlmqlXNfxxO1MXJ.jpg
 Midas do Ferro-Velho S04E07|SERIES | NETFLIX|http://zzzip.lat:80/series/65689527/29278256/2434466.mp4|https://image.tmdb.org/t/p/w300/vHo7jDQZnvQ255cum78OvjE67nw.jpg

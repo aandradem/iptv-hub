@@ -14,19 +14,6 @@ TNT SÉRIES FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438218|ht
 TNT NOVELAS SD|VARIEDADES|http://zzzip.lat:80/65689527/29278256/236047|https://img.onetv.plus/icones_channels/TNT_HD.png
 TNT NOVELAS HD|VARIEDADES|http://zzzip.lat:80/65689527/29278256/236048|https://img.onetv.plus/icones_channels/TNT_HD.png
 TNT NOVELAS FHD|VARIEDADES|http://zzzip.lat:80/65689527/29278256/236049|https://img.onetv.plus/icones_channels/TNT_HD.png
-TO BE HERO X|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342502|https://image.tmdb.org/t/p/w500/e7xD7ROOlbNRmN7Z9ANihOgxBx3.png
-The Rising of the Shield Hero|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342503|https://image.tmdb.org/t/p/w500/z70hnNCbSaI9cNuTGI3iOLQ37mn.png
-The Seven Deadly Sins Os Quatro Cavaleiros do Apocalipse|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342504|https://image.tmdb.org/t/p/w500/qcFgYuRDKGIHwABMd7gtMWX6ViC.png
-Tokyo Ghoul|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342505|https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png
-Tokyo Revengers|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342506|https://image.tmdb.org/t/p/w500/g64O5YjZSeR6FAjPEeRzFvon50B.png
-Ted A Serie|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343008|https://image.tmdb.org/t/p/w500/mU0FnWUoMT0AiuNqkWaf1wviwvQ.png
-Teen Wolf|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343009|https://image.tmdb.org/t/p/w500/bKMs18sXaJbtHL6kWP4XueXvZKy.png
-The Crown|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343010|https://image.tmdb.org/t/p/w500/8fm76nc1eDF8T9ciPS0Bi8ogriz.png
-The Son|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343011|https://image.tmdb.org/t/p/w500/hNycgMkEuc2Qe4kBD0iQFyeV9lQ.png
-The Walking Dead Daryl Dixon|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343012|https://image.tmdb.org/t/p/w500/5RRyLSY9ZvTBA3ogbrin3PqWcgc.png
-The Winter King L|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343013|https://image.tmdb.org/t/p/w500/xB4Uk9yu5757HbMPF4IoDsO72DA.png
-The Witcher|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343014|https://image.tmdb.org/t/p/w500/aeFeAfus6Y52MM4FabHWCj9XEW7.png
-Those About to Die L|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2343015|https://image.tmdb.org/t/p/w500/mfHGN8HCOTjJw747xSEfq6q3feV.png
 Temporada de Caça (1998)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/1885926.mp4|https://image.tmdb.org/t/p/w500//dW9UX6MsGnS5V7V3KK5pA624Qz3.jpg
 Temporada de Furacões (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1878706.mp4|https://image.tmdb.org/t/p/w500//bbfcDxGCvCuhMphluVOMkuPy6hF.jpg
 Temporada de Sangue (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859051.mp4|https://image.tmdb.org/t/p/w500//fDXOdFhBoUNyY7GsM11z7EfKk68.jpg

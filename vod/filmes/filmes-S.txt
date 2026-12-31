@@ -22,13 +22,13 @@ Square Dance (1979)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/24215
 Silkwood - O Retrato de uma Coragem (1983)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2421554.mp4|https://image.tmdb.org/t/p/w500//sGB81v70nnZqPMKFasvCpOmPcfq.jpg
 Síndrome da China (1979)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2421550.mp4|https://image.tmdb.org/t/p/w500//uHwwQIlt4XwpTFhX9ZT1A8xSW7F.jpg
 Sorgo Vermelho (1988)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/2420810.mp4|https://image.tmdb.org/t/p/w500//2CP2eazEBKJ3njm4HM63pMfs5tW.jpg
-Sem Limite para Vingar (1991)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2420208.mp4|https://image.tmdb.org/t/p/w500//5isHYEcUY0nE90uMhkGrs1nnal.jpg
+Sem Limite para Vingar (1991)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2420208.mp4|https://image.tmdb.org/t/p/w500//5isHYEcUY0nE90uMhkGrs1nnal.jpg
 Shooting Stars (1990)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2420165.mp4|https://image.tmdb.org/t/p/w500//n5kJfZs3dvudnNxdynXNiq3AfVF.jpg
 She Dances (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419660.mp4|https://image.tmdb.org/t/p/w500//i2cNnJg1pkez7b4B1DUAjUdJ1FD.jpg
 Spidey e Os Vingadores: Equipe Halloween (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419658.mp4|https://image.tmdb.org/t/p/w500//hPucpn2pmszkcqRVHmrlUYK0PtG.jpg
 Snoopy Apresenta: 12 Dias do Beagle (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419649.mp4|https://image.tmdb.org/t/p/w500//AccTOvxpGMfPM8mO8GrAxUY8zix.jpg
 Sexo e Destino (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2419594.mp4|https://image.tmdb.org/t/p/w500//dC87cWCGJ29d8ECxVOjYbvYjOA0.jpg
-Savior: A Última Guerra (1998)|HISTÓRIA|http://zzzip.lat:80/movie/65689527/29278256/2418483.mp4|https://image.tmdb.org/t/p/w500//4eYOlDkBmcAVs2NaTeU0QwXtukj.jpg
+Savior: A Última Guerra (1998)|GUERRA|http://zzzip.lat:80/movie/65689527/29278256/2418483.mp4|https://image.tmdb.org/t/p/w500//4eYOlDkBmcAVs2NaTeU0QwXtukj.jpg
 Shortcomings (2010)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2412877.mp4|https://image.tmdb.org/t/p/w500/
 Suprema (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2408786.mp4|https://image.tmdb.org/t/p/w500//z7FS9eyVfDeqJXbAkiy2jIctLco.jpg
 Seni Seviyorum Adamım (2014)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2408785.mp4|https://image.tmdb.org/t/p/w500//emzD2YYoo6wKdPCGTiE8bvpEKHm.jpg
@@ -98,7 +98,7 @@ Surpresa em Dobro (2009) (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/2927
 Sem Controle - 0|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2387532.mp4|https://image.tmdb.org/t/p/w500//7QbT9y4uqe1CfHh2I1b6yNUJLbg.jpg
 Sem Palavras (2009)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2387520.mp4|https://image.tmdb.org/t/p/w500//qu8wPmz07wn5StEa6pkaI0c62sD.jpg
 Solteiros no Natal (2025) (2025)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2387496.mp4|https://image.tmdb.org/t/p/w500//xIh2WYG27wevRaPsHahAEZmsBc6.jpg
-Sequestro em Hollywood (2025) (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2387488.mp4|https://image.tmdb.org/t/p/w500//vfWrde6F4uO62vDnAVF5yn3hjUZ.jpg
+Sequestro em Hollywood (2025) (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387488.mp4|https://image.tmdb.org/t/p/w500//vfWrde6F4uO62vDnAVF5yn3hjUZ.jpg
 Segurança Nacional (2010) (2010)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2387479.mp4|https://image.tmdb.org/t/p/w500//b83xy3DnyjzobPOjux2uXzvFfw1.jpg
 Star Wars 4 (1988)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2387467.mp4|https://image.tmdb.org/t/p/w500//saiNR4fizrCrnv8kUrMFJpsW4uK.jpg
 Sem Condicional - Vida e Morte no Pavilhão A (2015) (2015)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2387463.mp4|https://image.tmdb.org/t/p/w500//oPfc0GFio0Of2R8J4yuIpj7rvir.jpg
@@ -133,7 +133,7 @@ Sequestro (1971)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2387013.mp4|h
 Stormen (1998)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2387008.mp4|https://image.tmdb.org/t/p/w500//eJZ8iRO3cSufTbGEUWxwOFgNyAh.jpg
 San Francisco 2.0 (2015) (2015)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2387006.mp4|https://image.tmdb.org/t/p/w500//rZjyTaNr94zLQ3XhXv6OYdWtkTn.jpg
 Sonhos e Desejos (2006) (2006)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2387000.mp4|https://image.tmdb.org/t/p/w500//1qNozGYgm2SErJKK2DB5PRd8nWr.jpg
-Sindrome de Estocolmo (2012)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2386996.mp4|https://image.tmdb.org/t/p/w500//qjjBoBPUQgw7MhbCefyObLa8yTG.jpg
+Sindrome de Estocolmo (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/2386996.mp4|https://image.tmdb.org/t/p/w500//qjjBoBPUQgw7MhbCefyObLa8yTG.jpg
 Só por Uma Noite 4K [DV][HDR] (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2386994.mp4|https://image.tmdb.org/t/p/w500//61fSMjhMoBgoXvKOlz3AvMM6CHT.jpg
 Se Arrependimento Matasse (2019) (2019)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/2386992.mp4|https://image.tmdb.org/t/p/w500//mndNSyuqEQP2i4MNh31YKMKyDP2.jpg
 Saudade (2024) (2024)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2386987.mp4|https://image.tmdb.org/t/p/w500//tuRVSvM0XA76Rg4LFbgOGAIF5yA.jpg
@@ -180,11 +180,11 @@ Squatch (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2386173.m
 Sem Desistir (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2386168.mp4|https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg
 Suzane von Richthofen O Que o Tempo Nao Apaga (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2386161.mp4|https://image.tmdb.org/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg
 Sete Cemiterios (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2385294.mp4|https://image.tmdb.org/t/p/w500/nC7AEKQpZGHF6TjUJ8NqVLrPD92.jpg
-Stickman – O Pesadelo à Espreita (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/2385205.mp4|https://image.tmdb.org/t/p/w500//vb7kc1Lnhy9gJ0N44OobfrEt54v.jpg
+Stickman – O Pesadelo à Espreita (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/2385205.mp4|https://image.tmdb.org/t/p/w500//vb7kc1Lnhy9gJ0N44OobfrEt54v.jpg
 Siba – nos balés da tormenta (2012)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2385199.mp4|https://image.tmdb.org/t/p/w500//s31E67cCtFLVXroq8YR6pESoEtN.jpg
 Se Organizar Direitinho… 4K [Hybrid] (2021)|FILMES 4K|http://zzzip.lat:80/movie/65689527/29278256/2385167.mp4|https://image.tmdb.org/t/p/w500//hxJ1wFaUqOq5TmxA751VRJastGV.jpg
 Se Organizar Direitinho… [L] (2021)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/2384492.mp4|https://image.tmdb.org/t/p/w500//hxJ1wFaUqOq5TmxA751VRJastGV.jpg
-Scooby-Doo! E a Espad‪a‬ (2021)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2384362.mp4|https://image.tmdb.org/t/p/w500//2ylRZmNKmSL6jRJrPPCJWSleocy.jpg
+Scooby-Doo! E a Espad‪a‬ (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/2384362.mp4|https://image.tmdb.org/t/p/w500//2ylRZmNKmSL6jRJrPPCJWSleocy.jpg
 Sem Destino (1969)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/2383759.mp4|https://image.tmdb.org/t/p/w500//1BiyKm5OYFYd9fTP6Llj8GLE90S.jpg
 Seventeen Girlfriends (2019)|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2381112.mp4|https://image.tmdb.org/t/p/w500//hXbpmYdFdi1ZvbJfYeaObC1UUf4.jpg
 Sonhos Lúcidos (2017)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/2381105.mp4|https://image.tmdb.org/t/p/w500//vmPnhMczqacfGCHHqHHWUTJfk33.jpg
@@ -308,7 +308,7 @@ Sargento Getúlio (1983)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/20687
 Sedução (2025)|ROMANCE|http://zzzip.lat:80/movie/65689527/29278256/2068693.mp4|https://image.tmdb.org/t/p/w500//hnftGfORrhOK6aq1JeOyyurDKPh.jpg
 Super Mario Galaxy O Filme (2026) (2026)|LANÇAMENTO|http://zzzip.lat:80/movie/65689527/29278256/2068558.mp4|https://image.tmdb.org/t/p/w500//b3WeTp42eJSRuE4UZfyPCOJW4c.jpg
 Silent Hill: Revelação (2012) (2012)|MISTÉRIO|http://zzzip.lat:80/movie/65689527/29278256/2068421.mp4|https://image.tmdb.org/t/p/w500//7936Tglq1tM3eMXpssyrn0CxjeD.jpg
-Scooby-Doo! Piratas à Bordo (2006) (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/2068403.mp4|https://image.tmdb.org/t/p/w500//k7tebx1uIIHLbL6jle9g6pe9US1.jpg
+Scooby-Doo! Piratas à Bordo (2006) (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2068403.mp4|https://image.tmdb.org/t/p/w500//k7tebx1uIIHLbL6jle9g6pe9US1.jpg
 Seita Virtual (2024) (2024)|CINEMA TV|http://zzzip.lat:80/movie/65689527/29278256/2068387.mp4|https://image.tmdb.org/t/p/w500//azYpyWgfItP4StMDSgFUqs1b70E.jpg
 Santo Forte (1999) (1999)|DOCUMENTÁRIO|http://zzzip.lat:80/movie/65689527/29278256/2068284.mp4|https://image.tmdb.org/t/p/w500//c5PVKMI654Mytk7vyhqB6wNeL28.jpg
 Sonho de Valsa (1987)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/2068087.mp4|https://image.tmdb.org/t/p/w500//15aFVd2CXu0KavODuo1fHy10zw4.jpg
@@ -522,7 +522,7 @@ Shiny_Flakes: Drogas Online (2021)|CRIME|http://zzzip.lat:80/movie/65689527/2927
 Selvagens (2012)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880178.mp4|https://image.tmdb.org/t/p/w500//7jbHF8VjY3cgYhj1Vo8qrIJ7Sl2.jpg
 Seaspiracy: Mar Vermelho (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880159.mp4|https://image.tmdb.org/t/p/w500//4fr01lKMjStOo3VboaiGUFweVrx.jpg
 Sem Outra Escolha (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880137.mp4|https://image.tmdb.org/t/p/w500//9w7WGjQes0Cs0s4U3Qr09Tg1Sra.jpg
-Snatch Up (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1880114.mp4|https://image.tmdb.org/t/p/w500//2gouU561RPpxuRuKhgK6vxU7ZlQ.jpg
+Snatch Up (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880114.mp4|https://image.tmdb.org/t/p/w500//2gouU561RPpxuRuKhgK6vxU7ZlQ.jpg
 Sucesso Acima De Tudo (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1880062.mp4|https://image.tmdb.org/t/p/w500//hI9FMnGdywQhg7ukLLbrzeXLoNp.jpg
 Sob o Ceu Aberto (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1880035.mp4|https://image.tmdb.org/t/p/w500//A9sP2VEWWsU2fREoOwdfsGb6qLZ.jpg
 Senhorita Shampoo (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879896.mp4|https://image.tmdb.org/t/p/w500//zAnvL1YQoaYxTeMs4N19pCZqlHp.jpg
@@ -537,14 +537,14 @@ Sem Direito a Resgate (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1
 Street Flow (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879400.mp4|https://image.tmdb.org/t/p/w500//3UfJKzDFBHjsr3oNHBu2E3b3le6.jpg
 Striptease (1996)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879386.mp4|https://image.tmdb.org/t/p/w500//4zMy6R7acotCmGoDk4sjzRtDwKn.jpg
 Sedutora e Diabólica (2006)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879358.mp4|https://image.tmdb.org/t/p/w500//fDTVI7HFrCfTk8Kzps2YpNeFCG5.jpg
-Small Engine Repair (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879303.mp4|https://image.tmdb.org/t/p/w500//8xYm5fZXT0DNuGRUHdkQJ1puNYH.jpg
+Small Engine Repair (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1879303.mp4|https://image.tmdb.org/t/p/w500//8xYm5fZXT0DNuGRUHdkQJ1puNYH.jpg
 Sindrome de Estocolmo (2019)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879154.mp4|https://image.tmdb.org/t/p/w500//sAza32YpJacc2J0cqIlvz6zswTM.jpg
 Sicario Terra de Ninguem (2015)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1879036.mp4|https://image.tmdb.org/t/p/w500//iz8j7Cii58IzvYq4YQeMNXiwE7B.jpg
 Sob Suspeita (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879001.mp4|https://image.tmdb.org/t/p/w500//8ZGPFc92abjZ8QMkR2syDGC535Q.jpg
 Silk Road Mercado Clandestino (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878955.mp4|https://image.tmdb.org/t/p/w500//9kE67ohQbiisTOf5jmDvRAzqXF2.jpg
 Sob o Silêncio das Águas (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878913.mp4|https://image.tmdb.org/t/p/w500//wyLfilqQUjvgFJWyo6WHr0AC6Z1.jpg
 Sem Suspeitas (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878832.mp4|https://image.tmdb.org/t/p/w500//yVxIcpqxhW0F21O1jzcB4304NjD.jpg
-Sem Rastros (2020) (2020)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1878797.mp4|https://image.tmdb.org/t/p/w500//iPhFQbVoCpJorKooYVAUHzKr3Os.jpg
+Sem Rastros (2020) (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1878797.mp4|https://image.tmdb.org/t/p/w500//iPhFQbVoCpJorKooYVAUHzKr3Os.jpg
 Suriname (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878793.mp4|https://image.tmdb.org/t/p/w500//mAUc29CvwbDHOcyLJI4Bpai1jvG.jpg
 Sobreviva ou Morra Tentando (2020)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878781.mp4|https://image.tmdb.org/t/p/w500//raSRcE1lVtwQValPmAmNv46PPei.jpg
 Segurança Máxima (2022)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1878742.mp4|https://image.tmdb.org/t/p/w500//y7Wq8boLNOqlFhGGIhzV2YtZ4ki.jpg
@@ -571,7 +571,7 @@ Sequestro em Miami (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/187
 South of Heaven (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877479.mp4|https://image.tmdb.org/t/p/w500//sUdlWpnpNIWPIvXDnucLRjDHOvQ.jpg
 Sob Suspeita (2006)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877423.mp4|https://image.tmdb.org/t/p/w500//eHnER4yLY8GAzrLPq9lqSydnZU7.jpg
 Stillwater: Em Busca da Verdade (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877388.mp4|https://image.tmdb.org/t/p/w500//pGyi8Q0sFYZPnb8Q9Kpv5CmkxO7.jpg
-Sequestro (1971)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877366.mp4|https://image.tmdb.org/t/p/w500//9lrTeBZkgiaEBtCNysaR265PcIG.jpg
+Sequestro (1971)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1877366.mp4|https://image.tmdb.org/t/p/w500//9lrTeBZkgiaEBtCNysaR265PcIG.jpg
 Sombras de um Crime (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877347.mp4|https://image.tmdb.org/t/p/w500//vRSbYibtGcEYBFfCAkkvSCF9eES.jpg
 Sentenca de Morte (2007)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877328.mp4|https://image.tmdb.org/t/p/w500//nyr39KdZaaG7OC57o4kZ5nb4xNv.jpg
 Santosh Vozes da Hierarquia (2024)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1877174.mp4|https://image.tmdb.org/t/p/w500//5qkog1Esn1OKOoreg42Z1mIP0Fw.jpg
@@ -623,7 +623,7 @@ Siga o Mestre (2007)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/187469
 Shoutai Faceless (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874691.mp4|https://image.tmdb.org/t/p/w500//llTQhKYpctLVJr3BcLbaFQt2W8a.jpg
 Swallow (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874681.mp4|https://image.tmdb.org/t/p/w500//7cJHracIBv698wf97wgk3ksWXJ2.jpg
 Serpentine Pink (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874669.mp4|https://image.tmdb.org/t/p/w500//fCtRuMSKMuXZYwm0M1yGR2EltKZ.jpg
-Sangue da Familia (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1874666.mp4|https://image.tmdb.org/t/p/w500//uQ8SC6wCARc0pOTrHMCr8cFoHms.jpg
+Sangue da Familia (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874666.mp4|https://image.tmdb.org/t/p/w500//uQ8SC6wCARc0pOTrHMCr8cFoHms.jpg
 Starfish (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874544.mp4|https://image.tmdb.org/t/p/w500//volrYUHHPHJYPfdukDVcZ9xCYQa.jpg
 Selvagens (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874469.mp4|https://image.tmdb.org/t/p/w500//84mCFIeDEE8J8578yaWkFO08Cfs.jpg
 Sirat (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874398.mp4|https://image.tmdb.org/t/p/w500//4nnLQ69phX5TsEuZHTtd3u9sAs1.jpg
@@ -632,7 +632,7 @@ Sick of Myself (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/18743
 Skincare (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874344.mp4|https://image.tmdb.org/t/p/w500//ikPzv7el0RcBhtXj3ElCoH54icd.jpg
 Sequestro na Ilha (2016)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874179.mp4|https://image.tmdb.org/t/p/w500//6jQDFw7yxw6G6Zq2DLNTb4xbA1f.jpg
 Sob o Domínio do Mal (1962)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874103.mp4|https://image.tmdb.org/t/p/w500//qkLoMpS11px2A7wAm85aPnMac4Q.jpg
-Sangue Jovem (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1874001.mp4|https://image.tmdb.org/t/p/w500//vU3ir5iniBfK3neM2UFTeFSV4ye.jpg
+Sangue Jovem (2014)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1874001.mp4|https://image.tmdb.org/t/p/w500//vU3ir5iniBfK3neM2UFTeFSV4ye.jpg
 Sexta-Feira 13 - Parte IV: O Capítulo Final (1984)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873991.mp4|https://image.tmdb.org/t/p/w500//a8oJhgssKN9zOz4o4GJcQcmjHYF.jpg
 Setembro Em Shiraz (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873978.mp4|https://image.tmdb.org/t/p/w500//l7BZsQDslgmltoM7Mxv8ZOBuCUY.jpg
 Serial Kelly (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873976.mp4|https://image.tmdb.org/t/p/w500//EcU2NlxIsIIjPfFxo0Z0qjnOKe.jpg
@@ -646,12 +646,12 @@ Seu Filho (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873678.mp
 Servos da Guerra (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873643.mp4|https://image.tmdb.org/t/p/w500//aANY8gVcaKJBPX4haM01Fkjy0ED.jpg
 Só Deus Perdoa (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873567.mp4|https://image.tmdb.org/t/p/w500//cZbXB8yl4kz54dbeQsEhHdyZGuK.jpg
 Sem Misericórdia (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873552.mp4|https://image.tmdb.org/t/p/w500//iVfTyl5FV6GTFNVM8rmsecpRkX8.jpg
-Sicario 2 - Dia do Soldado (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873470.mp4|https://image.tmdb.org/t/p/w500//3xqVzb9L8XS5bLPPC8VHwZo7ymS.jpg
+Sicario 2 - Dia do Soldado (2018)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1873470.mp4|https://image.tmdb.org/t/p/w500//3xqVzb9L8XS5bLPPC8VHwZo7ymS.jpg
 Sem Evidências (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873466.mp4|https://image.tmdb.org/t/p/w500//xtfhSGn6hBE3m47CCmDKLoyf60U.jpg
 Segurança (2021)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873459.mp4|https://image.tmdb.org/t/p/w500//iog3e8ksgSLDh6Q94Jf9z7S9ykT.jpg
-Sem Perdão (2017) (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873443.mp4|https://image.tmdb.org/t/p/w500//pxsM4bO0947S9o0s9YGPtc4cRVl.jpg
+Sem Perdão (2017) (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873443.mp4|https://image.tmdb.org/t/p/w500//pxsM4bO0947S9o0s9YGPtc4cRVl.jpg
 Sexta.Feira.13 -8 (1989)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873410.mp4|https://image.tmdb.org/t/p/w500//rObMd7ASMRRfkL2c3ivF6ZiQEhw.jpg
-Sadako: Ressurreição (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873399.mp4|https://image.tmdb.org/t/p/w500//oJOgaocqPVOzodTWiHsgSCaEIcJ.jpg
+Sadako: Ressurreição (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873399.mp4|https://image.tmdb.org/t/p/w500//oJOgaocqPVOzodTWiHsgSCaEIcJ.jpg
 Sangue no Gelo (2013)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1873303.mp4|https://image.tmdb.org/t/p/w500//r4vU0m1u0qA13w80SCz18XPQIhW.jpg
 Sequestro Noturno (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1873106.mp4|https://image.tmdb.org/t/p/w500//cQtu28vwaWvxcYvnR1E2g7xB9dw.jpg
 Surto (2020)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1873008.mp4|https://image.tmdb.org/t/p/w500//eIa9CJPPIiyDCK2LV7jW8snJATu.jpg
@@ -681,7 +681,7 @@ Sequestrando Stella (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/
 Sedução Perigosa (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871648.mp4|https://image.tmdb.org/t/p/w500//dztS7aqdW1BMbyr4beisngVf7kE.jpg
 Sem Culpa (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1871617.mp4|https://image.tmdb.org/t/p/w500//uPrMoy75cIBQSnIX947CakeZ6Nx.jpg
 Siberia (2018)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1871603.mp4|https://image.tmdb.org/t/p/w500//nZC1KuUB1lXoXyA2DogZegHfXe5.jpg
-Sexta-Feira 13 - Parte 6: Jason Vive (1986)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871530.mp4|https://image.tmdb.org/t/p/w500//teHEureSbe7W53fgjxyBfhIolZK.jpg
+Sexta-Feira 13 - Parte 6: Jason Vive (1986)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871530.mp4|https://image.tmdb.org/t/p/w500//teHEureSbe7W53fgjxyBfhIolZK.jpg
 Sonâmbula (2017)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871517.mp4|https://image.tmdb.org/t/p/w500//dNULWG7ESx1YCnyn5ShyXTxxJKg.jpg
 Sobrenatural A Ultima Chave (2018)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871424.mp4|https://image.tmdb.org/t/p/w500//v3RYZGwImjBUF18RV57J5QuOa31.jpg
 Squad 36 (2025)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1871292.mp4|https://image.tmdb.org/t/p/w500//f90q0CUFsWwOyZ1mamcmkhPY6q9.jpg
@@ -693,14 +693,14 @@ Silent Zone (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871084.mp
 Sacrilege (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871036.mp4|https://image.tmdb.org/t/p/w500//eskH1oSrcKauYQKmU55h3dPFSO5.jpg
 Shapeless (2021)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871016.mp4|https://image.tmdb.org/t/p/w500//kVqYcicseNaQC74cb299eDoaEH3.jpg
 Stereoscope (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871006.mp4|https://image.tmdb.org/t/p/w500//pytMkP55xLBE1JxQ4gQ849zYhX9.jpg
-Sissy (2022)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1871005.mp4|https://image.tmdb.org/t/p/w500//pvEwSWdCGuNjFoiJGOFX0v1pZ2R.jpg
+Sissy (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1871005.mp4|https://image.tmdb.org/t/p/w500//pvEwSWdCGuNjFoiJGOFX0v1pZ2R.jpg
 Saint Clare (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870998.mp4|https://image.tmdb.org/t/p/w500//aE0q4awk7zto3Eql4cAeJuVAns9.jpg
 Seducao da Carne (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870930.mp4|https://image.tmdb.org/t/p/w500//9yw5Iraro3rOFFsIkOYYyj5Prar.jpg
 Sr Crocket (2024)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870865.mp4|https://image.tmdb.org/t/p/w500//t5TV6Y8yKZXTtg8Abf4uBGVH9mD.jpg
 Somos o que Somos (2013)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870825.mp4|https://image.tmdb.org/t/p/w500//3Q0rtUfNHFOEnVoRv1pmKaAbZEV.jpg
 Senhorita Zumbi (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870757.mp4|https://image.tmdb.org/t/p/w500//5ESiRIGKT7Pr8pUULfqo1XJtAXc.jpg
 Sumala (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870754.mp4|https://image.tmdb.org/t/p/w500//jCOac0WEpCz8KyQYV0MTQ5oSwmf.jpg
-Sihir Pelakor (2025)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870712.mp4|https://image.tmdb.org/t/p/w500//n4YGTt7Oju3MM91QxaArXMFOOu8.jpg
+Sihir Pelakor (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870712.mp4|https://image.tmdb.org/t/p/w500//n4YGTt7Oju3MM91QxaArXMFOOu8.jpg
 Suitable Flesh (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870690.mp4|https://image.tmdb.org/t/p/w500//tl3vIpRNKaWyMJiLxkpdT9Q2EWm.jpg
 Sublime (2007)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870519.mp4|https://image.tmdb.org/t/p/w500//iOqsQrtu8nCisDD4fYS24vgsxuq.jpg
 Sexta.Feira.13 -7 (1988)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870467.mp4|https://image.tmdb.org/t/p/w500//jZtAGb27TYrhva4Cb5Cw6AWI0Cv.jpg
@@ -709,8 +709,8 @@ Sete Minutos Na Escuridao (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278
 Sweetheart (2019)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870375.mp4|https://image.tmdb.org/t/p/w500//xyPPBPkGbZxfS6UM4PjR5bnVfwR.jpg
 Sexta.Feira.13 -11 (2003)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870328.mp4|https://image.tmdb.org/t/p/w500//972S6KEN4qG1UzvcDHHFj8Q9iUj.jpg
 Sem Saída (2008)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870271.mp4|https://image.tmdb.org/t/p/w500//2yo21E0xE9aDSoG5MySUOrZC1Hs.jpg
-Subconsciente (2011)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870261.mp4|https://image.tmdb.org/t/p/w500//4j685SIaNZ9iavjns1TnvDzDOYC.jpg
-Sexta-Feira 13 - Parte 3 (1982)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870232.mp4|https://image.tmdb.org/t/p/w500//2JUrKzYAMSjlYwmfP2OXgNHjBms.jpg
+Subconsciente (2011)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870261.mp4|https://image.tmdb.org/t/p/w500//4j685SIaNZ9iavjns1TnvDzDOYC.jpg
+Sexta-Feira 13 - Parte 3 (1982)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870232.mp4|https://image.tmdb.org/t/p/w500//2JUrKzYAMSjlYwmfP2OXgNHjBms.jpg
 Sangue de Pelicano (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870206.mp4|https://image.tmdb.org/t/p/w500//uTYT5t3ggGroIcxGgFec9fxqN4J.jpg
 Santet O Feitico do Mal (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1870096.mp4|https://image.tmdb.org/t/p/w500//wywfxifdFROr05BQyfTZfoHkedV.jpg
 Sombras do Terror (2019)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1870079.mp4|https://image.tmdb.org/t/p/w500//k3pSd1JzV3oIFkgcnYm68Thw4VH.jpg
@@ -743,7 +743,7 @@ Sozinha (2020)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868207.mp4|ht
 Sandman - Pesadelo Real (2017)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1868139.mp4|https://image.tmdb.org/t/p/w500//8zWk9VMrYDGTC8FihERCxiSIQBW.jpg
 Sobrenatural: Capítulo 2 (2013)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867959.mp4|https://image.tmdb.org/t/p/w500//9L8Ar7ayazSXPNLNxiaVWOCjzrf.jpg
 Siembamba A Cancao do Mal (2018)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867937.mp4|https://image.tmdb.org/t/p/w500//mAxA7PqMyMiTQhMUVkXmTGvuJiV.jpg
-Sobrenatural: A Origem (2015)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867909.mp4|https://image.tmdb.org/t/p/w500//9yZXbaDPmc8qT4vLQSnf4LAPv1J.jpg
+Sobrenatural: A Origem (2015)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867909.mp4|https://image.tmdb.org/t/p/w500//9yZXbaDPmc8qT4vLQSnf4LAPv1J.jpg
 Sexta-Feira 13 (2009) (2009)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867895.mp4|https://image.tmdb.org/t/p/w500//uuDxdyMC24unNcnJLS61NipPs2F.jpg
 Sobrenatural: A Porta Vermelha (2023)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1867772.mp4|https://image.tmdb.org/t/p/w500//6lp4uDxLqLEw1CzW1SUOYJ3zdKD.jpg
 Sinfonia do Mal (2023)|TERROR|http://zzzip.lat:80/movie/65689527/29278256/1867736.mp4|https://image.tmdb.org/t/p/w500//28B3s9T3ZqmIeaZdooZgh2CK3rX.jpg
@@ -815,7 +815,7 @@ Superman Brainiac Ataca (2006)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65
 Se Meu Fusca Falasse 2 (1997)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863661.mp4|https://image.tmdb.org/t/p/w500//j4NQTMsVEHgqacmxvnenF7HX7GA.jpg
 SOS: Mamãe em Férias (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863543.mp4|https://image.tmdb.org/t/p/w500//vVy0Ku8cq0bbP8SvCKZ07KJpstM.jpg
 Se Meu Fusca Falasse (1968)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863539.mp4|https://image.tmdb.org/t/p/w500//fAPiPlFQwBTYPIq30fxFKlTZ24d.jpg
-Segurança de Shopping (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863448.mp4|https://image.tmdb.org/t/p/w500//1cNfnzonc6tQ6Ej6cK4vxIE84tr.jpg
+Segurança de Shopping (2009)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1863448.mp4|https://image.tmdb.org/t/p/w500//1cNfnzonc6tQ6Ej6cK4vxIE84tr.jpg
 Surfistas Ninjas (1993)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863416.mp4|https://image.tmdb.org/t/p/w500//nWWS55KATpzQn4nNOwwiA1XBTcb.jpg
 Scooby-Doo e os Invasores Alienígenas (2000)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1863386.mp4|https://image.tmdb.org/t/p/w500//oWZBrs5gPBZi4Ky02C2MhetskdP.jpg
 Sempre ao Seu Lado (2009)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1863361.mp4|https://image.tmdb.org/t/p/w500//jVTFkYhlbW7P3YxoA2rsF10nx2T.jpg
@@ -836,7 +836,7 @@ Sonhadora (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1862067.mp
 Super Quem? Heróis Por Acidente (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861776.mp4|https://image.tmdb.org/t/p/w500//b9XVAP8AWQ30uRkKNTvmER8OVMa.jpg
 Sonic: O Filme (2020)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1861719.mp4|https://image.tmdb.org/t/p/w500//eOC0FSGqyzcnnx7XFgLazI9nACT.jpg
 Slime - Uma Aventura Pegajosa 4 (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861553.mp4|https://image.tmdb.org/t/p/w500//il1ydHw0SbPkNTiFeqaQAFC6Qi5.jpg
-Super Urso: Um Resgate na Cidade Grande (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1861462.mp4|https://image.tmdb.org/t/p/w500//mOQEn51mD518IXuILNWezEwyOAE.jpg
+Super Urso: Um Resgate na Cidade Grande (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861462.mp4|https://image.tmdb.org/t/p/w500//mOQEn51mD518IXuILNWezEwyOAE.jpg
 Slime - Uma Aventura Pegajosa 3 (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861413.mp4|https://image.tmdb.org/t/p/w500//lHbWBIDr6hG5yvWgMWZ8UMHU2QC.jpg
 Se Eu Fosse a Minha Mãe (1976)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861318.mp4|https://image.tmdb.org/t/p/w500//8ypXAhRBZgH3nrz9EFAkBCjgBPt.jpg
 Seguranca de Shopping 2 (2015)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1861312.mp4|https://image.tmdb.org/t/p/w500//dJ52hQePdIAUVcDEIMmeTUr4vhY.jpg
@@ -871,14 +871,14 @@ Sobreviva a Noite (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859
 Segurando As Pontas (2008)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859810.mp4|https://image.tmdb.org/t/p/w500//k2c5I6tYPLpZA1CT7uTsSw3w7hS.jpg
 Serra das Almas (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859727.mp4|https://image.tmdb.org/t/p/w500//dMdB58yXQjQOd4eWXiLUbunYfB4.jpg
 Sociedade das Sombras (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859707.mp4|https://image.tmdb.org/t/p/w500//oja9PkRPsxgzFx9HYA4PDPtgUi5.jpg
-Sobrevivendo ao Jogo (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859606.mp4|https://image.tmdb.org/t/p/w500//o3QnhGeG4Kx9dkSRTbDx4OSw6cr.jpg
+Sobrevivendo ao Jogo (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859606.mp4|https://image.tmdb.org/t/p/w500//o3QnhGeG4Kx9dkSRTbDx4OSw6cr.jpg
 Senhor do Crime (2014)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859460.mp4|https://image.tmdb.org/t/p/w500//3D3hthrMRYw3iNewlgSEjd4HMcH.jpg
-Seja Meus Olhos (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859328.mp4|https://image.tmdb.org/t/p/w500//mN7oRic97VQ98Vp7GQdIS0063gK.jpg
+Seja Meus Olhos (2022)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859328.mp4|https://image.tmdb.org/t/p/w500//mN7oRic97VQ98Vp7GQdIS0063gK.jpg
 Start Up (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859210.mp4|https://image.tmdb.org/t/p/w500//mEvrvob06K2ceqn3AvWfYiSWulh.jpg
 Sunray Soldado Caido - 2025|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859207.mp4|https://image.tmdb.org/t/p/w780/qcSJHAVNZSbqaoOHduKesZ01Wfj.jpg
 Shootfighter: O Combate Mortal (1993)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859149.mp4|https://image.tmdb.org/t/p/w500//77FwxEOXJOmGBVs8XKkwmk35tm8.jpg
-Soldado de Chumbo (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859054.mp4|https://image.tmdb.org/t/p/w500//f4OfhMRWjmuf7kFUYBZS9lVebSf.jpg
-Sentinelle  Desafinando em Dobro (2023)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1859009.mp4|https://image.tmdb.org/t/p/w500//wrFg0Q1kqfOhxlRvb8Dle7WF58F.jpg
+Soldado de Chumbo (2025)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1859054.mp4|https://image.tmdb.org/t/p/w500//f4OfhMRWjmuf7kFUYBZS9lVebSf.jpg
+Sentinelle  Desafinando em Dobro (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1859009.mp4|https://image.tmdb.org/t/p/w500//wrFg0Q1kqfOhxlRvb8Dle7WF58F.jpg
 Sob Fogo (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858999.mp4|https://image.tmdb.org/t/p/w500//eswk5Bv76dKxaCsblZ08A0PgT0l.jpg
 Santos Justiceiros (1999)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858957.mp4|https://image.tmdb.org/t/p/w500//hj03YpU8GotsyGXNTLPaxy5MT9D.jpg
 Shehzada (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858947.mp4|https://image.tmdb.org/t/p/w500//zyAHBSGEhiQMtE822NFkNKapMYi.jpg
@@ -891,13 +891,13 @@ Sala de Espionagem (2022)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/185
 Sem Refúgio (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858460.mp4|https://image.tmdb.org/t/p/w500//dU05fLDIMBggFIuhpV7IATP5x4j.jpg
 Sooryavanshi (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858447.mp4|https://image.tmdb.org/t/p/w500//8p3mhjyLjHKtaAv8tFKfvEBtir0.jpg
 Sayen: A Rota Seca (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858417.mp4|https://image.tmdb.org/t/p/w500//bPf85Ro1XgWnhJMfAZa3SdQ4Muf.jpg
-Sob Ataque (2021)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858360.mp4|https://image.tmdb.org/t/p/w500//u4nVnXdrDMRqzTb8jDEfzeH5H9X.jpg
+Sob Ataque (2021)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1858360.mp4|https://image.tmdb.org/t/p/w500//u4nVnXdrDMRqzTb8jDEfzeH5H9X.jpg
 Sayen: A Caçadora (2024)|THRILLER|http://zzzip.lat:80/movie/65689527/29278256/1858352.mp4|https://image.tmdb.org/t/p/w500//5mF6zKM7LUnEVYTLAlwoZlskdbQ.jpg
 Scarface - A Força do Poder (1983)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858053.mp4|https://image.tmdb.org/t/p/w500//4d6ksr4wsBd1fifF7YLAm9wbWiK.jpg
 Som da Liberdade (2023)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858050.mp4|https://image.tmdb.org/t/p/w500//hwOHbymoAhjrMx7v5ShHCNIP4NI.jpg
 Sr. & Sra. Smith (2005)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1858022.mp4|https://image.tmdb.org/t/p/w500//xpBYICwTOy67ne4fT3rHvtVBtCe.jpg
 S.W.A.T.: Força Letal (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857982.mp4|https://image.tmdb.org/t/p/w500//lr7fU8UsJio5sYFPeWy5OLgYsHT.jpg
-S.W.A.T.: Operação: Escorpião (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1857946.mp4|https://image.tmdb.org/t/p/w500//wCf4uN3P6udlgAsNLCAf0605SEQ.jpg
+S.W.A.T.: Operação: Escorpião (2017)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857946.mp4|https://image.tmdb.org/t/p/w500//wCf4uN3P6udlgAsNLCAf0605SEQ.jpg
 Sequestro Internacional (2019)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857887.mp4|https://image.tmdb.org/t/p/w500//jay8E3DtnFgVfeDInMOOHxVUfn3.jpg
 Shadow Force: Sentença de Morte (2025)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857884.mp4|https://image.tmdb.org/t/p/w500//lkDhrGnbSofuvIoE32C5Wi63kyt.jpg
 Sob as Águas do Sena (2024)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1857808.mp4|https://image.tmdb.org/t/p/w500//njsyAXtUcPjLCjOfGvtNLH4DHL2.jpg
@@ -925,7 +925,7 @@ Super Monstros - Superamigos para Sempre (2019)|ANIMAÇÃO|http://zzzip.lat:80/m
 Samurai X 2: O Inferno de Kyoto (2014)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856605.mp4|https://image.tmdb.org/t/p/w500//fXrRMSXndVuYQ1GSXi1sFR7pvvM.jpg
 Sonâmbulos (1992)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856601.mp4|https://image.tmdb.org/t/p/w500//zOJc9y2jqaYoyPYAdHMfpJMMFyM.jpg
 Stigmata (1999)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856572.mp4|https://image.tmdb.org/t/p/w500//sKS1Vuqj7OQpOumfs6ArC0TICTN.jpg
-Scooby-Doo e o Fantasma da Bruxa (1999)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1856401.mp4|https://image.tmdb.org/t/p/w500//3AqyZvWDRxVJDwwLJIIEMAsenmo.jpg
+Scooby-Doo e o Fantasma da Bruxa (1999)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1856401.mp4|https://image.tmdb.org/t/p/w500//3AqyZvWDRxVJDwwLJIIEMAsenmo.jpg
 Sob a Lua Cheia (2024)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856161.mp4|https://image.tmdb.org/t/p/w500//70c3R1p2OL0vtplOSNUOjWk9NwC.jpg
 Smurfs (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856130.mp4|https://image.tmdb.org/t/p/w500//cUCvHtgwa0qtOmFqVlG6sWFc9sJ.jpg
 Subspecies V Blood Rise (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1856079.mp4|https://image.tmdb.org/t/p/w500//5H3MghbnOahWeUuM8dn5mmDrrDO.jpg
@@ -935,7 +935,7 @@ Sonhar com Leões (2025)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/18
 Status Update - Perfil dos Sonhos (2018)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855705.mp4|https://image.tmdb.org/t/p/w500//htMuH2YHr6tOWghIMo3lO0QgfwY.jpg
 Stay Alive: Jogo Mortal (2006)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855650.mp4|https://image.tmdb.org/t/p/w500//iP8gFJVsaQ2UZDkbkOK3evYEEnU.jpg
 Sangue & Chocolate (2007)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855584.mp4|https://image.tmdb.org/t/p/w500//mzNe2RAZi19Uk1eqj8fE9oPkP1d.jpg
-Sri Asih (2022)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1855567.mp4|https://image.tmdb.org/t/p/w500//jQSvpSCag0IIvPVtlgLZhJJe4LX.jpg
+Sri Asih (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855567.mp4|https://image.tmdb.org/t/p/w500//jQSvpSCag0IIvPVtlgLZhJJe4LX.jpg
 Seu Único Filho (2023)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855452.mp4|https://image.tmdb.org/t/p/w500//t18skkviqD74ouQJKGcyJSMkCpg.jpg
 Sexta-Feira Muito Louca (2003)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855333.mp4|https://image.tmdb.org/t/p/w500//zcCZ7LaN6Ly20Tu6Hdw44RRiBEI.jpg
 Solomon Kane: O Caçador de Demônios (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1855329.mp4|https://image.tmdb.org/t/p/w500//UuljHICDYZK72pYDSOZaHCnxMT.jpg
@@ -1445,7 +1445,7 @@ Superman 3 (1983)|AÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1827527.mp4
 Stargate: A Arca da Verdade (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827524.mp4|https://image.tmdb.org/t/p/w500//xzKIuXIz56l6vxiYV02MmGUiqgz.jpg
 Survive (2024)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827479.mp4|https://image.tmdb.org/t/p/w500//901kRttzfLScns7ss7RyKqG6d2A.jpg
 Skyline - Alem do Horizonte (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827476.mp4|https://image.tmdb.org/t/p/w500//3NGzheDMGkKN3G0INcAqVkQOMBn.jpg
-Stargate: Continuum (2008)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827435.mp4|https://image.tmdb.org/t/p/w500//vdL154n9IEyeHg6Z13hWZgtaGNq.jpg
+Stargate: Continuum (2008)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1827435.mp4|https://image.tmdb.org/t/p/w500//vdL154n9IEyeHg6Z13hWZgtaGNq.jpg
 Star Wars 6 (1983)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827214.mp4|https://image.tmdb.org/t/p/w500//a4jlKpK1IzTtOtTdAzrgWm8jvmS.jpg
 Star Wars 8 (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1827208.mp4|https://image.tmdb.org/t/p/w500//5dGufuaIG5vNcxPm8QPij5MSPeQ.jpg
 Star Wars 7 (2015)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1827184.mp4|https://image.tmdb.org/t/p/w500//lqMDbo4rXnakFgc4C6LzPv6pG7F.jpg
@@ -1457,7 +1457,7 @@ Street Fighter (1994)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/18268
 Sahara (2005)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826805.mp4|https://image.tmdb.org/t/p/w500//kyY1onYxkKBDlJsheRsVbMaoQEM.jpg
 Serpentes a Bordo (2006)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826709.mp4|https://image.tmdb.org/t/p/w500//1bP5SxPFU37G9zb7s2VtMKCnjnr.jpg
 Shaft (2000)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826703.mp4|https://image.tmdb.org/t/p/w500//5ncvnNPaN73cOqD4muE413sSOyY.jpg
-Star Wars 5 (1980)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1826682.mp4|https://image.tmdb.org/t/p/w500//dLGT8b4Ut10z44uYLaip4QiwKta.jpg
+Star Wars 5 (1980)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826682.mp4|https://image.tmdb.org/t/p/w500//dLGT8b4Ut10z44uYLaip4QiwKta.jpg
 Star Wars 2 (2002)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826628.mp4|https://image.tmdb.org/t/p/w500//ri3Gu1dYMxDcT0t4sUi0Aqf7MRS.jpg
 Sansao (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826539.mp4|https://image.tmdb.org/t/p/w500//8FCkStF9Cy3o5TtV4jBAZqA2qYF.jpg
 Survive (2021)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1826448.mp4|https://image.tmdb.org/t/p/w500//jR8I5fF05e9HXIScAvi5lkbEOux.jpg
@@ -1487,9 +1487,9 @@ STAND BY ME Doraemon 2 (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/2927
 Supervilões (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825385.mp4|https://image.tmdb.org/t/p/w500//3PAdKFvUP7iTjGAR0U4yP6xNtqe.jpg
 Slime - Uma Aventura Pegajosa (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1825335.mp4|https://image.tmdb.org/t/p/w500//1rRpwNLat3lZI5zG4zLtTNn8lGj.jpg
 Salyut 7: Missão Espacial (2017)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825301.mp4|https://image.tmdb.org/t/p/w500//9QUCXRBAlF2AUYRqeQRPMvezxBO.jpg
-Star Wars: Episódio I - A Ameaça Fantasma (1999)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825281.mp4|https://image.tmdb.org/t/p/w500//pfC6UU9Dik01e80aUPCHI9idDZ.jpg
+Star Wars: Episódio I - A Ameaça Fantasma (1999)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825281.mp4|https://image.tmdb.org/t/p/w500//pfC6UU9Dik01e80aUPCHI9idDZ.jpg
 Star Wars: Episódio III - A Vingança dos Sith (2005)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825261.mp4|https://image.tmdb.org/t/p/w500//m8PpvsZqTb2RYYnPIF7DZii1DuA.jpg
-Sobreviventes - Depois do Terremoto (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825186.mp4|https://image.tmdb.org/t/p/w500//mRkkFCyo0Y8aCBoPdBwu1oC9td2.jpg
+Sobreviventes - Depois do Terremoto (2023)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1825186.mp4|https://image.tmdb.org/t/p/w500//mRkkFCyo0Y8aCBoPdBwu1oC9td2.jpg
 Star Wars: A Ascensão Skywalker (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1825076.mp4|https://image.tmdb.org/t/p/w500//uLlrDUtFG2tKtDcJN6kBznlqqsp.jpg
 Shang-Chi e a Lenda dos Dez Anéis (2021)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1825060.mp4|https://image.tmdb.org/t/p/w500//ArrOBeio968bUuUOtEpKa1teIh4.jpg
 Scooby-Doo na Ilha dos Zumbis (1998)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1825035.mp4|https://image.tmdb.org/t/p/w500//fxYjPxMgtbAzsisNRyR0jB9wEOt.jpg
@@ -1508,7 +1508,7 @@ Super Monstros Turma Nova (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/2
 Super Monstros Salvam o Natal (2019)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824633.mp4|https://image.tmdb.org/t/p/w500//vsevvBL09foTh3Ljbh9fn3Sky5z.jpg
 Scooby-Doo! A Máscara do Falcão Azul (2012)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824609.mp4|https://image.tmdb.org/t/p/w500//ghH7KNij80B7SzBsKiXCNEBPRrc.jpg
 Shrek 3 (2007)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824590.mp4|https://image.tmdb.org/t/p/w500//4qVzBuD2ZbOZChMSnVlMGgT7xhS.jpg
-Scooby-Doo (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824581.mp4|https://image.tmdb.org/t/p/w500//n24cMOaixIsJ1yqQnRQHMTRwlqe.jpg
+Scooby-Doo (2005)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824581.mp4|https://image.tmdb.org/t/p/w500//n24cMOaixIsJ1yqQnRQHMTRwlqe.jpg
 Sakura Card Captors: A Carta Selada (2000)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824522.mp4|https://image.tmdb.org/t/p/w500//eYzuGrMJUoEHqzYOW6hZUwlj41h.jpg
 Seu Nome (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824475.mp4|https://image.tmdb.org/t/p/w500//zteJkqfL00XsneIqgrUEeDIuY9k.jpg
 Sammy: A Grande Fuga (2012)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824412.mp4|https://image.tmdb.org/t/p/w500//1pqJ7jN247L9loMwi0iaSvKt8RX.jpg
@@ -1516,11 +1516,11 @@ Scooby-Doo! Gol de Fantasma (2014)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/2
 Spycies: Agentes Selvagens (2020)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1824384.mp4|https://image.tmdb.org/t/p/w500//tRbKCQxQ6PF9GWMWknN3LVm9sCZ.jpg
 Shopkins: Aventura Selvagem (2018)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824366.mp4|https://image.tmdb.org/t/p/w500//u6SuXzWrfX5OmSznf3J175DG5X7.jpg
 Scooby-Doo! A Lenda do Fantasmossauro (2011)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824360.mp4|https://image.tmdb.org/t/p/w500//eXg3h8i4wHGUoTfIZdRWhqr7vTx.jpg
-Sonhos S.A. (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824350.mp4|https://image.tmdb.org/t/p/w500//atlvvY0QnnW5WrW0UEWfcpdIIX9.jpg
+Sonhos S.A. (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824350.mp4|https://image.tmdb.org/t/p/w500//atlvvY0QnnW5WrW0UEWfcpdIIX9.jpg
 Shrek 2 (2004)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824347.mp4|https://image.tmdb.org/t/p/w500//2yYP0PQjG8zVqturh1BAqu2Tixl.jpg
-Soul (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824326.mp4|https://image.tmdb.org/t/p/w500//bzDAfXoqNAvWUe7uss2NE3BmRqy.jpg
+Soul (2020)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1824326.mp4|https://image.tmdb.org/t/p/w500//bzDAfXoqNAvWUe7uss2NE3BmRqy.jpg
 Scooby-Doo! E o Monstro do México (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824299.mp4|https://image.tmdb.org/t/p/w500//lYdXJgjoj2Q7BB9pXCeR9nipRma.jpg
-Scooby-Doo! e a Espada do Samurai (2009)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1824224.mp4|https://image.tmdb.org/t/p/w500//thzMM3VVO5ovNB9w9s6VC2NsIM0.jpg
+Scooby-Doo! e a Espada do Samurai (2009)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824224.mp4|https://image.tmdb.org/t/p/w500//thzMM3VVO5ovNB9w9s6VC2NsIM0.jpg
 Subsolo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1824199.mp4|https://image.tmdb.org/t/p/w500//58TtWxoIK7sPp65Ys5MVidXKMYD.jpg
 Sonhos Roubados (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823983.mp4|https://image.tmdb.org/t/p/w500//zB5b6buCswvOaKKJx1gmYaz1pyo.jpg
 Shrek 4 (2010)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823938.mp4|https://image.tmdb.org/t/p/w500//iFXVU0ni6YWgQNSPkoGO1Tk5L3g.jpg
@@ -1528,19 +1528,19 @@ Shrek 1 (2001)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823890.mp4|
 Stitch! O Filme (2003)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823872.mp4|https://image.tmdb.org/t/p/w500//rnTWmgv2o0pS6FcZTDHzjFNeI7X.jpg
 Selvagem (2006) (2006)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823836.mp4|https://image.tmdb.org/t/p/w500//tDnDREbW2eNjd9KvjVKtnNf5A5Y.jpg
 Sem Norte (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823809.mp4|https://image.tmdb.org/t/p/w500//2SpeGvseXAnpCT1iGLIT4nSWaG7.jpg
-Scooby-Doo e Krypto - O Supercão (2023)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823770.mp4|https://image.tmdb.org/t/p/w500//8z9OuOrPwF9OOPnmA7wuH2AeJL.jpg
+Scooby-Doo e Krypto - O Supercão (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823770.mp4|https://image.tmdb.org/t/p/w500//8z9OuOrPwF9OOPnmA7wuH2AeJL.jpg
 Street Fighter Alpha: Generations (2005)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823767.mp4|https://image.tmdb.org/t/p/w500//z6amRu0MxrBz1I3oLJz6pkSveG9.jpg
 Scrooge: Um Conto de Natal (2022)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823743.mp4|https://image.tmdb.org/t/p/w500//2jR1JmDCOKbOIfTc3a9pQV36EpZ.jpg
 Superman: Entre a Foice e o Martelo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823649.mp4|https://image.tmdb.org/t/p/w500//attHlVU6J8vO5QqSAqDmmF6Kt2A.jpg
 Superman/Shazam!: O Retorno do Adão Negro (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823647.mp4|https://image.tmdb.org/t/p/w500//4KL9OHLaXtWkymC8ib5fhDR5ITQ.jpg
 Superman: O Homem do Amanhã (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823640.mp4|https://image.tmdb.org/t/p/w500//s9kn5wm8hRt1k7xzXPNNs682LBP.jpg
-Scooby-Doo e o Abominável Homem das Neves (2007)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823635.mp4|https://image.tmdb.org/t/p/w500//tOlvwlIImnHTjH1KmiPdJU2LagX.jpg
+Scooby-Doo e o Abominável Homem das Neves (2007)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823635.mp4|https://image.tmdb.org/t/p/w500//tOlvwlIImnHTjH1KmiPdJU2LagX.jpg
 Scooby-Doo! De Volta à Ilha dos Zumbis (2019)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1823632.mp4|https://image.tmdb.org/t/p/w500//9DWSsLs8jltBxH2LSazuSR9FjpQ.jpg
 Se Algo Acontecer... Te Amo (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823616.mp4|https://image.tmdb.org/t/p/w500//81sFRZluM59eRmvhNMSPQItRfOV.jpg
-Scooby-Doo! e a Maldição do 13° Fantasma (2019)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823599.mp4|https://image.tmdb.org/t/p/w500//s15MGIrZnM5vAeJBrDI76iqiBS8.jpg
-Super Mario Bros.: O Filme (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823532.mp4|https://image.tmdb.org/t/p/w500//ktU3MIeZtuEVRlMftgp0HMX2WR7.jpg
+Scooby-Doo! e a Maldição do 13° Fantasma (2019)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823599.mp4|https://image.tmdb.org/t/p/w500//s15MGIrZnM5vAeJBrDI76iqiBS8.jpg
+Super Mario Bros.: O Filme (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823532.mp4|https://image.tmdb.org/t/p/w500//ktU3MIeZtuEVRlMftgp0HMX2WR7.jpg
 Stuart Little 3 (2005)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1823520.mp4|https://image.tmdb.org/t/p/w500//5BeiCNKNtAtN3tqzVtqhn1hyoKI.jpg
-SK8 the Infinity EXTRA PART (2025)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1823505.mp4|https://image.tmdb.org/t/p/w500//onKVHe85Jcgj4oS8BTwEsBXeXHr.jpg
+SK8 the Infinity EXTRA PART (2025)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823505.mp4|https://image.tmdb.org/t/p/w500//onKVHe85Jcgj4oS8BTwEsBXeXHr.jpg
 Super Wings: Em Velocidade Máxima (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823478.mp4|https://image.tmdb.org/t/p/w500//2ZHdux1976LH4rKeggaX9DCbahB.jpg
 Stopmotion (2024)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823375.mp4|https://image.tmdb.org/t/p/w500//kWzWZEctPcZ0dATbtcYy6lIJgGj.jpg
 SSSS Dynazenon -2023 (L) (2023)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1823323.mp4|https://image.tmdb.org/t/p/w500//mLD1XxCcaZUMXWgnx2b36ABWVsf.jpg
@@ -1551,9 +1551,9 @@ Scooby-Doo! Gostosuras ou Travessuras (2022)|FAMÍLIA|http://zzzip.lat:80/movie/
 Scooby-Doo e o Fantasma Gourmet (2018)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822994.mp4|https://image.tmdb.org/t/p/w500//izIxXz7oWmqZagyp5PHEhfinp1V.jpg
 Snoopy Apresenta: Para Mamãe (e Papai) Com Amor (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822910.mp4|https://image.tmdb.org/t/p/w500//spX9v8aH93IphwatXdCECargED8.jpg
 Superman/Batman: Apocalipse (2010)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822878.mp4|https://image.tmdb.org/t/p/w500//5ru8zf0faQLnXxdCtIYKq56CeoE.jpg
-Spark Uma Aventura Espacial (2016)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822811.mp4|https://image.tmdb.org/t/p/w500//pT9Feh7VESID4gbTlmTcIMHZIzJ.jpg
+Spark Uma Aventura Espacial (2016)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822811.mp4|https://image.tmdb.org/t/p/w500//pT9Feh7VESID4gbTlmTcIMHZIzJ.jpg
 SCOOBY! O Filme (2020)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822778.mp4|https://image.tmdb.org/t/p/w500//p7RjlzDLV4KksrWtyve1Rg40nLv.jpg
-Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822733.mp4|https://image.tmdb.org/t/p/w500//tPCpAZmw1wUMxkVWvOgFmaZq4zp.jpg
+Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)|FANTASIA|http://zzzip.lat:80/movie/65689527/29278256/1822733.mp4|https://image.tmdb.org/t/p/w500//tPCpAZmw1wUMxkVWvOgFmaZq4zp.jpg
 SPY x FAMILY CÓDIGO: Branco (2023)|AVENTURA|http://zzzip.lat:80/movie/65689527/29278256/1822709.mp4|https://image.tmdb.org/t/p/w500//thGaW3UXecNJAEdB6rs8sC45JWv.jpg
 Space Jam: Um Novo Legado (2021)|ANIMAÇÃO|http://zzzip.lat:80/movie/65689527/29278256/1822706.mp4|https://image.tmdb.org/t/p/w500//itN4fscYy1hIQy5lSdv44SddsoG.jpg
 Snoopy Apresenta: Um Musical de Verão (2025)|FAMÍLIA|http://zzzip.lat:80/movie/65689527/29278256/1822700.mp4|https://image.tmdb.org/t/p/w500//czkpKcxrnIqrtZdjM409n9r4JAQ.jpg

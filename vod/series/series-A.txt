@@ -7,12 +7,6 @@ AMC FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438135|https://im
 AXN SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438145|https://img.onetv.plus/icones_channels/AXN_HD.png
 AXN HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438143|https://img.onetv.plus/icones_channels/AXN_HD.png
 AXN FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438141|https://img.onetv.plus/icones_channels/AXN_HD.png
-Ataque dos Titas|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342432|https://image.tmdb.org/t/p/w500/qSntvVN1vTFZJQRcUzzAPcb0KPO.png
-A Tormenta|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342962|https://img.onetv.plus/icones_channels/A%20TORMENTA.png
-Agentes da S H I E L D da Marvel|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342963|https://image.tmdb.org/t/p/w500/cWAY9xEtMD6N4rfwauUZsyqMh2X.png
-Alef L|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342964|https://img.onetv.plus/icones_channels/ALEF.png
-Arcanjo Renegado|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342965|https://image.tmdb.org/t/p/w500/lDijTALz5lmDhDuUYykbnbjH6Ir.png
-Ate Onde Ela Vai|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342966|https://image.tmdb.org/t/p/w500/krWOXvhA0WFixnMlO5e5I2qj6n3.png
 Assassino Em Série (2017) - 0|VARIADOS|http://zzzip.lat:80/movie/65689527/29278256/2387188.mp4|https://image.tmdb.org/t/p/w500/
 A Série Divergente: Insurgente (2015)|FICÇÃO CIENTÍFICA|http://zzzip.lat:80/movie/65689527/29278256/1881269.mp4|https://image.tmdb.org/t/p/w500//l0i7VfG5HAQT49ZKZNcef2booIq.jpg
 Assassino Em Série (2017)|CRIME|http://zzzip.lat:80/movie/65689527/29278256/1879013.mp4|https://image.tmdb.org/t/p/w500//oxdJN7RzbBQrZeJFyUgqsQeazLs.jpg

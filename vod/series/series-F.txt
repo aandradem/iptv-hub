@@ -1,12 +1,6 @@
 FILM&ARTS SD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438175|https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png
 FILM&ARTS HD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438173|https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png
 FILM&ARTS FHD|FILMES E SÉRIES|http://zzzip.lat:80/65689527/29278256/438171|https://www.textual.com.br/wp-content/uploads/2019/10/FIlmeArts_site.png
-Fairy Tail|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342455|https://image.tmdb.org/t/p/w500/90pMH74Gm4o7IAXSpQtWp5J7jjq.png
-Fire Force|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342456|https://image.tmdb.org/t/p/w500/6eUepCwv6SXPsjnq0Bf2b0Ge3RB.png
-Frieren e a Jornada para o Alem L|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342457|https://image.tmdb.org/t/p/w500/rpkGXU1CUPCYwqi6F7iNLvE3VLS.png
-Fumetsu no Anata e|24H | ANIMES|http://zzzip.lat:80/65689527/29278256/2342458|https://image.tmdb.org/t/p/w500/nXXus1FPfyE0FB4nHIFQFBNHuNt.png
-Fire Country|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342978|https://image.tmdb.org/t/p/w500/p3ERm7hTttnkOSb57Yq5xOZRlA3.png
-Furia no Transito|24H | SÉRIES|http://zzzip.lat:80/65689527/29278256/2342979|https://image.tmdb.org/t/p/w500/gLr70F5m426F6PsNRatgBMsayZL.png
 Fora de Série (2019)|COMÉDIA|http://zzzip.lat:80/movie/65689527/29278256/2070729.mp4|https://image.tmdb.org/t/p/w500//yfIAkRcPUbbfSGR2JOuUppAAMLV.jpg
 Fora de Série [L] (2019)|LEGENDADO|http://zzzip.lat:80/movie/65689527/29278256/1840578.mp4|https://image.tmdb.org/t/p/w500//yfIAkRcPUbbfSGR2JOuUppAAMLV.jpg
 Fora de temporada (2024)|DRAMA|http://zzzip.lat:80/movie/65689527/29278256/1813188.mp4|https://image.tmdb.org/t/p/w500//ffk0lnsOwAwwHPbSLJ0RNNN5glo.jpg

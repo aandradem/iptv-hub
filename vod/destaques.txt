@@ -1,5 +1,5 @@
-F|Quando a Vida Vira Nada (2022)|THRILLER
-F|Polaris (2022)|FICÇÃO CIENTÍFICA
+F|Quando a Vida Vira Nada (2022)|DRAMA
+F|Polaris (2022)|AVENTURA
 F|O Elevador (2022)|ANIMAÇÃO
 F|Preto do Meio-Dia Azul da Meia-Noite (2022)|DRAMA
 F|De Volta à Armênia (2022)|COMÉDIA
@@ -7,7 +7,7 @@ F|As Histórias das Histórias do Porchat (2026)|LANÇAMENTO
 F|Primetime (2026)|LANÇAMENTO
 F|Paixão & Vingança (2022)|THRILLER
 F|Meu Casulo de Drywall (2024)|DRAMA
-F|Laços que se Rompem (2024)|CINEMA TV
+F|Laços que se Rompem (2024)|THRILLER
 F|Raízes (2024)|DRAMA
 F|Em Outras Dimensões (2024)|FICÇÃO CIENTÍFICA
 F|Duelo de Psicopatas (2022)|TERROR
@@ -46,5 +46,5 @@ F|Natal no Alasca (2024)|CINEMA TV
 F|Trago Meu Amor de Volta (2025)|FANTASIA
 F|Aniversário Sangrento (2025)|TERROR
 F|Correndo em Família (2024)|ROMANCE
-F|A Espada da Vingança (2024)|AVENTURA
+F|A Espada da Vingança (2024)|FICÇÃO CIENTÍFICA
 F|Queda Livre (2024)|VARIADOS
