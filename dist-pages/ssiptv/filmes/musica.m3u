@@ -3,6 +3,10 @@
 http://zzzip.lat:80/movie/65689527/29278256/2433753.mp4
 #EXTINF:-1 tvg-name="Mexeu Comigo (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//A9NbZW2Q5NEtAIZCnXv7P5ypZfo.jpg" group-title="MÚSICA",Mexeu Comigo (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2433752.mp4
+#EXTINF:-1 tvg-name="Dolores Duran: O Coração da Noite (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//4OPMWm4qVnAhfUKENngxe8cudxM.jpg" group-title="MÚSICA",Dolores Duran: O Coração da Noite (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431600.mp4
+#EXTINF:-1 tvg-name="Jair Rodrigues - Deixa Que Digam (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//Ay38DAnwjUzSbK3TI3SXpSCTJb.jpg" group-title="MÚSICA",Jair Rodrigues - Deixa Que Digam (2023)
+http://zzzip.lat:80/movie/65689527/29278256/2431030.mp4
 #EXTINF:-1 tvg-name="Núpcias Reais (1951)" tvg-logo="https://image.tmdb.org/t/p/w500//5hOyBgsmSApFl10ZfaYxUTQu5Ze.jpg" group-title="MÚSICA",Núpcias Reais (1951)
 http://zzzip.lat:80/movie/65689527/29278256/2425852.mp4
 #EXTINF:-1 tvg-name="Natal Branco (1954)" tvg-logo="https://image.tmdb.org/t/p/w500//A5kBQsHKbIptxJyELEpHQJROCRj.jpg" group-title="MÚSICA",Natal Branco (1954)
@@ -13,12 +17,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2425793.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2425784.mp4
 #EXTINF:-1 tvg-name="Rock Estrela (1986)" tvg-logo="https://image.tmdb.org/t/p/w500//xGWIc0okSyGBflvg71X66tbmgS5.jpg" group-title="MÚSICA",Rock Estrela (1986)
 http://zzzip.lat:80/movie/65689527/29278256/2421612.mp4
-#EXTINF:-1 tvg-name="Primavera (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lu2sF3dRYGgzhLvoc9yZNSKtlFO.jpg" group-title="MÚSICA",Primavera (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2420202.mp4
 #EXTINF:-1 tvg-name="Por Toda Minha Vida - Mamonas Assassinas (2008)" tvg-logo="https://image.tmdb.org/t/p/w500//yMXI3c9xK2HblyomIs8WQ96jgyw.jpg" group-title="MÚSICA",Por Toda Minha Vida - Mamonas Assassinas (2008)
 http://zzzip.lat:80/movie/65689527/29278256/2414423.mp4
-#EXTINF:-1 tvg-name="Antes D'eu Era Nós (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//uTvLiZATslhrUaBKRWmG0uRJlrh.jpg" group-title="MÚSICA",Antes D'eu Era Nós (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2408792.mp4
 #EXTINF:-1 tvg-name="Vozes do talian (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//jV5XuQWNvJEKYr39GrQjeUltevM.jpg" group-title="MÚSICA",Vozes do talian (2024)
 http://zzzip.lat:80/movie/65689527/29278256/2408788.mp4
 #EXTINF:-1 tvg-name="Jaco (2015)" tvg-logo="https://image.tmdb.org/t/p/w500//sKKmFdxwy7HEq5j98QOwlRratUo.jpg" group-title="MÚSICA",Jaco (2015)
@@ -835,8 +835,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1887704.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1887700.mp4
 #EXTINF:-1 tvg-name="Bel Canto (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//2pRvnOhFdANmdzDXfuLlZV9jwSb.jpg" group-title="MÚSICA",Bel Canto (2018)
 http://zzzip.lat:80/movie/65689527/29278256/1887699.mp4
-#EXTINF:-1 tvg-name="Rock Dog - Uma Estrela Renasce (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//6fivZtb1GpmIopcBGn3HZt9rqAh.jpg" group-title="MÚSICA",Rock Dog - Uma Estrela Renasce (2021)
-http://zzzip.lat:80/movie/65689527/29278256/1887695.mp4
 #EXTINF:-1 tvg-name="Technoboys (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//pEV0y4SeLBlZ3LpF6l9Ilqkb21p.jpg" group-title="MÚSICA",Technoboys (2024)
 http://zzzip.lat:80/movie/65689527/29278256/1887693.mp4
 #EXTINF:-1 tvg-name="Na Sinfonia do Coração (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//cmnU2u5WJjl8R6Q0JX2eBN7RpGY.jpg" group-title="MÚSICA",Na Sinfonia do Coração (2022)
@@ -1381,8 +1379,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1886729.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1886718.mp4
 #EXTINF:-1 tvg-name="Trolls 3 - Juntos Novamente (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//ymbTyNAOx25PW28v6NUqR4cuXPb.jpg" group-title="MÚSICA",Trolls 3 - Juntos Novamente (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1886715.mp4
-#EXTINF:-1 tvg-name="Chevalier (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//iLhp2fqA0VDIhnC20QHDnw5Yrcf.jpg" group-title="MÚSICA",Chevalier (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1886711.mp4
 #EXTINF:-1 tvg-name="A Batalha da Ilha Wallis (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//wPOdwvqMpiT06BHIjSs2drNtWIO.jpg" group-title="MÚSICA",A Batalha da Ilha Wallis (2025)
 http://zzzip.lat:80/movie/65689527/29278256/1886708.mp4
 #EXTINF:-1 tvg-name="Uma Invenção de Natal (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//wdqdvFt0AIwnX1spxVwaOOc9p4A.jpg" group-title="MÚSICA",Uma Invenção de Natal (2020)
