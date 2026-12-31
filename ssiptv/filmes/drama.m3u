@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Quando a Vida Vira Nada (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//uFNYccC0I4YX3hNfvEQEkDrOh6F.jpg" group-title="DRAMA",Quando a Vida Vira Nada (2022)
+http://zzzip.lat:80/movie/65689527/29278256/2434385.mp4
 #EXTINF:-1 tvg-name="Preto do Meio-Dia Azul da Meia-Noite (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//1NPs8SlGc701bU1LKhe2Jz7VkI2.jpg" group-title="DRAMA",Preto do Meio-Dia Azul da Meia-Noite (2022)
 http://zzzip.lat:80/movie/65689527/29278256/2434382.mp4
 #EXTINF:-1 tvg-name="Meu Casulo de Drywall (2024)" tvg-logo="https://image.tmdb.org/t/p/w500//rKrxC8eYXOyd8Ah9XINX8bliEni.jpg" group-title="DRAMA",Meu Casulo de Drywall (2024)
@@ -21,8 +23,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2433750.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2433745.mp4
 #EXTINF:-1 tvg-name="Fly (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//xhzUB2BzzbS9oK518M6xzVa8aDm.jpg" group-title="DRAMA",Fly (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2433739.mp4
-#EXTINF:-1 tvg-name="Phoenix Club (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//ESDCjtXnABrgjw7PQ58o26jtgt.jpg" group-title="DRAMA",Phoenix Club (2025)
-http://zzzip.lat:80/movie/65689527/29278256/2433738.mp4
 #EXTINF:-1 tvg-name="A Solidão dos Lagartos (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//biSqWLYrgrsjmVPN55C0fK5wos4.jpg" group-title="DRAMA",A Solidão dos Lagartos (2025)
 http://zzzip.lat:80/movie/65689527/29278256/2433164.mp4
 #EXTINF:-1 tvg-name="O Silêncio das Ostras (2025)" tvg-logo="https://image.tmdb.org/t/p/w500//lYrPJTWEUslWsB0tOSrf0cA26fz.jpg" group-title="DRAMA",O Silêncio das Ostras (2025)
@@ -147,8 +147,6 @@ http://zzzip.lat:80/movie/65689527/29278256/2403251.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2402462.mp4
 #EXTINF:-1 tvg-name="Refugio (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//zHJHQKBCqAHaLCmIuvSWEWzMEd7.jpg" group-title="DRAMA",Refugio (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2401563.mp4
-#EXTINF:-1 tvg-name="Biz Böyleyiz (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//m270dUDEoLA4YDqVOVERE9RfDUp.jpg" group-title="DRAMA",Biz Böyleyiz (2020)
-http://zzzip.lat:80/movie/65689527/29278256/2401554.mp4
 #EXTINF:-1 tvg-name="A Lista dos Desejos (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//6xIRChyyXjnrlxop3FU6gtpOmTE.jpg" group-title="DRAMA",A Lista dos Desejos (2020)
 http://zzzip.lat:80/movie/65689527/29278256/2400671.mp4
 #EXTINF:-1 tvg-name="Crisis (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//fnHeARJNmknkNMRc4oCKFk8D3RH.jpg" group-title="DRAMA",Crisis (2020)
@@ -691,6 +689,8 @@ http://zzzip.lat:80/movie/65689527/29278256/2053223.mp4
 http://zzzip.lat:80/movie/65689527/29278256/2053222.mp4
 #EXTINF:-1 tvg-name="O Que Sobrou de Nós (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//AhckG5jeO91VEI0vt8E0yMJhodG.jpg" group-title="DRAMA",O Que Sobrou de Nós (2023)
 http://zzzip.lat:80/movie/65689527/29278256/2052463.mp4
+#EXTINF:-1 tvg-name="Duas Coroas (2017)" tvg-logo="https://image.tmdb.org/t/p/w500//hdusZOole4pKRJUNmahKqLsMiRX.jpg" group-title="DRAMA",Duas Coroas (2017)
+http://zzzip.lat:80/movie/65689527/29278256/1864875.mp4
 #EXTINF:-1 tvg-name="Sobrevivendo na América (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//zevWxVyyRQY6kMBQjRrUoA5a8a1.jpg" group-title="DRAMA",Sobrevivendo na América (2023)
 http://zzzip.lat:80/movie/65689527/29278256/1816276.mp4
 #EXTINF:-1 tvg-name="After Love (2021)" tvg-logo="https://image.tmdb.org/t/p/w500//mXaNg69iWEs0Qsj4AJxcvCXuWKw.jpg" group-title="DRAMA",After Love (2021)
@@ -3621,8 +3621,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1811279.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1810346.mp4
 #EXTINF:-1 tvg-name="4 Latas (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//hxtvnvWdeibiDc6mU5ftAUPGofe.jpg" group-title="DRAMA",4 Latas (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1810291.mp4
-#EXTINF:-1 tvg-name="Break O Poder da Danca (2018)" tvg-logo="https://image.tmdb.org/t/p/w500//ssQOcjvd0jR3uKRlNUISTdvkyCU.jpg" group-title="DRAMA",Break O Poder da Danca (2018)
-http://zzzip.lat:80/movie/65689527/29278256/1810189.mp4
 #EXTINF:-1 tvg-name="Upstarts (2019)" tvg-logo="https://image.tmdb.org/t/p/w500//pBt3CbqUra6Z6wBUBhAF908FSMu.jpg" group-title="DRAMA",Upstarts (2019)
 http://zzzip.lat:80/movie/65689527/29278256/1810050.mp4
 #EXTINF:-1 tvg-name="Hooking Up (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//gEj0FAcl1eCho9nigWyCAc92cgi.jpg" group-title="DRAMA",Hooking Up (2020)
@@ -3631,8 +3629,6 @@ http://zzzip.lat:80/movie/65689527/29278256/1809972.mp4
 http://zzzip.lat:80/movie/65689527/29278256/1808992.mp4
 #EXTINF:-1 tvg-name="Os Banshees de Inisherin (2022)" tvg-logo="https://image.tmdb.org/t/p/w500//rakuuNLbDX0OdQ9QQjnVH6YwVzt.jpg" group-title="DRAMA",Os Banshees de Inisherin (2022)
 http://zzzip.lat:80/movie/65689527/29278256/1808581.mp4
-#EXTINF:-1 tvg-name="Do Not Disturb (2023)" tvg-logo="https://image.tmdb.org/t/p/w500//6QPluAwHWB8yj0PtNsuAFgARmsB.jpg" group-title="DRAMA",Do Not Disturb (2023)
-http://zzzip.lat:80/movie/65689527/29278256/1808407.mp4
 #EXTINF:-1 tvg-name="Downhill (2020)" tvg-logo="https://image.tmdb.org/t/p/w500//ruLqLb2bfWKykckxVlVZayuBOgW.jpg" group-title="DRAMA",Downhill (2020)
 http://zzzip.lat:80/movie/65689527/29278256/1808148.mp4
 #EXTINF:-1 tvg-name="O Verão da Minha Vida (2013)" tvg-logo="https://image.tmdb.org/t/p/w500//7Qp5Vmql5usbMbsf1QnUuSGB1fx.jpg" group-title="DRAMA",O Verão da Minha Vida (2013)
