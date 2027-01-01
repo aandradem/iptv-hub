@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:56:43.548221+00:00",
+  "updated_at": "2027-01-01T17:02:30.128775+00:00",
   "origem": "remoto:M3U_FONTE_URL",
   "filmes": 44183,
   "series": 302824,
