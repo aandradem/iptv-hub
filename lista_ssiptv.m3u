@@ -2761,22 +2761,126 @@ http://zzzip.lat:80/65689527/29278256/2386500
 http://zzzip.lat:80/65689527/29278256/2386501
 #EXTINF:-1 tvg-id="usp-fm-93-7-sp" tvg-name="USP FM 93.7 - SP" tvg-logo="https://cdn.instant.audio/images/logos/radiosaovivo-net/usp.png" group-title="RADIOS",USP FM 93.7 - SP
 http://zzzip.lat:80/65689527/29278256/2386502
-#EXTINF:-1 tvg-id="13h30-al-nassr-x-al-hilal-1" tvg-name="13H30 - AL-NASSR X AL-HILAL 1" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 1
-http://zzzip.lat:80/65689527/29278256/2431658
-#EXTINF:-1 tvg-id="13h30-al-nassr-x-al-hilal-2" tvg-name="13H30 - AL-NASSR X AL-HILAL 2" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 2
-http://zzzip.lat:80/65689527/29278256/2431659
-#EXTINF:-1 tvg-id="13h30-al-nassr-x-al-hilal-3" tvg-name="13H30 - AL-NASSR X AL-HILAL 3" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 3
-http://zzzip.lat:80/65689527/29278256/2431660
-#EXTINF:-1 tvg-id="13h30-al-nassr-x-al-hilal-4" tvg-name="13H30 - AL-NASSR X AL-HILAL 4" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 4
-http://zzzip.lat:80/65689527/29278256/2431661
-#EXTINF:-1 tvg-id="17h00-leeds-united-x-everton-1" tvg-name="17H00 - LEEDS UNITED X EVERTON 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 1
+#EXTINF:-1 tvg-id="09h30-brighton-x-manchester-united-1" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 1
 http://zzzip.lat:80/65689527/29278256/2427878
-#EXTINF:-1 tvg-id="17h00-leeds-united-x-everton-2" tvg-name="17H00 - LEEDS UNITED X EVERTON 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 2
+#EXTINF:-1 tvg-id="09h30-brighton-x-manchester-united-2" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 2
 http://zzzip.lat:80/65689527/29278256/2427879
-#EXTINF:-1 tvg-id="17h00-leeds-united-x-everton-3" tvg-name="17H00 - LEEDS UNITED X EVERTON 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 3
+#EXTINF:-1 tvg-id="09h30-brighton-x-manchester-united-3" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 3
 http://zzzip.lat:80/65689527/29278256/2427880
-#EXTINF:-1 tvg-id="17h00-leeds-united-x-everton-4" tvg-name="17H00 - LEEDS UNITED X EVERTON 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 4
+#EXTINF:-1 tvg-id="09h30-brighton-x-manchester-united-4" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 4
 http://zzzip.lat:80/65689527/29278256/2427881
+#EXTINF:-1 tvg-id="10h00-rayo-vallecano-x-atletico-de-madrid-1" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 1
+http://zzzip.lat:80/65689527/29278256/2431658
+#EXTINF:-1 tvg-id="10h00-rayo-vallecano-x-atletico-de-madrid-2" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 2
+http://zzzip.lat:80/65689527/29278256/2431659
+#EXTINF:-1 tvg-id="10h00-rayo-vallecano-x-atletico-de-madrid-3" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 3
+http://zzzip.lat:80/65689527/29278256/2431660
+#EXTINF:-1 tvg-id="11h00-fiorentina-x-lazio-1" tvg-name="11H00 - FIORENTINA X LAZIO 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 1
+http://zzzip.lat:80/65689527/29278256/2431661
+#EXTINF:-1 tvg-id="11h00-fiorentina-x-lazio-2" tvg-name="11H00 - FIORENTINA X LAZIO 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 2
+http://zzzip.lat:80/65689527/29278256/2434585
+#EXTINF:-1 tvg-id="11h00-fiorentina-x-lazio-3" tvg-name="11H00 - FIORENTINA X LAZIO 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 3
+http://zzzip.lat:80/65689527/29278256/2434586
+#EXTINF:-1 tvg-id="11h00-torino-x-venezia-1" tvg-name="11H00 - TORINO X VENEZIA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 1
+http://zzzip.lat:80/65689527/29278256/2434587
+#EXTINF:-1 tvg-id="11h00-torino-x-venezia-2" tvg-name="11H00 - TORINO X VENEZIA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 2
+http://zzzip.lat:80/65689527/29278256/2434588
+#EXTINF:-1 tvg-id="11h00-torino-x-venezia-3" tvg-name="11H00 - TORINO X VENEZIA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 3
+http://zzzip.lat:80/65689527/29278256/2434589
+#EXTINF:-1 tvg-id="11h00-torino-x-venezia-4" tvg-name="11H00 - TORINO X VENEZIA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 4
+http://zzzip.lat:80/65689527/29278256/2434590
+#EXTINF:-1 tvg-id="12h00-arsenal-x-ipswich-town-1" tvg-name="12H00 - ARSENAL X IPSWICH TOWN 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H00 - ARSENAL X IPSWICH TOWN 1
+http://zzzip.lat:80/65689527/29278256/2434591
+#EXTINF:-1 tvg-id="12h00-arsenal-x-ipswich-town-2" tvg-name="12H00 - ARSENAL X IPSWICH TOWN 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H00 - ARSENAL X IPSWICH TOWN 2
+http://zzzip.lat:80/65689527/29278256/2434592
+#EXTINF:-1 tvg-id="12h00-arsenal-x-ipswich-town-3" tvg-name="12H00 - ARSENAL X IPSWICH TOWN 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H00 - ARSENAL X IPSWICH TOWN 3
+http://zzzip.lat:80/65689527/29278256/2434593
+#EXTINF:-1 tvg-id="12h00-brentford-x-crystal-palace-1" tvg-name="12H00 - BRENTFORD X CRYSTAL PALACE 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",12H00 - BRENTFORD X CRYSTAL PALACE 1
+http://zzzip.lat:80/65689527/29278256/2434594
+#EXTINF:-1 tvg-id="12h00-brentford-x-crystal-palace-2" tvg-name="12H00 - BRENTFORD X CRYSTAL PALACE 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",12H00 - BRENTFORD X CRYSTAL PALACE 2
+http://zzzip.lat:80/65689527/29278256/2434595
+#EXTINF:-1 tvg-id="12h00-brentford-x-crystal-palace-3" tvg-name="12H00 - BRENTFORD X CRYSTAL PALACE 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",12H00 - BRENTFORD X CRYSTAL PALACE 3
+http://zzzip.lat:80/65689527/29278256/2434596
+#EXTINF:-1 tvg-id="12h00-brentford-x-crystal-palace-4" tvg-name="12H00 - BRENTFORD X CRYSTAL PALACE 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_4_HD.png" group-title="EVENTOS DO DIA",12H00 - BRENTFORD X CRYSTAL PALACE 4
+http://zzzip.lat:80/65689527/29278256/2434597
+#EXTINF:-1 tvg-id="12h00-liverpool-x-coventry-city-1" tvg-name="12H00 - LIVERPOOL X COVENTRY CITY 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",12H00 - LIVERPOOL X COVENTRY CITY 1
+http://zzzip.lat:80/65689527/29278256/2434598
+#EXTINF:-1 tvg-id="12h00-liverpool-x-coventry-city-2" tvg-name="12H00 - LIVERPOOL X COVENTRY CITY 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",12H00 - LIVERPOOL X COVENTRY CITY 2
+http://zzzip.lat:80/65689527/29278256/2434599
+#EXTINF:-1 tvg-id="12h00-liverpool-x-coventry-city-3" tvg-name="12H00 - LIVERPOOL X COVENTRY CITY 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",12H00 - LIVERPOOL X COVENTRY CITY 3
+http://zzzip.lat:80/65689527/29278256/2434600
+#EXTINF:-1 tvg-id="12h00-liverpool-x-coventry-city-4" tvg-name="12H00 - LIVERPOOL X COVENTRY CITY 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",12H00 - LIVERPOOL X COVENTRY CITY 4
+http://zzzip.lat:80/65689527/29278256/2434601
+#EXTINF:-1 tvg-id="12h00-nottingham-forest-x-fulham-1" tvg-name="12H00 - NOTTINGHAM FOREST X FULHAM 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - NOTTINGHAM FOREST X FULHAM 1
+http://zzzip.lat:80/65689527/29278256/2434602
+#EXTINF:-1 tvg-id="12h00-nottingham-forest-x-fulham-2" tvg-name="12H00 - NOTTINGHAM FOREST X FULHAM 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - NOTTINGHAM FOREST X FULHAM 2
+http://zzzip.lat:80/65689527/29278256/2434603
+#EXTINF:-1 tvg-id="12h00-nottingham-forest-x-fulham-3" tvg-name="12H00 - NOTTINGHAM FOREST X FULHAM 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - NOTTINGHAM FOREST X FULHAM 3
+http://zzzip.lat:80/65689527/29278256/2434604
+#EXTINF:-1 tvg-id="12h00-sunderland-x-hull-city-1" tvg-name="12H00 - SUNDERLAND X HULL CITY 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - SUNDERLAND X HULL CITY 1
+http://zzzip.lat:80/65689527/29278256/2434605
+#EXTINF:-1 tvg-id="12h00-sunderland-x-hull-city-2" tvg-name="12H00 - SUNDERLAND X HULL CITY 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - SUNDERLAND X HULL CITY 2
+http://zzzip.lat:80/65689527/29278256/2434606
+#EXTINF:-1 tvg-id="12h00-sunderland-x-hull-city-3" tvg-name="12H00 - SUNDERLAND X HULL CITY 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",12H00 - SUNDERLAND X HULL CITY 3
+http://zzzip.lat:80/65689527/29278256/2434607
+#EXTINF:-1 tvg-id="12h15-levante-x-valencia-1" tvg-name="12H15 - LEVANTE X VALENCIA 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H15 - LEVANTE X VALENCIA 1
+http://zzzip.lat:80/65689527/29278256/2434608
+#EXTINF:-1 tvg-id="12h15-levante-x-valencia-2" tvg-name="12H15 - LEVANTE X VALENCIA 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H15 - LEVANTE X VALENCIA 2
+http://zzzip.lat:80/65689527/29278256/2434609
+#EXTINF:-1 tvg-id="12h15-levante-x-valencia-3" tvg-name="12H15 - LEVANTE X VALENCIA 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",12H15 - LEVANTE X VALENCIA 3
+http://zzzip.lat:80/65689527/29278256/2434610
+#EXTINF:-1 tvg-id="13h00-brest-x-olympique-de-marseille-1" tvg-name="13H00 - BREST X OLYMPIQUE DE MARSEILLE 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",13H00 - BREST X OLYMPIQUE DE MARSEILLE 1
+http://zzzip.lat:80/65689527/29278256/2434611
+#EXTINF:-1 tvg-id="13h00-brest-x-olympique-de-marseille-2" tvg-name="13H00 - BREST X OLYMPIQUE DE MARSEILLE 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",13H00 - BREST X OLYMPIQUE DE MARSEILLE 2
+http://zzzip.lat:80/65689527/29278256/2434612
+#EXTINF:-1 tvg-id="13h00-brest-x-olympique-de-marseille-3" tvg-name="13H00 - BREST X OLYMPIQUE DE MARSEILLE 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",13H00 - BREST X OLYMPIQUE DE MARSEILLE 3
+http://zzzip.lat:80/65689527/29278256/2434613
+#EXTINF:-1 tvg-id="14h00-roma-x-frosinone-1" tvg-name="14H00 - ROMA X FROSINONE 1" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",14H00 - ROMA X FROSINONE 1
+http://zzzip.lat:80/65689527/29278256/2434614
+#EXTINF:-1 tvg-id="14h00-roma-x-frosinone-2" tvg-name="14H00 - ROMA X FROSINONE 2" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",14H00 - ROMA X FROSINONE 2
+http://zzzip.lat:80/65689527/29278256/2434615
+#EXTINF:-1 tvg-id="14h00-roma-x-frosinone-3" tvg-name="14H00 - ROMA X FROSINONE 3" tvg-logo="https://img.onetv.plus/icones_channels/Disney+_HD.png" group-title="EVENTOS DO DIA",14H00 - ROMA X FROSINONE 3
+http://zzzip.lat:80/65689527/29278256/2434616
+#EXTINF:-1 tvg-id="14h30-real-sociedad-x-osasuna-1" tvg-name="14H30 - REAL SOCIEDAD X OSASUNA 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",14H30 - REAL SOCIEDAD X OSASUNA 1
+http://zzzip.lat:80/65689527/29278256/2434617
+#EXTINF:-1 tvg-id="14h30-real-sociedad-x-osasuna-2" tvg-name="14H30 - REAL SOCIEDAD X OSASUNA 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",14H30 - REAL SOCIEDAD X OSASUNA 2
+http://zzzip.lat:80/65689527/29278256/2434618
+#EXTINF:-1 tvg-id="14h30-real-sociedad-x-osasuna-3" tvg-name="14H30 - REAL SOCIEDAD X OSASUNA 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",14H30 - REAL SOCIEDAD X OSASUNA 3
+http://zzzip.lat:80/65689527/29278256/2434619
+#EXTINF:-1 tvg-id="14h30-bournemouth-x-aston-villa-1" tvg-name="14H30 – BOURNEMOUTH X ASTON VILLA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",14H30 – BOURNEMOUTH X ASTON VILLA 1
+http://zzzip.lat:80/65689527/29278256/2434620
+#EXTINF:-1 tvg-id="14h30-bournemouth-x-aston-villa-2" tvg-name="14H30 – BOURNEMOUTH X ASTON VILLA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",14H30 – BOURNEMOUTH X ASTON VILLA 2
+http://zzzip.lat:80/65689527/29278256/2434621
+#EXTINF:-1 tvg-id="14h30-bournemouth-x-aston-villa-3" tvg-name="14H30 – BOURNEMOUTH X ASTON VILLA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",14H30 – BOURNEMOUTH X ASTON VILLA 3
+http://zzzip.lat:80/65689527/29278256/2434622
+#EXTINF:-1 tvg-id="14h30-bournemouth-x-aston-villa-4" tvg-name="14H30 – BOURNEMOUTH X ASTON VILLA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",14H30 – BOURNEMOUTH X ASTON VILLA 4
+http://zzzip.lat:80/65689527/29278256/2434623
+#EXTINF:-1 tvg-id="16h45-monza-x-milan-1" tvg-name="16H45 – MONZA X MILAN 1" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",16H45 – MONZA X MILAN 1
+http://zzzip.lat:80/65689527/29278256/2434624
+#EXTINF:-1 tvg-id="16h45-monza-x-milan-2" tvg-name="16H45 – MONZA X MILAN 2" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",16H45 – MONZA X MILAN 2
+http://zzzip.lat:80/65689527/29278256/2434625
+#EXTINF:-1 tvg-id="16h45-monza-x-milan-3" tvg-name="16H45 – MONZA X MILAN 3" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",16H45 – MONZA X MILAN 3
+http://zzzip.lat:80/65689527/29278256/2434626
+#EXTINF:-1 tvg-id="17h00-espanyol-x-barcelona-1" tvg-name="17H00 - ESPANYOL X BARCELONA 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - ESPANYOL X BARCELONA 1
+http://zzzip.lat:80/65689527/29278256/2434627
+#EXTINF:-1 tvg-id="17h00-espanyol-x-barcelona-2" tvg-name="17H00 - ESPANYOL X BARCELONA 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - ESPANYOL X BARCELONA 2
+http://zzzip.lat:80/65689527/29278256/2434628
+#EXTINF:-1 tvg-id="17h00-espanyol-x-barcelona-3" tvg-name="17H00 - ESPANYOL X BARCELONA 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - ESPANYOL X BARCELONA 3
+http://zzzip.lat:80/65689527/29278256/2434629
+#EXTINF:-1 tvg-id="17h00-monaco-x-nice-1" tvg-name="17H00 - MONACO X NICE 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - MONACO X NICE 1
+http://zzzip.lat:80/65689527/29278256/2434630
+#EXTINF:-1 tvg-id="17h00-monaco-x-nice-2" tvg-name="17H00 - MONACO X NICE 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - MONACO X NICE 2
+http://zzzip.lat:80/65689527/29278256/2434631
+#EXTINF:-1 tvg-id="17h00-monaco-x-nice-3" tvg-name="17H00 - MONACO X NICE 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",17H00 - MONACO X NICE 3
+http://zzzip.lat:80/65689527/29278256/2434632
+#EXTINF:-1 tvg-id="17h30-sporting-x-santa-clara-1" tvg-name="17H30 - SPORTING X SANTA CLARA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H30 - SPORTING X SANTA CLARA 1
+http://zzzip.lat:80/65689527/29278256/2434633
+#EXTINF:-1 tvg-id="17h30-sporting-x-santa-clara-2" tvg-name="17H30 - SPORTING X SANTA CLARA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H30 - SPORTING X SANTA CLARA 2
+http://zzzip.lat:80/65689527/29278256/2434634
+#EXTINF:-1 tvg-id="17h30-sporting-x-santa-clara-3" tvg-name="17H30 - SPORTING X SANTA CLARA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H30 - SPORTING X SANTA CLARA 3
+http://zzzip.lat:80/65689527/29278256/2434635
+#EXTINF:-1 tvg-id="17h30-sporting-x-santa-clara-4" tvg-name="17H30 - SPORTING X SANTA CLARA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H30 - SPORTING X SANTA CLARA 4
+http://zzzip.lat:80/65689527/29278256/2434636
 #EXTINF:-1 tvg-id="adulto-01" tvg-name="Adulto 01" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" group-title="ADULTOS | AO VIVO",Adulto 01
 http://zzzip.lat:80/65689527/29278256/1769979
 #EXTINF:-1 tvg-id="adulto-02" tvg-name="Adulto 02" tvg-logo="http://caicai.inboxplay.xyz/MultToken/capa-xhot.png" group-title="ADULTOS | AO VIVO",Adulto 02

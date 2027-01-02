@@ -1,17 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="13H30 - AL-NASSR X AL-HILAL 1" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 1
-http://zzzip.lat:80/65689527/29278256/2431658
-#EXTINF:-1 tvg-id="" tvg-name="13H30 - AL-NASSR X AL-HILAL 2" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 2
-http://zzzip.lat:80/65689527/29278256/2431659
-#EXTINF:-1 tvg-id="" tvg-name="13H30 - AL-NASSR X AL-HILAL 3" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 3
-http://zzzip.lat:80/65689527/29278256/2431660
-#EXTINF:-1 tvg-id="" tvg-name="13H30 - AL-NASSR X AL-HILAL 4" tvg-logo="https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png" group-title="EVENTOS DO DIA",13H30 - AL-NASSR X AL-HILAL 4
-http://zzzip.lat:80/65689527/29278256/2431661
-#EXTINF:-1 tvg-id="" tvg-name="17H00 - LEEDS UNITED X EVERTON 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 1
+#EXTINF:-1 tvg-id="" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 1
 http://zzzip.lat:80/65689527/29278256/2427878
-#EXTINF:-1 tvg-id="" tvg-name="17H00 - LEEDS UNITED X EVERTON 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 2
+#EXTINF:-1 tvg-id="" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 2
 http://zzzip.lat:80/65689527/29278256/2427879
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="17H00 - LEEDS UNITED X EVERTON 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 3
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 3
 http://zzzip.lat:80/65689527/29278256/2427880
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="17H00 - LEEDS UNITED X EVERTON 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",17H00 - LEEDS UNITED X EVERTON 4
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="09H30 - BRIGHTON X MANCHESTER UNITED 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_HD.png" group-title="EVENTOS DO DIA",09H30 - BRIGHTON X MANCHESTER UNITED 4
 http://zzzip.lat:80/65689527/29278256/2427881
+#EXTINF:-1 tvg-id="" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 1" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 1
+http://zzzip.lat:80/65689527/29278256/2431658
+#EXTINF:-1 tvg-id="" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 2" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 2
+http://zzzip.lat:80/65689527/29278256/2431659
+#EXTINF:-1 tvg-id="" tvg-name="10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 3" tvg-logo="https://img.onetv.plus/icones_channels/CazeTV.png" group-title="EVENTOS DO DIA",10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 3
+http://zzzip.lat:80/65689527/29278256/2431660
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - FIORENTINA X LAZIO 1" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 1
+http://zzzip.lat:80/65689527/29278256/2431661
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - FIORENTINA X LAZIO 2" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 2
+http://zzzip.lat:80/65689527/29278256/2434585
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - FIORENTINA X LAZIO 3" tvg-logo="https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png" group-title="EVENTOS DO DIA",11H00 - FIORENTINA X LAZIO 3
+http://zzzip.lat:80/65689527/29278256/2434586
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - TORINO X VENEZIA 1" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 1
+http://zzzip.lat:80/65689527/29278256/2434587
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - TORINO X VENEZIA 2" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 2
+http://zzzip.lat:80/65689527/29278256/2434588
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - TORINO X VENEZIA 3" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 3
+http://zzzip.lat:80/65689527/29278256/2434589
+#EXTINF:-1 tvg-id="" tvg-name="11H00 - TORINO X VENEZIA 4" tvg-logo="https://img.onetv.plus/icones_channels/ESPN_2_HD.png" group-title="EVENTOS DO DIA",11H00 - TORINO X VENEZIA 4
+http://zzzip.lat:80/65689527/29278256/2434590
