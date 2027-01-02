@@ -7608,51 +7608,87 @@
     "tvg_id": "24HMusicas"
   },
   {
-    "nome": "13H30 - AL-NASSR X AL-HILAL 1",
-    "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png",
-    "tvg_id": ""
-  },
-  {
-    "nome": "13H30 - AL-NASSR X AL-HILAL 2",
-    "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png",
-    "tvg_id": ""
-  },
-  {
-    "nome": "13H30 - AL-NASSR X AL-HILAL 3",
-    "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png",
-    "tvg_id": ""
-  },
-  {
-    "nome": "13H30 - AL-NASSR X AL-HILAL 4",
-    "grupo": "EVENTOS DO DIA",
-    "logo": "https://img.onetv.plus/icones_channels/Band_Brasilia_HD.png",
-    "tvg_id": ""
-  },
-  {
-    "nome": "17H00 - LEEDS UNITED X EVERTON 1",
+    "nome": "09H30 - BRIGHTON X MANCHESTER UNITED 1",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17H00 - LEEDS UNITED X EVERTON 2",
+    "nome": "09H30 - BRIGHTON X MANCHESTER UNITED 2",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": ""
   },
   {
-    "nome": "17H00 - LEEDS UNITED X EVERTON 3",
+    "nome": "09H30 - BRIGHTON X MANCHESTER UNITED 3",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": "ESPN4.br"
   },
   {
-    "nome": "17H00 - LEEDS UNITED X EVERTON 4",
+    "nome": "09H30 - BRIGHTON X MANCHESTER UNITED 4",
     "grupo": "EVENTOS DO DIA",
     "logo": "https://img.onetv.plus/icones_channels/ESPN_HD.png",
     "tvg_id": "ESPN4.br"
+  },
+  {
+    "nome": "10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "10H00 - RAYO VALLECANO X ATLÉTICO DE MADRID 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/CazeTV.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - FIORENTINA X LAZIO 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - FIORENTINA X LAZIO 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - FIORENTINA X LAZIO 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/Logotipo%20da%20SportyNet.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - TORINO X VENEZIA 1",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - TORINO X VENEZIA 2",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - TORINO X VENEZIA 3",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
+    "tvg_id": ""
+  },
+  {
+    "nome": "11H00 - TORINO X VENEZIA 4",
+    "grupo": "EVENTOS DO DIA",
+    "logo": "https://img.onetv.plus/icones_channels/ESPN_2_HD.png",
+    "tvg_id": ""
   }
 ]
